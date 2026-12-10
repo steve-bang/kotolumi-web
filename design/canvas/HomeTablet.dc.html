@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Home Dashboard – Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;background:#F7F5EF;min-height:1800px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <dc-import name="RailNav" active="home" h="1800px" hint-size="72px,1800px"></dc-import>
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px;max-width:1040px">
+    <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px">
+      <div>
+        <p lang="ja" style="margin:0;font-size:14px;font-weight:500;color:#3F6A4E">おかえりなさい</p>
+        <h1 style="margin:4px 0 0;font-size:30px;font-weight:600;line-height:1.2">Chào mừng bạn quay lại</h1>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;background:#fff;border:1px solid #E7E5DD">JLPT N5</span>
+        <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;background:#F7F1DF;color:#5E4818">Cấp 3 · 240 điểm</span>
+        <span style="display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;background:#DCEBDD;color:#2F4A39">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22c4 0 7-3 7-7 0-3-2-5-3-7-1 2-2 3-3 3 0-3-1-6-4-8 0 4-4 6-4 12 0 4 3 7 7 7z"></path></svg>
+          7 ngày liên tiếp
+        </span>
+      </div>
+    </header>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+      <div style="flex:2 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px">
+
+        <section aria-label="Mục tiêu hôm nay" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px 24px;display:flex;flex-direction:column;gap:12px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+            <h2 style="margin:0;font-size:16px;font-weight:600">Mục tiêu hôm nay</h2>
+            <span style="font-size:14px;color:#5F6962"><strong style="font-size:20px;font-weight:600;color:#333D38">15</strong> / 20 phút</span>
+          </div>
+          <div role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ mục tiêu ngày" style="height:10px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:75%;height:100%;background:#789B83;border-radius:999px"></div></div>
+          <p style="margin:0;font-size:13px;color:#5F6962">3 / 4 hoạt động đã xong · Còn 5 phút nữa là đạt mục tiêu</p>
+        </section>
+
+        <section aria-label="Tiếp tục học" style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:28px;display:flex;flex-wrap:wrap;gap:24px;align-items:center">
+          <div style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:14px">
+            <span style="font-size:12px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">TIẾP TỤC HỌC</span>
+            <div>
+              <p style="margin:0;font-size:13px;color:#5F6962">Phase 01 · Hiragana Foundation › Unit 03 – Hàng K và S</p>
+              <h2 lang="ja" style="margin:6px 0 4px;font-size:30px;font-weight:700;line-height:1.3;font-family:'Noto Sans JP',sans-serif">か・き・く・け・こ</h2>
+              <p style="margin:0;font-size:14px;color:#5F6962">Nhận diện và đọc đúng hàng K · khoảng 7 phút</p>
+            </div>
+            <ol style="list-style:none;margin:0;padding:0;display:flex;gap:6px" aria-label="Các bước của bài học">
+              <sc-for list="{{steps}}" as="s" hint-placeholder-count="5">
+                <li style="flex:1 1 0;display:flex;flex-direction:column;gap:6px;font-size:11px;font-weight:{{s.weight}};color:{{s.color}}">
+                  <span style="height:6px;border-radius:999px;background:{{s.bar}}"></span>
+                  {{s.label}}
+                </li>
+              </sc-for>
+            </ol>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:4px">
+              <a href="#" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Tiếp tục học</a>
+              <a href="#" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:10px;border:1px solid #E7E5DD;color:#333D38;font-size:14px;font-weight:500">Xem lộ trình</a>
+            </div>
+          </div>
+          <div lang="ja" aria-hidden="true" style="flex:0 0 160px;height:160px;border-radius:24px;background:#EEF4EE;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:88px;font-weight:500;color:#2F4A39;margin:0 auto">か</div>
+        </section>
+
+        <section aria-label="Nhiệm vụ hôm nay" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:8px">
+          <h2 style="margin:0 0 8px;font-size:18px;font-weight:600">Nhiệm vụ hôm nay</h2>
+          <sc-for list="{{missions}}" as="m" hint-placeholder-count="3">
+            <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid #E7E5DD">
+              <span style="flex:0 0 28px;height:28px;border-radius:999px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:{{m.dotBg}};border:2px solid {{m.dotBorder}}">
+                <sc-if value="{{m.done}}" hint-placeholder-val="{{ true }}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></sc-if>
+              </span>
+              <div style="flex:1;min-width:0">
+                <div style="font-size:15px;font-weight:500">{{m.label}}</div>
+                <div style="font-size:12px;color:#5F6962;margin-top:2px">{{m.status}} · {{m.progress}}</div>
+              </div>
+              <span style="font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:#F7F1DF;color:#5E4818">+{{m.xp}} điểm</span>
+            </div>
+          </sc-for>
+        </section>
+
+        <section aria-label="Hoạt động 7 ngày" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px">
+            <h2 style="margin:0;font-size:18px;font-weight:600">7 ngày gần nhất</h2>
+            <span style="font-size:12px;color:#5F6962">Đường nét đứt = mục tiêu 20 phút</span>
+          </div>
+          <div style="position:relative;display:flex;align-items:flex-end;gap:14px;height:132px;padding-bottom:0">
+            <div style="position:absolute;left:0;right:0;bottom:{{goalY}}px;border-top:1px dashed #9AA19B"></div>
+            <sc-for list="{{days}}" as="d" hint-placeholder-count="7">
+              <div style="flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%">
+                <span style="font-size:12px;color:#5F6962">{{d.min}}</span>
+                <div style="width:100%;max-width:44px;height:{{d.h}}px;border-radius:8px 8px 4px 4px;background:{{d.bg}}"></div>
+              </div>
+            </sc-for>
+          </div>
+          <div style="display:flex;gap:14px;margin-top:8px">
+            <sc-for list="{{days}}" as="d" hint-placeholder-count="7">
+              <div style="flex:1 1 0;text-align:center;font-size:12px;font-weight:{{d.w}};color:#333D38">{{d.day}}</div>
+            </sc-for>
+          </div>
+        </section>
+      </div>
+
+      <aside style="flex:1 1 260px;min-width:0;display:flex;flex-direction:column;gap:24px">
+        <section aria-label="Ôn tập đến hạn" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0;font-size:16px;font-weight:600">Cần ôn hôm nay</h2>
+          <div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:40px;font-weight:600;line-height:1">12</span><span style="font-size:14px;color:#5F6962">mục · khoảng 4 phút</span></div>
+          <p style="margin:0;font-size:13px;color:#5F6962">8 chữ Hiragana · 3 từ · 1 mẫu phát âm</p>
+          <a href="#" style="display:flex;align-items:center;justify-content:center;height:44px;border-radius:10px;border:1.5px solid #587A62;color:#2F4A39;font-size:14px;font-weight:600">Bắt đầu ôn tập</a>
+        </section>
+
+        <section aria-label="Tiến độ N5" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0;font-size:16px;font-weight:600">Lộ trình N5</h2>
+          <p style="margin:0;font-size:13px;color:#5F6962">Phase 1 / 7 · Hiragana Foundation</p>
+          <div role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ Phase 1" style="height:8px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:20%;height:100%;background:#789B83"></div></div>
+          <div style="display:flex;justify-content:space-between;font-size:13px"><span>7 / 35 bài</span><span style="color:#5F6962">20%</span></div>
+          <div style="display:flex;gap:8px;margin-top:4px">
+            <div style="flex:1;background:#F7F5EF;border-radius:12px;padding:10px"><div style="font-size:18px;font-weight:600">5</div><div style="font-size:12px;color:#5F6962">chữ đã học</div></div>
+            <div style="flex:1;background:#F7F5EF;border-radius:12px;padding:10px"><div style="font-size:18px;font-weight:600">0</div><div style="font-size:12px;color:#5F6962">đã thuộc hẳn</div></div>
+          </div>
+        </section>
+
+        <section aria-label="Chuỗi ngày học" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:12px">
+          <h2 style="margin:0;font-size:16px;font-weight:600">Chuỗi ngày học</h2>
+          <div style="display:flex;align-items:baseline;gap:8px"><span style="font-size:32px;font-weight:600;line-height:1">7</span><span style="font-size:14px;color:#5F6962">ngày · kỷ lục 7 ngày</span></div>
+        </section>
+
+        <section aria-label="Thành tựu mới" style="background:#F7F1DF;border-radius:20px;padding:20px 24px;display:flex;gap:14px;align-items:center">
+          <div style="flex:0 0 44px;height:44px;border-radius:12px;background:#E8D7A8;display:flex;align-items:center;justify-content:center" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5E4818" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3"></path></svg>
+          </div>
+          <div><div style="font-size:12px;font-weight:600;color:#5E4818">Mới mở khóa</div><div style="font-size:15px;font-weight:600">Chuỗi 7 ngày</div></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":768,"height":1800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const names = ['Học','Nhớ','Chơi','Kiểm tra','Ôn lại'];
+    const steps = names.map((label, i) => ({ label: (i < 1 ? '✓ ' : '') + label, bar: i < 1 ? '#587A62' : (i === 1 ? '#9BBCA5' : '#E7E5DD'), color: i === 1 ? '#2F4A39' : '#5F6962', weight: i === 1 ? 600 : 500 }));
+    const missions = [
+      { label: 'Học 5 chữ cái mới', status: 'Hoàn thành', progress: '5/5', xp: 20, done: true, dotBg: '#587A62', dotBorder: '#587A62' },
+      { label: 'Hoàn thành 1 bài học', status: 'Đang làm', progress: '0/1', xp: 30, done: false, dotBg: '#fff', dotBorder: '#9BBCA5' },
+      { label: 'Ôn lại 5 chữ đã học', status: 'Chưa bắt đầu', progress: '2/5', xp: 20, done: false, dotBg: '#fff', dotBorder: '#C9CFC9' }
+    ];
+    const raw = [['T6',16],['T7',20],['CN',18],['T2',12],['T3',20],['T4',17],['Hôm nay',15]];
+    const days = raw.map(([day, min], i) => ({ day, min, h: Math.round(min * 4), bg: i === 6 ? '#587A62' : '#DCEBDD', w: i === 6 ? 600 : 400 }));
+    return { steps, missions, days, goalY: 20 * 4 };
+  }
+}
+</script>
+</body>
+</html>

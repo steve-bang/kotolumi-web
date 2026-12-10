@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lesson – Từ vựng (Mobile)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <header style="background:#fff;border-bottom:1px solid #E7E5DD;padding:8px 8px 12px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:center;gap:4px"><a href="#" aria-label="Thoát bài" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#5F6962"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a><div style="flex:1;min-width:0"><div style="font-size:11px;color:#5F6962">Phase 03 · Unit 01 – Chào hỏi</div><div style="font-size:15px;font-weight:600">Chào hỏi cơ bản</div></div></div>
+    <ol aria-label="Các bước của bài học" style="list-style:none;margin:0;padding:0 8px;display:flex;gap:4px"><li style="flex:1 1 0;height:5px;border-radius:999px;background:#587A62"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#9BBCA5"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li></ol>
+  </header>
+  <main style="flex:1;min-height:0;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:12px"><section aria-label="Từ vựng" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px"><span style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">TỪ VỰNG · CHÀO HỎI CƠ BẢN</span><span style="font-size:12px;color:#5F6962">3 từ mới</span></div>
+  <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
+    <sc-for list="{{words}}" as="w" hint-placeholder-count="3">
+      <li style="border-radius:16px;border:{{w.bd}};background:{{w.bg}};padding:12px 14px;display:flex;flex-direction:column;gap:8px">
+        <div style="display:flex;align-items:center;gap:12px"><div style="flex:1;min-width:0"><div lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-size:22px;font-weight:600;line-height:1.3">{{w.jp}}</div><div style="font-size:12px;color:#5F6962">{{w.ro}}</div><div style="font-size:14px;margin-top:2px">{{w.vi}}</div></div><button type="button" aria-label="Phát âm" style="flex:0 0 44px;width:44px;height:44px;border-radius:999px;border:1px solid #9BBCA5;background:#fff;color:#2F4A39;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg></button></div>
+        <sc-if value="{{w.ex}}" hint-placeholder-val="{{ false }}"><div style="border-top:1px solid #E7E5DD;padding-top:8px"><div lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-size:16px">{{w.exjp}}</div><div style="font-size:13px;color:#5F6962;margin-top:2px">{{w.exvi}}</div></div></sc-if>
+      </li>
+    </sc-for>
+  </ul>
+</section></main>
+  <footer style="background:#fff;border-top:1px solid #E7E5DD;padding:12px 16px 24px;display:flex;gap:12px"><a href="#" style="flex:0 0 auto;display:flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:10px;border:1px solid #E7E5DD;font-size:14px;font-weight:500;color:#5F6962">Quay lại</a><a href="#" style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Tiếp tục</a></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { words: [
+      { jp: 'こんにちは', ro: 'konnichiwa', vi: 'Xin chào (ban ngày)', ex: false, bd: '1px solid #E7E5DD', bg: '#fff' },
+      { jp: 'ありがとうございます', ro: 'arigatou gozaimasu', vi: 'Cảm ơn (lịch sự)', ex: true, exjp: 'どうも ありがとうございます。', exvi: 'Cảm ơn bạn rất nhiều.', bd: '2px solid #587A62', bg: '#EEF4EE' },
+      { jp: 'すみません', ro: 'sumimasen', vi: 'Xin lỗi / Xin phép cho hỏi', ex: false, bd: '1px solid #E7E5DD', bg: '#fff' } ] };
+  }
+}
+</script>
+</body>
+</html>

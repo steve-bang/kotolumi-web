@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Learn – Các trạng thái (Desktop)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="display:flex;flex-direction:column;background:#F7F5EF;min-height:880px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38;padding:32px 48px 48px;gap:24px;box-sizing:border-box">
+  <h1 style="margin:0;font-size:26px;font-weight:600">Trạng thái của phần Học</h1>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0"><div><h2 style="margin:0;font-size:16px;font-weight:600">Bấm vào bài đã khóa</h2><p style="margin:2px 0 0;font-size:13px;color:#5F6962">Giải thích lý do và chỉ đường tới bài cần học.</p></div><div style="background:rgba(30,40,32,.5);border-radius:16px;padding:32px 24px;display:flex;justify-content:center"><div role="dialog" aria-label="Bài này chưa mở" style="width:100%;max-width:360px;background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:18px;font-weight:600">Bài này chưa mở</h3><p style="margin:0;font-size:14px;line-height:1.55;color:#5F6962">Hoàn thành bài か・き・く・け・こ để mở さ・し・す・せ・そ. Các bài đã học luôn xem lại được.</p><div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><a href="#" style="display:flex;align-items:center;justify-content:center;height:46px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Về bài cần học</a><a href="#" style="display:flex;align-items:center;justify-content:center;height:46px;border-radius:10px;border:1px solid #E7E5DD;font-size:14px;font-weight:500;color:#5F6962">Đóng</a></div></div></div></section>
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0"><div><h2 style="margin:0;font-size:16px;font-weight:600">Thoát bài giữa chừng</h2><p style="margin:2px 0 0;font-size:13px;color:#5F6962">Tiến độ không bị mất, người học yên tâm thoát.</p></div><div style="background:rgba(30,40,32,.5);border-radius:16px;padding:32px 24px;display:flex;justify-content:center"><div role="dialog" aria-label="Thoát bài học?" style="width:100%;max-width:360px;background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px"><h3 style="margin:0;font-size:18px;font-weight:600">Thoát bài học?</h3><p style="margin:0;font-size:14px;line-height:1.55;color:#5F6962">Các bước đã xong được lưu. Lần sau bạn tiếp tục từ bước 2: Ghi nhớ.</p><div style="display:flex;flex-direction:column;gap:8px;margin-top:6px"><a href="#" style="display:flex;align-items:center;justify-content:center;height:46px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Tiếp tục học</a><a href="#" style="display:flex;align-items:center;justify-content:center;height:46px;border-radius:10px;border:1px solid #E7E5DD;font-size:14px;font-weight:500;color:#5F6962">Thoát</a></div></div></div></section>
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0"><div><h2 style="margin:0;font-size:16px;font-weight:600">Không lưu được tiến độ</h2><p style="margin:2px 0 0;font-size:13px;color:#5F6962">Không báo "đã lưu" khi lưu thất bại. Người học vẫn học tiếp.</p></div>
+      <div role="alert" style="background:#F7F1E5;border:1px solid #E8D7A8;border-radius:16px;padding:14px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between"><div style="flex:1 1 220px;font-size:14px;line-height:1.5;color:#4A3F25"><strong style="color:#7A5A1E">Chưa lưu được tiến độ.</strong> Bạn vẫn học tiếp được, mình sẽ thử lưu lại.</div><a href="#" style="display:inline-flex;align-items:center;height:44px;padding:0 20px;border-radius:10px;border:1.5px solid #587A62;color:#2F4A39;font-size:14px;font-weight:600;background:#fff">Thử lại</a></div>
+      <p style="margin:0;font-size:13px;color:#5F6962;line-height:1.5">Nếu vẫn lỗi, gợi ý xuất bản sao lưu từ mục Hành trình.</p></section>
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0"><div><h2 style="margin:0;font-size:16px;font-weight:600">Trạng thái của một bài</h2><p style="margin:2px 0 0;font-size:13px;color:#5F6962">Mỗi trạng thái có nhãn chữ, không chỉ dựa vào màu.</p></div>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
+        <sc-for list="{{rows}}" as="r" hint-placeholder-count="5"><li style="display:flex;align-items:center;gap:12px;padding:10px 14px;border-radius:14px;background:#F7F5EF"><span style="flex:0 0 28px;height:28px;border-radius:999px;background:{{r.cb}};color:{{r.cc}};display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">{{r.ic}}</span><span lang="ja" style="flex:1;font-size:15px;font-weight:600;font-family:'Noto Sans JP',sans-serif">{{r.t}}</span><span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:{{r.bb}};color:{{r.bc}}">{{r.l}}</span></li></sc-for>
+      </ul></section>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":880}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const R = (ic, t, l, cb, cc, bb, bc) => ({ ic, t, l, cb, cc, bb, bc });
+    return { rows: [R('✓','あ・い・う・え・お','Hoàn thành','#587A62','#fff','#DCEBDD','#2F4A39'), R('★','Giới thiệu chữ viết','Đã thuộc','#E8D7A8','#5E4818','#F7F1DF','#5E4818'), R('▶','か・き・く・け・こ','Đang học 40%','#9BBCA5','#fff','#DCEBDD','#2F4A39'), R('○','Luyện đọc hàng K','Sẵn sàng','#fff','#2F4A39','#EEF4EE','#2F4A39'), R('🔒'.slice(0,0)+'–','さ・し・す・せ・そ','Đã khóa','#F2F1EB','#5F6962','#F2F1EB','#5F6962')] };
+  }
+}
+</script>
+</body>
+</html>

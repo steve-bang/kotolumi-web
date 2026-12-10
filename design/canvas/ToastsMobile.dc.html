@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>S4 Toast – thông báo ngắn</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38"><main style="flex:1;min-height:0;overflow:hidden;padding:12px 16px 16px;display:flex;flex-direction:column;gap:14px"><header><h1 style="margin:0;font-size:22px;font-weight:600">Thông báo ngắn (toast)</h1><p style="margin:6px 0 0;font-size:13px;line-height:1.55;color:#5F6962">Hiện ở phía trên thanh điều hướng, tự tắt sau 4 giây (cấu hình). Lỗi và có nút hành động không tự tắt.</p></header><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962;margin-top:6px">THÀNH CÔNG</div><div role="status" style="display:flex;align-items:center;gap:10px;background:#EEF4EE;border:1px solid #C9DCCB;border-radius:14px;padding:12px 14px;color:#2F4A39;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(30,40,32,.12)"><span style="flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="flex:1">Đã lưu mục tiêu mới</span></div><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962;margin-top:6px">CÓ HOÀN TÁC</div><div role="status" style="display:flex;align-items:center;gap:10px;background:#fff;border:1px solid #D6D4CB;border-radius:14px;padding:12px 14px;color:#333D38;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(30,40,32,.12)"><span style="flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 11v5M12 8v.1"></path></svg></span><span style="flex:1">Đã bỏ qua câu này</span><a href="#" style="min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:inherit;text-decoration:underline">Hoàn tác</a></div><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962;margin-top:6px">LỖI · KHÔNG TỰ TẮT</div><div role="alert" style="display:flex;align-items:center;gap:10px;background:#F8ECEB;border:1px solid #E3BDBA;border-radius:14px;padding:12px 14px;color:#7A2E2A;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(30,40,32,.12)"><span style="flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17v.5"></path></svg></span><span style="flex:1">Không lưu được. Mình sẽ thử lại.</span><a href="#" style="min-height:44px;display:inline-flex;align-items:center;font-weight:600;color:inherit;text-decoration:underline">Thử lại</a></div><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962;margin-top:6px">OFFLINE</div><div role="status" style="display:flex;align-items:center;gap:10px;background:#F7ECD8;border:1px solid #E8D7A8;border-radius:14px;padding:12px 14px;color:#4A3F25;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(30,40,32,.12)"><span style="flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5v.1"></path></svg></span><span style="flex:1">Bạn đang offline. Tiến độ sẽ đồng bộ sau.</span></div><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962;margin-top:6px">ĐÃ SAO CHÉP</div><div role="status" style="display:flex;align-items:center;gap:10px;background:#EEF4EE;border:1px solid #C9DCCB;border-radius:14px;padding:12px 14px;color:#2F4A39;font-size:14px;line-height:1.4;box-shadow:0 6px 18px rgba(30,40,32,.12)"><span style="flex:none"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span style="flex:1">Đã sao chép mã lỗi</span></div><div style="flex:1"></div><p style="margin:0;font-size:12px;line-height:1.55;color:#5F6962">Thành công dùng role="status", lỗi dùng role="alert". Tối đa 1 toast cùng lúc, toast mới thay toast cũ.</p></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

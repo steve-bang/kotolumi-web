@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lesson – Kanji (Mobile)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <header style="background:#fff;border-bottom:1px solid #E7E5DD;padding:8px 8px 12px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:center;gap:4px"><a href="#" aria-label="Thoát bài" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#5F6962"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a><div style="flex:1;min-width:0"><div style="font-size:11px;color:#5F6962">Phase 05 · Unit 02 – Thời gian</div><div style="font-size:15px;font-weight:600">Kanji 日</div></div></div>
+    <ol aria-label="Các bước của bài học" style="list-style:none;margin:0;padding:0 8px;display:flex;gap:4px"><li style="flex:1 1 0;height:5px;border-radius:999px;background:#587A62"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#9BBCA5"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li><li style="flex:1 1 0;height:5px;border-radius:999px;background:#E7E5DD"></li></ol>
+  </header>
+  <main style="flex:1;min-height:0;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:12px"><section aria-label="Kanji" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:14px;min-width:0">
+  <span style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">KANJI · 日</span>
+  <div style="display:flex;gap:16px;align-items:center">
+    <div lang="ja" style="flex:0 0 112px;height:112px;border-radius:22px;background:#F7F1DF;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:80px;font-weight:500;color:#333D38">日</div>
+    <div style="flex:1;min-width:0;display:flex;flex-direction:column;gap:4px"><div style="font-size:18px;font-weight:600">Ngày; mặt trời</div><div style="font-size:13px;color:#5F6962">4 nét</div><div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px"><span style="font-size:12px;padding:3px 10px;border-radius:999px;background:#EEF4EE;color:#2F4A39"><b>On</b> ニチ・ジツ</span><span style="font-size:12px;padding:3px 10px;border-radius:999px;background:#F8ECEE;color:#6A3F46"><b>Kun</b> ひ・か</span></div></div>
+  </div>
+  <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px">
+    <sc-for list="{{kwords}}" as="k" hint-placeholder-count="3"><li style="display:flex;align-items:center;gap:12px;padding:6px 0;border-top:1px solid #E7E5DD"><span lang="ja" style="flex:0 0 96px;font-family:'Noto Sans JP',sans-serif;font-size:20px;font-weight:500">{{k.w}}</span><span lang="ja" style="flex:0 0 96px;font-size:14px;color:#5F6962">{{k.r}}</span><span style="flex:1;font-size:14px">{{k.m}}</span></li></sc-for>
+  </ul>
+  <div data-picture-slot style="width:100%;height:72px;border-radius:14px;background:#F2F1EB;border:1px dashed #9AA19B;display:flex;align-items:center;justify-content:center;font-size:12px;color:#5F6962">Hình thứ tự nét (từ dữ liệu CMS)</div>
+</section></main>
+  <footer style="background:#fff;border-top:1px solid #E7E5DD;padding:12px 16px 24px;display:flex;gap:12px"><a href="#" style="flex:0 0 auto;display:flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:10px;border:1px solid #E7E5DD;font-size:14px;font-weight:500;color:#5F6962">Quay lại</a><a href="#" style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Tiếp tục</a></footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { kwords: [
+      { w: '日本', r: 'にほん', m: 'Nhật Bản' },
+      { w: '毎日', r: 'まいにち', m: 'Mỗi ngày' },
+      { w: '日曜日', r: 'にちようび', m: 'Chủ nhật' } ] };
+  }
+}
+</script>
+</body>
+</html>

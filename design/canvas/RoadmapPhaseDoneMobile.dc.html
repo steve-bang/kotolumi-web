@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Roadmap – Phase hoàn thành (Mobile)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <main style="flex:1;min-height:0;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:12px">
+    <header><h1 style="margin:0;font-size:22px;font-weight:600">Lộ trình học</h1><div style="display:flex;align-items:center;gap:10px;margin-top:8px"><div role="progressbar" aria-valuenow="14" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ N5" style="flex:1;height:8px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:14%;height:100%;background:#789B83"></div></div><span style="font-size:12px;color:#5F6962">Phase 2 / 7</span></div></header>
+    <section aria-label="Chúc mừng hoàn thành Phase 1" style="background:#F7F1DF;border:1px solid #E8D7A8;border-radius:20px;padding:16px;display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+  <div style="flex:0 0 44px;height:44px;border-radius:16px;background:#E8D7A8;color:#5E4818;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:24px;font-weight:700" lang="ja" aria-hidden="true">あ</div>
+  <div style="flex:1 1 180px;min-width:0"><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#7A5A1E">THÀNH TỰU MỚI · HIRAGANA MASTER</div><h2 style="margin:4px 0 0;font-size:17px;font-weight:600;line-height:1.3">Bạn đã hoàn thành Phase 1!</h2><p style="margin:4px 0 0;font-size:13px;line-height:1.5;color:#4A3F25">Đọc được toàn bộ Hiragana: 35 / 35 bài, đạt 94% bài kiểm tra cuối Phase.</p></div>
+  
+</section>
+    <section aria-label="Phase 01 đã hoàn thành" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:14px 16px;display:flex;gap:14px;align-items:center">
+  <div style="flex:0 0 40px;height:40px;border-radius:14px;background:#587A62;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
+  <div style="flex:1;min-width:0"><div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><h2 style="margin:0;font-size:15px;font-weight:600">Hiragana Foundation</h2><span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#DCEBDD;color:#2F4A39;white-space:nowrap">Hoàn thành</span><span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#F7F1DF;color:#5E4818;white-space:nowrap">★ Đã thuộc</span></div><div style="font-size:12px;color:#5F6962;margin-top:4px">35 / 35 bài · Xem lại bất cứ lúc nào</div></div>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5F6962" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+</section>
+    <section aria-label="Phase 02" style="background:#fff;border:1.5px solid #9BBCA5;border-radius:20px;padding:14px;display:flex;flex-direction:column;gap:12px"><div style="display:flex;gap:12px;align-items:center"><div style="flex:0 0 40px;height:40px;border-radius:12px;background:#DCEBDD;color:#2F4A39;display:flex;align-items:center;justify-content:center;font-weight:600">02</div><div style="flex:1;min-width:0"><h2 style="margin:0;font-size:16px;font-weight:600">Katakana &amp; Pronunciation</h2><div style="font-size:12px;color:#5F6962;margin-top:2px">Mới mở khóa · 0 / 25 bài</div></div></div>
+      <div style="border:1px solid #E7E5DD;border-radius:14px;overflow:hidden"><div style="padding:10px 14px;background:#EEF4EE;font-size:14px;font-weight:600">Unit 01 – Giới thiệu Katakana</div>
+        <sc-for list="{{lessons}}" as="l" hint-placeholder-count="2"><div style="display:flex;align-items:center;gap:12px;padding:10px 14px;border-top:1px solid #E7E5DD;min-height:44px"><span style="flex:0 0 28px;height:28px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:{{l.circle}};color:{{l.ic}}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{l.d}}"></path></svg></span><div style="flex:1;min-width:0;font-size:14px;font-weight:600;line-height:1.3">{{l.title}}</div><span style="font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:{{l.bb}};color:{{l.bc}};white-space:nowrap">{{l.badge}}</span></div></sc-for></div></section>
+  </main>
+  <dc-import name="BottomNav" active="learn" hint-size="390px,72px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { lessons: [
+      { title: 'Katakana là gì?', meta: 'Bài học · 5 phút', d: 'M8 5v14l11-7z', circle: '#587A62', ic: '#fff', badge: 'Sẵn sàng', bb: '#DCEBDD', bc: '#2F4A39' },
+      { title: 'Hiragana và Katakana khác nhau', meta: 'Cần hoàn thành bài trước', d: 'M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z', circle: '#F2F1EB', ic: '#5F6962', badge: 'Đã khóa', bb: '#F2F1EB', bc: '#5F6962' },
+      { title: 'Khi nào sử dụng Katakana?', meta: 'Cần hoàn thành 2 bài trước', d: 'M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z', circle: '#F2F1EB', ic: '#5F6962', badge: 'Đã khóa', bb: '#F2F1EB', bc: '#5F6962' } ] };
+  }
+}
+</script>
+</body>
+</html>

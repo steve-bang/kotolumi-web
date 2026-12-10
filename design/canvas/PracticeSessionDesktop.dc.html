@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Practice – Phiên luyện (Desktop)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="display:flex;flex-direction:column;background:#F7F5EF;min-height:800px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <header style="display:flex;align-items:center;gap:16px;padding:16px 32px;flex-wrap:wrap">
+    <a href="#" aria-label="Thoát phiên luyện" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#5F6962"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a>
+    <div role="progressbar" aria-valuenow="4" aria-valuemin="0" aria-valuemax="10" aria-label="Tiến độ phiên luyện" style="flex:1 1 240px;max-width:640px;margin:0 auto;height:10px;border-radius:999px;background:#E7E5DD;overflow:hidden"><div style="width:40%;height:100%;background:#789B83"></div></div>
+    <span style="font-size:14px;color:#5F6962">Câu 4 / 10</span>
+  </header>
+  <main style="flex:1;width:100%;max-width:720px;box-sizing:border-box;margin:0 auto;padding:16px 24px 32px;display:flex;flex-direction:column;gap:24px">
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:32px;display:flex;flex-direction:column;align-items:center;gap:20px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">NGHE VÀ CHỌN CHỮ</div>
+      <h1 style="margin:0;font-size:26px;font-weight:600">Bạn nghe thấy chữ nào?</h1>
+      <button type="button" aria-label="Phát lại âm thanh" style="width:80px;height:80px;border-radius:999px;border:0;background:#587A62;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg></button>
+      <div style="width:100%;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px">
+        <sc-for list="{{options}}" as="o" hint-placeholder-count="4">
+          <button type="button" style="min-height:120px;border-radius:18px;border:2px solid {{o.bd}};background:{{o.bg}};display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;color:#333D38"><span lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-size:56px;line-height:1.1">{{o.ch}}</span><span style="font-size:12px;font-weight:600;color:{{o.tc}};min-height:16px">{{o.tag}}</span></button>
+        </sc-for>
+      </div>
+    </section>
+    <div role="status" style="background:#F8ECEB;border-radius:18px;padding:18px 22px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+      <div style="display:flex;gap:14px;align-items:flex-start;flex:1 1 320px"><span style="flex:0 0 28px;height:28px;border-radius:999px;background:#A84C48;display:flex;align-items:center;justify-content:center" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></span>
+      <div><div style="font-size:16px;font-weight:600;color:#8A3A36">Chưa đúng. Đáp án là か (ka).</div><p style="margin:4px 0 0;font-size:14px;line-height:1.55;color:#4A3A39">き đọc là "ki", dễ nhầm vì cùng hàng K. Chữ này sẽ vào hàng ôn tập.</p></div></div>
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 36px;border-radius:12px;background:#587A62;color:#fff;font-size:16px;font-weight:600">Tiếp tục</a>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { options: [
+      { ch: 'き', bd: '#A84C48', bg: '#F8ECEB', tag: '✗ Bạn chọn', tc: '#8A3A36' },
+      { ch: 'か', bd: '#3F6A4E', bg: '#EAF2EB', tag: '✓ Đáp án đúng', tc: '#2F5A3E' },
+      { ch: 'け', bd: '#E7E5DD', bg: '#fff', tag: '', tc: '#5F6962' },
+      { ch: 'こ', bd: '#E7E5DD', bg: '#fff', tag: '', tc: '#5F6962' } ] };
+  }
+}
+</script>
+</body>
+</html>

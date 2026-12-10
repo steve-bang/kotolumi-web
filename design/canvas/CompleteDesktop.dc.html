@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lesson – Hoàn thành (Desktop)</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="display:flex;flex-direction:column;background:#F7F5EF;min-height:860px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38"><main style="flex:1;width:100%;max-width:640px;box-sizing:border-box;margin:0 auto;padding:48px 24px;display:flex;flex-direction:column;gap:20px"><div style="display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center">
+      <div style="width:72px;height:72px;border-radius:999px;background:#587A62;display:flex;align-items:center;justify-content:center"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
+      <h1 style="margin:10px 0 0;font-size:32px;font-weight:700">Hoàn thành bài học!</h1>
+      <p lang="ja" style="margin:0;font-size:15px;color:#5F6962;font-family:'Noto Sans JP',sans-serif">か・き・く・け・こ</p>
+      <div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap;justify-content:center"><span style="font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;background:#F7F1DF;color:#5E4818">+30 điểm</span><span style="font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;background:#DCEBDD;color:#2F4A39">Chuỗi 8 ngày</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px">
+      <sc-for list="{{stats}}" as="s" hint-placeholder-count="3"><div style="background:#fff;border:1px solid #E7E5DD;border-radius:14px;padding:12px 8px;text-align:center"><div style="font-size:20px;font-weight:600">{{s.v}}</div><div style="font-size:12px;color:#5F6962;margin-top:2px">{{s.l}}</div></div></sc-for>
+    </div>
+    <section aria-label="Kiến thức vừa học" style="background:#fff;border:1px solid #E7E5DD;border-radius:16px;padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+      <div style="font-size:14px;font-weight:600">Bạn vừa học</div>
+      <div style="display:flex;gap:8px"><sc-for list="{{kana}}" as="k" hint-placeholder-count="5"><span lang="ja" style="flex:1;height:48px;border-radius:12px;background:#EEF4EE;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:24px;color:#2F4A39">{{k}}</span></sc-for></div>
+      <p style="margin:0;font-size:13px;line-height:1.5;color:#5F6962">Đã thêm 2 chữ (き, け) vào hàng ôn tập. Mình sẽ nhắc bạn ôn lại sau 1 ngày để chữ vào trí nhớ.</p>
+    </section>
+    <section aria-label="Bài tiếp theo" style="background:#EEF4EE;border-radius:16px;padding:14px 16px;display:flex;align-items:center;gap:12px"><div style="flex:1;min-width:0"><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">BÀI TIẾP THEO</div><div lang="ja" style="font-size:18px;font-weight:700;font-family:'Noto Sans JP',sans-serif;margin-top:2px">さ・し・す・せ・そ</div></div><span style="font-size:12px;color:#5F6962">7 phút</span></section><div style="margin-top:8px"><div style="display:flex;flex-direction:column;gap:4px"><a href="#" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:12px;background:#587A62;color:#fff;font-size:16px;font-weight:600">Học bài tiếp theo</a><a href="#" style="display:flex;align-items:center;justify-content:center;height:46px;font-size:14px;font-weight:600;color:#2F4A39">Về lộ trình</a></div></div></main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":860}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { stats: [{ v: '4/5', l: 'Câu đúng' }, { v: '6 phút', l: 'Thời gian' }, { v: '270 / 300', l: 'điểm lên cấp 4' }], kana: ['か','き','く','け','こ'] };
+  }
+}
+</script>
+</body>
+</html>

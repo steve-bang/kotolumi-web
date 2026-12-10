@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tổng kết tuần</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38"><main style="flex:1;min-height:0;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px">
+<header style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#5F6962">TỔNG KẾT TUẦN · 1–7/12</div><h1 style="margin:4px 0 0;font-size:22px;font-weight:600">Một tuần rất đều!</h1></div><a href="#" aria-label="Đóng" style="width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#5F6962;margin:-8px -8px 0 0"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a></header>
+<section aria-label="Số ngày học" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:16px"><div style="display:flex;justify-content:space-between;align-items:baseline"><div><span style="font-size:32px;font-weight:700">5</span><span style="font-size:14px;color:#5F6962"> / 7 ngày</span></div><span style="font-size:13px;color:#5F6962">84 phút học</span></div>
+ <div style="display:flex;gap:8px;align-items:flex-end;height:84px;margin-top:10px"><sc-for list="{{days}}" as="d" hint-placeholder-count="7"><div style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;justify-content:flex-end;height:100%"><div style="width:100%;height:{{d.h}}px;border-radius:8px;background:{{d.c}}"></div><span style="font-size:11px;color:#5F6962">{{d.n}}</span></div></sc-for></div></section>
+<div style="display:flex;gap:10px"><div style="flex:1;background:#EEF4EE;border-radius:16px;padding:12px"><div style="font-size:24px;font-weight:700">18</div><div style="font-size:12px;color:#2F4A39">từ mới</div></div><div style="flex:1;background:#EEF4EE;border-radius:16px;padding:12px"><div style="font-size:24px;font-weight:700">88%</div><div style="font-size:12px;color:#2F4A39">trả lời đúng</div></div><div style="flex:1;background:#F7F1DF;border-radius:16px;padding:12px"><div style="font-size:24px;font-weight:700">+240</div><div style="font-size:12px;color:#4A3F25">điểm</div></div></div>
+<section aria-label="Điểm sáng" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+ <div style="font-size:14px;line-height:1.5"><strong style="color:#2F4A39">Điểm sáng:</strong> bạn đã thuộc chắc hàng あ.</div>
+ <div style="font-size:14px;line-height:1.5"><strong style="color:#8A5A12">Cần chú ý:</strong> <span lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-weight:600">し</span> và <span lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-weight:600">つ</span> hay bị nhầm.</div></section>
+<section aria-label="Mục tiêu tuần sau" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:14px 16px;display:flex;align-items:center;gap:12px"><div style="flex:1"><div style="font-size:12px;color:#5F6962">Mục tiêu tuần sau</div><div style="font-size:15px;font-weight:600;margin-top:2px">5 ngày · 15 phút mỗi ngày</div></div><a href="#" style="font-size:14px;font-weight:600;color:#2F4A39;min-height:44px;display:flex;align-items:center;padding:0 4px">Đổi</a></section>
+<div style="flex:1"></div><a href="#" style="display:flex;align-items:center;justify-content:center;height:52px;border-radius:12px;background:#587A62;color:#fff;font-size:16px;font-weight:600;border:0;width:100%;font-family:inherit">Ôn し và つ (2 phút)</a>
+</main></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { days:[{n:'T2',h:52,c:'#789B83'},{n:'T3',h:64,c:'#789B83'},{n:'T4',h:6,c:'#E7E5DD'},{n:'T5',h:48,c:'#789B83'},{n:'T6',h:70,c:'#789B83'},{n:'T7',h:6,c:'#E7E5DD'},{n:'CN',h:40,c:'#789B83'}] };
+  }
+}
+</script>
+</body>
+</html>

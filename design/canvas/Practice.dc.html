@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Practice Center – Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;background:#F7F5EF;min-height:1000px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <dc-import name="Sidebar" active="practice" h="1000px" hint-size="240px,1000px"></dc-import>
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px">
+    <header>
+      <h1 style="margin:0;font-size:30px;font-weight:600;line-height:1.2">Luyện tập</h1>
+      <p style="margin:6px 0 0;font-size:14px;color:#5F6962">Luyện tập kiến thức đã học, không cần theo bài mới</p>
+    </header>
+
+    <section aria-label="Gợi ý luyện tập" style="background:#EEF4EE;border-radius:24px;padding:24px 28px;display:flex;flex-wrap:wrap;align-items:center;gap:20px">
+      <div lang="ja" aria-hidden="true" style="flex:0 0 72px;height:72px;border-radius:20px;background:#fff;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:40px;color:#2F4A39">あ</div>
+      <div style="flex:1 1 280px;min-width:0">
+        <div style="font-size:12px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">GỢI Ý CHO BẠN</div>
+        <h2 style="margin:4px 0 2px;font-size:20px;font-weight:600">Nghe và chọn chữ Hiragana</h2>
+        <p style="margin:0;font-size:14px;color:#5F6962">10 câu · khoảng 4 phút · tập trung vào 5 nguyên âm bạn hay nhầm</p>
+      </div>
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Bắt đầu luyện</a>
+    </section>
+
+    <section aria-label="Danh mục luyện tập">
+      <h2 style="margin:0 0 14px;font-size:18px;font-weight:600">Chọn kỹ năng</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px">
+        <sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
+          <article style="background:{{c.bg}};border:1px solid #E7E5DD;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:12px">
+            <div style="display:flex;align-items:center;gap:12px">
+              <div lang="ja" aria-hidden="true" style="flex:0 0 48px;height:48px;border-radius:14px;background:{{c.tile}};color:{{c.ink}};display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:24px;font-weight:500">{{c.glyph}}</div>
+              <div style="flex:1;min-width:0"><h3 style="margin:0;font-size:16px;font-weight:600">{{c.title}}</h3><div style="font-size:12px;color:#5F6962;margin-top:2px">{{c.state}}</div></div>
+            </div>
+            <p style="margin:0;font-size:13px;line-height:1.5;color:#5F6962;min-height:40px">{{c.desc}}</p>
+            <div style="font-size:12px;color:#5F6962;border-top:1px solid #E7E5DD;padding-top:10px">{{c.mastery}}</div>
+            <a href="#" aria-disabled="{{c.disabled}}" style="display:flex;align-items:center;justify-content:center;height:44px;border-radius:10px;font-size:14px;font-weight:600;background:{{c.btnBg}};color:{{c.btnColor}};border:{{c.btnBorder}}">{{c.btn}}</a>
+          </article>
+        </sc-for>
+      </div>
+    </section>
+
+    <section aria-label="Luyện tập gần đây" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px 24px">
+      <h2 style="margin:0 0 8px;font-size:16px;font-weight:600">Gần đây</h2>
+      <sc-for list="{{recent}}" as="r" hint-placeholder-count="2">
+        <div style="display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid #E7E5DD;font-size:14px"><span>{{r.t}}</span><span style="color:#5F6962">{{r.m}}</span></div>
+      </sc-for>
+    </section>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const on = { bg: '#fff', tile: '#DCEBDD', ink: '#2F4A39', btnBg: '#587A62', btnColor: '#fff', btnBorder: '1px solid #587A62', disabled: 'false', state: 'Sẵn sàng' };
+    const off = { bg: '#F2F1EB', tile: '#E7E5DD', ink: '#5F6962', btnBg: 'transparent', btnColor: '#5F6962', btnBorder: '1px dashed #9AA19B', disabled: 'true', state: 'Đã khóa' };
+    const cats = [
+      { ...on, glyph: 'あ', title: 'Kana', desc: 'Nhận diện chữ, chọn cách đọc, ghép chữ với âm.', mastery: 'Đã thuộc 0 / 5 chữ · 5 chữ đang học', btn: 'Bắt đầu luyện' },
+      { ...on, glyph: '聞', title: 'Nghe', desc: 'Nghe âm và chọn chữ đúng, phân biệt âm dài và ngắn.', mastery: 'Chưa có dữ liệu thành thạo', btn: 'Bắt đầu luyện' },
+      { ...off, glyph: '語', title: 'Từ vựng', desc: 'Nhận diện từ, Nhật sang Việt, Việt sang Nhật.', mastery: 'Mở sau khi bắt đầu Phase 3', btn: 'Chưa mở khóa' },
+      { ...off, glyph: '文', title: 'Ngữ pháp', desc: 'Chọn mẫu câu, hoàn thành câu, sắp xếp câu.', mastery: 'Mở sau khi bắt đầu Phase 4', btn: 'Chưa mở khóa' },
+      { ...off, glyph: '漢', title: 'Kanji', desc: 'Nhận diện nghĩa, cách đọc và từ chứa Kanji.', mastery: 'Mở sau khi bắt đầu Phase 5', btn: 'Chưa mở khóa' },
+      { ...off, glyph: '読', title: 'Đọc', desc: 'Đọc từ, câu ngắn và đoạn văn ngắn.', mastery: 'Mở khi đọc được toàn bộ Hiragana', btn: 'Chưa mở khóa' }
+    ];
+    const recent = [
+      { t: 'Kana · Nhận diện nguyên âm', m: '8 / 10 đúng · Hôm qua' },
+      { t: 'Nghe · Phân biệt nguyên âm', m: '9 / 10 đúng · 2 ngày trước' }
+    ];
+    return { cats, recent };
+  }
+}
+</script>
+</body>
+</html>

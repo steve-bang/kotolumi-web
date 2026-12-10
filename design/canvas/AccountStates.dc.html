@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>A9 Trạng thái tài khoản và đồng bộ</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="background:#F7F5EF;min-height:520px;box-sizing:border-box;padding:40px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38;display:flex;flex-direction:column;gap:24px"><header><h1 style="margin:0;font-size:26px;font-weight:600">Trạng thái tài khoản và đồng bộ</h1><p style="margin:6px 0 0;font-size:14px;color:#5F6962;max-width:640px">Thẻ ở cuối Sidebar đổi theo trạng thái. Thành phần Sidebar có tùy chọn <code>account</code> với 5 giá trị này. Trên mobile, dùng cùng nội dung trong màn Hành trình và Hồ sơ.</p></header><div style="display:flex;flex-wrap:wrap;gap:16px"><div style="flex:1 1 220px;max-width:240px;display:flex;flex-direction:column;gap:8px"><div style="font-size:12px;font-weight:600;color:#5F6962;letter-spacing:.06em">KHÁCH</div><div style="background:#F8ECEE;border-radius:14px;padding:14px;font-size:12px;line-height:1.5;color:#5F6962"><div style="font-weight:600;color:#333D38;font-size:13px;margin-bottom:2px">Bạn đang học với tư cách khách</div>Tạo tài khoản để lưu tiến độ và học trên nhiều thiết bị.<div style="margin-top:6px;font-weight:600;color:#2F4A39;text-decoration:underline;min-height:32px;display:flex;align-items:center">Tạo tài khoản</div></div></div><div style="flex:1 1 220px;max-width:240px;display:flex;flex-direction:column;gap:8px"><div style="font-size:12px;font-weight:600;color:#5F6962;letter-spacing:.06em">ĐÃ ĐỒNG BỘ</div><div style="background:#EEF4EE;border-radius:14px;padding:14px;font-size:12px;line-height:1.5;color:#5F6962"><div style="font-weight:600;color:#333D38;font-size:13px;margin-bottom:2px">Đã đồng bộ</div>Cập nhật 2 phút trước.<div style="margin-top:6px;font-weight:600;color:#2F4A39;text-decoration:underline;min-height:32px;display:flex;align-items:center">Quản lý tài khoản</div></div></div><div style="flex:1 1 220px;max-width:240px;display:flex;flex-direction:column;gap:8px"><div style="font-size:12px;font-weight:600;color:#5F6962;letter-spacing:.06em">ĐANG ĐỒNG BỘ</div><div style="background:#EEF4EE;border-radius:14px;padding:14px;font-size:12px;line-height:1.5;color:#5F6962"><div style="font-weight:600;color:#333D38;font-size:13px;margin-bottom:2px">Đang đồng bộ…</div>Bạn vẫn học bình thường.<div style="margin-top:6px;font-weight:600;color:#2F4A39;text-decoration:underline;min-height:32px;display:flex;align-items:center">Xem chi tiết</div></div></div><div style="flex:1 1 220px;max-width:240px;display:flex;flex-direction:column;gap:8px"><div style="font-size:12px;font-weight:600;color:#5F6962;letter-spacing:.06em">MẤT KẾT NỐI</div><div style="background:#F7ECD8;border-radius:14px;padding:14px;font-size:12px;line-height:1.5;color:#5F6962"><div style="font-weight:600;color:#333D38;font-size:13px;margin-bottom:2px">Không có kết nối</div>Tiến độ lưu trên máy và sẽ đồng bộ khi có mạng.<div style="margin-top:6px;font-weight:600;color:#2F4A39;text-decoration:underline;min-height:32px;display:flex;align-items:center">Xem chi tiết</div></div></div><div style="flex:1 1 220px;max-width:240px;display:flex;flex-direction:column;gap:8px"><div style="font-size:12px;font-weight:600;color:#5F6962;letter-spacing:.06em">LỖI ĐỒNG BỘ</div><div style="background:#F8ECEB;border-radius:14px;padding:14px;font-size:12px;line-height:1.5;color:#5F6962"><div style="font-weight:600;color:#333D38;font-size:13px;margin-bottom:2px">Chưa đồng bộ được</div>Đã thử lại 3 lần. Tiến độ vẫn an toàn trên máy này.<div style="margin-top:6px;font-weight:600;color:#2F4A39;text-decoration:underline;min-height:32px;display:flex;align-items:center">Thử lại</div></div></div></div><section style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px 24px;display:flex;flex-direction:column;gap:8px;max-width:760px"><h2 style="margin:0;font-size:16px;font-weight:600">Quy tắc</h2><ul style="margin:0;padding-left:18px;font-size:14px;line-height:1.7;color:#333D38"><li>Đồng bộ chạy nền, không bao giờ chặn việc học.</li><li>Mất mạng: vẫn học, lưu trên máy, tự đồng bộ khi có mạng.</li><li>Lỗi: thử lại tự động (số lần cấu hình được), rồi mới hiện nút Thử lại.</li></ul></section></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":560}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

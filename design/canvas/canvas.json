@@ -1,0 +1,1440 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-10T11:10:00Z"
+ },
+ "title": "Kotolumi – UI/UX N5",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1280,
+   "h": 1160,
+   "title": "01 Home – Desktop",
+   "expand": "fill"
+  },
+  "Roadmap.dc.html": {
+   "x": 1360,
+   "y": 0,
+   "w": 1280,
+   "h": 1420,
+   "title": "02 Learning Roadmap – Desktop",
+   "expand": "fill"
+  },
+  "Lesson.dc.html": {
+   "x": 0,
+   "y": 1540,
+   "w": 1280,
+   "h": 960,
+   "title": "03 Lesson Player – Desktop",
+   "expand": "fill"
+  },
+  "Sidebar.dc.html": {
+   "x": 0,
+   "y": 26064,
+   "w": 240,
+   "h": 900,
+   "title": "Component – Sidebar"
+  },
+  "BottomNav.dc.html": {
+   "x": 320,
+   "y": 26064,
+   "w": 390,
+   "h": 72,
+   "title": "Component – Bottom Navigation"
+  },
+  "Practice.dc.html": {
+   "x": 1360,
+   "y": 1540,
+   "w": 1280,
+   "h": 1000,
+   "title": "04 Practice Center – Desktop",
+   "expand": "fill"
+  },
+  "Review.dc.html": {
+   "x": 0,
+   "y": 2660,
+   "w": 1280,
+   "h": 960,
+   "title": "05 Review Center – Desktop",
+   "expand": "fill"
+  },
+  "Journey.dc.html": {
+   "x": 1360,
+   "y": 2660,
+   "w": 1280,
+   "h": 980,
+   "title": "06 My Journey – Desktop",
+   "expand": "fill"
+  },
+  "HomeMobile.dc.html": {
+   "x": 0,
+   "y": 3940,
+   "w": 390,
+   "h": 844,
+   "title": "07 Home – Mobile"
+  },
+  "RoadmapMobile.dc.html": {
+   "x": 470,
+   "y": 3940,
+   "w": 390,
+   "h": 844,
+   "title": "08 Roadmap – Mobile"
+  },
+  "LessonMobile.dc.html": {
+   "x": 940,
+   "y": 3940,
+   "w": 390,
+   "h": 844,
+   "title": "09 Lesson Player – Mobile"
+  },
+  "ReviewMobile.dc.html": {
+   "x": 1410,
+   "y": 3940,
+   "w": 390,
+   "h": 844,
+   "title": "10 Review – Mobile"
+  },
+  "OnbWelcome.dc.html": {
+   "x": 0,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O1 Chào mừng – Mobile",
+   "is_interactive": true
+  },
+  "OnbLevel.dc.html": {
+   "x": 470,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O2 Trình độ – Mobile",
+   "is_interactive": true
+  },
+  "OnbScripts.dc.html": {
+   "x": 940,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O3 Ba loại chữ – Mobile",
+   "is_interactive": true
+  },
+  "OnbGoal.dc.html": {
+   "x": 1410,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O4 Mục tiêu ngày – Mobile",
+   "is_interactive": true
+  },
+  "OnbDisplay.dc.html": {
+   "x": 1880,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O5 Hiển thị – Mobile",
+   "is_interactive": true
+  },
+  "OnbReady.dc.html": {
+   "x": 2350,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O6 Sẵn sàng – Mobile",
+   "is_interactive": true
+  },
+  "HomeFirstRun.dc.html": {
+   "x": 2820,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O7 Home lần đầu – Mobile"
+  },
+  "OnbWelcomeDesktop.dc.html": {
+   "x": 0,
+   "y": 6048,
+   "w": 1280,
+   "h": 800,
+   "title": "O1 Chào mừng – Desktop",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "OnbLevelDesktop.dc.html": {
+   "x": 1360,
+   "y": 6048,
+   "w": 1280,
+   "h": 880,
+   "title": "O2 Trình độ – Desktop",
+   "expand": "fill"
+  },
+  "PracticeMobile.dc.html": {
+   "x": 0,
+   "y": 6968,
+   "w": 390,
+   "h": 844,
+   "title": "P1 Practice Center – Mobile",
+   "is_interactive": true
+  },
+  "PracticeMode.dc.html": {
+   "x": 470,
+   "y": 6968,
+   "w": 390,
+   "h": 844,
+   "title": "P2 Chọn kiểu luyện – Mobile",
+   "is_interactive": true
+  },
+  "PracticeQuestion.dc.html": {
+   "x": 940,
+   "y": 6968,
+   "w": 390,
+   "h": 844,
+   "title": "P3 Câu hỏi – Mobile",
+   "is_interactive": true
+  },
+  "PracticeResult.dc.html": {
+   "x": 1410,
+   "y": 6968,
+   "w": 390,
+   "h": 844,
+   "title": "P4 Kết quả – Mobile"
+  },
+  "PracticeSessionDesktop.dc.html": {
+   "x": 1880,
+   "y": 6968,
+   "w": 1280,
+   "h": 800,
+   "title": "P3 Câu hỏi – Desktop",
+   "expand": "fill"
+  },
+  "VocabMobile.dc.html": {
+   "x": 0,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L1 Từ vựng – Mobile"
+  },
+  "GrammarMobile.dc.html": {
+   "x": 470,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L2 Ngữ pháp – Mobile"
+  },
+  "KanjiMobile.dc.html": {
+   "x": 940,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L3 Kanji – Mobile"
+  },
+  "ConvMobile.dc.html": {
+   "x": 1410,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L4 Hội thoại – Mobile"
+  },
+  "LessonQuestionMobile.dc.html": {
+   "x": 1880,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L5 Câu hỏi (đúng) – Mobile"
+  },
+  "CompleteMobile.dc.html": {
+   "x": 2350,
+   "y": 8112,
+   "w": 390,
+   "h": 844,
+   "title": "L6 Hoàn thành – Mobile"
+  },
+  "CompleteDesktop.dc.html": {
+   "x": 0,
+   "y": 9076,
+   "w": 1280,
+   "h": 860,
+   "title": "L6 Hoàn thành – Desktop",
+   "expand": "fill"
+  },
+  "BlocksDesktop.dc.html": {
+   "x": 1360,
+   "y": 9076,
+   "w": 1280,
+   "h": 1180,
+   "title": "L1–L4 Khối nội dung – Desktop",
+   "expand": "fill"
+  },
+  "LearnStates.dc.html": {
+   "x": 2720,
+   "y": 9076,
+   "w": 1280,
+   "h": 880,
+   "title": "L7 Trạng thái – Desktop",
+   "expand": "fill"
+  },
+  "RoadmapPhaseDone.dc.html": {
+   "x": 0,
+   "y": 10376,
+   "w": 1280,
+   "h": 1380,
+   "title": "L8 Lộ trình – Phase hoàn thành – Desktop",
+   "expand": "fill"
+  },
+  "RoadmapTablet.dc.html": {
+   "x": 1360,
+   "y": 10376,
+   "w": 768,
+   "h": 1240,
+   "title": "L9 Lộ trình – Tablet",
+   "expand": "fill"
+  },
+  "RoadmapPhaseDoneMobile.dc.html": {
+   "x": 2208,
+   "y": 10376,
+   "w": 390,
+   "h": 844,
+   "title": "L8 Lộ trình – Phase hoàn thành – Mobile"
+  },
+  "JourneyCanDoMobile.dc.html": {
+   "x": 0,
+   "y": 11996,
+   "w": 390,
+   "h": 844,
+   "title": "E1 Bạn đã làm được gì – Mobile"
+  },
+  "ComebackMobile.dc.html": {
+   "x": 470,
+   "y": 11996,
+   "w": 390,
+   "h": 844,
+   "title": "E2 Quay lại sau khi nghỉ – Mobile"
+  },
+  "WeeklyRecapMobile.dc.html": {
+   "x": 940,
+   "y": 11996,
+   "w": 390,
+   "h": 844,
+   "title": "E3 Tổng kết tuần – Mobile"
+  },
+  "HabitSettingsMobile.dc.html": {
+   "x": 1410,
+   "y": 11996,
+   "w": 390,
+   "h": 844,
+   "title": "E4 Nhắc học và mục tiêu – Mobile"
+  },
+  "BackupMobile.dc.html": {
+   "x": 0,
+   "y": 13080,
+   "w": 390,
+   "h": 844,
+   "title": "S1 Sao lưu và khôi phục – Mobile"
+  },
+  "BackupDoneMobile.dc.html": {
+   "x": 470,
+   "y": 13080,
+   "w": 390,
+   "h": 844,
+   "title": "S2 Sao lưu xong – Mobile"
+  },
+  "RestorePreviewMobile.dc.html": {
+   "x": 940,
+   "y": 13080,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Khôi phục – xem trước – Mobile"
+  },
+  "RestoreErrorMobile.dc.html": {
+   "x": 1410,
+   "y": 13080,
+   "w": 390,
+   "h": 844,
+   "title": "S4 Khôi phục – lỗi file – Mobile"
+  },
+  "BackupDesktop.dc.html": {
+   "x": 1880,
+   "y": 13080,
+   "w": 1280,
+   "h": 860,
+   "title": "S5 Sao lưu và khôi phục – Desktop",
+   "expand": "fill"
+  },
+  "AuthLoginMobile.dc.html": {
+   "x": 0,
+   "y": 14180,
+   "w": 390,
+   "h": 844,
+   "title": "A1 Đăng nhập – Mobile",
+   "is_interactive": true
+  },
+  "AuthLoginWrongMobile.dc.html": {
+   "x": 470,
+   "y": 14180,
+   "w": 390,
+   "h": 844,
+   "title": "A11 Đăng nhập – sai mật khẩu – Mobile"
+  },
+  "AuthLoginLockedMobile.dc.html": {
+   "x": 940,
+   "y": 14180,
+   "w": 390,
+   "h": 844,
+   "title": "A11 Đăng nhập – tạm khóa – Mobile"
+  },
+  "AuthRegisterMobile.dc.html": {
+   "x": 1410,
+   "y": 14180,
+   "w": 390,
+   "h": 844,
+   "title": "A2 Đăng ký – Mobile",
+   "is_interactive": true
+  },
+  "AuthRegisterExistsMobile.dc.html": {
+   "x": 1880,
+   "y": 14180,
+   "w": 390,
+   "h": 844,
+   "title": "A2 Đăng ký – email đã tồn tại – Mobile"
+  },
+  "AuthForgotMobile.dc.html": {
+   "x": 0,
+   "y": 15144,
+   "w": 390,
+   "h": 844,
+   "title": "A3 Quên mật khẩu – Mobile",
+   "is_interactive": true
+  },
+  "AuthForgotSentMobile.dc.html": {
+   "x": 470,
+   "y": 15144,
+   "w": 390,
+   "h": 844,
+   "title": "A3 Đã gửi link – Mobile",
+   "is_interactive": true
+  },
+  "AuthResetMobile.dc.html": {
+   "x": 940,
+   "y": 15144,
+   "w": 390,
+   "h": 844,
+   "title": "A4 Đặt mật khẩu mới – Mobile",
+   "is_interactive": true
+  },
+  "AuthResetDoneMobile.dc.html": {
+   "x": 1410,
+   "y": 15144,
+   "w": 390,
+   "h": 844,
+   "title": "A4 Đổi mật khẩu xong – Mobile",
+   "is_interactive": true
+  },
+  "AuthResetExpiredMobile.dc.html": {
+   "x": 1880,
+   "y": 15144,
+   "w": 390,
+   "h": 844,
+   "title": "A4 Link hết hạn – Mobile"
+  },
+  "AuthVerifyMobile.dc.html": {
+   "x": 0,
+   "y": 16108,
+   "w": 390,
+   "h": 844,
+   "title": "A5 Xác minh email – Mobile",
+   "is_interactive": true
+  },
+  "AuthVerifiedMobile.dc.html": {
+   "x": 470,
+   "y": 16108,
+   "w": 390,
+   "h": 844,
+   "title": "A5 Đã xác minh – Mobile"
+  },
+  "AuthLoginDesktop.dc.html": {
+   "x": 940,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A1 Đăng nhập – Desktop",
+   "expand": "fill"
+  },
+  "AuthRegisterDesktop.dc.html": {
+   "x": 2300,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A2 Đăng ký – Desktop",
+   "expand": "fill"
+  },
+  "InviteMobile.dc.html": {
+   "x": 0,
+   "y": 17192,
+   "w": 390,
+   "h": 844,
+   "title": "A6 Lời mời tạo tài khoản – Mobile"
+  },
+  "MergeMobile.dc.html": {
+   "x": 470,
+   "y": 17192,
+   "w": 390,
+   "h": 844,
+   "title": "A7 Chuyển tiến độ khách – Mobile"
+  },
+  "AuthMergedMobile.dc.html": {
+   "x": 940,
+   "y": 17192,
+   "w": 390,
+   "h": 844,
+   "title": "A7 Đã gộp tiến độ – Mobile"
+  },
+  "InviteDesktop.dc.html": {
+   "x": 1410,
+   "y": 17192,
+   "w": 1280,
+   "h": 800,
+   "title": "A6 Lời mời tạo tài khoản – Desktop",
+   "expand": "fill"
+  },
+  "MergeDesktop.dc.html": {
+   "x": 2770,
+   "y": 17192,
+   "w": 1280,
+   "h": 800,
+   "title": "A7 Chuyển tiến độ khách – Desktop",
+   "expand": "fill"
+  },
+  "AccountStates.dc.html": {
+   "x": 0,
+   "y": 18156,
+   "w": 1280,
+   "h": 560,
+   "title": "A9 Trạng thái tài khoản và đồng bộ",
+   "expand": "fill"
+  },
+  "AccountMobile.dc.html": {
+   "x": 0,
+   "y": 18956,
+   "w": 390,
+   "h": 844,
+   "title": "A8 Hồ sơ và tài khoản – Mobile"
+  },
+  "LogoutConfirmMobile.dc.html": {
+   "x": 470,
+   "y": 18956,
+   "w": 390,
+   "h": 844,
+   "title": "A10 Đăng xuất khi chưa đồng bộ – Mobile"
+  },
+  "DeleteAccountMobile.dc.html": {
+   "x": 940,
+   "y": 18956,
+   "w": 390,
+   "h": 844,
+   "title": "A10 Xóa tài khoản – Mobile"
+  },
+  "DeleteAccountReadyMobile.dc.html": {
+   "x": 1410,
+   "y": 18956,
+   "w": 390,
+   "h": 844,
+   "title": "A10 Xóa tài khoản – đã gõ XÓA – Mobile"
+  },
+  "BackupSyncedMobile.dc.html": {
+   "x": 1880,
+   "y": 18956,
+   "w": 390,
+   "h": 844,
+   "title": "S1 Dữ liệu và đồng bộ (đã đăng nhập) – Mobile"
+  },
+  "AccountDesktop.dc.html": {
+   "x": 0,
+   "y": 19920,
+   "w": 1280,
+   "h": 860,
+   "title": "A8 Hồ sơ và tài khoản – Desktop",
+   "expand": "fill"
+  },
+  "DeleteAccountDesktop.dc.html": {
+   "x": 1360,
+   "y": 19920,
+   "w": 1280,
+   "h": 800,
+   "title": "A10 Xóa tài khoản – Desktop",
+   "expand": "fill"
+  },
+  "MatchMobile.dc.html": {
+   "x": 0,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q1 Ghép cặp – Mobile"
+  },
+  "MatchDoneMobile.dc.html": {
+   "x": 470,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q1 Ghép cặp – đúng – Mobile"
+  },
+  "ListenMobile.dc.html": {
+   "x": 940,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q2 Nghe rồi chọn – Mobile"
+  },
+  "ListenWrongMobile.dc.html": {
+   "x": 1410,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q2 Nghe rồi chọn – sai – Mobile"
+  },
+  "OrderMobile.dc.html": {
+   "x": 1880,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q3 Sắp xếp câu – Mobile"
+  },
+  "OrderDoneMobile.dc.html": {
+   "x": 2350,
+   "y": 21020,
+   "w": 390,
+   "h": 844,
+   "title": "Q3 Sắp xếp câu – đúng – Mobile"
+  },
+  "QuestionTypesDesktop.dc.html": {
+   "x": 0,
+   "y": 21984,
+   "w": 1280,
+   "h": 900,
+   "title": "Q Ba kiểu bài – Desktop",
+   "expand": "fill"
+  },
+  "HomeTablet.dc.html": {
+   "x": 0,
+   "y": 23124,
+   "w": 768,
+   "h": 1800,
+   "title": "T1 Home – Tablet",
+   "expand": "fill"
+  },
+  "PracticeTablet.dc.html": {
+   "x": 848,
+   "y": 23124,
+   "w": 768,
+   "h": 1300,
+   "title": "T2 Luyện tập – Tablet",
+   "expand": "fill"
+  },
+  "ReviewTablet.dc.html": {
+   "x": 1696,
+   "y": 23124,
+   "w": 768,
+   "h": 1400,
+   "title": "T3 Ôn tập – Tablet",
+   "expand": "fill"
+  },
+  "JourneyTablet.dc.html": {
+   "x": 2544,
+   "y": 23124,
+   "w": 768,
+   "h": 1600,
+   "title": "T4 Hành trình – Tablet",
+   "expand": "fill"
+  },
+  "LessonTablet.dc.html": {
+   "x": 3392,
+   "y": 23124,
+   "w": 768,
+   "h": 1100,
+   "title": "T5 Bài học – Tablet",
+   "expand": "fill"
+  },
+  "AuthLoginTablet.dc.html": {
+   "x": 0,
+   "y": 25044,
+   "w": 768,
+   "h": 900,
+   "title": "T6 Đăng nhập – Tablet",
+   "expand": "fill"
+  },
+  "AuthRegisterTablet.dc.html": {
+   "x": 848,
+   "y": 25044,
+   "w": 768,
+   "h": 900,
+   "title": "T7 Đăng ký – Tablet",
+   "expand": "fill"
+  },
+  "RailNav.dc.html": {
+   "x": 1696,
+   "y": 25044,
+   "w": 72,
+   "h": 900,
+   "title": "Component – Rail Navigation"
+  },
+  "OnbScriptsDesktop.dc.html": {
+   "x": 2720,
+   "y": 6048,
+   "w": 1280,
+   "h": 880,
+   "title": "O3 Ba loại chữ – Desktop",
+   "expand": "fill"
+  },
+  "OnbGoalDesktop.dc.html": {
+   "x": 4080,
+   "y": 6048,
+   "w": 1280,
+   "h": 880,
+   "title": "O4 Mục tiêu ngày – Desktop",
+   "expand": "fill"
+  },
+  "OnbDisplayDesktop.dc.html": {
+   "x": 5440,
+   "y": 6048,
+   "w": 1280,
+   "h": 960,
+   "title": "O5 Hiển thị – Desktop",
+   "expand": "fill"
+  },
+  "OnbReadyDesktop.dc.html": {
+   "x": 6800,
+   "y": 6048,
+   "w": 1280,
+   "h": 880,
+   "title": "O6 Sẵn sàng – Desktop",
+   "expand": "fill"
+  },
+  "AuthForgotDesktop.dc.html": {
+   "x": 3660,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A3 Quên mật khẩu – Desktop",
+   "expand": "fill"
+  },
+  "AuthForgotSentDesktop.dc.html": {
+   "x": 5020,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A3 Đã gửi link – Desktop",
+   "expand": "fill"
+  },
+  "AuthResetDesktop.dc.html": {
+   "x": 6380,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A4 Đặt mật khẩu mới – Desktop",
+   "expand": "fill"
+  },
+  "AuthResetDoneDesktop.dc.html": {
+   "x": 7740,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A4 Đổi mật khẩu xong – Desktop",
+   "expand": "fill"
+  },
+  "AuthVerifyDesktop.dc.html": {
+   "x": 9100,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A5 Xác minh email – Desktop",
+   "expand": "fill"
+  },
+  "AuthVerifiedDesktop.dc.html": {
+   "x": 10460,
+   "y": 16108,
+   "w": 1280,
+   "h": 800,
+   "title": "A5 Email đã xác minh – Desktop",
+   "expand": "fill"
+  },
+  "JourneyCanDoDesktop.dc.html": {
+   "x": 0,
+   "y": 27084,
+   "w": 1280,
+   "h": 1000,
+   "title": "E1 Bạn đã làm được gì – Desktop",
+   "expand": "fill"
+  },
+  "HabitSettingsDesktop.dc.html": {
+   "x": 1360,
+   "y": 27084,
+   "w": 1280,
+   "h": 1100,
+   "title": "E4 Thói quen & nhắc học – Desktop",
+   "expand": "fill"
+  },
+  "RestorePreviewDesktop.dc.html": {
+   "x": 2720,
+   "y": 27084,
+   "w": 1280,
+   "h": 900,
+   "title": "S3 Xem trước khôi phục – Desktop",
+   "expand": "fill"
+  },
+  "RestoreErrorDesktop.dc.html": {
+   "x": 4080,
+   "y": 27084,
+   "w": 1280,
+   "h": 800,
+   "title": "S4 Lỗi khôi phục – Desktop",
+   "expand": "fill"
+  },
+  "ComebackDesktop.dc.html": {
+   "x": 0,
+   "y": 28184,
+   "w": 1280,
+   "h": 800,
+   "title": "E2 Quay lại sau khi nghỉ – Desktop",
+   "expand": "fill"
+  },
+  "WeeklyRecapDesktop.dc.html": {
+   "x": 1360,
+   "y": 28184,
+   "w": 1280,
+   "h": 900,
+   "title": "E3 Tổng kết tuần – Desktop",
+   "expand": "fill"
+  },
+  "LogoutConfirmDesktop.dc.html": {
+   "x": 2720,
+   "y": 28184,
+   "w": 1280,
+   "h": 800,
+   "title": "A8 Xác nhận đăng xuất – Desktop",
+   "expand": "fill"
+  },
+  "PlaceIntroMobile.dc.html": {
+   "x": 0,
+   "y": 29204,
+   "w": 390,
+   "h": 844,
+   "title": "P1 Giới thiệu kiểm tra – Mobile",
+   "is_interactive": true
+  },
+  "PlaceQuestionMobile.dc.html": {
+   "x": 470,
+   "y": 29204,
+   "w": 390,
+   "h": 844,
+   "title": "P2 Câu hỏi kiểm tra – Mobile",
+   "is_interactive": true
+  },
+  "PlaceExitMobile.dc.html": {
+   "x": 940,
+   "y": 29204,
+   "w": 390,
+   "h": 844,
+   "title": "P3 Thoát giữa chừng – Mobile",
+   "is_interactive": true
+  },
+  "PlaceResultMobile.dc.html": {
+   "x": 1410,
+   "y": 29204,
+   "w": 390,
+   "h": 844,
+   "title": "P4 Kết quả và gợi ý – Mobile",
+   "is_interactive": true
+  },
+  "PlaceIntroDesktop.dc.html": {
+   "x": 0,
+   "y": 30168,
+   "w": 1280,
+   "h": 800,
+   "title": "P1 Giới thiệu kiểm tra – Desktop",
+   "expand": "fill"
+  },
+  "PlaceQuestionDesktop.dc.html": {
+   "x": 1360,
+   "y": 30168,
+   "w": 1280,
+   "h": 880,
+   "title": "P2 Câu hỏi kiểm tra – Desktop",
+   "expand": "fill"
+  },
+  "PlaceExitDesktop.dc.html": {
+   "x": 2720,
+   "y": 30168,
+   "w": 1280,
+   "h": 800,
+   "title": "P3 Thoát giữa chừng – Desktop",
+   "expand": "fill"
+  },
+  "PlaceResultDesktop.dc.html": {
+   "x": 4080,
+   "y": 30168,
+   "w": 1280,
+   "h": 980,
+   "title": "P4 Kết quả và gợi ý – Desktop",
+   "expand": "fill"
+  },
+  "RealHubMobile.dc.html": {
+   "x": 0,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R1 Nhật Bản đời thường – Mobile",
+   "is_interactive": true
+  },
+  "RealSignMobile.dc.html": {
+   "x": 470,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R2 Biển hiệu – Mobile",
+   "is_interactive": true
+  },
+  "RealMenuMobile.dc.html": {
+   "x": 940,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R3 Thực đơn – Mobile",
+   "is_interactive": true
+  },
+  "RealResultMobile.dc.html": {
+   "x": 1410,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R4 Kết quả tình huống – Mobile",
+   "is_interactive": true
+  },
+  "RealHubDesktop.dc.html": {
+   "x": 0,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealHub – Desktop",
+   "expand": "fill"
+  },
+  "RealSignDesktop.dc.html": {
+   "x": 1360,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealSign – Desktop",
+   "expand": "fill"
+  },
+  "RealMenuDesktop.dc.html": {
+   "x": 2720,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealMenu – Desktop",
+   "expand": "fill"
+  },
+  "RealResultDesktop.dc.html": {
+   "x": 4080,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealResult – Desktop",
+   "expand": "fill"
+  },
+  "RealStationMobile.dc.html": {
+   "x": 1880,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R5 Tên ga – Mobile",
+   "is_interactive": true
+  },
+  "RealStationResultMobile.dc.html": {
+   "x": 2350,
+   "y": 31268,
+   "w": 390,
+   "h": 844,
+   "title": "R6 Kết quả Tên ga – Mobile",
+   "is_interactive": true
+  },
+  "RealStationDesktop.dc.html": {
+   "x": 5440,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealStation – Desktop",
+   "expand": "fill"
+  },
+  "RealStationResultDesktop.dc.html": {
+   "x": 6800,
+   "y": 32232,
+   "w": 1280,
+   "h": 900,
+   "title": "RealStationResult – Desktop",
+   "expand": "fill"
+  },
+  "OnbLevelCheck.dc.html": {
+   "x": 3290,
+   "y": 5084,
+   "w": 390,
+   "h": 844,
+   "title": "O2b Trình độ: đã học một ít – Mobile",
+   "is_interactive": true
+  },
+  "OnbLevelCheckDesktop.dc.html": {
+   "x": 9520,
+   "y": 6048,
+   "w": 1280,
+   "h": 880,
+   "title": "O2b Trình độ: đã học một ít – Desktop",
+   "expand": "fill"
+  },
+  "PlaceResultLowMobile.dc.html": {
+   "x": 1880,
+   "y": 29204,
+   "w": 390,
+   "h": 844,
+   "title": "P4b Kết quả mức mới bắt đầu – Mobile",
+   "is_interactive": true
+  },
+  "PlaceResultLowDesktop.dc.html": {
+   "x": 5440,
+   "y": 30168,
+   "w": 1280,
+   "h": 980,
+   "title": "P4b Kết quả mức mới bắt đầu – Desktop",
+   "expand": "fill"
+  },
+  "HomeLoadingMobile.dc.html": {
+   "x": 0,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S1 Trang chủ – đang tải – Mobile",
+   "is_interactive": true
+  },
+  "RoadmapLoadingMobile.dc.html": {
+   "x": 470,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S1 Lộ trình – đang tải – Mobile",
+   "is_interactive": true
+  },
+  "PracticeLoadingMobile.dc.html": {
+   "x": 940,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S1 Luyện tập – đang tải – Mobile",
+   "is_interactive": true
+  },
+  "ReviewDoneMobile.dc.html": {
+   "x": 1410,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S2 Ôn tập – đã ôn xong hôm nay – Mobile",
+   "is_interactive": true
+  },
+  "ReviewEmptyMobile.dc.html": {
+   "x": 1880,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S2 Ôn tập – chưa có gì để ôn – Mobile",
+   "is_interactive": true
+  },
+  "PracticeEmptyMobile.dc.html": {
+   "x": 2350,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S2 Luyện tập – chưa đủ chữ để luyện – Mobile",
+   "is_interactive": true
+  },
+  "JourneyEmptyMobile.dc.html": {
+   "x": 2820,
+   "y": 33292,
+   "w": 390,
+   "h": 844,
+   "title": "S2 Hành trình – chưa có dữ liệu – Mobile",
+   "is_interactive": true
+  },
+  "OfflineHomeMobile.dc.html": {
+   "x": 0,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Offline – trang chủ – Mobile",
+   "is_interactive": true
+  },
+  "ServerErrorMobile.dc.html": {
+   "x": 470,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Lỗi máy chủ (500) – Mobile",
+   "is_interactive": true
+  },
+  "NotFoundMobile.dc.html": {
+   "x": 940,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Không tìm thấy trang (404) – Mobile",
+   "is_interactive": true
+  },
+  "LessonLoadFailMobile.dc.html": {
+   "x": 1410,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Không tải được bài học – Mobile",
+   "is_interactive": true
+  },
+  "SessionExpiredMobile.dc.html": {
+   "x": 1880,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S3 Phiên đăng nhập hết hạn – Mobile",
+   "is_interactive": true
+  },
+  "ExitLessonMobile.dc.html": {
+   "x": 2350,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S4 Thoát bài học – xác nhận – Mobile",
+   "is_interactive": true
+  },
+  "ToastsMobile.dc.html": {
+   "x": 2820,
+   "y": 34392,
+   "w": 390,
+   "h": 844,
+   "title": "S4 Toast – thông báo ngắn – Mobile",
+   "is_interactive": true
+  },
+  "AuthGoogleFailMobile.dc.html": {
+   "x": 0,
+   "y": 35492,
+   "w": 390,
+   "h": 844,
+   "title": "A12 Đăng nhập Google – thất bại – Mobile",
+   "is_interactive": true
+  },
+  "AuthGoogleConflictMobile.dc.html": {
+   "x": 470,
+   "y": 35492,
+   "w": 390,
+   "h": 844,
+   "title": "A12 Email đã đăng ký bằng mật khẩu – Mobile",
+   "is_interactive": true
+  },
+  "AuthOfflineMobile.dc.html": {
+   "x": 940,
+   "y": 35492,
+   "w": 390,
+   "h": 844,
+   "title": "A12 Đăng nhập – không có mạng – Mobile",
+   "is_interactive": true
+  },
+  "AuthForgotLimitMobile.dc.html": {
+   "x": 1410,
+   "y": 35492,
+   "w": 390,
+   "h": 844,
+   "title": "A3 Quên mật khẩu – gửi quá nhiều lần – Mobile",
+   "is_interactive": true
+  },
+  "HabitNotifBlockedMobile.dc.html": {
+   "x": 1880,
+   "y": 35492,
+   "w": 390,
+   "h": 960,
+   "title": "E4 Nhắc học – trình duyệt chặn thông báo – Mobile",
+   "is_interactive": true
+  },
+  "StatesSheetDesktop.dc.html": {
+   "x": 0,
+   "y": 36592,
+   "w": 1280,
+   "h": 1700,
+   "title": "Bảng trạng thái thành phần – Desktop",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Roadmap.dc.html",
+  "Lesson.dc.html",
+  "Practice.dc.html",
+  "Review.dc.html",
+  "Journey.dc.html",
+  "HomeMobile.dc.html",
+  "RoadmapMobile.dc.html",
+  "LessonMobile.dc.html",
+  "ReviewMobile.dc.html",
+  "OnbWelcome.dc.html",
+  "OnbLevel.dc.html",
+  "OnbScripts.dc.html",
+  "OnbGoal.dc.html",
+  "OnbDisplay.dc.html",
+  "OnbReady.dc.html",
+  "HomeFirstRun.dc.html",
+  "OnbWelcomeDesktop.dc.html",
+  "OnbLevelDesktop.dc.html",
+  "PracticeMobile.dc.html",
+  "PracticeMode.dc.html",
+  "PracticeQuestion.dc.html",
+  "PracticeResult.dc.html",
+  "PracticeSessionDesktop.dc.html",
+  "VocabMobile.dc.html",
+  "GrammarMobile.dc.html",
+  "KanjiMobile.dc.html",
+  "ConvMobile.dc.html",
+  "LessonQuestionMobile.dc.html",
+  "CompleteMobile.dc.html",
+  "CompleteDesktop.dc.html",
+  "BlocksDesktop.dc.html",
+  "LearnStates.dc.html",
+  "RoadmapPhaseDone.dc.html",
+  "RoadmapTablet.dc.html",
+  "RoadmapPhaseDoneMobile.dc.html",
+  "JourneyCanDoMobile.dc.html",
+  "ComebackMobile.dc.html",
+  "WeeklyRecapMobile.dc.html",
+  "HabitSettingsMobile.dc.html",
+  "BackupMobile.dc.html",
+  "BackupDoneMobile.dc.html",
+  "RestorePreviewMobile.dc.html",
+  "RestoreErrorMobile.dc.html",
+  "BackupDesktop.dc.html",
+  "AuthLoginMobile.dc.html",
+  "AuthLoginWrongMobile.dc.html",
+  "AuthLoginLockedMobile.dc.html",
+  "AuthRegisterMobile.dc.html",
+  "AuthRegisterExistsMobile.dc.html",
+  "AuthForgotMobile.dc.html",
+  "AuthForgotSentMobile.dc.html",
+  "AuthResetMobile.dc.html",
+  "AuthResetDoneMobile.dc.html",
+  "AuthResetExpiredMobile.dc.html",
+  "AuthVerifyMobile.dc.html",
+  "AuthVerifiedMobile.dc.html",
+  "AuthLoginDesktop.dc.html",
+  "AuthRegisterDesktop.dc.html",
+  "InviteMobile.dc.html",
+  "MergeMobile.dc.html",
+  "AuthMergedMobile.dc.html",
+  "InviteDesktop.dc.html",
+  "MergeDesktop.dc.html",
+  "AccountStates.dc.html",
+  "AccountMobile.dc.html",
+  "LogoutConfirmMobile.dc.html",
+  "DeleteAccountMobile.dc.html",
+  "DeleteAccountReadyMobile.dc.html",
+  "BackupSyncedMobile.dc.html",
+  "AccountDesktop.dc.html",
+  "DeleteAccountDesktop.dc.html",
+  "MatchMobile.dc.html",
+  "MatchDoneMobile.dc.html",
+  "ListenMobile.dc.html",
+  "ListenWrongMobile.dc.html",
+  "OrderMobile.dc.html",
+  "OrderDoneMobile.dc.html",
+  "QuestionTypesDesktop.dc.html",
+  "HomeTablet.dc.html",
+  "PracticeTablet.dc.html",
+  "ReviewTablet.dc.html",
+  "JourneyTablet.dc.html",
+  "LessonTablet.dc.html",
+  "AuthLoginTablet.dc.html",
+  "AuthRegisterTablet.dc.html",
+  "RailNav.dc.html",
+  "Sidebar.dc.html",
+  "BottomNav.dc.html",
+  "OnbScriptsDesktop.dc.html",
+  "OnbGoalDesktop.dc.html",
+  "OnbDisplayDesktop.dc.html",
+  "OnbReadyDesktop.dc.html",
+  "AuthForgotDesktop.dc.html",
+  "AuthForgotSentDesktop.dc.html",
+  "AuthResetDesktop.dc.html",
+  "AuthResetDoneDesktop.dc.html",
+  "AuthVerifyDesktop.dc.html",
+  "AuthVerifiedDesktop.dc.html",
+  "JourneyCanDoDesktop.dc.html",
+  "HabitSettingsDesktop.dc.html",
+  "RestorePreviewDesktop.dc.html",
+  "RestoreErrorDesktop.dc.html",
+  "ComebackDesktop.dc.html",
+  "WeeklyRecapDesktop.dc.html",
+  "LogoutConfirmDesktop.dc.html",
+  "PlaceIntroDesktop.dc.html",
+  "PlaceQuestionDesktop.dc.html",
+  "PlaceExitDesktop.dc.html",
+  "PlaceResultDesktop.dc.html",
+  "PlaceIntroMobile.dc.html",
+  "PlaceQuestionMobile.dc.html",
+  "PlaceExitMobile.dc.html",
+  "PlaceResultMobile.dc.html",
+  "RealHubMobile.dc.html",
+  "RealSignMobile.dc.html",
+  "RealMenuMobile.dc.html",
+  "RealResultMobile.dc.html",
+  "RealHubDesktop.dc.html",
+  "RealSignDesktop.dc.html",
+  "RealMenuDesktop.dc.html",
+  "RealResultDesktop.dc.html",
+  "RealStationMobile.dc.html",
+  "RealStationResultMobile.dc.html",
+  "RealStationDesktop.dc.html",
+  "RealStationResultDesktop.dc.html",
+  "OnbLevelCheck.dc.html",
+  "OnbLevelCheckDesktop.dc.html",
+  "PlaceResultLowMobile.dc.html",
+  "PlaceResultLowDesktop.dc.html",
+  "HomeLoadingMobile.dc.html",
+  "RoadmapLoadingMobile.dc.html",
+  "PracticeLoadingMobile.dc.html",
+  "ReviewDoneMobile.dc.html",
+  "ReviewEmptyMobile.dc.html",
+  "PracticeEmptyMobile.dc.html",
+  "JourneyEmptyMobile.dc.html",
+  "OfflineHomeMobile.dc.html",
+  "ServerErrorMobile.dc.html",
+  "NotFoundMobile.dc.html",
+  "LessonLoadFailMobile.dc.html",
+  "SessionExpiredMobile.dc.html",
+  "ExitLessonMobile.dc.html",
+  "ToastsMobile.dc.html",
+  "AuthGoogleFailMobile.dc.html",
+  "AuthGoogleConflictMobile.dc.html",
+  "AuthOfflineMobile.dc.html",
+  "AuthForgotLimitMobile.dc.html",
+  "HabitNotifBlockedMobile.dc.html",
+  "StatesSheetDesktop.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -260,
+   "text": "Kotolumi – UI/UX N5",
+   "kind": "title1",
+   "maxW": 2640,
+   "w": 240
+  },
+  "t2": {
+   "x": 0,
+   "y": 3690,
+   "text": "Mobile · 390 × 844",
+   "kind": "title1",
+   "maxW": 1800,
+   "w": 240
+  },
+  "t3": {
+   "x": 0,
+   "y": 4834,
+   "text": "Onboarding · người dùng lần đầu",
+   "kind": "title1",
+   "maxW": 3200,
+   "w": 240
+  },
+  "t4": {
+   "x": 0,
+   "y": 6718,
+   "text": "Practice · luyện tập",
+   "kind": "title1",
+   "maxW": 3200,
+   "w": 240
+  },
+  "t5": {
+   "x": 0,
+   "y": 7862,
+   "text": "Learn · bổ sung các khối nội dung, hoàn thành bài và trạng thái",
+   "kind": "title1",
+   "maxW": 3200,
+   "w": 240
+  },
+  "t6": {
+   "kind": "title1",
+   "maxW": 3200,
+   "text": "Động lực · thấy tiến bộ và muốn quay lại",
+   "w": 240,
+   "x": 0,
+   "y": 11746
+  },
+  "t7": {
+   "kind": "title1",
+   "maxW": 3600,
+   "text": "Sao lưu và khôi phục · bảo vệ tiến độ học",
+   "w": 240,
+   "x": 0,
+   "y": 12830
+  },
+  "t8": {
+   "kind": "title1",
+   "maxW": 3600,
+   "text": "Tài khoản · đăng nhập, đăng ký, mật khẩu, xác minh email",
+   "w": 240,
+   "x": 0,
+   "y": 13930
+  },
+  "t9": {
+   "kind": "title1",
+   "maxW": 4000,
+   "text": "Tài khoản · giữ tiến độ của khách và đồng bộ",
+   "w": 240,
+   "x": 0,
+   "y": 16942
+  },
+  "t10": {
+   "kind": "title1",
+   "maxW": 4000,
+   "text": "Tài khoản · hồ sơ, đăng xuất, xóa tài khoản, dữ liệu",
+   "w": 240,
+   "x": 0,
+   "y": 18706
+  },
+  "t11": {
+   "kind": "title1",
+   "maxW": 4000,
+   "text": "Ba kiểu bài mới · ghép cặp, nghe rồi chọn, sắp xếp câu",
+   "w": 240,
+   "x": 0,
+   "y": 20770
+  },
+  "t12": {
+   "kind": "title1",
+   "maxW": 4400,
+   "text": "Tablet · 768px · điều hướng dạng cột biểu tượng",
+   "w": 240,
+   "x": 0,
+   "y": 22874
+  },
+  "t_place": {
+   "x": 0,
+   "y": 29124,
+   "text": "Kiểm tra xếp trình độ – KHÔNG DÙNG ở bản đầu (quyết định 10/12): người học tự chọn trình độ, không cần bài kiểm tra đầu vào. Giữ các màn này để tham khảo.",
+   "kind": "title1",
+   "maxW": 1800,
+   "w": 240
+  },
+  "t_states": {
+   "x": 0,
+   "y": 33202,
+   "text": "Trạng thái và hành động: tải, rỗng, lỗi, offline, hộp thoại, toast",
+   "kind": "title1",
+   "maxW": 2400,
+   "w": 240
+  }
+ },
+ "designSystems": [],
+ "attachments": {}
+}

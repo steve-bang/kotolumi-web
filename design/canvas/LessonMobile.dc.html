@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Lesson Player – Mobile</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <header style="background:#fff;border-bottom:1px solid #E7E5DD;padding:8px 8px 12px;display:flex;flex-direction:column;gap:8px">
+    <div style="display:flex;align-items:center;gap:4px">
+      <a href="#" aria-label="Thoát bài" style="width:44px;height:44px;display:flex;align-items:center;justify-content:center;color:#5F6962"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"></path></svg></a>
+      <div style="flex:1;min-width:0"><div style="font-size:11px;color:#5F6962">Unit 03 – Hàng K và S · Bước 2/5</div><div lang="ja" style="font-size:15px;font-weight:600;font-family:'Noto Sans JP',sans-serif">か・き・く・け・こ</div></div>
+    </div>
+    <ol aria-label="Các bước của bài học" style="list-style:none;margin:0;padding:0 8px;display:flex;gap:4px">
+      <sc-for list="{{bars}}" as="b" hint-placeholder-count="5"><li style="flex:1 1 0;height:5px;border-radius:999px;background:{{b.c}}"></li></sc-for>
+    </ol>
+  </header>
+  <main style="flex:1;min-height:0;overflow:hidden;padding:16px;display:flex;flex-direction:column;gap:14px">
+    <h1 style="margin:0;font-size:20px;font-weight:600">Hàng K: か き く け こ</h1>
+    <div role="tablist" aria-label="Chọn chữ" style="display:flex;gap:6px">
+      <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+        <button type="button" role="tab" aria-selected="{{c.sel}}" style="flex:1 1 0;min-width:44px;height:60px;border-radius:14px;border:2px solid {{c.bd}};background:{{c.bg}};font-family:'Noto Sans JP',sans-serif;font-size:28px;color:#2F4A39" lang="ja">{{c.ch}}</button>
+      </sc-for>
+    </div>
+    <section style="background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:24px 16px;display:flex;flex-direction:column;align-items:center;gap:8px">
+      <div lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-size:96px;line-height:1.1;color:#2F4A39">か</div>
+      <div style="font-size:22px;font-weight:600">ka</div>
+      <p style="margin:0;font-size:14px;color:#5F6962;text-align:center;line-height:1.55;max-width:280px">Phụ âm <strong>k</strong> ghép với nguyên âm <strong>a</strong>. Đọc gần như "ka" trong tiếng Việt.</p>
+      <button type="button" style="margin-top:6px;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 24px;border-radius:999px;border:1.5px solid #587A62;background:#fff;color:#2F4A39;font-size:14px;font-weight:600">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg>Nghe phát âm
+      </button>
+    </section>
+    <div style="display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#5F6962">
+      <span>Romaji: Bật</span><span>Đã xem 1 / 5 chữ</span>
+    </div>
+  </main>
+  <footer style="background:#fff;border-top:1px solid #E7E5DD;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:12px">
+    <a href="#" style="flex:0 0 auto;display:flex;align-items:center;justify-content:center;height:48px;padding:0 20px;border-radius:10px;border:1px solid #E7E5DD;font-size:14px;font-weight:500;color:#5F6962">Quay lại</a>
+    <a href="#" style="flex:1;display:flex;align-items:center;justify-content:center;height:48px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Chữ tiếp theo</a>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const bars = [0,1,2,3,4].map(i => ({ c: i < 1 ? '#587A62' : (i === 1 ? '#9BBCA5' : '#E7E5DD') }));
+    const chips = ['か','き','く','け','こ'].map((ch, i) => ({ ch, sel: i === 0 ? 'true' : 'false', bd: i === 0 ? '#587A62' : '#E7E5DD', bg: i === 0 ? '#DCEBDD' : '#fff' }));
+    return { bars, chips };
+  }
+}
+</script>
+</body>
+</html>

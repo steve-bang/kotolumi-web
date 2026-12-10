@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Review Center – Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;background:#F7F5EF;min-height:1400px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <dc-import name="RailNav" active="review" h="1400px" hint-size="72px,1400px"></dc-import>
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px">
+    <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+      <div>
+        <h1 style="margin:0;font-size:30px;font-weight:600;line-height:1.2">Ôn tập</h1>
+        <p style="margin:6px 0 0;font-size:14px;color:#5F6962">12 mục đến hạn · khoảng 4 phút</p>
+      </div>
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 28px;border-radius:10px;background:#587A62;color:#fff;font-size:15px;font-weight:600">Bắt đầu ôn tập</a>
+    </header>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px">
+      <sc-for list="{{stats}}" as="s" hint-placeholder-count="4">
+        <div style="background:{{s.bg}};border:1px solid #E7E5DD;border-radius:16px;padding:16px 18px"><div style="font-size:28px;font-weight:600;line-height:1.1">{{s.n}}</div><div style="font-size:13px;color:#5F6962;margin-top:4px">{{s.l}}</div></div>
+      </sc-for>
+    </div>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+      <section aria-label="Hàng đợi ôn tập" style="flex:1 1 360px;min-width:0;background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px 24px">
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px">
+          <span style="height:36px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;background:#DCEBDD;color:#2F4A39;font-size:13px;font-weight:600">Tất cả 12</span>
+          <span style="height:36px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid #E7E5DD;font-size:13px;color:#5F6962">Quá hạn 2</span>
+          <span style="height:36px;display:inline-flex;align-items:center;padding:0 14px;border-radius:999px;border:1px solid #E7E5DD;font-size:13px;color:#5F6962">Mục khó 3</span>
+        </div>
+        <sc-for list="{{queue}}" as="q" hint-placeholder-count="6">
+          <div style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:1px solid #E7E5DD">
+            <div lang="ja" style="flex:0 0 44px;height:44px;border-radius:12px;background:#F7F5EF;display:flex;align-items:center;justify-content:center;font-family:'Noto Sans JP',sans-serif;font-size:22px">{{q.ch}}</div>
+            <div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:500">{{q.name}}</div><div style="font-size:12px;color:#5F6962">{{q.cat}}</div></div>
+            <span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:{{q.bg}};color:{{q.c}};white-space:nowrap">{{q.tag}}</span>
+          </div>
+        </sc-for>
+        <div style="font-size:12px;color:#5F6962;padding-top:12px;border-top:1px solid #E7E5DD">Hiển thị 6 / 12 mục</div>
+      </section>
+
+      <section aria-label="Thẻ ôn tập" style="flex:1.1 1 400px;min-width:0;background:#fff;border:1px solid #E7E5DD;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:18px">
+        <div style="display:flex;align-items:center;gap:12px">
+          <div role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="12" aria-label="Tiến độ phiên ôn" style="flex:1;height:8px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:25%;height:100%;background:#789B83"></div></div>
+          <span style="font-size:13px;color:#5F6962">3 / 12</span>
+        </div>
+        <div style="background:#F7F5EF;border-radius:20px;padding:28px 20px;display:flex;flex-direction:column;align-items:center;gap:6px">
+          <div style="font-size:13px;color:#5F6962">Chữ này đọc là gì?</div>
+          <div lang="ja" style="font-family:'Noto Sans JP',sans-serif;font-size:96px;line-height:1.15;color:#2F4A39">か</div>
+          <div style="width:100%;height:1px;background:#E7E5DD;margin:8px 0"></div>
+          <div style="font-size:28px;font-weight:600">ka</div>
+          <div lang="ja" style="font-size:16px;color:#5F6962;font-family:'Noto Sans JP',sans-serif">か + さ = かさ (cái ô)</div>
+          <button type="button" aria-label="Phát âm ka" style="margin-top:8px;width:44px;height:44px;border-radius:999px;border:1px solid #9BBCA5;background:#fff;color:#2F4A39;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"></path></svg></button>
+        </div>
+        <div style="font-size:13px;color:#5F6962;text-align:center">Bạn nhớ được đến mức nào?</div>
+        <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px">
+          <sc-for list="{{rates}}" as="r" hint-placeholder-count="4">
+            <button type="button" style="min-height:64px;border-radius:14px;border:1.5px solid {{r.bd}};background:{{r.bg}};color:#333D38;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px"><span style="font-size:14px;font-weight:600">{{r.l}}</span><span style="font-size:12px;color:#5F6962">{{r.when}}</span></button>
+          </sc-for>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":768,"height":1400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const stats = [
+      { n: 12, l: 'Đến hạn hôm nay', bg: '#EEF4EE' },
+      { n: 2, l: 'Quá hạn', bg: '#F7F1E5' },
+      { n: 3, l: 'Mục khó', bg: '#F8ECEE' },
+      { n: 1, l: 'Đã thuộc', bg: '#fff' }
+    ];
+    const due = { bg: '#EEF4EE', c: '#2F4A39', tag: 'Đến hạn' };
+    const late = { bg: '#F7F1E5', c: '#7A5A1E', tag: 'Quá hạn 1 ngày' };
+    const hard = { bg: '#F8ECEB', c: '#8A3A36', tag: 'Mục khó' };
+    const queue = [
+      { ch: 'か', name: 'Chữ か · ka', cat: 'Hiragana', ...late },
+      { ch: 'あ', name: 'Chữ あ · a', cat: 'Hiragana', ...due },
+      { ch: 'お', name: 'Chữ お · o', cat: 'Hiragana', ...hard },
+      { ch: 'い', name: 'Chữ い · i', cat: 'Hiragana', ...due },
+      { ch: 'え', name: 'Chữ え · e', cat: 'Hiragana', ...hard },
+      { ch: 'う', name: 'Chữ う · u', cat: 'Hiragana', ...due }
+    ];
+    const rates = [
+      { l: 'Lại', when: 'Hôm nay', bd: '#E7C3C1', bg: '#F8ECEB' },
+      { l: 'Khó', when: '1 ngày', bd: '#E8D7A8', bg: '#F7F1E5' },
+      { l: 'Tốt', when: '3 ngày', bd: '#9BBCA5', bg: '#EEF4EE' },
+      { l: 'Dễ', when: '7 ngày', bd: '#9BBCA5', bg: '#DCEBDD' }
+    ];
+    return { stats, queue, rates };
+  }
+}
+</script>
+</body>
+</html>

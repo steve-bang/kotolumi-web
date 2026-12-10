@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Learning Roadmap – Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;background:#F7F5EF;min-height:1420px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <dc-import name="Sidebar" active="learn" h="1420px" hint-size="240px,1420px"></dc-import>
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px">
+    <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+      <div>
+        <h1 style="margin:0;font-size:30px;font-weight:600;line-height:1.2">Lộ trình học</h1>
+        <p style="margin:6px 0 0;font-size:14px;color:#5F6962">Lộ trình chinh phục JLPT N5 · Nghe và đọc được lồng ghép từ sớm, không đợi đến cuối khóa</p>
+      </div>
+      <div style="min-width:220px;display:flex;flex-direction:column;gap:6px">
+        <div style="display:flex;justify-content:space-between;font-size:13px"><span style="color:#5F6962">Tiến độ N5</span><strong>Phase 1 / 7</strong></div>
+        <div role="progressbar" aria-valuenow="3" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ N5" style="height:8px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:3%;min-width:8px;height:100%;background:#789B83"></div></div>
+      </div>
+    </header>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+      <div style="flex:1 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px">
+
+        <section aria-label="Phase 01" style="background:#fff;border:1.5px solid #9BBCA5;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:20px">
+          <div style="display:flex;gap:16px;align-items:flex-start">
+            <div style="flex:0 0 48px;height:48px;border-radius:14px;background:#DCEBDD;color:#2F4A39;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:600">01</div>
+            <div style="flex:1;min-width:0">
+              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><h2 style="margin:0;font-size:20px;font-weight:600">Hiragana Foundation</h2><span style="font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#DCEBDD;color:#2F4A39">Đang học</span></div>
+              <p style="margin:6px 0 0;font-size:14px;color:#5F6962;line-height:1.5">Đọc và nhận diện toàn bộ Hiragana, kể cả âm đục, âm ghép, âm ngắt. Cần đạt 90% bài kiểm tra cuối Phase để mở khóa Phase 2.</p>
+              <div style="display:flex;align-items:center;gap:12px;margin-top:12px">
+                <div role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100" aria-label="Tiến độ Phase 1" style="flex:1;height:8px;border-radius:999px;background:#EEF4EE;overflow:hidden"><div style="width:20%;height:100%;background:#789B83"></div></div>
+                <span style="font-size:13px;color:#5F6962;white-space:nowrap">7 / 35 bài</span>
+              </div>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:8px;padding-left:64px">
+            <sc-for list="{{units}}" as="u" hint-placeholder-count="2">
+              <div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:#F7F5EF">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#3F6A4E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg>
+                <div style="flex:1;min-width:0;font-size:14px;font-weight:500">{{u.name}}</div>
+                <span style="font-size:12px;color:#5F6962">{{u.meta}}</span>
+                <sc-if value="{{u.mastered}}" hint-placeholder-val="{{ false }}"><span style="font-size:11px;font-weight:600;padding:3px 8px;border-radius:999px;background:#F7F1DF;color:#5E4818">★ Đã thuộc</span></sc-if>
+              </div>
+            </sc-for>
+
+            <div style="border:1px solid #E7E5DD;border-radius:16px;overflow:hidden;background:#fff">
+              <div style="display:flex;align-items:center;gap:12px;padding:14px 16px;background:#EEF4EE">
+                <div style="flex:1;min-width:0"><div style="font-size:14px;font-weight:600">Unit 03 – Hàng K và S</div><div style="font-size:12px;color:#5F6962;margin-top:2px">Đang học · 0 / 3 bài hoàn thành</div></div>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5F6962" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"></path></svg>
+              </div>
+              <sc-for list="{{lessons}}" as="l" hint-placeholder-count="3">
+                <div style="display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid #E7E5DD;opacity:{{l.op}}">
+                  <span style="flex:0 0 32px;height:32px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:{{l.circle}};color:{{l.ic}}">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{l.d}}"></path></svg>
+                  </span>
+                  <div style="flex:1;min-width:0">
+                    <div lang="ja" style="font-size:16px;font-weight:600;font-family:'Noto Sans JP',sans-serif">{{l.title}}</div>
+                    <div style="font-size:12px;color:#5F6962;margin-top:2px">{{l.meta}}</div>
+                  </div>
+                  <span style="font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:{{l.badgeBg}};color:{{l.badgeColor}};white-space:nowrap">{{l.badge}}</span>
+                </div>
+              </sc-for>
+            </div>
+
+            <div style="display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:14px;background:#F7F5EF;color:#5F6962;font-size:14px">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"></path></svg>
+              <span style="flex:1">Unit 04 – Hàng T và N</span><span style="font-size:12px">Đã khóa · cần xong Unit 03</span>
+            </div>
+            <div style="font-size:12px;color:#5F6962;padding:0 4px">+ 6 Unit nữa: Hàng H–M, Y–R–W, Âm đục, Âm ghép, Âm đặc biệt, Kiểm tra Hiragana</div>
+          </div>
+        </section>
+
+        <sc-for list="{{phases}}" as="p" hint-placeholder-count="3">
+          <section style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px 24px;display:flex;gap:16px;align-items:center;opacity:1">
+            <div style="flex:0 0 48px;height:48px;border-radius:14px;background:#F2F1EB;color:#5F6962;display:flex;align-items:center;justify-content:center;font-size:18px;font-weight:600">{{p.n}}</div>
+            <div style="flex:1;min-width:0">
+              <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center"><h2 style="margin:0;font-size:17px;font-weight:600">{{p.name}}</h2><span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:999px;background:#F2F1EB;color:#5F6962">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z"></path></svg>Đã khóa</span></div>
+              <p style="margin:4px 0 0;font-size:13px;color:#5F6962;line-height:1.5">{{p.desc}}</p>
+            </div>
+            <span style="font-size:13px;color:#5F6962;white-space:nowrap">{{p.count}}</span>
+          </section>
+        </sc-for>
+      </div>
+
+      <aside style="flex:0 1 280px;min-width:240px;display:flex;flex-direction:column;gap:16px">
+        <section aria-label="Bài đang học" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px">
+          <h2 style="margin:0;font-size:14px;font-weight:600;color:#5F6962">Bài đang học</h2>
+          <div lang="ja" style="font-size:20px;font-weight:700;font-family:'Noto Sans JP',sans-serif">か・き・く・け・こ</div>
+          <p style="margin:0;font-size:13px;color:#5F6962">Phase 01 › Unit 03 · Bước 2/5</p>
+          <a href="#" style="display:flex;align-items:center;justify-content:center;height:44px;border-radius:10px;background:#587A62;color:#fff;font-size:14px;font-weight:600">Tiếp tục học</a>
+        </section>
+        <section aria-label="Chú thích" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:20px;display:flex;flex-direction:column;gap:10px;font-size:13px">
+          <h2 style="margin:0;font-size:14px;font-weight:600;color:#5F6962">Trạng thái bài học</h2>
+          <div><strong>Hoàn thành</strong> – đã học xong bài.</div>
+          <div><strong>Đã thuộc</strong> – nhớ ổn định sau nhiều lần ôn. Khác với hoàn thành.</div>
+          <div><strong>Đã khóa</strong> – cần xong bài tiên quyết. Bài đã học vẫn xem lại được bất cứ lúc nào.</div>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1420}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const units = [
+      { name: 'Unit 01 – Giới thiệu chữ viết tiếng Nhật', meta: '4 / 4 bài', mastered: false },
+      { name: 'Unit 02 – Nguyên âm cơ bản', meta: '3 / 3 bài', mastered: true }
+    ];
+    const check = 'M5 12l5 5 9-10', play = 'M8 5v14l11-7z', lock = 'M7 11V8a5 5 0 0 1 10 0v3M5 11h14v10H5z';
+    const lessons = [
+      { title: 'か・き・く・け・こ', meta: 'Bài học · 7 phút · Đã xong 2/5 bước', d: play, circle: '#587A62', ic: '#fff', badge: 'Đang học 40%', badgeBg: '#DCEBDD', badgeColor: '#2F4A39', op: 1 },
+      { title: 'さ・し・す・せ・そ', meta: 'Cần hoàn thành bài か・き・く・け・こ', d: lock, circle: '#F2F1EB', ic: '#5F6962', badge: 'Đã khóa', badgeBg: '#F2F1EB', badgeColor: '#5F6962', op: 1 },
+      { title: 'Luyện đọc hàng K và S', meta: 'Cần hoàn thành 2 bài trước', d: lock, circle: '#F2F1EB', ic: '#5F6962', badge: 'Đã khóa', badgeBg: '#F2F1EB', badgeColor: '#5F6962', op: 1 }
+    ];
+    const phases = [
+      { n: '02', name: 'Katakana & Pronunciation', desc: 'Đọc Katakana, từ mượn và quy tắc trường âm, âm ngắt.', count: '25 bài' },
+      { n: '03', name: 'Basic Vocabulary', desc: 'Từ vựng nền tảng theo chủ đề, luôn kèm ví dụ và audio.', count: '73 bài' },
+      { n: '04', name: 'Basic Grammar', desc: 'Cấu trúc câu, trợ từ, tính từ, động từ và các mẫu câu N5.', count: '79 bài' },
+      { n: '05', name: 'Kanji Foundation', desc: 'Khoảng 100–120 Kanji nền tảng, học gắn với từ vựng.', count: 'Đang biên soạn' },
+      { n: '06', name: 'Reading & Listening', desc: 'Đọc hiểu và nghe hiểu có cấu trúc, tăng dần độ khó.', count: 'Đang biên soạn' },
+      { n: '07', name: 'N5 Comprehensive Preparation', desc: 'Ôn tổng hợp và thi thử theo cấu trúc N5.', count: 'Đang biên soạn' }
+    ];
+    return { units, lessons, phases };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>My Journey – Desktop</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}</style>
+</helmet>
+<div style="display:flex;flex-wrap:wrap;background:#F7F5EF;min-height:980px;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <dc-import name="Sidebar" active="journey" h="980px" hint-size="240px,980px"></dc-import>
+  <main style="flex:999 1 560px;min-width:0;box-sizing:border-box;padding:32px;display:flex;flex-direction:column;gap:24px">
+    <header style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+      <div>
+        <h1 style="margin:0;font-size:30px;font-weight:600;line-height:1.2">Hành trình của bạn</h1>
+        <p style="margin:6px 0 0;font-size:14px;color:#5F6962">Cấp độ hiện tại: JLPT N5 · 9 ngày đã học</p>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;background:#F7F1DF;color:#5E4818">Cấp 3 · 240 điểm</span>
+        <span style="display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:999px;font-size:13px;font-weight:500;background:#fff;border:1px solid #E7E5DD">60 điểm nữa lên cấp 4</span>
+      </div>
+    </header>
+
+    <section aria-label="Tổng quan học tập" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px">
+      <sc-for list="{{overview}}" as="o" hint-placeholder-count="5">
+        <div style="background:#fff;border:1px solid #E7E5DD;border-radius:16px;padding:16px 18px"><div style="font-size:26px;font-weight:600;line-height:1.1">{{o.n}}</div><div style="font-size:13px;color:#5F6962;margin-top:4px">{{o.l}}</div></div>
+      </sc-for>
+    </section>
+
+    <div style="display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start">
+      <div style="flex:1.4 1 480px;min-width:0;display:flex;flex-direction:column;gap:24px">
+        <section aria-label="Mức độ ghi nhớ" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px;display:flex;flex-direction:column;gap:14px">
+          <div><h2 style="margin:0;font-size:18px;font-weight:600">Mức độ ghi nhớ</h2><p style="margin:4px 0 0;font-size:13px;color:#5F6962">Tính từ kết quả kiểm tra và ôn tập, không chỉ từ việc hoàn thành bài</p></div>
+          <sc-for list="{{mastery}}" as="m" hint-placeholder-count="5">
+            <div style="display:flex;align-items:center;gap:14px">
+              <div style="flex:0 0 84px;font-size:14px;font-weight:500">{{m.name}}</div>
+              <div style="flex:1;display:flex;height:12px;border-radius:999px;overflow:hidden;background:#F2F1EB">
+                <div style="width:{{m.mastered}}%;background:#587A62"></div>
+                <div style="width:{{m.learning}}%;background:#9BBCA5"></div>
+                <div style="width:{{m.review}}%;background:#E8D7A8"></div>
+              </div>
+              <div style="flex:0 0 120px;font-size:12px;color:#5F6962;text-align:right">{{m.text}}</div>
+            </div>
+          </sc-for>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;font-size:12px;color:#5F6962;padding-top:4px">
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#587A62;margin-right:6px"></span>Đã thuộc</span>
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#9BBCA5;margin-right:6px"></span>Đang học</span>
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#E8D7A8;margin-right:6px"></span>Cần ôn</span>
+            <span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#F2F1EB;border:1px solid #C9CFC9;margin-right:6px"></span>Chưa học</span>
+          </div>
+        </section>
+
+        <section aria-label="Thành tựu" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px">
+          <h2 style="margin:0 0 14px;font-size:18px;font-weight:600">Thành tựu</h2>
+          <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px">
+            <sc-for list="{{achievements}}" as="a" hint-placeholder-count="6">
+              <div style="background:{{a.bg}};border:1px solid {{a.bd}};border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:6px;opacity:{{a.op}}">
+                <div style="font-size:14px;font-weight:600">{{a.name}}</div>
+                <div style="font-size:12px;color:#5F6962">{{a.desc}}</div>
+                <div style="font-size:11px;font-weight:600;color:{{a.c}}">{{a.state}}</div>
+              </div>
+            </sc-for>
+          </div>
+        </section>
+      </div>
+
+      <aside style="flex:1 1 300px;min-width:0;display:flex;flex-direction:column;gap:24px">
+        <section aria-label="Lịch học" style="background:#fff;border:1px solid #E7E5DD;border-radius:20px;padding:24px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:12px"><h2 style="margin:0;font-size:18px;font-weight:600">Tháng 12, 2026</h2><span style="font-size:12px;color:#5F6962">Chuỗi 7 ngày · kỷ lục 7</span></div>
+          <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;text-align:center;font-size:11px;color:#5F6962;margin-bottom:6px">
+            <span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px">
+            <sc-for list="{{cal}}" as="d" hint-placeholder-count="35">
+              <div style="aspect-ratio:1/1;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:{{d.w}};background:{{d.bg}};color:{{d.c}};outline:{{d.ol}};outline-offset:1px">{{d.n}}</div>
+            </sc-for>
+          </div>
+          <div style="display:flex;gap:16px;font-size:12px;color:#5F6962;margin-top:12px"><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;background:#587A62;margin-right:6px"></span>Có học</span><span><span style="display:inline-block;width:10px;height:10px;border-radius:3px;border:2px solid #333D38;margin-right:6px;box-sizing:border-box"></span>Hôm nay</span></div>
+        </section>
+
+        <section aria-label="Giữ tiến độ" style="background:#F8ECEE;border-radius:20px;padding:20px 24px;display:flex;flex-direction:column;gap:10px">
+          <h2 style="margin:0;font-size:16px;font-weight:600">Giữ tiến độ của bạn</h2>
+          <p style="margin:0;font-size:13px;line-height:1.55;color:#4A4043">Bạn đang học với tư cách khách. Tiến độ chỉ nằm trên trình duyệt này. Tạo tài khoản để học trên nhiều thiết bị, hoặc sao lưu ra tệp. Lần sao lưu cuối: chưa có.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <a href="AuthRegisterDesktop.dc.html" style="display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:10px;background:#587A62;color:#fff;font-size:14px;font-weight:600">Tạo tài khoản</a>
+            <a href="BackupDesktop.dc.html" style="display:inline-flex;align-items:center;height:44px;padding:0 18px;border-radius:10px;border:1px solid #587A62;color:#2F4A39;font-size:14px;font-weight:600;background:#fff">Sao lưu ra tệp</a>
+          </div>
+          <a href="#" style="font-size:13px;font-weight:500;color:#3F6A4E;text-decoration:underline;display:inline-flex;align-items:center;height:32px">Mở cài đặt</a>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":980}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const overview = [
+      { n: 7, l: 'Bài đã hoàn thành' }, { n: 5, l: 'Chữ Hiragana đã học' }, { n: 0, l: 'Từ vựng đã học' },
+      { n: 0, l: 'Mẫu ngữ pháp' }, { n: '2 giờ 10 phút', l: 'Tổng thời gian học' }
+    ];
+    const mastery = [
+      { name: 'Kana', mastered: 0, learning: 8, review: 4, text: '5 chữ đang học' },
+      { name: 'Từ vựng', mastered: 0, learning: 0, review: 0, text: 'Chưa mở khóa' },
+      { name: 'Ngữ pháp', mastered: 0, learning: 0, review: 0, text: 'Chưa mở khóa' },
+      { name: 'Kanji', mastered: 0, learning: 0, review: 0, text: 'Chưa mở khóa' },
+      { name: 'Nghe', mastered: 0, learning: 6, review: 0, text: 'Đang làm quen' }
+    ];
+    const on = { bg: '#F7F1DF', bd: '#E8D7A8', op: 1, c: '#5E4818' };
+    const off = { bg: '#F2F1EB', bd: '#E7E5DD', op: 1, c: '#5F6962' };
+    const achievements = [
+      { ...on, name: 'Bài đầu tiên', desc: 'Hoàn thành 1 bài học', state: 'Đã mở khóa' },
+      { ...on, name: '100 điểm đầu tiên', desc: 'Đạt 100 điểm', state: 'Đã mở khóa' },
+      { ...on, name: 'Chuỗi 3 ngày', desc: 'Học 3 ngày liên tiếp', state: 'Đã mở khóa' },
+      { ...on, name: 'Chuỗi 7 ngày', desc: 'Học 7 ngày liên tiếp', state: 'Mới mở khóa' },
+      { ...off, name: 'Hiragana Master', desc: 'Thuộc toàn bộ Hiragana', state: 'Chưa mở khóa · 0 / 46' },
+      { ...off, name: 'Hoàn thành Phase 1', desc: 'Vượt qua bài kiểm tra Hiragana', state: 'Chưa mở khóa · 7 / 35 bài' }
+    ];
+    const studied = [1,2,4,5,6,7,8,9,10];
+    const cal = [{ n: '', bg: 'transparent', c: '#333D38', w: 400, ol: 'none' }];
+    for (let d = 1; d <= 31; d++) {
+      const s = studied.includes(d);
+      cal.push({ n: d, bg: s ? '#587A62' : (d > 10 ? 'transparent' : '#F7F5EF'), c: s ? '#fff' : (d > 10 ? '#5F6962' : '#333D38'), w: d === 10 ? 700 : 500, ol: d === 10 ? '2px solid #333D38' : 'none' });
+    }
+    return { overview, mastery, achievements, cal };
+  }
+}
+</script>
+</body>
+</html>

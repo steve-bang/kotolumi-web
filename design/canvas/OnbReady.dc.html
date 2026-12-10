@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Onboarding 6 – Sẵn sàng</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>body{margin:0}a{text-decoration:none}button{font-family:inherit}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;display:flex;flex-direction:column;background:#F7F5EF;overflow:hidden;font-family:Inter,'Noto Sans JP',system-ui,sans-serif;color:#333D38">
+  <div style="height:8px"></div>
+  <main style="flex:1;min-height:0;overflow:hidden;padding:12px 20px 8px;display:flex;flex-direction:column;gap:16px">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding-top:4px">
+      <div style="width:64px;height:64px;border-radius:999px;background:#587A62;display:flex;align-items:center;justify-content:center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></div>
+      <h1 style="margin:0;font-size:26px;font-weight:700;line-height:1.25;letter-spacing:-.01em">Bạn đã sẵn sàng!</h1>
+      <p lang="ja" style="margin:0;font-size:14px;color:#3F6A4E;font-weight:500">さあ、はじめましょう</p>
+    </div>
+    <section aria-label="Kế hoạch của bạn" style="background:#fff;border:1px solid #E7E5DD;border-radius:18px;padding:4px 16px">
+      <sc-for list="{{plan}}" as="p" hint-placeholder-count="3">
+        <div style="display:flex;justify-content:space-between;gap:12px;align-items:baseline;min-height:48px;padding:12px 0;box-sizing:border-box;border-top:{{p.bt}};font-size:14px"><span style="color:#5F6962">{{p.k}}</span><span style="font-weight:600;text-align:right">{{p.v}}</span></div>
+      </sc-for>
+    </section>
+    <section aria-label="Bài đầu tiên" style="background:#EEF4EE;border-radius:18px;padding:14px 16px">
+      <div style="font-size:11px;font-weight:600;letter-spacing:.08em;color:#3F6A4E">BÀI ĐẦU TIÊN · 5 PHÚT</div>
+      <div style="font-size:16px;font-weight:600;margin-top:4px">Giới thiệu hệ thống chữ viết tiếng Nhật</div>
+    </section>
+    <section aria-label="Lưu tiến độ" style="background:#F8ECEE;border-radius:18px;padding:14px 16px;font-size:13px;line-height:1.55;color:#4A4043">
+      <strong style="font-size:14px;color:#333D38">Bạn đang học với tư cách khách.</strong><br>Tiến độ lưu trên máy này. Tạo tài khoản để không mất khi đổi máy.
+      <a href="AuthRegisterMobile.dc.html" style="display:flex;align-items:center;min-height:44px;font-weight:600;color:#2F4A39;text-decoration:underline">Tạo tài khoản (không bắt buộc)</a>
+    </section>
+  </main>
+  <footer style="padding:8px 16px 16px;display:flex;flex-direction:column;gap:4px">
+    <a href="LessonMobile.dc.html" style="display:flex;align-items:center;justify-content:center;height:54px;border-radius:12px;background:#587A62;color:#fff;font-size:16px;font-weight:600">Bắt đầu bài đầu tiên</a>
+    <a href="HomeFirstRun.dc.html" style="display:flex;align-items:center;justify-content:center;height:44px;font-size:14px;font-weight:600;color:#2F4A39">Xem trang chủ trước</a>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return { plan: [['Điểm bắt đầu','Hiragana, từ số 0'],['Mục tiêu','15–20 phút mỗi ngày'],['Hiển thị','Romaji bật · Furigana bật']].map(([k, v], i) => ({ k, v, bt: i ? '1px solid #E7E5DD' : 'none' })) };
+  }
+}
+</script>
+</body>
+</html>

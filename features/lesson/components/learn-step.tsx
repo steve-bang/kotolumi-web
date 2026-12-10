@@ -15,7 +15,12 @@ interface Props {
 }
 
 export function LearnStep({ step, cursor, furthest, onSelect }: Props) {
-  const { showRomaji, autoPronounce, setShowRomaji, setAutoPronounce } = useUiStore();
+  const {
+    romaji: showRomaji,
+    autoPronounce,
+    setRomaji: setShowRomaji,
+    setAutoPronounce,
+  } = useUiStore();
   const char = step.chars[cursor]!;
 
   useEffect(() => {

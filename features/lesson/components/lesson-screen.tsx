@@ -22,6 +22,7 @@ function LessonLoader({ uid, timeZone, code }: { uid: string; timeZone: string; 
       uid={uid}
       timeZone={timeZone}
       startStep={data.startStep}
+      next={data.next}
     />
   );
 }

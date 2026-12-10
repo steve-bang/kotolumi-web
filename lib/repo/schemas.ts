@@ -4,12 +4,27 @@ const ts = z.custom<{ toDate(): Date }>(
   (v) => typeof (v as { toDate?: unknown })?.toDate === 'function',
 );
 
+export const LEVELS = ['new', 'kana', 'some'] as const;
+export type Level = (typeof LEVELS)[number];
+
+export const displaySchema = z.object({
+  romaji: z.boolean().default(true),
+  furigana: z.boolean().default(true),
+  autoPronounce: z.boolean().default(false),
+});
+export type Display = z.infer<typeof displaySchema>;
+
 export const profileSchema = z.object({
   schemaVersion: z.number().int().default(1),
   displayName: z.string().max(60).default(''),
   timeZone: z.string().default('Asia/Ho_Chi_Minh'),
   scripts: z.array(z.enum(['hiragana', 'katakana'])).default(['hiragana']),
-  dailyGoalMinutes: z.number().int().min(1).max(120).default(10),
+  level: z.enum(LEVELS).default('new'),
+  /** Daily study goal in minutes (onboarding offers 10 / 20 / 30). */
+  dailyGoalMinutes: z.number().int().min(1).max(120).default(20),
+  display: displaySchema.default({ romaji: true, furigana: true, autoPronounce: false }),
+  /** Set when the learner finishes (or skips) onboarding. */
+  onboardedAt: ts.optional(),
   createdAt: ts.optional(),
   updatedAt: ts.optional(),
 });

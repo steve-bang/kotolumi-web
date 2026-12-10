@@ -91,9 +91,51 @@ export type QuizStep = Extract<LessonStep, { kind: 'quiz' }>;
 export type Question = QuizStep['questions'][number];
 export type KanaChar = LearnStep['chars'][number];
 
+const roadmapLessonSchema = z.object({
+  code: codeSchema,
+  title: z.string().min(1).max(60),
+  minutes: z.number().int().positive(),
+  summary: z.string().max(120).optional(),
+  /**
+   * Step labels of the lesson. Present only when the lesson content exists (the build checks it
+   * against content/lessons); absent means "coming soon".
+   */
+  steps: z.array(z.string().min(1)).min(1).optional(),
+});
+
+export const roadmapSchema = z.object({
+  schemaVersion: z.literal(1),
+  phases: z
+    .array(
+      z.object({
+        code: codeSchema,
+        number: z.number().int().positive(),
+        title: z.string().min(1).max(60),
+        description: z.string().max(160),
+        /** Total lessons planned for the phase; null while it is still being written. */
+        plannedLessons: z.number().int().positive().nullable(),
+        units: z.array(
+          z.object({
+            code: codeSchema,
+            number: z.number().int().positive(),
+            title: z.string().min(1).max(60),
+            lessons: z.array(roadmapLessonSchema).min(1),
+          }),
+        ),
+      }),
+    )
+    .min(1),
+});
+
+export type Roadmap = z.infer<typeof roadmapSchema>;
+export type RoadmapPhase = Roadmap['phases'][number];
+export type RoadmapUnit = RoadmapPhase['units'][number];
+export type RoadmapLesson = RoadmapUnit['lessons'][number];
+
 export const manifestSchema = z.object({
   schemaVersion: z.literal(1),
   version: z.string().min(1),
+  roadmap: z.string().startsWith('/content/'),
   lessons: z.record(
     codeSchema,
     z.object({ title: z.string(), path: z.string().startsWith('/content/') }),

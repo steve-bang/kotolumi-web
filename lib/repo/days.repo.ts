@@ -2,6 +2,7 @@ import {
   collection,
   doc,
   documentId,
+  getDoc,
   getDocs,
   increment,
   orderBy,
@@ -33,6 +34,17 @@ export async function getActiveDaysSince(uid: string, sinceDay: string): Promise
       ),
     );
     return snap.docs.map((d) => d.id);
+  } catch (e) {
+    throw mapFirebaseError(e);
+  }
+}
+
+/** Minutes studied on one day; 0 when nothing was recorded. */
+export async function getMinutesOn(uid: string, day: string): Promise<number> {
+  try {
+    const snap = await getDoc(doc(getDb(), paths.dayDoc(uid, day)));
+    const minutes: unknown = snap.data()?.minutes;
+    return typeof minutes === 'number' && Number.isFinite(minutes) ? minutes : 0;
   } catch (e) {
     throw mapFirebaseError(e);
   }

@@ -12,6 +12,9 @@ export const DEFAULTS = {
   [CONFIG.streakFreezePerWeek]: 1,
   [CONFIG.featurePlacementTest]: false,
   [CONFIG.featureRealLife]: true,
+  [CONFIG.onboardingGoalOptionsMinutes]: [10, 20, 30],
+  [CONFIG.onboardingGoalDefaultMinutes]: 20,
+  [CONFIG.onboardingEstimatedWeeks]: 26,
 } as const satisfies Record<ConfigKey, number | boolean | readonly number[]>;
 
 export type ConfigValue<K extends ConfigKey> = (typeof DEFAULTS)[K] extends readonly number[]

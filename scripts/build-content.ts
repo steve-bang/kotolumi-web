@@ -14,7 +14,10 @@ const raw = readdirSync(lessonsDir)
   .filter((f) => f.endsWith('.json'))
   .map((file) => ({ file, json: readFileSync(join(lessonsDir, file), 'utf8') }));
 
-const files = buildContent(raw);
+const files = buildContent({
+  lessons: raw,
+  roadmap: readFileSync(join(root, 'content', 'roadmap.json'), 'utf8'),
+});
 
 rmSync(outDir, { recursive: true, force: true });
 for (const f of files) {

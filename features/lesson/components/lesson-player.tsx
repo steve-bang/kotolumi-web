@@ -1,7 +1,7 @@
 'use client';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
-import type { Lesson } from '@/lib/content/schema';
+import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
 import { vi } from '@/lib/copy/vi';
 import { completeLesson, recordLessonDay, saveStep, syncInBackground } from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
@@ -26,9 +26,10 @@ interface Props {
   uid: string;
   timeZone: string;
   startStep: number;
+  next: RoadmapLesson | null;
 }
 
-export function LessonPlayer({ lesson, uid, timeZone, startStep }: Props) {
+export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) {
   const router = useRouter();
   const [state, setState] = useState(() => initialState(startStep));
   const [exitOpen, setExitOpen] = useState(false);
@@ -65,6 +66,7 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep }: Props) {
         minutes={completion.minutes}
         uid={uid}
         today={completion.today}
+        next={next}
       />
     );
   }

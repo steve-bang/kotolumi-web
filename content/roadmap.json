@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "phases": [
+    {
+      "code": "phase.1",
+      "number": 1,
+      "title": "Hiragana Foundation",
+      "description": "Học 46 chữ Hiragana, từ nhận mặt chữ đến đọc thành thạo.",
+      "plannedLessons": 35,
+      "units": [
+        {
+          "code": "unit.1-03",
+          "number": 3,
+          "title": "Hàng K và S",
+          "lessons": [
+            {
+              "code": "lesson.hira-k",
+              "title": "か・き・く・け・こ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng K",
+              "steps": [
+                "Học",
+                "Luyện tập"
+              ]
+            },
+            {
+              "code": "lesson.hira-s",
+              "title": "さ・し・す・せ・そ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng S"
+            },
+            {
+              "code": "lesson.hira-ks-read",
+              "title": "Luyện đọc hàng K và S",
+              "minutes": 8,
+              "summary": "Đọc từ ngắn dùng chữ hàng K và S"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "phase.2",
+      "number": 2,
+      "title": "Katakana & Pronunciation",
+      "description": "Đọc Katakana, từ mượn và quy tắc trường âm, âm ngắt.",
+      "plannedLessons": 25,
+      "units": []
+    },
+    {
+      "code": "phase.3",
+      "number": 3,
+      "title": "Basic Vocabulary",
+      "description": "Từ vựng nền tảng theo chủ đề, luôn kèm ví dụ và audio.",
+      "plannedLessons": 73,
+      "units": []
+    },
+    {
+      "code": "phase.4",
+      "number": 4,
+      "title": "Basic Grammar",
+      "description": "Cấu trúc câu, trợ từ, tính từ, động từ và các mẫu câu N5.",
+      "plannedLessons": 79,
+      "units": []
+    },
+    {
+      "code": "phase.5",
+      "number": 5,
+      "title": "Kanji Foundation",
+      "description": "Khoảng 100–120 Kanji nền tảng, học gắn với từ vựng.",
+      "plannedLessons": null,
+      "units": []
+    },
+    {
+      "code": "phase.6",
+      "number": 6,
+      "title": "Reading & Listening",
+      "description": "Đọc hiểu và nghe hiểu có cấu trúc, tăng dần độ khó.",
+      "plannedLessons": null,
+      "units": []
+    },
+    {
+      "code": "phase.7",
+      "number": 7,
+      "title": "N5 Comprehensive Preparation",
+      "description": "Ôn tổng hợp và thi thử theo cấu trúc N5.",
+      "plannedLessons": null,
+      "units": []
+    }
+  ]
+}

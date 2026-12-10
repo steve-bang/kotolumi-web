@@ -208,3 +208,10 @@ export function nextState(state: ItemState, correct: boolean, now: Date, interva
 - **Action URL của Firebase:** đặt trỏ về `/auth/action`. Trang đó đọc `mode` và `oobCode` rồi gọi đúng hàm (`verifyPasswordResetCode`, `confirmPasswordReset`, `applyActionCode`).
 - **Khách và đăng ký:** luôn kiểm tra `currentUser.isAnonymous` trước khi gọi `linkWithCredential`. Không tạo người dùng mới trùng.
 - **Dev và prod:** chọn dự án Firebase bằng biến môi trường, không có đoạn code riêng cho từng môi trường. Emulator chỉ bật khi `NEXT_PUBLIC_USE_EMULATOR=true`.
+
+## Nội dung lộ trình (`content/roadmap.json`)
+
+- Roadmap là nguồn duy nhất cho thứ tự bài, Phase và Unit. Mỗi bài trong `content/lessons/` phải có đúng một mục trong roadmap, kèm `steps` (nhãn các bước, khớp tệp bài). Bài chưa có nội dung thì **không có** `steps` và hiện là "Sắp có" khi tới lượt.
+- Build kiểm tra chéo roadmap và bài học (`lib/content/build.ts`); lỗi làm build thất bại.
+- Trạng thái mở khóa, % tiến độ, "bài tiếp theo" đều tính thuần từ roadmap + tiến độ ở `lib/roadmap/roadmap-view.ts` (có test), không lưu trong Firestore.
+- Remote Config thêm: `onboarding.goal_options_minutes`, `onboarding.goal_default_minutes`, `onboarding.estimated_weeks_n5`.

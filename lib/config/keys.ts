@@ -10,6 +10,9 @@ export const CONFIG = {
   streakFreezePerWeek: 'streak.freeze_per_week',
   featurePlacementTest: 'feature.placement_test',
   featureRealLife: 'feature.real_life',
+  onboardingGoalOptionsMinutes: 'onboarding.goal_options_minutes',
+  onboardingGoalDefaultMinutes: 'onboarding.goal_default_minutes',
+  onboardingEstimatedWeeks: 'onboarding.estimated_weeks_n5',
 } as const;
 
 export type ConfigKey = (typeof CONFIG)[keyof typeof CONFIG];

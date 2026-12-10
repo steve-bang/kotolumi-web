@@ -1,10 +1,18 @@
 import { AppError } from '../errors/app-error';
-import { lessonSchema, manifestSchema, type Lesson, type Manifest } from './schema';
+import {
+  lessonSchema,
+  manifestSchema,
+  roadmapSchema,
+  type Lesson,
+  type Manifest,
+  type Roadmap,
+} from './schema';
 
 const MANIFEST_URL = '/content/manifest.json';
 const MANIFEST_STORAGE_KEY = 'kotolumi.content.manifest';
 
 const lessonCache = new Map<string, Lesson>();
+let roadmapCache: Roadmap | undefined;
 let manifestCache: Manifest | undefined;
 
 function readStoredManifest(): Manifest | undefined {
@@ -60,35 +68,52 @@ export async function getManifest(opts: { refresh?: boolean } = {}): Promise<Man
   }
 }
 
-async function fetchLesson(code: string, manifest: Manifest): Promise<Lesson> {
-  const entry = manifest.lessons[code];
-  if (!entry) throw new AppError('NOT_FOUND', false);
-  const data = await fetchJson(entry.path);
-  const parsed = lessonSchema.safeParse(data);
+async function fetchValidated<T>(
+  url: string,
+  schema: {
+    safeParse: (d: unknown) => { success: true; data: T } | { success: false; error: unknown };
+  },
+): Promise<T> {
+  const parsed = schema.safeParse(await fetchJson(url));
   if (!parsed.success) throw new AppError('INVALID_DATA', false, parsed.error);
   return parsed.data;
+}
+
+/**
+ * Files are versioned and immutable, so a 404 means a new deploy replaced the version our manifest
+ * points at: refresh the manifest once and retry.
+ */
+async function withFreshManifest<T>(load: (m: Manifest) => Promise<T>): Promise<T> {
+  try {
+    return await load(await getManifest());
+  } catch (e) {
+    if (e instanceof AppError && e.code === 'NOT_FOUND')
+      return load(await getManifest({ refresh: true }));
+    throw e;
+  }
 }
 
 export async function getLesson(code: string): Promise<Lesson> {
   const hit = lessonCache.get(code);
   if (hit) return hit;
-  let lesson: Lesson;
-  try {
-    lesson = await fetchLesson(code, await getManifest());
-  } catch (e) {
-    // A new deploy may have replaced the versioned file we cached a manifest for: refresh once.
-    if (e instanceof AppError && e.code === 'NOT_FOUND') {
-      lesson = await fetchLesson(code, await getManifest({ refresh: true }));
-    } else {
-      throw e;
-    }
-  }
+  const lesson = await withFreshManifest((m) => {
+    const entry = m.lessons[code];
+    if (!entry) throw new AppError('NOT_FOUND', false);
+    return fetchValidated(entry.path, lessonSchema);
+  });
   lessonCache.set(code, lesson);
   return lesson;
+}
+
+export async function getRoadmap(): Promise<Roadmap> {
+  if (roadmapCache) return roadmapCache;
+  roadmapCache = await withFreshManifest((m) => fetchValidated(m.roadmap, roadmapSchema));
+  return roadmapCache;
 }
 
 /** Test helper. */
 export function resetContentCache() {
   lessonCache.clear();
+  roadmapCache = undefined;
   manifestCache = undefined;
 }

@@ -23,7 +23,7 @@ export async function getDueItems(uid: string, now: Date, limit: number): Promis
   try {
     const snap = await getDocs(q);
     return snap.docs.map((d) => {
-      const v = itemSchema.parse(d.data());
+      const v = itemSchema.parse(d.data({ serverTimestamps: 'estimate' }));
       return {
         code: d.id,
         ...v,

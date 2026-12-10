@@ -71,7 +71,9 @@ test('a lesson code without a page falls back to the site 404', async ({ page })
 
 test('lesson missing from the manifest shows the not-found state', async ({ page }) => {
   await page.route('**/content/manifest.json', (route) =>
-    route.fulfill({ json: { schemaVersion: 1, version: 'x', lessons: {} } }),
+    route.fulfill({
+      json: { schemaVersion: 1, version: 'x', roadmap: '/content/vx/roadmap.json', lessons: {} },
+    }),
   );
   await page.goto(LESSON_URL);
   await expect(page.getByRole('heading', { name: 'Không tìm thấy bài học' })).toBeVisible();

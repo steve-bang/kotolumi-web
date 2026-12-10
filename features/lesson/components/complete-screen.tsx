@@ -2,7 +2,7 @@
 import { ButtonLink, buttonClass } from '@/components/ui/button';
 import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
-import type { Lesson } from '@/lib/content/schema';
+import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
 import { ROUTES } from '@/lib/routes';
 import { useStreak } from '../use-streak';
 import type { LessonResult } from '../lesson-machine';
@@ -13,9 +13,11 @@ interface Props {
   minutes: number;
   uid: string;
   today: string;
+  /** The lesson after this one, only when its content exists. */
+  next: RoadmapLesson | null;
 }
 
-export function CompleteScreen({ lesson, result, minutes, uid, today }: Props) {
+export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Props) {
   const streak = useStreak(uid, today);
   const stats = [
     { v: `${result.correct}/${result.total}`, l: vi.lesson.statCorrect },
@@ -85,7 +87,7 @@ export function CompleteScreen({ lesson, result, minutes, uid, today }: Props) {
           </div>
         </section>
 
-        {lesson.next && (
+        {next && (
           <section
             aria-label={vi.lesson.nextLesson}
             className="bg-brand-soft flex items-center gap-3 rounded-2xl px-4 py-3.5"
@@ -95,18 +97,18 @@ export function CompleteScreen({ lesson, result, minutes, uid, today }: Props) {
                 {vi.lesson.nextLesson}
               </div>
               <div lang="ja" className="font-jp mt-0.5 text-lg font-bold">
-                {lesson.next.title}
+                {next.title}
               </div>
             </div>
-            <span className="text-ink-muted text-xs">{vi.lesson.minutes(lesson.next.minutes)}</span>
+            <span className="text-ink-muted text-xs">{vi.lesson.minutes(next.minutes)}</span>
           </section>
         )}
       </main>
 
       <footer className="flex flex-col gap-1 px-4 pt-2 pb-4">
-        {lesson.next ? (
+        {next ? (
           <>
-            <ButtonLink size="lg" href={ROUTES.lesson(lesson.next.code)}>
+            <ButtonLink size="lg" href={ROUTES.lesson(next.code)}>
               {vi.lesson.learnNext}
             </ButtonLink>
             <Link

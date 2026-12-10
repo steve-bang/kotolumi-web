@@ -1,11 +1,17 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildContent } from './build';
-import { getLesson, getManifest, resetContentCache } from './loader';
+import { getLesson, getManifest, getRoadmap, resetContentCache } from './loader';
 
-const files = buildContent([
-  { file: 'lesson.hira-k.json', json: readFileSync('content/lessons/lesson.hira-k.json', 'utf8') },
-]);
+const files = buildContent({
+  lessons: [
+    {
+      file: 'lesson.hira-k.json',
+      json: readFileSync('content/lessons/lesson.hira-k.json', 'utf8'),
+    },
+  ],
+  roadmap: readFileSync('content/roadmap.json', 'utf8'),
+});
 const byUrl = new Map(files.map((f) => [`/${f.path}`, f.body]));
 
 function stubFetch(handler: (url: string) => Response | Promise<Response>) {
@@ -34,6 +40,11 @@ describe('content loader', () => {
     expect(a.code).toBe('lesson.hira-k');
     expect(b).toBe(a);
     expect(fetchFn).toHaveBeenCalledTimes(2); // manifest + lesson, once
+  });
+  it('should load the roadmap through the manifest', async () => {
+    stubFetch(ok);
+    const roadmap = await getRoadmap();
+    expect(roadmap.phases).toHaveLength(7);
   });
   it('should revalidate the manifest with no-cache', async () => {
     const fetchFn = stubFetch(ok);

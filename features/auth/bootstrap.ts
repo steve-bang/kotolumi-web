@@ -3,6 +3,7 @@ import { loadRemoteConfig } from '@/lib/firebase/remote-config';
 import { getOrCreateProfile } from '@/lib/repo';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useSessionStore } from '@/stores/session.store';
+import { useUiStore } from '@/stores/ui.store';
 
 let started: Promise<void> | undefined;
 
@@ -21,6 +22,7 @@ async function run() {
     const user = await ensureUser();
     const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
     const profile = await getOrCreateProfile(user.uid, timeZone);
+    useUiStore.getState().hydrate(profile.display);
     useSessionStore.setState({ status: 'ready', uid: user.uid, profile }, true);
   } catch (e) {
     console.error('[session] bootstrap failed', e);

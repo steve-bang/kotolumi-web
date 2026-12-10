@@ -8,3 +8,9 @@ type SessionState =
   | { status: 'error'; error: AppError };
 
 export const useSessionStore = create<SessionState>(() => ({ status: 'loading' }));
+
+/** Replaces the profile of a ready session (e.g. after onboarding). No-op otherwise. */
+export function updateSessionProfile(profile: Profile) {
+  const s = useSessionStore.getState();
+  if (s.status === 'ready') useSessionStore.setState({ ...s, profile }, true);
+}

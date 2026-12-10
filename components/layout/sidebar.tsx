@@ -1,0 +1,53 @@
+import Image from 'next/image';
+import { cn } from '@/lib/utils/cn';
+import { NavIcon, NavLink } from './nav-link';
+import { NAV_ITEMS, SETTINGS_ITEM, type NavId, type NavItem } from './nav-items';
+
+function SideItem({ item, active }: { item: NavItem; active: NavId }) {
+  const on = item.id === active;
+  return (
+    <NavLink
+      item={item}
+      active={on}
+      className="flex h-11 items-center gap-3 rounded-[10px] px-3 text-sm"
+      activeClassName="bg-brand-tint font-semibold text-brand-deep"
+      idleClassName="font-medium text-ink-muted"
+    >
+      <span className={cn('h-5 w-[3px] rounded-sm', on ? 'bg-brand' : 'bg-transparent')} />
+      <NavIcon d={item.icon} size={20} />
+      <span>{item.long ?? item.label}</span>
+    </NavLink>
+  );
+}
+
+/** Desktop navigation: 240px sidebar with the account card. */
+export function Sidebar({ active, account }: { active: NavId; account: React.ReactNode }) {
+  return (
+    <nav
+      aria-label="Điều hướng chính"
+      className="border-line sticky top-0 hidden h-dvh w-60 flex-none flex-col gap-8 border-r bg-white px-4 py-6 lg:flex"
+    >
+      <div className="px-2">
+        <Image
+          src="/brand/lockup.png"
+          alt="Kotolumi"
+          width={156}
+          height={30}
+          className="h-[30px] w-auto"
+          priority
+        />
+      </div>
+      <ul className="m-0 flex flex-1 list-none flex-col gap-1 p-0">
+        {NAV_ITEMS.map((item) => (
+          <li key={item.id}>
+            <SideItem item={item} active={active} />
+          </li>
+        ))}
+      </ul>
+      <div className="flex flex-col gap-3">
+        <SideItem item={SETTINGS_ITEM} active={active} />
+        {account}
+      </div>
+    </nav>
+  );
+}

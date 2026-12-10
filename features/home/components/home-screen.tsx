@@ -1,0 +1,144 @@
+'use client';
+import Link from 'next/link';
+import { useState } from 'react';
+import { LoadError } from '@/components/feedback/load-error';
+import { Skeleton } from '@/components/feedback/skeleton';
+import { ButtonLink, buttonClass } from '@/components/ui/button';
+import { ProgressBar } from '@/components/ui/progress-bar';
+import { vi } from '@/lib/copy/vi';
+import { ROUTES } from '@/lib/routes';
+import type { LessonView } from '@/lib/roadmap/roadmap-view';
+import { toLocalDate } from '@/lib/time/local-date';
+import { useSessionStore } from '@/stores/session.store';
+import { useStreak } from '@/features/lesson/use-streak';
+import { useHomeData } from '../use-home-data';
+import { StepBars } from './step-bars';
+
+const copy = vi.home;
+
+export function HomeScreen() {
+  const session = useSessionStore();
+  if (session.status !== 'ready') return null; // <SessionGate> guarantees a ready session
+  return (
+    <HomeContent
+      uid={session.uid}
+      timeZone={session.profile.timeZone}
+      goal={session.profile.dailyGoalMinutes}
+    />
+  );
+}
+
+function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; goal: number }) {
+  const [today] = useState(() => toLocalDate(new Date(), timeZone));
+  const { state, retry } = useHomeData(uid, today);
+  const streak = useStreak(uid, today, false);
+
+  if (state.status === 'loading') return <HomeSkeleton />;
+  if (state.status === 'error')
+    return <LoadError title={copy.loadFail} error={state.error} onRetry={retry} />;
+
+  const { view, minutesToday } = state.data;
+  const firstRun = !view.hasProgress;
+
+  const goalCard = (
+    <section
+      aria-label={copy.goalTitle}
+      className="border-line flex flex-col gap-2.5 rounded-2xl border bg-white p-4"
+    >
+      <div className="flex items-baseline justify-between">
+        <h2 className="m-0 text-[15px] font-semibold">{copy.goalTitle}</h2>
+        <span className="text-ink-muted text-[13px]">
+          <strong className="text-ink">{minutesToday}</strong> / {goal} phút
+        </span>
+      </div>
+      <ProgressBar value={(minutesToday / goal) * 100} label={copy.goalAria} />
+    </section>
+  );
+
+  return (
+    <main className="mx-auto flex w-full max-w-[640px] flex-col gap-3 p-4 md:mx-0 md:gap-5 md:p-8">
+      <header className="flex items-start justify-between gap-2 pt-1">
+        <div>
+          <p lang="ja" className="text-brand-strong m-0 text-[13px] font-medium">
+            {firstRun ? copy.firstRun : copy.welcomeBack}
+          </p>
+          <h1 className="m-0 mt-0.5 text-[22px] leading-tight font-semibold md:text-[30px]">
+            {firstRun ? copy.firstRunTitle : copy.welcomeBackTitle}
+          </h1>
+        </div>
+        {!firstRun && streak !== null && streak > 0 && (
+          <span className="bg-brand-tint text-brand-deep inline-flex h-8 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap">
+            {copy.streak(streak)}
+          </span>
+        )}
+      </header>
+
+      {!firstRun && goalCard}
+      {firstRun ? <NextCard next={view.next} first /> : <NextCard next={view.next} />}
+
+      {firstRun && goalCard}
+
+      {firstRun && (
+        <section
+          aria-label={copy.reviewAria}
+          className="bg-danger-bg rounded-2xl px-4 py-3.5 text-[13px] leading-normal text-[#4a4043]"
+        >
+          <strong className="text-ink text-sm">{copy.nothingToReviewTitle}</strong>
+          <br />
+          {copy.nothingToReviewBody}
+        </section>
+      )}
+    </main>
+  );
+}
+
+function NextCard({ next, first = false }: { next: LessonView | null; first?: boolean }) {
+  if (!next) {
+    return (
+      <section className="border-line flex flex-col gap-2.5 rounded-[20px] border bg-white p-[18px]">
+        <h2 className="m-0 text-lg font-semibold">{copy.allDone}</h2>
+        <p className="text-ink-muted m-0 text-[13px] leading-normal">{copy.allDoneBody}</p>
+        <Link href={ROUTES.roadmap} className={buttonClass({ className: 'mt-1 h-12' })}>
+          {copy.seeRoadmap}
+        </Link>
+      </section>
+    );
+  }
+  const { entry, unit, phase } = next;
+  return (
+    <section
+      aria-label={first ? copy.firstStep : copy.continue}
+      className={`flex flex-col gap-2.5 rounded-[20px] bg-white p-[18px] ${first ? 'border-brand border-2' : 'border-line border'}`}
+    >
+      <span className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
+        {first ? copy.firstStep : copy.continue}
+      </span>
+      <div>
+        <p className="text-ink-muted m-0 text-xs">
+          {`Phase ${vi.roadmap.phaseNumber(phase.number)} › ${vi.roadmap.unitTitle(unit.number, unit.title)}`}
+        </p>
+        <h2 lang="ja" className="font-jp m-0 mt-1 mb-0.5 text-2xl leading-snug font-bold">
+          {entry.title}
+        </h2>
+        <p className="text-ink-muted m-0 text-[13px]">
+          {[entry.summary, vi.lesson.minutes(entry.minutes)].filter(Boolean).join(' · ')}
+        </p>
+      </div>
+      {!first && entry.steps && <StepBars labels={entry.steps} stepIndex={next.stepIndex} />}
+      <ButtonLink href={ROUTES.lesson(entry.code)} className="mt-1">
+        {first ? copy.startCta : copy.continueCta}
+      </ButtonLink>
+    </section>
+  );
+}
+
+function HomeSkeleton() {
+  return (
+    <main aria-busy="true" className="flex w-full max-w-[640px] flex-col gap-3 p-4 md:p-8">
+      <Skeleton className="h-3 w-24" />
+      <Skeleton className="h-7 w-3/5" />
+      <Skeleton className="h-52 w-full rounded-[20px]" />
+      <Skeleton className="h-24 w-full rounded-2xl" />
+    </main>
+  );
+}

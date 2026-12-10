@@ -8,8 +8,12 @@ import { shiftDay } from '@/lib/time/local-date';
 
 const WINDOW_DAYS = 60;
 
-/** Current streak including `today` (which was just recorded). null while loading or on failure. */
-export function useStreak(uid: string, today: string): number | null {
+/**
+ * Current streak. null while loading or on failure.
+ * `includeToday`: count today even if its day record has not reached the server yet (true right
+ * after finishing a lesson; false on Home, where today may genuinely be empty).
+ */
+export function useStreak(uid: string, today: string, includeToday = true): number | null {
   const [streak, setStreak] = useState<number | null>(null);
 
   useEffect(() => {
@@ -19,7 +23,7 @@ export function useStreak(uid: string, today: string): number | null {
         if (cancelled) return;
         // The day write may not have reached the server yet, so always count today.
         const result = computeStreak(
-          [...days, today],
+          includeToday ? [...days, today] : days,
           today,
           getConfig(CONFIG.streakFreezePerWeek),
         );
@@ -32,7 +36,7 @@ export function useStreak(uid: string, today: string): number | null {
     return () => {
       cancelled = true;
     };
-  }, [uid, today]);
+  }, [uid, today, includeToday]);
 
   return streak;
 }

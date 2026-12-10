@@ -1,0 +1,153 @@
+# Kotolumi – Kế hoạch implement end to end (MVP)
+
+Bản tóm tắt bằng Markdown. Bản đầy đủ nằm trong Docs của Claude. Quy ước và cấu trúc thư mục nằm ở [conventions.md](./conventions.md).
+
+Giả định: một lập trình viên chính (có Claude Code hỗ trợ), làm toàn thời gian. Làm bán thời gian thì nhân đôi thời lượng. Ước lượng chốt lại sau Giai đoạn 1.
+
+## 1. Tổng quan
+
+| Giai đoạn | Mục tiêu | Ước lượng | Cột mốc |
+|---|---|---|---|
+| 0 | Khung dự án, môi trường, CI | 3–5 ngày | Deploy preview chạy |
+| 1 | Kiểm chứng rủi ro: khách, Firestore, offline | 4–5 ngày | M1: Walking skeleton |
+| 2 | Học: onboarding, Home, Roadmap, bài học | 2–3 tuần | M2: Học trọn một bài |
+| 3 | Ôn tập, luyện tập, động lực | 2 tuần | M3: Vòng lặp hằng ngày |
+| 4 | Tài khoản, xuất nhập dữ liệu | 1,5–2 tuần | M4: Lưu tiến độ lâu dài |
+| 5 | Nội dung đời thường | 1–1,5 tuần | M5: Đủ tính năng MVP |
+| 6 | Hoàn thiện, QA, ra mắt | 2 tuần | M6: Ra mắt beta |
+| 7 | Vận hành và cải tiến sau ra mắt | liên tục | Chỉ số và vòng phản hồi |
+
+Tổng khoảng 10–13 tuần. Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
+
+## 2. Quy trình làm việc
+
+- `main` luôn deploy được. Mỗi việc một nhánh `feat/...`, gộp qua PR, mỗi PR có kênh preview.
+- **Definition of Done cho mỗi màn:** khớp thiết kế ở ba điểm ngắt, có đủ trạng thái (đang tải, rỗng, lỗi, offline), điều hướng được bằng bàn phím, qua axe, không giá trị hard-code (lấy từ Remote Config), có test cho logic.
+- Claude Code sinh màn từ thiết kế và viết test; người review từng PR, đặc biệt phần rules và logic ghi dữ liệu.
+- Mỗi giai đoạn là một milestone GitHub, mỗi mục là một issue.
+
+## 3. Các giai đoạn
+
+### Giai đoạn 0 – Khung dự án
+- Tạo hai dự án Firebase `kotolumi-dev`, `kotolumi-prod`. Chọn vùng Firestore `asia-southeast1` (không đổi được).
+- Khởi tạo Next.js (App Router, TypeScript), Tailwind, shadcn/ui, ESLint, Prettier. Đưa token màu, font, bo góc theo thiết kế.
+- Cấu hình Firebase theo biến môi trường, Emulator Suite, rules và indexes ban đầu (mặc định từ chối).
+- GitHub Actions: lint, type-check, unit test, rules test, build, deploy preview.
+- `lib/config` với khóa Remote Config và giá trị mặc định.
+- **Nghiệm thu:** PR có link preview, CI xanh, Emulator chạy cục bộ bằng một lệnh.
+
+### Giai đoạn 1 – Kiểm chứng rủi ro (Walking skeleton)
+- `signInAnonymously()` ở lần mở đầu tiên, giữ phiên sau khi tải lại.
+- Tạo hồ sơ `users/{uid}` mặc định, lớp `lib/repo`.
+- Phục vụ nội dung từ Hosting: `manifest.json`, so phiên bản, tải phần thay đổi.
+- Một bài học tối giản ghi `progress` và `days`. Bật offline persistence và kiểm tra: tắt mạng, học, bật mạng, dữ liệu lên server.
+- Rules test cho `users/{uid}`. Đo số lượt đọc ghi cho một bài học.
+- **Nghiệm thu (M1):** học được một bài, tải lại vẫn còn tiến độ, học offline rồi đồng bộ, rules chặn đọc người khác, số lượt ghi trong dự kiến. **Nếu không đạt, dừng và xem lại mô hình dữ liệu.**
+
+### Giai đoạn 2 – Học
+Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã biết một ít" thẳng sang chọn chữ viết), Home (lần đầu và thường), Roadmap, trình phát bài học nhiều bước, 3 loại câu hỏi (đúng/sai có biểu tượng, không chỉ màu), hoàn thành bài, lỗi tải bài và offline.
+**Nghiệm thu (M2):** người chưa biết gì đi hết onboarding, học trọn bài Hiragana đầu tiên, thấy kết quả, quay lại Home thấy bài kế tiếp.
+
+### Giai đoạn 3 – Ôn tập, luyện tập, động lực
+- `lib/srs` (hộp Leitner, khoảng cách từ Remote Config, test đầy đủ), `items/{code}`, `sessions/{id}` gom câu trả lời, `lib/streak` tính từ `days` theo múi giờ người học.
+- Màn Ôn tập (đến hạn, đã xong, chưa có gì), Luyện tập (kể cả "chưa đủ chữ"), Hành trình, Nhắc học (cài đặt, lịch .ics), Comeback, Weekly Recap, chuỗi ngày và phần thưởng.
+- **Nghiệm thu (M3):** học xong, ngày hôm sau thấy mục đến hạn đúng lịch; ôn xong thấy "hôm nay đã xong"; chuỗi ngày đúng qua nhiều múi giờ và khi bỏ ngày.
+
+### Giai đoạn 4 – Tài khoản, xuất nhập dữ liệu
+- Đăng ký (`linkWithCredential` từ khách), đăng nhập email và Google với thông báo lỗi trung tính, quên/đặt lại mật khẩu, xác minh email qua trang `/auth/action`, đăng xuất, phiên hết hạn.
+- **Thiết kế mới cần làm trước:** màn xác nhận lại mật khẩu (đổi mật khẩu, xóa tài khoản) và màn gộp/bỏ dữ liệu khách khi đăng nhập vào tài khoản đã có.
+- Xóa tài khoản (client xóa theo lô rồi `deleteUser`). Xuất JSON có `schemaVersion` và checksum, nhập có xem trước và báo lỗi rõ ràng.
+- Cấu hình: Email Enumeration Protection, mẫu email và action URL, chính sách mật khẩu, App Check.
+- **Nghiệm thu (M4):** khách đăng ký không mất tiến độ, đăng nhập máy khác thấy đúng dữ liệu, quên mật khẩu và xác minh email chạy qua giao diện của app, xóa tài khoản xóa sạch dữ liệu.
+
+### Giai đoạn 5 – Nội dung đời thường
+Hub 3 nhóm (Biển hiệu, Thực đơn, Tên ga; Tên ga mở khóa theo quy tắc trong dữ liệu), các màn tình huống và kết quả, tiến độ lưu `realLife/{itemCode}`. Biển, thực đơn, tấm tên ga vẽ bằng code. Rà soát tiếng Nhật bắt buộc trước khi mở.
+**Nghiệm thu (M5):** đủ tính năng MVP, mỗi nhóm có nội dung đã rà soát và mở khóa đúng.
+
+### Giai đoạn 6 – Hoàn thiện và ra mắt
+- Hoàn thiện: toàn bộ trạng thái, âm thanh, hiệu năng (Lighthouse mobile), truy cập (axe, bàn phím, trình đọc màn hình, phóng chữ 200%), trang công khai, Điều khoản và Chính sách riêng tư, favicon, SEO cơ bản.
+- QA: ma trận trình duyệt (Chrome, Safari iOS/macOS, Firefox, Edge, Android Chrome), mạng (tốt, chậm, offline, mất mạng giữa bài), kịch bản dữ liệu (người mới, quay lại sau 5 ngày, nhiều múi giờ, nhiều mục đến hạn), kiểm tra bảo mật, thử với 5–10 người học thật.
+- Ra mắt beta: chuyển sang `kotolumi-prod`, trỏ tên miền, cấu hình email gửi từ miền riêng, cảnh báo ngân sách và lỗi, khởi động mềm một nhóm nhỏ trong 1–2 tuần, giữ bản trước để quay lại.
+
+### Giai đoạn 7 – Sau ra mắt
+Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, giữ chân ngày 1/7/30, tỷ lệ đăng ký từ khách, số lượt ghi mỗi người mỗi ngày, tỷ lệ lỗi. Ưu tiên tiếp theo theo tín hiệu: nhắc học đẩy và email tóm tắt tuần (Functions), gộp dữ liệu khách, FSRS, thêm nội dung đời thường, Katakana nâng cao và N5 trọn vẹn, tiếng Anh, bài kiểm tra xếp trình độ (nếu dữ liệu cho thấy người có nền bị để lạc), PWA ngoại tuyến đầy đủ.
+
+## 4. Nội dung học (song song)
+
+| Nội dung | Cần xong trước | Ghi chú |
+|---|---|---|
+| Định dạng JSON (schema, `schemaVersion`) và script kiểm tra | Giai đoạn 1 | Fail CI nếu nội dung sai hình dạng |
+| Hiragana: 46 chữ, nhóm hàng, romaji, âm thanh, nét viết | Giai đoạn 2 | |
+| Bài học Hiragana và câu hỏi (3 loại) | Giai đoạn 2 | |
+| Katakana tương tự | Giai đoạn 3 | |
+| Từ vựng khởi đầu cho luyện tập | Giai đoạn 3 | |
+| Nội dung đời thường: biển hiệu, thực đơn, tên ga | Giai đoạn 5 | Mỗi nhóm 5–8 tình huống ở MVP (thiết kế mới có 1) |
+| Rà soát bởi người rành tiếng Nhật | Trước Giai đoạn 6 | Bắt buộc cho nội dung đời thường |
+
+## 5. Danh sách kiểm tra ra mắt
+
+- Các giai đoạn 0–5 đạt nghiệm thu.
+- Rules test xanh, App Check bật, không có khóa bí mật trong mã nguồn hay lịch sử git.
+- Nội dung tiếng Nhật đã được rà soát.
+- Remote Config đã đặt giá trị thật; app chạy đúng khi không tải được cấu hình (dùng mặc định).
+- Email xác minh và đặt lại gửi từ miền đúng, mẫu tiếng Việt, link về đúng trang.
+- Điều khoản và Chính sách riêng tư có nội dung thật; nút xóa tài khoản và xuất dữ liệu hoạt động.
+- Lighthouse mobile đạt mức mục tiêu, axe không còn lỗi nghiêm trọng.
+- Cảnh báo ngân sách và giám sát lỗi đã bật.
+- Có kế hoạch quay lại bản trước.
+
+## 6. Rủi ro của kế hoạch
+
+| Rủi ro | Ảnh hưởng | Giảm thiểu |
+|---|---|---|
+| Nội dung học chậm hơn code | Trễ M2, M3, M5 | Bắt đầu nội dung từ Giai đoạn 0, dùng nội dung tối thiểu để thử trước |
+| Offline/đồng bộ không như mong đợi | Phải đổi mô hình | Giai đoạn 1 kiểm chứng sớm |
+| Chi phí Firestore | Vượt hạn mức miễn phí | Đo từ Giai đoạn 1, gom ghi, cảnh báo ngân sách |
+| Thiết kế thiếu màn | Chậm khi code | Hai màn mới ở Giai đoạn 4; thiết kế trước Giai đoạn 4 |
+| Phạm vi trượt | Trễ ra mắt | Giữ danh sách "không làm ở MVP" (nhắc đẩy, FSRS, PWA, đa ngôn ngữ, kiểm tra xếp trình độ, gộp dữ liệu) |
+| Phụ thuộc một người | Tắc khi vắng | Tài liệu, test, CI đầy đủ để người khác tiếp nhận được |
+
+## 7. Việc cần chốt trước khi bắt đầu
+
+- Thời gian làm thật sự mỗi tuần (toàn thời gian hay bán thời gian).
+- Tên miền và email gửi đi.
+- Người rà soát tiếng Nhật và ngày có thể rà.
+- Người viết Điều khoản và Chính sách riêng tư.
+- Nguồn âm thanh (thu âm hoặc dùng giọng đọc) và bản quyền.
+
+## 8. Chi tiết đầu việc và file theo giai đoạn
+
+Đường dẫn theo cây trong [conventions.md](./conventions.md).
+
+| GĐ | Đầu việc | File chính |
+|---|---|---|
+| 0 | Khởi tạo Next.js, Tailwind, shadcn, ESLint, Prettier | `next.config.ts`, `tailwind.config.ts`, `eslint.config.mjs` |
+| 0 | Token màu, font, bo góc theo thiết kế | `tailwind.config.ts`, `app/globals.css` |
+| 0 | Firebase client, Emulator, biến môi trường | `lib/firebase/app.ts`, `firebase/firebase.json`, `.env.example` |
+| 0 | Rules và index ban đầu (mặc định từ chối) | `firebase/firestore.rules`, `firebase/firestore.indexes.json` |
+| 0 | CI và deploy preview | `.github/workflows/*.yml` |
+| 0 | Cấu hình: khóa, mặc định, hook | `lib/config/*`, `firebase/remoteconfig.template.json` |
+| 1 | Đăng nhập ẩn danh và hồ sơ mặc định | `lib/firebase/auth.ts`, `lib/repo/profile.repo.ts` |
+| 1 | Bộ nạp nội dung và manifest | `lib/content/*`, `scripts/build-content.ts`, `scripts/validate-content.ts` |
+| 1 | Bài học tối giản ghi tiến độ | `features/lesson/*`, `lib/repo/progress.repo.ts`, `lib/repo/days.repo.ts` |
+| 1 | Offline persistence và kiểm tra | `lib/firebase/firestore.ts`, `tests/e2e/offline.spec.ts` |
+| 1 | Rules test cho `users/{uid}` | `tests/rules/users.test.ts` |
+| 2 | App shell và điều hướng theo breakpoint | `components/layout/*`, `app/(app)/layout.tsx` |
+| 2 | Onboarding 6 bước | `app/onboarding/*`, `features/onboarding/*` |
+| 2 | Home, Roadmap | `features/lesson/*`, `app/(app)/home`, `app/(app)/roadmap` |
+| 2 | Trình phát bài học nhiều bước, 3 loại câu hỏi | `features/lesson/components/*`, `app/(app)/lesson/[code]` |
+| 2 | Trạng thái: khung xương, rỗng, lỗi, offline | `components/feedback/*` |
+| 3 | Hộp Leitner và chọn mục đến hạn | `lib/srs/*`, `lib/repo/items.repo.ts`, `lib/repo/sessions.repo.ts` |
+| 3 | Màn Ôn tập, Luyện tập | `features/review/*`, `features/practice/*` |
+| 3 | Chuỗi ngày, Hành trình, Recap, Comeback | `lib/streak/*`, `features/journey/*` |
+| 3 | Cài đặt nhắc học, xuất `.ics` | `features/settings/*` |
+| 4 | Đăng ký, đăng nhập, Google | `features/auth/*`, `app/auth/*`, `lib/firebase/auth.ts` |
+| 4 | Trang xử lý action URL | `app/auth/action/page.tsx` |
+| 4 | Ánh xạ lỗi Firebase sang thông báo trung tính | `lib/errors/map-firebase-error.ts`, `lib/copy/vi.ts` |
+| 4 | Xóa tài khoản, xác nhận lại mật khẩu | `features/settings/*`, `lib/repo/*` |
+| 4 | Xuất và nhập dữ liệu | `lib/export/*`, `features/settings/*` |
+| 4 | App Check, Email Enumeration Protection, mẫu email | cấu hình Firebase, ghi lại trong `docs/` |
+| 5 | Hub và 3 nhóm nội dung đời thường | `features/real-life/*`, `app/(app)/real-life/*`, `content/real-life/*` |
+| 6 | Trang công khai, Điều khoản, Chính sách | `app/(public)/*` |
+| 6 | Hiệu năng, truy cập, QA ma trận trình duyệt | `tests/e2e/*`, báo cáo Lighthouse |
+| 6 | Cảnh báo ngân sách, giám sát, chuyển sang prod | cấu hình Firebase và `.github/workflows/deploy-prod.yml` |

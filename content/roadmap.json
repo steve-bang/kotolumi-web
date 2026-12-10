@@ -18,10 +18,7 @@
               "title": "か・き・く・け・こ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng K",
-              "steps": [
-                "Học",
-                "Luyện tập"
-              ]
+              "steps": ["Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-s",

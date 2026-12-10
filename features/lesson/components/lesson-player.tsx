@@ -3,7 +3,15 @@ import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
 import { vi } from '@/lib/copy/vi';
-import { completeLesson, recordLessonDay, saveStep, syncInBackground } from '@/lib/repo';
+import { getConfig } from '@/lib/config/config-store';
+import { CONFIG } from '@/lib/config/keys';
+import {
+  completeLesson,
+  ensureItems,
+  recordLessonDay,
+  saveStep,
+  syncInBackground,
+} from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
 import { toLocalDate } from '@/lib/time/local-date';
 import { cn } from '@/lib/utils/cn';
@@ -20,6 +28,11 @@ import { LearnStep } from './learn-step';
 import { LessonFooter } from './lesson-footer';
 import { LessonHeader } from './lesson-header';
 import { QuizStep } from './quiz-step';
+
+/** Codes of every character the lesson teaches. */
+function learnedCodes(lesson: Lesson): string[] {
+  return lesson.steps.flatMap((s) => (s.kind === 'learn' ? s.chars.map((c) => c.code) : []));
+}
 
 interface Props {
   lesson: Lesson;
@@ -52,6 +65,10 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       const today = toLocalDate(now, timeZone);
       syncInBackground(completeLesson(uid, lesson.code, { correct, total }));
       syncInBackground(recordLessonDay(uid, today, minutes));
+      // Learned characters enter the review queue (an existing schedule is never reset).
+      syncInBackground(
+        ensureItems(uid, learnedCodes(lesson), now, getConfig(CONFIG.reviewFirstIntervalHours)),
+      );
       setCompletion({ minutes, today });
     } else if (next.stepIndex !== state.stepIndex) {
       syncInBackground(saveStep(uid, lesson.code, next.stepIndex));

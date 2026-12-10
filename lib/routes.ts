@@ -3,6 +3,8 @@ export const ROUTES = {
   root: '/',
   home: '/home/',
   roadmap: '/roadmap/',
+  review: '/review/',
+  practice: '/practice/',
   lesson: (code: string) => `/lesson/${code}/`,
   onboarding: {
     welcome: '/onboarding/',

@@ -8,6 +8,8 @@ const charSchema = z.object({
   ch: z.string().min(1).max(4),
   romaji: z.string().min(1).max(8),
   hint: z.string().max(240),
+  /** A short word using the character, shown on review cards, e.g. `かさ (cái ô)`. */
+  example: z.string().max(80).optional(),
   /** Optional recorded audio; when absent the player falls back to speech synthesis. */
   audio: z.string().optional(),
 });
@@ -60,9 +62,6 @@ export const lessonSchema = z
       .array(z.discriminatedUnion('kind', [learnStepSchema, quizStepSchema]))
       .min(1)
       .max(8),
-    next: z
-      .object({ code: codeSchema, title: z.string(), minutes: z.number().int().positive() })
-      .optional(),
   })
   .superRefine((lesson, ctx) => {
     for (const [i, step] of lesson.steps.entries()) {
@@ -132,10 +131,32 @@ export type RoadmapPhase = Roadmap['phases'][number];
 export type RoadmapUnit = RoadmapPhase['units'][number];
 export type RoadmapLesson = RoadmapUnit['lessons'][number];
 
+/** Every character taught anywhere, keyed by code. Lets review/practice work without loading lessons. */
+export const charIndexSchema = z.object({
+  schemaVersion: z.literal(1),
+  chars: z.record(
+    codeSchema,
+    z.object({
+      ch: z.string(),
+      romaji: z.string(),
+      hint: z.string(),
+      example: z.string().optional(),
+      audio: z.string().optional(),
+      /** Script / group label, e.g. "Hiragana". */
+      group: z.string(),
+      /** Lesson that teaches it. */
+      lesson: codeSchema,
+    }),
+  ),
+});
+export type CharIndex = z.infer<typeof charIndexSchema>;
+export type CharInfo = CharIndex['chars'][string];
+
 export const manifestSchema = z.object({
   schemaVersion: z.literal(1),
   version: z.string().min(1),
   roadmap: z.string().startsWith('/content/'),
+  chars: z.string().startsWith('/content/'),
   lessons: z.record(
     codeSchema,
     z.object({ title: z.string(), path: z.string().startsWith('/content/') }),

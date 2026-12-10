@@ -1,5 +1,12 @@
 import { createHash } from 'node:crypto';
-import { lessonSchema, roadmapSchema, type Lesson, type Manifest, type Roadmap } from './schema';
+import {
+  lessonSchema,
+  roadmapSchema,
+  type CharIndex,
+  type Lesson,
+  type Manifest,
+  type Roadmap,
+} from './schema';
 
 export interface BuiltFile {
   path: string; // relative to public/, starts with content/
@@ -73,6 +80,29 @@ function parseRoadmap(json: string, lessons: Lesson[]): Roadmap {
   return roadmap;
 }
 
+function buildCharIndex(lessons: Lesson[]): CharIndex {
+  const chars: CharIndex['chars'] = {};
+  for (const lesson of lessons) {
+    const group = lesson.unit.split(' · ')[0]!;
+    for (const step of lesson.steps) {
+      if (step.kind !== 'learn') continue;
+      for (const c of step.chars) {
+        if (chars[c.code]) throw new Error(`Character ${c.code} is taught by two lessons`);
+        chars[c.code] = {
+          ch: c.ch,
+          romaji: c.romaji,
+          hint: c.hint,
+          example: c.example,
+          audio: c.audio,
+          group,
+          lesson: lesson.code,
+        };
+      }
+    }
+  }
+  return { schemaVersion: 1, chars };
+}
+
 /** Pure: raw JSON in, validated files + manifest out. Throws on invalid content. */
 export function buildContent(raw: RawContent): BuiltFile[] {
   const lessons = parseLessons(raw.lessons);
@@ -80,8 +110,9 @@ export function buildContent(raw: RawContent): BuiltFile[] {
 
   const lessonBodies = lessons.map((lesson) => ({ lesson, body: JSON.stringify(lesson) }));
   const roadmapBody = JSON.stringify(roadmap);
+  const charsBody = JSON.stringify(buildCharIndex(lessons));
   const version = createHash('sha256')
-    .update([roadmapBody, ...lessonBodies.map((b) => b.body)].join('\n'))
+    .update([roadmapBody, charsBody, ...lessonBodies.map((b) => b.body)].join('\n'))
     .digest('hex')
     .slice(0, 10);
 
@@ -89,6 +120,7 @@ export function buildContent(raw: RawContent): BuiltFile[] {
     schemaVersion: 1,
     version,
     roadmap: `/content/v${version}/roadmap.json`,
+    chars: `/content/v${version}/chars.json`,
     lessons: Object.fromEntries(
       lessonBodies.map(({ lesson }) => [
         lesson.code,
@@ -103,6 +135,7 @@ export function buildContent(raw: RawContent): BuiltFile[] {
       body,
     })),
     { path: `content/v${version}/roadmap.json`, body: roadmapBody },
+    { path: `content/v${version}/chars.json`, body: charsBody },
     { path: 'content/manifest.json', body: JSON.stringify(manifest) },
   ];
 }

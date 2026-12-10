@@ -1,0 +1,119 @@
+'use client';
+import Link from 'next/link';
+import { useMemo, useState } from 'react';
+import { LoadError } from '@/components/feedback/load-error';
+import { Skeleton } from '@/components/feedback/skeleton';
+import { buttonClass } from '@/components/ui/button';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
+import { vi } from '@/lib/copy/vi';
+import { ROUTES } from '@/lib/routes';
+import { useRoadmapView } from '@/lib/roadmap/use-roadmap-view';
+import { buildQueue, nextDueAt, summarize, type ReviewOptions } from '@/lib/srs/summary';
+import type { ItemState } from '@/lib/srs/types';
+import { formatWait } from '@/lib/time/format';
+import { useSessionStore } from '@/stores/session.store';
+import { useReviewData, type ReviewData } from '../use-review-data';
+import { ReviewQueue, ReviewStatCards } from './review-overview';
+import { ReviewSession } from './review-session';
+import { ReviewDone, ReviewEmpty } from './review-states';
+
+export function ReviewScreen() {
+  const session = useSessionStore();
+  if (session.status !== 'ready') return null; // <SessionGate> guarantees a ready session
+  return <ReviewLoader uid={session.uid} timeZone={session.profile.timeZone} />;
+}
+
+function ReviewLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
+  const { state, retry } = useReviewData(uid);
+  if (state.status === 'loading') {
+    return (
+      <main aria-busy="true" className="flex max-w-[720px] flex-col gap-3 p-4 md:p-8">
+        <Skeleton className="h-7 w-1/3" />
+        <Skeleton className="h-24 w-full rounded-2xl" />
+        <Skeleton className="h-64 w-full rounded-[20px]" />
+      </main>
+    );
+  }
+  if (state.status === 'error')
+    return <LoadError title={vi.review.loadFail} error={state.error} onRetry={retry} />;
+  return <ReviewContent uid={uid} timeZone={timeZone} data={state.data} />;
+}
+
+function ReviewContent({
+  uid,
+  timeZone,
+  data,
+}: {
+  uid: string;
+  timeZone: string;
+  data: ReviewData;
+}) {
+  const hardLapses = useConfig(CONFIG.reviewHardLapses);
+  const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
+  const sessionSize = useConfig(CONFIG.reviewSessionSize);
+  const secondsPerItem = useConfig(CONFIG.reviewSecondsPerItem);
+  // Set when the session ends: the schedules it produced replace what was loaded.
+  const [finished, setFinished] = useState<{ items: ItemState[]; at: Date }>();
+  const roadmap = useRoadmapView(uid);
+
+  const items = finished?.items ?? data.items;
+  const now = finished?.at ?? data.loadedAt;
+  const options: ReviewOptions = useMemo(
+    () => ({ now, timeZone, hardLapses, boxCount: intervals.length }),
+    [now, timeZone, hardLapses, intervals.length],
+  );
+  const queue = useMemo(() => buildQueue(items, options), [items, options]);
+
+  const lessonHref =
+    roadmap.state.status === 'ready' && roadmap.state.data.next
+      ? ROUTES.lesson(roadmap.state.data.next.entry.code)
+      : ROUTES.roadmap;
+
+  if (items.length === 0) return <ReviewEmpty firstLessonHref={lessonHref} />;
+  if (queue.length === 0) {
+    const next = nextDueAt(items, now);
+    return <ReviewDone wait={next ? formatWait(now, next) : null} nextLessonHref={lessonHref} />;
+  }
+
+  const stats = summarize(items, options);
+  const minutes = Math.max(1, Math.round((queue.length * secondsPerItem) / 60));
+  const sessionItems = queue.slice(0, sessionSize).map((e) => e.item);
+
+  return (
+    <>
+      {/* Overview: tablets and up. On phones the session below fills the screen. */}
+      <main className="flex w-full flex-col gap-6 md:p-8">
+        <header className="hidden flex-wrap items-end justify-between gap-4 md:flex">
+          <div>
+            <h1 className="m-0 text-[30px] leading-tight font-semibold">{vi.review.title}</h1>
+            <p className="text-ink-muted mt-1.5 mb-0 text-sm">
+              {vi.review.dueSummary(queue.length, minutes)}
+            </p>
+          </div>
+          <Link href="#review-card" className={buttonClass({ className: 'px-7' })}>
+            {vi.review.start}
+          </Link>
+        </header>
+        <div className="hidden md:block">
+          <ReviewStatCards stats={stats} />
+        </div>
+        <div className="flex flex-wrap items-start gap-6">
+          <div className="hidden min-w-0 flex-1 basis-[360px] md:flex">
+            <ReviewQueue queue={queue} chars={data.chars} />
+          </div>
+          <div id="review-card" className="min-w-0 flex-[1.1_1_400px]">
+            <ReviewSession
+              key={sessionItems.map((i) => i.code).join()}
+              uid={uid}
+              timeZone={timeZone}
+              items={sessionItems}
+              chars={data.chars}
+              onFinish={(next) => setFinished({ items: next, at: new Date() })}
+            />
+          </div>
+        </div>
+      </main>
+    </>
+  );
+}

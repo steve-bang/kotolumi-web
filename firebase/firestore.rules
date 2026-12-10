@@ -4,6 +4,7 @@ service cloud.firestore {
     function signedIn() { return request.auth != null; }
     function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
     function isInt(v) { return v is int; }
+    function isTs(v) { return v is timestamp; }
     function onlyKeys(keys) { return request.resource.data.keys().hasOnly(keys); }
 
     // Everything not listed below is denied.
@@ -30,9 +31,34 @@ service cloud.firestore {
           && (!('minutes' in request.resource.data) || request.resource.data.minutes is number);
       }
 
-      // TODO(phase 3/5): replace with validated rules when these collections get real writers.
-      match /{sub}/{doc=**} {
-        allow read, write: if isOwner(uid) && sub in ['items', 'sessions', 'realLife'];
+      match /items/{code} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && request.resource.data.keys().hasAll(['algo', 'box', 'dueAt', 'reps', 'lapses'])
+          && onlyKeys(['algo', 'box', 'dueAt', 'lastReviewAt', 'reps', 'lapses', 'updatedAt'])
+          && request.resource.data.algo == 'leitner'
+          && isInt(request.resource.data.box) && request.resource.data.box >= 1 && request.resource.data.box <= 20
+          && isTs(request.resource.data.dueAt)
+          && (request.resource.data.lastReviewAt == null || isTs(request.resource.data.lastReviewAt))
+          && isInt(request.resource.data.reps) && request.resource.data.reps >= 0
+          && isInt(request.resource.data.lapses) && request.resource.data.lapses >= 0;
+      }
+
+      // One document per finished run; never edited afterwards.
+      match /sessions/{id} {
+        allow read, delete: if isOwner(uid);
+        allow create: if isOwner(uid)
+          && request.resource.data.keys().hasOnly(['kind', 'total', 'correct', 'minutes', 'finishedAt'])
+          && request.resource.data.kind in ['review', 'practice']
+          && isInt(request.resource.data.total) && request.resource.data.total >= 0 && request.resource.data.total <= 500
+          && isInt(request.resource.data.correct) && request.resource.data.correct >= 0
+          && request.resource.data.correct <= request.resource.data.total
+          && isInt(request.resource.data.minutes) && request.resource.data.minutes >= 0;
+      }
+
+      // TODO(phase 5): replace with validated rules when realLife gets a writer.
+      match /realLife/{doc=**} {
+        allow read, write: if isOwner(uid);
       }
     }
 

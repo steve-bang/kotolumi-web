@@ -6,6 +6,8 @@ export const DEFAULTS = {
   [CONFIG.reviewFirstIntervalHours]: 24,
   [CONFIG.reviewLeitnerIntervalsDays]: [1, 3, 7, 14, 30],
   [CONFIG.reviewSessionSize]: 20,
+  [CONFIG.reviewSecondsPerItem]: 20,
+  [CONFIG.reviewHardLapses]: 2,
   [CONFIG.uiToastDurationMs]: 4000,
   [CONFIG.authResendCooldownSeconds]: 60,
   [CONFIG.accountDeletionGraceDays]: 7,

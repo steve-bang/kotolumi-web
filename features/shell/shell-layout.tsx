@@ -6,8 +6,13 @@ import { ROUTES } from '@/lib/routes';
 import { AccountCard } from './account-card';
 import { useOnboardingGuard } from './use-onboarding-guard';
 
+const SECTIONS: [string, NavId][] = [
+  [ROUTES.roadmap, 'learn'],
+  [ROUTES.review, 'review'],
+];
+
 function activeNav(pathname: string): NavId {
-  return pathname.startsWith(ROUTES.roadmap.slice(0, -1)) ? 'learn' : 'home';
+  return SECTIONS.find(([route]) => pathname.startsWith(route.slice(0, -1)))?.[1] ?? 'home';
 }
 
 export function ShellLayout({ children }: { children: React.ReactNode }) {

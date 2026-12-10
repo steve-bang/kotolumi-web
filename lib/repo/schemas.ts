@@ -54,3 +54,13 @@ export const progressSchema = z.object({
   updatedAt: ts.optional(),
 });
 export type Progress = z.infer<typeof progressSchema>;
+
+/** A finished review or practice run. Written once at the end; never read back by the app. */
+export const sessionSchema = z.object({
+  kind: z.enum(['review', 'practice']),
+  total: z.number().int().min(0),
+  /** Answers that were not "again" (review) or were correct (practice). */
+  correct: z.number().int().min(0),
+  minutes: z.number().int().min(0),
+});
+export type SessionResult = z.infer<typeof sessionSchema>;

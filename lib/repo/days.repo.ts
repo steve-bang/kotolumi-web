@@ -23,6 +23,15 @@ export function recordLessonDay(uid: string, day: string, minutes: number): Prom
   );
 }
 
+/** Adds one finished review/practice run to the learner's day. Do not await while offline. */
+export function recordReviewDay(uid: string, day: string, minutes: number): Promise<void> {
+  return setDoc(
+    doc(getDb(), paths.dayDoc(uid, day)),
+    { reviews: increment(1), minutes: increment(minutes) },
+    { merge: true },
+  );
+}
+
 /** Active days (yyyy-MM-dd) from `sinceDay` on, oldest first. Doc IDs are the dates, so ID order is date order. */
 export async function getActiveDaysSince(uid: string, sinceDay: string): Promise<string[]> {
   try {

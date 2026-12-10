@@ -10,9 +10,11 @@ interface Props {
   audio?: string;
   label: string;
   className?: string;
+  /** Round icon-only button (the label becomes its accessible name). */
+  iconOnly?: boolean;
 }
 
-export function AudioButton({ text, audio, label, className }: Props) {
+export function AudioButton({ text, audio, label, className, iconOnly = false }: Props) {
   // Server snapshot is false so markup matches on hydration; the client then re-checks.
   const supported = useSyncExternalStore(subscribeNever, canSpeak, () => false);
   if (!supported) return null;
@@ -21,8 +23,10 @@ export function AudioButton({ text, audio, label, className }: Props) {
     <button
       type="button"
       onClick={() => pronounce({ text, audio })}
+      aria-label={iconOnly ? label : undefined}
       className={cn(
-        'border-brand text-brand-deep focus-visible:outline-brand inline-flex h-12 items-center gap-2 rounded-full border-[1.5px] bg-white px-6 text-sm font-semibold focus-visible:outline-2 focus-visible:outline-offset-2',
+        'border-brand text-brand-deep focus-visible:outline-brand inline-flex items-center rounded-full border-[1.5px] bg-white focus-visible:outline-2 focus-visible:outline-offset-2',
+        iconOnly ? 'size-12 justify-center' : 'h-12 gap-2 px-6 text-sm font-semibold',
         className,
       )}
     >
@@ -39,7 +43,7 @@ export function AudioButton({ text, audio, label, className }: Props) {
       >
         <path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13" />
       </svg>
-      {label}
+      {!iconOnly && label}
     </button>
   );
 }

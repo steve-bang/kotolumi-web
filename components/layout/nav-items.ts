@@ -32,7 +32,7 @@ export const NAV_ITEMS: NavItem[] = [
     icon: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z',
     href: null,
   },
-  { id: 'review', label: 'Ôn tập', icon: 'M21 12a9 9 0 1 1-3-6.7M21 4v5h-5', href: null },
+  { id: 'review', label: 'Ôn tập', icon: 'M21 12a9 9 0 1 1-3-6.7M21 4v5h-5', href: ROUTES.review },
   { id: 'journey', label: 'Hành trình', icon: 'M4 22V4M4 4h13l-2 4 2 4H4', href: null },
 ];
 

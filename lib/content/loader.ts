@@ -1,8 +1,10 @@
 import { AppError } from '../errors/app-error';
 import {
   lessonSchema,
+  charIndexSchema,
   manifestSchema,
   roadmapSchema,
+  type CharIndex,
   type Lesson,
   type Manifest,
   type Roadmap,
@@ -13,6 +15,7 @@ const MANIFEST_STORAGE_KEY = 'kotolumi.content.manifest';
 
 const lessonCache = new Map<string, Lesson>();
 let roadmapCache: Roadmap | undefined;
+let charsCache: CharIndex | undefined;
 let manifestCache: Manifest | undefined;
 
 function readStoredManifest(): Manifest | undefined {
@@ -111,9 +114,16 @@ export async function getRoadmap(): Promise<Roadmap> {
   return roadmapCache;
 }
 
+export async function getCharIndex(): Promise<CharIndex> {
+  if (charsCache) return charsCache;
+  charsCache = await withFreshManifest((m) => fetchValidated(m.chars, charIndexSchema));
+  return charsCache;
+}
+
 /** Test helper. */
 export function resetContentCache() {
   lessonCache.clear();
   roadmapCache = undefined;
+  charsCache = undefined;
   manifestCache = undefined;
 }

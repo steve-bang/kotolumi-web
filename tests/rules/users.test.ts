@@ -5,10 +5,20 @@ import {
   initializeTestEnvironment,
   type RulesTestEnvironment,
 } from '@firebase/rules-unit-testing';
-import { doc, getDoc, setDoc } from 'firebase/firestore';
+import { addDoc, collection, doc, getDoc, setDoc, Timestamp } from 'firebase/firestore';
 import { readFileSync } from 'node:fs';
 
 let env: RulesTestEnvironment;
+
+const item = (over: Record<string, unknown> = {}) => ({
+  algo: 'leitner',
+  box: 1,
+  dueAt: Timestamp.now(),
+  lastReviewAt: null,
+  reps: 0,
+  lapses: 0,
+  ...over,
+});
 
 beforeAll(async () => {
   env = await initializeTestEnvironment({
@@ -24,12 +34,12 @@ describe('users/{uid} rules', () => {
     const db = env.authenticatedContext('alice').firestore();
     await assertSucceeds(setDoc(doc(db, 'users/alice'), { schemaVersion: 1 }));
     await assertSucceeds(getDoc(doc(db, 'users/alice')));
-    await assertSucceeds(setDoc(doc(db, 'users/alice/items/hira.ka'), { box: 1 }));
+    await assertSucceeds(setDoc(doc(db, 'users/alice/items/hira.ka'), item()));
   });
   it('should block other users', async () => {
     const bob = env.authenticatedContext('bob').firestore();
     await assertFails(getDoc(doc(bob, 'users/alice')));
-    await assertFails(setDoc(doc(bob, 'users/alice/items/hira.ka'), { box: 1 }));
+    await assertFails(setDoc(doc(bob, 'users/alice/items/hira.ka'), item()));
   });
   it('should block signed-out access', async () => {
     const anon = env.unauthenticatedContext().firestore();
@@ -71,5 +81,39 @@ describe('progress and days validation', () => {
   });
   it('should deny unknown subcollections', async () => {
     await assertFails(setDoc(doc(alice(), 'users/alice/secrets/x'), { a: 1 }));
+  });
+});
+
+describe('items and sessions rules', () => {
+  const alice = () => env.authenticatedContext('alice').firestore();
+
+  it('should accept a valid item and reject malformed ones', async () => {
+    const ref = doc(alice(), 'users/alice/items/hira.ka');
+    await assertSucceeds(setDoc(ref, item({ lastReviewAt: Timestamp.now(), box: 3 })));
+    await assertFails(setDoc(ref, item({ box: 0 })));
+    await assertFails(setDoc(ref, item({ box: 'high' })));
+    await assertFails(setDoc(ref, item({ algo: 'fsrs' })));
+    await assertFails(setDoc(ref, item({ dueAt: 'tomorrow' })));
+    await assertFails(setDoc(ref, item({ reps: -1 })));
+    await assertFails(setDoc(ref, item({ extra: true })));
+  });
+  it('should require every scheduling field', async () => {
+    const missing: Record<string, unknown> = item();
+    delete missing.lapses;
+    await assertFails(setDoc(doc(alice(), 'users/alice/items/hira.ki'), missing));
+  });
+  it('should accept a finished session and reject impossible ones', async () => {
+    const col = collection(alice(), 'users/alice/sessions');
+    await assertSucceeds(addDoc(col, { kind: 'review', total: 12, correct: 10, minutes: 4 }));
+    await assertFails(addDoc(col, { kind: 'review', total: 3, correct: 5, minutes: 1 }));
+    await assertFails(addDoc(col, { kind: 'cheat', total: 3, correct: 1, minutes: 1 }));
+    await assertFails(
+      addDoc(col, { kind: 'review', total: 3, correct: 1, minutes: 1, admin: true }),
+    );
+  });
+  it('should not let a session be edited after it was written', async () => {
+    const ref = doc(alice(), 'users/alice/sessions/s1');
+    await assertSucceeds(setDoc(ref, { kind: 'practice', total: 5, correct: 5, minutes: 2 }));
+    await assertFails(setDoc(ref, { kind: 'practice', total: 5, correct: 4, minutes: 2 }));
   });
 });

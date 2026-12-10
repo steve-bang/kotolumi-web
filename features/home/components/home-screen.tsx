@@ -4,6 +4,9 @@ import { useState } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { ButtonLink, buttonClass } from '@/components/ui/button';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
+import { summarize } from '@/lib/srs/summary';
 import { ProgressBar } from '@/components/ui/progress-bar';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
@@ -32,12 +35,22 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
   const [today] = useState(() => toLocalDate(new Date(), timeZone));
   const { state, retry } = useHomeData(uid, today);
   const streak = useStreak(uid, today, false);
+  const hardLapses = useConfig(CONFIG.reviewHardLapses);
+  const boxCount = useConfig(CONFIG.reviewLeitnerIntervalsDays).length;
+  const secondsPerItem = useConfig(CONFIG.reviewSecondsPerItem);
 
   if (state.status === 'loading') return <HomeSkeleton />;
   if (state.status === 'error')
     return <LoadError title={copy.loadFail} error={state.error} onRetry={retry} />;
 
   const { view, minutesToday } = state.data;
+  const dueNow = summarize(state.data.items, {
+    now: state.data.loadedAt,
+    timeZone,
+    hardLapses,
+    boxCount,
+  }).due;
+  const review = copy.reviewCard(dueNow, Math.max(1, Math.round((dueNow * secondsPerItem) / 60)));
   const firstRun = !view.hasProgress;
 
   const goalCard = (
@@ -77,6 +90,24 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
       {firstRun ? <NextCard next={view.next} first /> : <NextCard next={view.next} />}
 
       {firstRun && goalCard}
+
+      {!firstRun && dueNow > 0 && (
+        <section
+          aria-label={copy.reviewAria}
+          className="bg-danger-bg flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
+        >
+          <div>
+            <div className="text-[15px] font-semibold">{review.title}</div>
+            <div className="text-ink-muted mt-0.5 text-xs">{review.sub}</div>
+          </div>
+          <Link
+            href={ROUTES.review}
+            className="border-brand text-brand-deep inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+          >
+            {copy.reviewNow}
+          </Link>
+        </section>
+      )}
 
       {firstRun && (
         <section

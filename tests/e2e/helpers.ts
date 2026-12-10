@@ -61,3 +61,38 @@ export async function walkOnboardingToReady(page: Page) {
   await page.getByRole('link', { name: 'Bắt đầu học' }).click();
   for (let i = 0; i < 4; i++) await page.getByRole('link', { name: 'Tiếp tục' }).click();
 }
+
+const DOCS = 'http://127.0.0.1:8080/v1/projects/demo-kotolumi/databases/(default)/documents';
+
+/** Writes SRS items straight into the emulator (bypassing rules) with the given due time. */
+export async function seedItems(
+  uid: string,
+  codes: string[],
+  dueAt: string,
+  over: { box?: number; lapses?: number } = {},
+) {
+  for (const code of codes) {
+    const res = await fetch(`${DOCS}/users/${uid}/items/${code}`, {
+      method: 'PATCH',
+      headers: { Authorization: 'Bearer owner', 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        fields: {
+          algo: { stringValue: 'leitner' },
+          box: { integerValue: String(over.box ?? 1) },
+          dueAt: { timestampValue: dueAt },
+          lastReviewAt: { nullValue: null },
+          reps: { integerValue: '0' },
+          lapses: { integerValue: String(over.lapses ?? 0) },
+        },
+      }),
+    });
+    if (!res.ok) throw new Error(`seed ${code}: ${res.status}`);
+  }
+}
+
+/** Finishes onboarding with defaults and lands on Home. */
+export async function onboard(page: Page) {
+  await walkOnboardingToReady(page);
+  await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
+  await page.waitForURL(/\/home\/$/);
+}

@@ -4,6 +4,8 @@ export const CONFIG = {
   reviewFirstIntervalHours: 'review.first_interval_hours',
   reviewLeitnerIntervalsDays: 'review.leitner_intervals_days',
   reviewSessionSize: 'review.session_size',
+  reviewSecondsPerItem: 'review.seconds_per_item',
+  reviewHardLapses: 'review.hard_lapses_threshold',
   uiToastDurationMs: 'ui.toast_duration_ms',
   authResendCooldownSeconds: 'auth.resend_cooldown_seconds',
   accountDeletionGraceDays: 'account.deletion_grace_days',

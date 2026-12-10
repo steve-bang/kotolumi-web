@@ -42,6 +42,21 @@ describe('buildContent', () => {
   });
 });
 
+describe('buildContent – character index', () => {
+  it('should index every taught character with its group and lesson', () => {
+    const files = buildContent(content());
+    const manifest = JSON.parse(files.find((f) => f.path === 'content/manifest.json')!.body);
+    const index = JSON.parse(files.find((f) => `/${f.path}` === manifest.chars)!.body);
+    expect(index.chars['hira.ka']).toMatchObject({
+      ch: 'か',
+      romaji: 'ka',
+      group: 'Hiragana',
+      lesson: 'lesson.hira-k',
+    });
+    expect(Object.keys(index.chars)).toHaveLength(5);
+  });
+});
+
 describe('buildContent – lessons', () => {
   it('should reject a question whose answer is not among its options', () => {
     const raw = content({ lesson: (l) => (l.steps[1].questions[0].answer = 'hira.xx') });

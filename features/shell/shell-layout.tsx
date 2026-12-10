@@ -10,6 +10,7 @@ const SECTIONS: [string, NavId][] = [
   [ROUTES.roadmap, 'learn'],
   [ROUTES.practice, 'practice'],
   [ROUTES.review, 'review'],
+  [ROUTES.journey, 'journey'],
 ];
 
 function activeNav(pathname: string): NavId {

@@ -36,6 +36,11 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
           </div>
           <h1 className="m-0 mt-2.5 text-2xl font-bold">{copy.resultTitle(percent)}</h1>
           <p className="text-ink-muted m-0 text-sm">{copy.resultBody(percent)}</p>
+          {outcome.points > 0 && (
+            <span className="bg-gold-bg text-gold-ink mt-1.5 rounded-full px-3 py-[5px] text-[13px] font-semibold">
+              {copy.points(outcome.points)}
+            </span>
+          )}
         </div>
 
         <div className="grid grid-cols-3 gap-2">

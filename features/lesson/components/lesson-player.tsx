@@ -64,7 +64,7 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       const { correct, total } = lessonResult(lesson, next);
       const today = toLocalDate(now, timeZone);
       syncInBackground(completeLesson(uid, lesson.code, { correct, total }));
-      syncInBackground(recordLessonDay(uid, today, minutes));
+      syncInBackground(recordLessonDay(uid, today, minutes, getConfig(CONFIG.pointsPerLesson)));
       // Learned characters enter the review queue (an existing schedule is never reset).
       syncInBackground(
         ensureItems(uid, learnedCodes(lesson), now, getConfig(CONFIG.reviewFirstIntervalHours)),

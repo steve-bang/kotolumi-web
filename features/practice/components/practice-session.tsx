@@ -32,6 +32,7 @@ export interface PracticeOutcome {
   correct: number;
   minutes: number;
   seconds: number;
+  points: number;
   /** Characters missed at least once, already rescheduled for today. */
   missed: string[];
 }
@@ -58,6 +59,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
   const [state, dispatch] = useReducer(practiceReducer, questions, initialPractice);
   const [startedAt] = useState(() => Date.now());
   const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
+  const pointsPerAnswer = useConfig(CONFIG.pointsPerPracticeAnswer);
 
   const q = currentQuestion(state);
   const info = q ? chars[q.code] : undefined;
@@ -89,8 +91,14 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
     const minutes = Math.max(1, Math.round(elapsed / 60_000));
     const result = { total: after.questions.length, correct: correctCount(after), minutes };
     syncInBackground(saveSession(uid, { kind: 'practice', ...result }));
-    syncInBackground(recordReviewDay(uid, toLocalDate(new Date(), timeZone), minutes));
-    onFinish({ ...result, seconds: Math.round(elapsed / 1000), missed: missedCodes(after) });
+    const points = result.correct * pointsPerAnswer;
+    syncInBackground(recordReviewDay(uid, toLocalDate(new Date(), timeZone), minutes, points));
+    onFinish({
+      ...result,
+      seconds: Math.round(elapsed / 1000),
+      points,
+      missed: missedCodes(after),
+    });
   };
 
   const optionState = (code: string): OptionState => {

@@ -74,10 +74,11 @@ describe('progress and days validation', () => {
   });
   it('should accept day counters and reject malformed day ids or fields', async () => {
     await assertSucceeds(
-      setDoc(doc(alice(), 'users/alice/days/2026-12-10'), { lessons: 1, minutes: 6.5 }),
+      setDoc(doc(alice(), 'users/alice/days/2026-12-10'), { lessons: 1, minutes: 6.5, points: 30 }),
     );
     await assertFails(setDoc(doc(alice(), 'users/alice/days/today'), { lessons: 1 }));
     await assertFails(setDoc(doc(alice(), 'users/alice/days/2026-12-10'), { lessons: 'one' }));
+    await assertFails(setDoc(doc(alice(), 'users/alice/days/2026-12-10'), { points: 'lots' }));
   });
   it('should deny unknown subcollections', async () => {
     await assertFails(setDoc(doc(alice(), 'users/alice/secrets/x'), { a: 1 }));

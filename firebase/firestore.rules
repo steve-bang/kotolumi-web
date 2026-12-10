@@ -25,10 +25,11 @@ service cloud.firestore {
         allow read, delete: if isOwner(uid);
         allow create, update: if isOwner(uid)
           && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
-          && onlyKeys(['lessons', 'reviews', 'minutes'])
+          && onlyKeys(['lessons', 'reviews', 'minutes', 'points'])
           && (!('lessons' in request.resource.data) || isInt(request.resource.data.lessons))
           && (!('reviews' in request.resource.data) || isInt(request.resource.data.reviews))
-          && (!('minutes' in request.resource.data) || request.resource.data.minutes is number);
+          && (!('minutes' in request.resource.data) || request.resource.data.minutes is number)
+          && (!('points' in request.resource.data) || request.resource.data.points is number);
       }
 
       match /items/{code} {

@@ -15,19 +15,29 @@ import { paths } from '@/lib/firebase/paths';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 
 /** Adds one finished lesson (and its minutes) to the learner's day. Do not await while offline. */
-export function recordLessonDay(uid: string, day: string, minutes: number): Promise<void> {
+export function recordLessonDay(
+  uid: string,
+  day: string,
+  minutes: number,
+  points: number,
+): Promise<void> {
   return setDoc(
     doc(getDb(), paths.dayDoc(uid, day)),
-    { lessons: increment(1), minutes: increment(minutes) },
+    { lessons: increment(1), minutes: increment(minutes), points: increment(points) },
     { merge: true },
   );
 }
 
 /** Adds one finished review/practice run to the learner's day. Do not await while offline. */
-export function recordReviewDay(uid: string, day: string, minutes: number): Promise<void> {
+export function recordReviewDay(
+  uid: string,
+  day: string,
+  minutes: number,
+  points: number,
+): Promise<void> {
   return setDoc(
     doc(getDb(), paths.dayDoc(uid, day)),
-    { reviews: increment(1), minutes: increment(minutes) },
+    { reviews: increment(1), minutes: increment(minutes), points: increment(points) },
     { merge: true },
   );
 }
@@ -54,6 +64,36 @@ export async function getMinutesOn(uid: string, day: string): Promise<number> {
     const snap = await getDoc(doc(getDb(), paths.dayDoc(uid, day)));
     const minutes: unknown = snap.data()?.minutes;
     return typeof minutes === 'number' && Number.isFinite(minutes) ? minutes : 0;
+  } catch (e) {
+    throw mapFirebaseError(e);
+  }
+}
+
+/** What a learner did on one day (yyyy-MM-dd). */
+export interface DayRecord {
+  day: string;
+  lessons: number;
+  reviews: number;
+  minutes: number;
+  points: number;
+}
+
+const count = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) && v > 0 ? v : 0);
+
+/** Every recorded day, oldest first. One small doc per active day, so one read serves the Journey. */
+export async function listDays(uid: string): Promise<DayRecord[]> {
+  try {
+    const snap = await getDocs(query(collection(getDb(), paths.days(uid)), orderBy(documentId())));
+    return snap.docs.map((d) => {
+      const data = d.data();
+      return {
+        day: d.id,
+        lessons: count(data.lessons),
+        reviews: count(data.reviews),
+        minutes: count(data.minutes),
+        points: count(data.points),
+      };
+    });
   } catch (e) {
     throw mapFirebaseError(e);
   }

@@ -96,3 +96,31 @@ export async function onboard(page: Page) {
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
   await page.waitForURL(/\/home\/$/);
 }
+
+/** yyyy-MM-dd today for the learner's own time zone (as stored in their profile). */
+export async function learnerToday(uid: string, offsetDays = 0): Promise<string> {
+  const profile = await readDoc(`users/${uid}`);
+  const timeZone = (profile?.timeZone as { stringValue: string }).stringValue;
+  const at = new Date(Date.now() + offsetDays * 86_400_000);
+  return new Intl.DateTimeFormat('en-CA', { timeZone }).format(at);
+}
+
+/** Writes a day record straight into the emulator (bypassing rules). */
+export async function seedDay(
+  uid: string,
+  day: string,
+  v: { lessons?: number; reviews?: number; minutes?: number; points?: number },
+) {
+  const fields = Object.fromEntries(
+    Object.entries(v).map(([k, n]) => [k, { integerValue: String(n) }]),
+  );
+  const res = await fetch(
+    `http://127.0.0.1:8080/v1/projects/demo-kotolumi/databases/(default)/documents/users/${uid}/days/${day}`,
+    {
+      method: 'PATCH',
+      headers: { Authorization: 'Bearer owner', 'Content-Type': 'application/json' },
+      body: JSON.stringify({ fields }),
+    },
+  );
+  if (!res.ok) throw new Error(`seed day ${day}: ${res.status}`);
+}

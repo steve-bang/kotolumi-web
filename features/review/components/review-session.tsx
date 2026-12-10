@@ -33,6 +33,7 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
   const [byCode, setByCode] = useState(() => new Map(items.map((i) => [i.code, i])));
   const [startedAt] = useState(() => Date.now());
   const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
+  const pointsPerItem = useConfig(CONFIG.pointsPerReviewItem);
 
   const code = currentCode(state);
   const item = code ? byCode.get(code) : undefined;
@@ -59,7 +60,14 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
           minutes,
         }),
       );
-      syncInBackground(recordReviewDay(uid, toLocalDate(now, timeZone), minutes));
+      syncInBackground(
+        recordReviewDay(
+          uid,
+          toLocalDate(now, timeZone),
+          minutes,
+          remembered(after) * pointsPerItem,
+        ),
+      );
       onFinish([...updated.values()]);
     }
   };

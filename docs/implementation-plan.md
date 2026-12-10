@@ -48,6 +48,26 @@ Tổng khoảng 10–13 tuần. Nội dung học chạy song song, không nằm 
 Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã biết một ít" thẳng sang chọn chữ viết), Home (lần đầu và thường), Roadmap, trình phát bài học nhiều bước, 3 loại câu hỏi (đúng/sai có biểu tượng, không chỉ màu), hoàn thành bài, lỗi tải bài và offline.
 **Nghiệm thu (M2):** người chưa biết gì đi hết onboarding, học trọn bài Hiragana đầu tiên, thấy kết quả, quay lại Home thấy bài kế tiếp.
 
+**Tình trạng (2026-12-10):** Giai đoạn 0–1 xong; Giai đoạn 2 xong phần onboarding, Home, Lộ trình, khung điều hướng và trình phát bài. Các mục dưới đây **chưa làm**, ghi lại để không sót:
+
+| Mục chưa làm | Lý do / phụ thuộc | Làm ở |
+|---|---|---|
+| Thẻ "N mục cần ôn" trên Home (hiện chỉ có ghi chú "Chưa có gì cần ôn" ở lần đầu) | Cần SRS và `items` | Giai đoạn 3 |
+| Nhiệm vụ hôm nay và điểm (+N điểm), "Cấp 3 · 240 điểm" trên Home tablet | Cần hệ thống nhiệm vụ/điểm | Giai đoạn 3 |
+| Hướng dẫn 3 bước (coach-mark) trên Home lần đầu | Thiết kế mới có khung 1/3, cần thiết kế khung 2–3 | Sau khi có thiết kế |
+| "+30 điểm" và "đã thêm vào ôn tập" ở màn hoàn thành bài | Cần điểm và SRS | Giai đoạn 3 |
+| Link "Đã có tài khoản? Đăng nhập" (Welcome), "Tạo tài khoản" (Ready, sidebar) | Chưa có màn auth | Giai đoạn 4 |
+| Thẻ tài khoản ở sidebar chỉ có trạng thái khách (thiếu đã đồng bộ / đang đồng bộ / offline / lỗi) | Cần trạng thái đồng bộ và auth | Giai đoạn 4 |
+| Mục Luyện tập, Ôn tập, Hành trình, Cài đặt trên thanh điều hướng đang mờ, chưa bấm được | Chưa có màn | Giai đoạn 3–4 |
+| Thẻ thành tựu "Hiragana Master" khi xong Phase; biến thể Roadmap "Phase hoàn thành" chỉ làm hàng thu gọn | Chưa có bài nào để hoàn thành cả Phase, nên chưa chụp/kiểm thử được | Khi đủ nội dung Phase 1 |
+| Bài kiểm tra xếp trình độ (`feature.placement_test=false`); mô tả hai mục "đã biết một ít" đã đổi để không hứa hẹn | Quyết định: không làm ở MVP. Còn câu hỏi mở: có bỏ liên kết onboarding → kiểm tra trên canvas không | Sau ra mắt nếu dữ liệu cần |
+| Nội dung Roadmap mới có Unit 03 (3 bài), chỉ bài `lesson.hira-k` có nội dung; 34 bài Phase 1 còn lại và Phase 2–7 | Viết nội dung (xem mục 4) | Song song |
+| Phát âm dùng giọng đọc ja-JP của trình duyệt, chưa có audio thu sẵn | Cần audio | Trước Giai đoạn 6 |
+| Tải lại trang khi đang offline chưa chạy (chưa có service worker) | PWA ngoại tuyến | Giai đoạn 7 |
+| Rules `items`, `sessions`, `realLife` mới ở mức "chủ sở hữu", cần siết kiểu dữ liệu | Làm cùng từng tính năng | Giai đoạn 3 và 5 |
+| Hai thiết kế còn thiếu: xác nhận lại mật khẩu; gộp/bỏ dữ liệu khách | Cần làm trước Giai đoạn 4 | Trước Giai đoạn 4 |
+| Nhánh `feat/p0-scaffold` trên remote chưa xoá | Chờ bạn đồng ý | — |
+
 ### Giai đoạn 3 – Ôn tập, luyện tập, động lực
 - `lib/srs` (hộp Leitner, khoảng cách từ Remote Config, test đầy đủ), `items/{code}`, `sessions/{id}` gom câu trả lời, `lib/streak` tính từ `days` theo múi giờ người học.
 - Màn Ôn tập (đến hạn, đã xong, chưa có gì), Luyện tập (kể cả "chưa đủ chữ"), Hành trình, Nhắc học (cài đặt, lịch .ics), Comeback, Weekly Recap, chuỗi ngày và phần thưởng.

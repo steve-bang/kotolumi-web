@@ -21,3 +21,8 @@ export function addHours(date: Date, hours: number): Date {
 export function diffDays(a: string, b: string): number {
   return Math.round((Date.parse(`${b}T00:00:00Z`) - Date.parse(`${a}T00:00:00Z`)) / 86_400_000);
 }
+
+/** Shifts a yyyy-MM-dd day by whole days (calendar arithmetic in UTC, so no DST surprises). */
+export function shiftDay(day: string, delta: number): string {
+  return new Date(Date.parse(`${day}T00:00:00Z`) + delta * 86_400_000).toISOString().slice(0, 10);
+}

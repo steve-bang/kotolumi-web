@@ -29,3 +29,13 @@ export const daySchema = z.object({
   reviews: z.number().int().min(0).default(0),
   minutes: z.number().min(0).default(0),
 });
+
+export const progressSchema = z.object({
+  /** Step to resume from; 0 once the lesson is completed so it can be replayed. */
+  stepIndex: z.number().int().min(0).max(20).default(0),
+  correct: z.number().int().min(0).optional(),
+  total: z.number().int().min(0).optional(),
+  completedAt: ts.optional(),
+  updatedAt: ts.optional(),
+});
+export type Progress = z.infer<typeof progressSchema>;

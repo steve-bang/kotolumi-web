@@ -16,5 +16,6 @@ npm run emulators            # Firebase Emulator (Auth + Firestore)
 npm run dev
 ```
 
-Kiểm tra: `npm run lint && npm run typecheck && npm test && npm run test:rules && npm run build`.
+Kiểm tra: `npm run lint && npm run typecheck && npm test && npm run test:rules && npm run test:e2e`.
+Nội dung bài học nằm ở `content/lessons/*.json`, được kiểm tra và đóng gói bởi `npm run content:build` (tự chạy trước `dev` và `build`).
 Quy ước và cấu trúc thư mục: [docs/conventions.md](docs/conventions.md). Kế hoạch: [docs/implementation-plan.md](docs/implementation-plan.md).

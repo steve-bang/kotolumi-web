@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -6,10 +6,12 @@ export const metadata: Metadata = {
   description: 'Học tiếng Nhật miễn phí từ con số 0 đến N5, dành cho người Việt tự học.',
 };
 
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#587a62' };
+
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="vi">
-      <body className="bg-background text-foreground min-h-dvh antialiased">{children}</body>
+      <body className="min-h-dvh antialiased">{children}</body>
     </html>
   );
 }

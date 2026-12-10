@@ -3,15 +3,40 @@ service cloud.firestore {
   match /databases/{database}/documents {
     function signedIn() { return request.auth != null; }
     function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+    function isInt(v) { return v is int; }
+    function onlyKeys(keys) { return request.resource.data.keys().hasOnly(keys); }
 
-    // Default: deny everything not listed below.
+    // Everything not listed below is denied.
     match /users/{uid} {
       allow read, write: if isOwner(uid);
+
+      match /progress/{lessonCode} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && onlyKeys(['stepIndex', 'correct', 'total', 'completedAt', 'updatedAt'])
+          && isInt(request.resource.data.stepIndex)
+          && request.resource.data.stepIndex >= 0 && request.resource.data.stepIndex <= 20
+          && (!('correct' in request.resource.data) || (isInt(request.resource.data.correct) && request.resource.data.correct >= 0))
+          && (!('total' in request.resource.data) || (isInt(request.resource.data.total) && request.resource.data.total >= 0));
+      }
+
+      match /days/{day} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && day.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+          && onlyKeys(['lessons', 'reviews', 'minutes'])
+          && (!('lessons' in request.resource.data) || isInt(request.resource.data.lessons))
+          && (!('reviews' in request.resource.data) || isInt(request.resource.data.reviews))
+          && (!('minutes' in request.resource.data) || request.resource.data.minutes is number);
+      }
+
+      // TODO(phase 3/5): replace with validated rules when these collections get real writers.
       match /{sub}/{doc=**} {
-        allow read, write: if isOwner(uid);
+        allow read, write: if isOwner(uid) && sub in ['items', 'sessions', 'realLife'];
       }
     }
-    // Server-only values (read by Cloud Functions / Admin SDK only).
+
+    // Server-only values (Admin SDK bypasses rules).
     match /config/{doc} {
       allow read, write: if false;
     }

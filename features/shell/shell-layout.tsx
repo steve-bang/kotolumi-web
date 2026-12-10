@@ -8,6 +8,7 @@ import { useOnboardingGuard } from './use-onboarding-guard';
 
 const SECTIONS: [string, NavId][] = [
   [ROUTES.roadmap, 'learn'],
+  [ROUTES.practice, 'practice'],
   [ROUTES.review, 'review'],
 ];
 

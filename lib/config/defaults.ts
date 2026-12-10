@@ -3,6 +3,10 @@ import { CONFIG, type ConfigKey } from './keys';
 /** Fallback values used when Remote Config is unavailable. The only place defaults live. */
 export const DEFAULTS = {
   [CONFIG.practiceMinLearnedChars]: 5,
+  [CONFIG.practiceQuestionCounts]: [5, 10, 20],
+  [CONFIG.practiceDefaultCount]: 10,
+  [CONFIG.practiceSecondsPerQuestion]: 24,
+  [CONFIG.practiceOptionCount]: 4,
   [CONFIG.reviewFirstIntervalHours]: 24,
   [CONFIG.reviewLeitnerIntervalsDays]: [1, 3, 7, 14, 30],
   [CONFIG.reviewSessionSize]: 20,

@@ -1,6 +1,10 @@
 /** Remote Config keys. Never hard-code the values; read them via getConfig/useConfig. */
 export const CONFIG = {
   practiceMinLearnedChars: 'practice.min_learned_chars',
+  practiceQuestionCounts: 'practice.question_counts',
+  practiceDefaultCount: 'practice.default_question_count',
+  practiceSecondsPerQuestion: 'practice.seconds_per_question',
+  practiceOptionCount: 'practice.option_count',
   reviewFirstIntervalHours: 'review.first_interval_hours',
   reviewLeitnerIntervalsDays: 'review.leitner_intervals_days',
   reviewSessionSize: 'review.session_size',

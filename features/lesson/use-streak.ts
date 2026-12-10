@@ -1,7 +1,6 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { getConfig } from '@/lib/config/config-store';
-import { CONFIG } from '@/lib/config/keys';
+import { useStreakFreeze } from '@/stores/habit';
 import { getActiveDaysSince } from '@/lib/repo';
 import { computeStreak } from '@/lib/streak/compute';
 import { shiftDay } from '@/lib/time/local-date';
@@ -15,6 +14,7 @@ const WINDOW_DAYS = 60;
  */
 export function useStreak(uid: string, today: string, includeToday = true): number | null {
   const [streak, setStreak] = useState<number | null>(null);
+  const freeze = useStreakFreeze();
 
   useEffect(() => {
     let cancelled = false;
@@ -22,11 +22,7 @@ export function useStreak(uid: string, today: string, includeToday = true): numb
       .then((days) => {
         if (cancelled) return;
         // The day write may not have reached the server yet, so always count today.
-        const result = computeStreak(
-          includeToday ? [...days, today] : days,
-          today,
-          getConfig(CONFIG.streakFreezePerWeek),
-        );
+        const result = computeStreak(includeToday ? [...days, today] : days, today, freeze);
         setStreak(result.current);
       })
       .catch((e: unknown) => {
@@ -36,7 +32,7 @@ export function useStreak(uid: string, today: string, includeToday = true): numb
     return () => {
       cancelled = true;
     };
-  }, [uid, today, includeToday]);
+  }, [uid, today, includeToday, freeze]);
 
   return streak;
 }

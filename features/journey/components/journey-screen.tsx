@@ -7,6 +7,7 @@ import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import { buildJourney } from '@/lib/journey/model';
 import { toLocalDate } from '@/lib/time/local-date';
+import { useStreakFreeze } from '@/stores/habit';
 import { useSessionStore } from '@/stores/session.store';
 import { useJourneyData, type JourneyData } from '../use-journey-data';
 import { AchievementGrid, KeepProgress, MasteryCard, StudyCalendar } from './journey-sections';
@@ -40,7 +41,7 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
   const pointsPerLevel = useConfig(CONFIG.pointsPerLevel);
   const hiraganaTotal = useConfig(CONFIG.journeyHiraganaTotal);
   const boxCount = useConfig(CONFIG.reviewLeitnerIntervalsDays).length;
-  const freezePerWeek = useConfig(CONFIG.streakFreezePerWeek);
+  const freezePerWeek = useStreakFreeze();
 
   const model = useMemo(
     () =>

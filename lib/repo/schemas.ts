@@ -14,6 +14,14 @@ export const displaySchema = z.object({
 });
 export type Display = z.infer<typeof displaySchema>;
 
+/** Habit settings; every field is optional so unset ones fall back to Remote Config defaults. */
+export const habitSchema = z.object({
+  studyWeekdays: z.array(z.number().int().min(0).max(6)).max(7).optional(),
+  reminderMinute: z.number().int().min(0).max(1439).optional(),
+  inAppReminder: z.boolean().optional(),
+  streakProtection: z.boolean().optional(),
+});
+
 export const profileSchema = z.object({
   schemaVersion: z.number().int().default(1),
   displayName: z.string().max(60).default(''),
@@ -23,6 +31,7 @@ export const profileSchema = z.object({
   /** Daily study goal in minutes (onboarding offers 10 / 20 / 30). */
   dailyGoalMinutes: z.number().int().min(1).max(120).default(20),
   display: displaySchema.default({ romaji: true, furigana: true, autoPronounce: false }),
+  habit: habitSchema.optional(),
   /** Set when the learner finishes (or skips) onboarding. */
   onboardedAt: ts.optional(),
   createdAt: ts.optional(),

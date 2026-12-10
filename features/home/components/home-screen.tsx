@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
-import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { ButtonLink, buttonClass } from '@/components/ui/button';
@@ -11,7 +12,11 @@ import { ProgressBar } from '@/components/ui/progress-bar';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import type { LessonView } from '@/lib/roadmap/roadmap-view';
-import { toLocalDate } from '@/lib/time/local-date';
+import { shiftDay, toLocalDate } from '@/lib/time/local-date';
+import { daysAway, weekdayOf } from '@/lib/habit/habit';
+import { hasSeen, seenKeys } from '@/lib/habit/seen-flag';
+import { recapWeekStart } from '@/lib/recap/model';
+import { useHabit } from '@/stores/habit';
 import { useSessionStore } from '@/stores/session.store';
 import { useStreak } from '@/features/lesson/use-streak';
 import { useHomeData } from '../use-home-data';
@@ -38,8 +43,19 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
   const hardLapses = useConfig(CONFIG.reviewHardLapses);
   const boxCount = useConfig(CONFIG.reviewLeitnerIntervalsDays).length;
   const secondsPerItem = useConfig(CONFIG.reviewSecondsPerItem);
+  const habit = useHabit();
+  const minAway = useConfig(CONFIG.comebackMinDaysAway);
+  const router = useRouter();
+  const ready = state.status === 'ready' ? state.data : null;
+  const away = ready ? daysAway(ready.activeDays.at(-1), today) : null;
+  const comeback = away !== null && away >= minAway && !hasSeen(seenKeys.comeback(uid, today));
 
-  if (state.status === 'loading') return <HomeSkeleton />;
+  // A learner back after a break lands on the welcome-back screen once a day, not on a wall of due items.
+  useEffect(() => {
+    if (comeback) router.replace(ROUTES.comeback); // the welcome screen marks itself as seen
+  }, [comeback, router]);
+
+  if (state.status === 'loading' || comeback) return <HomeSkeleton />;
   if (state.status === 'error')
     return <LoadError title={copy.loadFail} error={state.error} onRetry={retry} />;
 
@@ -52,6 +68,17 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
   }).due;
   const review = copy.reviewCard(dueNow, Math.max(1, Math.round((dueNow * secondsPerItem) / 60)));
   const firstRun = !view.hasProgress;
+  const recapStart = recapWeekStart(today);
+  const recapEnd = shiftDay(recapStart, 6);
+  const showRecap =
+    !firstRun &&
+    !hasSeen(seenKeys.recap(uid, recapStart)) &&
+    state.data.activeDays.some((d) => d >= recapStart && d <= recapEnd);
+  const showReminder =
+    !firstRun &&
+    habit.inAppReminder &&
+    minutesToday === 0 &&
+    habit.studyWeekdays.includes(weekdayOf(today));
 
   const goalCard = (
     <section
@@ -85,6 +112,32 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
           </span>
         )}
       </header>
+
+      {showRecap && (
+        <section
+          aria-label={vi.recap.homeCard}
+          className="bg-brand-soft flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
+        >
+          <span className="text-sm font-semibold">{vi.recap.homeCard}</span>
+          <Link
+            href={ROUTES.recap}
+            className="border-brand text-brand-deep inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+          >
+            {vi.recap.homeCardCta}
+          </Link>
+        </section>
+      )}
+
+      {showReminder && (
+        <section
+          aria-label={vi.settings.reminderTitle}
+          className="bg-gold-bg text-gold-ink rounded-2xl px-4 py-3 text-[13px] leading-normal"
+        >
+          <strong className="text-sm">{vi.settings.reminderTitle}</strong>
+          <br />
+          {vi.settings.reminderBody(goal)}
+        </section>
+      )}
 
       {!firstRun && goalCard}
       {firstRun ? <NextCard next={view.next} first /> : <NextCard next={view.next} />}

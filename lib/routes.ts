@@ -6,6 +6,9 @@ export const ROUTES = {
   review: '/review/',
   practice: '/practice/',
   journey: '/journey/',
+  settings: '/settings/',
+  comeback: '/comeback/',
+  recap: '/recap/',
   lesson: (code: string) => `/lesson/${code}/`,
   onboarding: {
     welcome: '/onboarding/',

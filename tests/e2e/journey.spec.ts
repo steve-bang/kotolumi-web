@@ -23,7 +23,9 @@ test('the journey starts empty and points at the first lesson', async ({ page })
   await expect(
     page.getByRole('heading', { name: 'Hành trình của bạn bắt đầu từ đây' }),
   ).toBeVisible();
-  await page.getByRole('link', { name: 'Bắt đầu bài đầu tiên' }).click();
+  const start = page.getByRole('link', { name: 'Bắt đầu bài đầu tiên' });
+  await expect(start).toHaveAttribute('href', /\/lesson\/lesson\.hira-k\/?$/); // waits for the roadmap
+  await start.click();
   await expect(page).toHaveURL(/\/lesson\/lesson\.hira-k\/$/);
 });
 

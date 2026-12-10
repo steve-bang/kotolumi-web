@@ -130,6 +130,9 @@ Unit test đặt cạnh file được test (`leitner.ts` và `leitner.test.ts`),
 - Thêm truy vấn mới thì thêm index vào `firestore.indexes.json` trong cùng PR.
 - Thêm trường mới là thay đổi tương thích (trường tùy chọn, có giá trị mặc định khi đọc). Đổi nghĩa hay xóa trường cần tăng `schemaVersion` và có hàm chuyển đổi.
 - Sửa `firestore.rules` luôn đi kèm rules test trong cùng PR.
+- `days/{ngày}` có thêm `points`; `items/{code}` giữ hộp Leitner và `dueAt`; `sessions/{id}` ghi mỗi lần ôn/luyện. Hồ sơ `users/{uid}.habit` (mục tiêu, ngày học, giờ nhắc, công tắc) đều tùy chọn, đọc qua `resolveHabit` với mặc định từ Remote Config.
+- Cờ "đã xem" của Comeback và Recap lưu ở localStorage (`kotolumi.seen.*`), không ghi Firestore.
+- Ghi Firestore không `await` trong UI (dùng `syncInBackground`); ghi tăng dần (`increment`) có thể cộng đôi nếu tải lại trước khi server xác nhận.
 
 ## 5. Quy ước Git và review
 

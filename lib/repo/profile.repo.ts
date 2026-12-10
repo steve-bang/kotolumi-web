@@ -32,8 +32,23 @@ function withLocalOnboarding(uid: string, profile: Profile): Profile {
 }
 
 export type ProfilePatch = Partial<
-  Pick<Profile, 'level' | 'scripts' | 'dailyGoalMinutes' | 'display'>
+  Pick<Profile, 'level' | 'scripts' | 'dailyGoalMinutes' | 'display' | 'habit'>
 >;
+
+/** Saves a settings change. Do not await while offline; show `profile` right away. */
+export function updateProfile(
+  uid: string,
+  current: Profile,
+  patch: ProfilePatch,
+): { profile: Profile; write: Promise<void> } {
+  const profile: Profile = { ...current, ...patch };
+  const write = setDoc(
+    doc(getDb(), paths.user(uid)),
+    { ...patch, updatedAt: serverTimestamp() },
+    { merge: true },
+  );
+  return { profile, write };
+}
 
 /**
  * Saves the onboarding choices and stamps `onboardedAt`. Do not await while offline.

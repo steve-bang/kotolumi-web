@@ -5,18 +5,20 @@ interface Props {
   onChange: (v: boolean) => void;
   /** Accessible name; the visible label should be rendered next to it. */
   label: string;
+  disabled?: boolean;
 }
 
 /** 52×30 toggle inside a 44px-high touch target. */
-export function Switch({ checked, onChange, label }: Props) {
+export function Switch({ checked, onChange, label, disabled = false }: Props) {
   return (
     <button
       type="button"
       role="switch"
       aria-checked={checked}
       aria-label={label}
+      disabled={disabled}
       onClick={() => onChange(!checked)}
-      className="focus-visible:outline-brand flex h-11 w-[52px] flex-none items-center focus-visible:outline-2 focus-visible:outline-offset-2"
+      className="focus-visible:outline-brand flex h-11 w-[52px] flex-none items-center focus-visible:outline-2 focus-visible:outline-offset-2 disabled:opacity-50"
     >
       <span
         className={cn(

@@ -52,7 +52,6 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 
 | Mục chưa làm | Lý do / phụ thuộc | Làm ở |
 |---|---|---|
-| Thẻ "N mục cần ôn" trên Home (hiện chỉ có ghi chú "Chưa có gì cần ôn" ở lần đầu) | Cần SRS và `items` | Giai đoạn 3 |
 | Nhiệm vụ hôm nay và điểm (+N điểm), "Cấp 3 · 240 điểm" trên Home tablet | Cần hệ thống nhiệm vụ/điểm | Giai đoạn 3 |
 | Hướng dẫn 3 bước (coach-mark) trên Home lần đầu | Thiết kế mới có khung 1/3, cần thiết kế khung 2–3 | Sau khi có thiết kế |
 | "+30 điểm" và "đã thêm vào ôn tập" ở màn hoàn thành bài | Cần điểm và SRS | Giai đoạn 3 |
@@ -72,6 +71,21 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 - `lib/srs` (hộp Leitner, khoảng cách từ Remote Config, test đầy đủ), `items/{code}`, `sessions/{id}` gom câu trả lời, `lib/streak` tính từ `days` theo múi giờ người học.
 - Màn Ôn tập (đến hạn, đã xong, chưa có gì), Luyện tập (kể cả "chưa đủ chữ"), Hành trình, Nhắc học (cài đặt, lịch .ics), Comeback, Weekly Recap, chuỗi ngày và phần thưởng.
 - **Nghiệm thu (M3):** học xong, ngày hôm sau thấy mục đến hạn đúng lịch; ôn xong thấy "hôm nay đã xong"; chuỗi ngày đúng qua nhiều múi giờ và khi bỏ ngày.
+
+**Tình trạng (2026-12-10):** Giai đoạn 3 xong các màn Ôn tập, Luyện tập, Hành trình, Cài đặt nhắc học (kèm `.ics`), Comeback, Weekly Recap. Mọi ngưỡng và điểm nằm trong Remote Config (`srs.*`, `practice.*`, `points.*`, `journey.*`, `habit.*`, `comeback.*`). Mục **chưa làm hoặc lệch thiết kế**:
+
+| Mục | Ghi chú |
+|---|---|
+| Ôn tập có thêm bước "Hiện đáp án" | Thêm so với thiết kế |
+| Luyện tập mới có 2 chế độ (Nghe→chọn chữ, Nhìn chữ→cách đọc); thiếu "Ghép chữ với âm" và danh sách "Gần đây" | Làm sau |
+| Hành trình: hàng "Nghe" hiện "Chưa có dữ liệu"; nút Tạo tài khoản / Sao lưu ở thẻ khách chưa bấm được | Chờ màn auth (Giai đoạn 4) |
+| Màn "Bạn đã làm được gì" (JourneyCanDo) | Chưa làm |
+| Bảo vệ chuỗi tính theo tuần (`streak.freeze_per_week`), không phải "tối đa 2 lần/tháng" như thiết kế; chưa đếm số lần đã dùng | Cần chốt lại quy tắc |
+| Comeback chỉ hiện biến thể "chuỗi mới" trừ khi có bảo vệ chuỗi | |
+| Recap: "từ mới" thay bằng "bài học"; "Điểm sáng / Cần chú ý" suy ra từ chữ đã thuộc và chữ sai nhiều nhất; nút "Ôn" mở /review/ (chưa lọc theo chữ) | |
+| Cài đặt: mục tiêu lấy từ cấu hình onboarding (10/20/30), thiết kế ghi 5/15/30 | |
+| Nhắc qua email bị khoá (cần tài khoản); thông báo trình duyệt chỉ chạy khi app đang mở; lịch `.ics` là cách nhắc ngoài app | Push thật cần Functions (Giai đoạn 7) |
+| Banner "Hôm nay bạn chưa học" và thẻ Recap trên Home không có trong thiết kế | Thêm mới |
 
 ### Giai đoạn 4 – Tài khoản, xuất nhập dữ liệu
 - Đăng ký (`linkWithCredential` từ khách), đăng nhập email và Google với thông báo lỗi trung tính, quên/đặt lại mật khẩu, xác minh email qua trang `/auth/action`, đăng xuất, phiên hết hạn.

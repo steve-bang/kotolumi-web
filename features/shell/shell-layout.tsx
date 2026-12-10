@@ -1,4 +1,5 @@
 'use client';
+import { useBrowserReminder } from './use-browser-reminder';
 import { usePathname } from 'next/navigation';
 import { AppShell } from '@/components/layout/app-shell';
 import type { NavId } from '@/components/layout/nav-items';
@@ -11,6 +12,7 @@ const SECTIONS: [string, NavId][] = [
   [ROUTES.practice, 'practice'],
   [ROUTES.review, 'review'],
   [ROUTES.journey, 'journey'],
+  [ROUTES.settings, 'settings'],
 ];
 
 function activeNav(pathname: string): NavId {
@@ -19,6 +21,7 @@ function activeNav(pathname: string): NavId {
 
 export function ShellLayout({ children }: { children: React.ReactNode }) {
   const onboarded = useOnboardingGuard();
+  useBrowserReminder();
   const pathname = usePathname();
   if (!onboarded) return null; // redirecting to onboarding
   return (

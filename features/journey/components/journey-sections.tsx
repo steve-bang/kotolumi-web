@@ -1,4 +1,6 @@
+import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
+import { ROUTES } from '@/lib/routes';
 import type { AchievementStatus } from '@/lib/journey/achievements';
 import type { JourneyModel, MasteryBar } from '@/lib/journey/model';
 import { cn } from '@/lib/utils/cn';
@@ -181,6 +183,12 @@ export function KeepProgress() {
           </span>
         ))}
       </div>
+      <Link
+        href={ROUTES.settings}
+        className="text-brand-deep focus-visible:outline-brand flex h-11 w-fit items-center text-sm font-semibold focus-visible:outline-2"
+      >
+        {copy.openSettings}
+      </Link>
     </section>
   );
 }

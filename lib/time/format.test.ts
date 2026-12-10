@@ -27,3 +27,34 @@ describe('formatClock', () => {
     expect(formatClock(-4)).toBe('0:00');
   });
 });
+
+import { startOfLocalDay, weekStartOf } from './local-date';
+
+describe('weekStartOf', () => {
+  it('should return the Monday of the week', () => {
+    expect(weekStartOf('2026-12-07')).toBe('2026-12-07'); // Monday
+    expect(weekStartOf('2026-12-10')).toBe('2026-12-07'); // Thursday
+    expect(weekStartOf('2026-12-13')).toBe('2026-12-07'); // Sunday
+    expect(weekStartOf('2027-01-01')).toBe('2026-12-28'); // across a year boundary
+  });
+});
+
+describe('startOfLocalDay', () => {
+  it('should be UTC midnight minus the zone offset', () => {
+    expect(startOfLocalDay('2026-12-10', 'Asia/Ho_Chi_Minh').toISOString()).toBe(
+      '2026-12-09T17:00:00.000Z',
+    );
+    expect(startOfLocalDay('2026-12-10', 'UTC').toISOString()).toBe('2026-12-10T00:00:00.000Z');
+    expect(startOfLocalDay('2026-12-10', 'Asia/Kolkata').toISOString()).toBe(
+      '2026-12-09T18:30:00.000Z',
+    );
+  });
+  it('should follow daylight saving time', () => {
+    expect(startOfLocalDay('2026-07-01', 'America/New_York').toISOString()).toBe(
+      '2026-07-01T04:00:00.000Z',
+    );
+    expect(startOfLocalDay('2026-12-01', 'America/New_York').toISOString()).toBe(
+      '2026-12-01T05:00:00.000Z',
+    );
+  });
+});

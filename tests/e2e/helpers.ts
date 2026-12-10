@@ -124,3 +124,55 @@ export async function seedDay(
   );
   if (!res.ok) throw new Error(`seed day ${day}: ${res.status}`);
 }
+
+const REST = 'http://127.0.0.1:8080/v1/projects/demo-kotolumi/databases/(default)/documents';
+const OWNER = { Authorization: 'Bearer owner', 'Content-Type': 'application/json' };
+
+/** Marks a lesson completed straight in the emulator (what "lessons done" and Home read). */
+export async function seedProgress(uid: string, lessonCode = 'lesson.hira-k') {
+  const res = await fetch(`${REST}/users/${uid}/progress/${lessonCode}`, {
+    method: 'PATCH',
+    headers: OWNER,
+    body: JSON.stringify({
+      fields: {
+        stepIndex: { integerValue: '0' },
+        completedAt: { timestampValue: '2026-12-01T00:00:00Z' },
+      },
+    }),
+  });
+  if (!res.ok) throw new Error(`seed progress: ${res.status}`);
+}
+
+/** Adds a finished run with a chosen finish time. */
+export async function seedSession(
+  uid: string,
+  s: { kind: 'review' | 'practice'; total: number; correct: number; finishedAt: Date },
+) {
+  const res = await fetch(`${REST}/users/${uid}/sessions`, {
+    method: 'POST',
+    headers: OWNER,
+    body: JSON.stringify({
+      fields: {
+        kind: { stringValue: s.kind },
+        total: { integerValue: String(s.total) },
+        correct: { integerValue: String(s.correct) },
+        minutes: { integerValue: '3' },
+        finishedAt: { timestampValue: s.finishedAt.toISOString() },
+      },
+    }),
+  });
+  if (!res.ok) throw new Error(`seed session: ${res.status}`);
+}
+
+/** Monday (yyyy-MM-dd) of last week for a given local "today". */
+export function lastWeekStart(today: string): string {
+  const d = new Date(`${today}T00:00:00Z`);
+  const weekday = (d.getUTCDay() + 6) % 7;
+  return new Date(d.getTime() - (weekday + 7) * 86_400_000).toISOString().slice(0, 10);
+}
+
+export function shiftIso(day: string, delta: number): string {
+  return new Date(new Date(`${day}T00:00:00Z`).getTime() + delta * 86_400_000)
+    .toISOString()
+    .slice(0, 10);
+}

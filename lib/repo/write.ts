@@ -1,4 +1,5 @@
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { writeSettled, writeStarted } from './sync-state';
 
 /**
  * Firestore resolves a write promise only after the SERVER acknowledges it, so while the learner
@@ -10,9 +11,14 @@ export function syncInBackground(
   write: Promise<unknown>,
   onError?: (e: ReturnType<typeof mapFirebaseError>) => void,
 ) {
-  write.catch((e: unknown) => {
-    const err = mapFirebaseError(e);
-    console.error('[sync] write rejected', err.code);
-    onError?.(err);
-  });
+  writeStarted();
+  write.then(
+    () => writeSettled(true),
+    (e: unknown) => {
+      writeSettled(false);
+      const err = mapFirebaseError(e);
+      console.error('[sync] write rejected', err.code);
+      onError?.(err);
+    },
+  );
 }

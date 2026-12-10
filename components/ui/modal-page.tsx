@@ -1,0 +1,26 @@
+import { cn } from '@/lib/utils/cn';
+
+/**
+ * A decision screen laid over the app shell (no tab bar on phones): full-bleed on phones, a card on a dimmed backdrop from tablets up.
+ * `main` carries the heading's landmark; callers render the <h1> inside.
+ */
+export function ModalPage({
+  children,
+  className,
+}: {
+  children: React.ReactNode;
+  className?: string;
+}) {
+  return (
+    <div className="bg-canvas fixed inset-0 z-40 flex overflow-y-auto md:items-center md:justify-center md:bg-[#939a93] md:p-6">
+      <main
+        className={cn(
+          'bg-canvas flex w-full flex-col gap-4 p-5 md:m-auto md:max-w-[440px] md:rounded-[28px] md:p-6',
+          className,
+        )}
+      >
+        {children}
+      </main>
+    </div>
+  );
+}

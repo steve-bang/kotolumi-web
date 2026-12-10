@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { formatClock, formatWait } from './format';
+import { formatAgo, formatBytes, formatClock, formatWait } from './format';
 
 const now = new Date('2026-12-10T00:00:00Z');
 const after = (h: number) => new Date(now.getTime() + h * 3_600_000);
@@ -56,5 +56,28 @@ describe('startOfLocalDay', () => {
     expect(startOfLocalDay('2026-12-01', 'America/New_York').toISOString()).toBe(
       '2026-12-01T05:00:00.000Z',
     );
+  });
+});
+
+describe('formatAgo', () => {
+  const at = (minutesAgo: number) => new Date(now.getTime() - minutesAgo * 60_000);
+  it('should pick the largest fitting unit', () => {
+    expect(formatAgo(at(0), now)).toBe('vừa xong');
+    expect(formatAgo(at(2), now)).toBe('2 phút trước');
+    expect(formatAgo(at(60), now)).toBe('1 giờ trước');
+    expect(formatAgo(at(60 * 23 + 59), now)).toBe('23 giờ trước');
+    expect(formatAgo(at(60 * 24 * 12), now)).toBe('12 ngày trước');
+  });
+  it('should treat a future time as just now', () => {
+    expect(formatAgo(after(1), now)).toBe('vừa xong');
+  });
+});
+
+describe('formatBytes', () => {
+  it('should scale from bytes to megabytes', () => {
+    expect(formatBytes(512)).toBe('512 B');
+    expect(formatBytes(18 * 1024)).toBe('18 KB');
+    expect(formatBytes(1)).toBe('1 B');
+    expect(formatBytes(1.5 * 1024 * 1024)).toBe('1.5 MB');
   });
 });

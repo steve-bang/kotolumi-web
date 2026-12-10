@@ -209,6 +209,7 @@ export function nextState(state: ItemState, correct: boolean, now: Date, interva
 - **Firestore chỉ chạy ở client:** import Firebase trong file client, tránh gọi lúc build. Khởi tạo một lần (singleton) trong `lib/firebase/app.ts`.
 - **Persistence:** bật khi khởi tạo Firestore, xử lý trường hợp nhiều tab và trình duyệt không hỗ trợ (tự động rơi về bộ nhớ). Hiển thị trạng thái đồng bộ nếu có thay đổi chưa gửi.
 - **Action URL của Firebase:** đặt trỏ về `/auth/action`. Trang đó đọc `mode` và `oobCode` rồi gọi đúng hàm (`verifyPasswordResetCode`, `confirmPasswordReset`, `applyActionCode`).
+- **Tài khoản (Giai đoạn 4):** mọi thao tác đăng ký/đăng nhập/đăng xuất/xóa đi qua `stores/session-actions.ts`; gọi Firebase Auth chỉ ở `lib/firebase/auth.ts`. Sao lưu: `lib/export` (schema zod, `schemaVersion` = 1, checksum sha256, hợp nhất `mergeData`) và `lib/repo/backup.repo.ts`. Cấu hình mới: `auth.*` (độ dài mật khẩu, số lần thử, phút khóa, giới hạn quên mật khẩu, phút đăng nhập gần đây) và `backup.remind_*`.
 - **Khách và đăng ký:** luôn kiểm tra `currentUser.isAnonymous` trước khi gọi `linkWithCredential`. Không tạo người dùng mới trùng.
 - **Dev và prod:** chọn dự án Firebase bằng biến môi trường, không có đoạn code riêng cho từng môi trường. Emulator chỉ bật khi `NEXT_PUBLIC_USE_EMULATOR=true`.
 

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { ButtonLink } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import type { AchievementStatus } from '@/lib/journey/achievements';
@@ -165,23 +166,17 @@ export function StudyCalendar({
   );
 }
 
-/** Guest reminder. The account and backup screens are not built yet, so the actions are inert. */
+/** Guest reminder: the two ways to keep progress safe (an account, or a file). */
 export function KeepProgress() {
   return (
     <section aria-label={copy.keepAria} className={cn(card, 'flex flex-col gap-3')}>
       <h2 className="m-0 text-lg font-semibold">{copy.keepTitle}</h2>
       <p className="text-ink-muted m-0 text-[13px] leading-relaxed">{copy.keepBody}</p>
       <div className="flex flex-wrap gap-2">
-        {[copy.createAccount, copy.backup].map((label) => (
-          <span
-            key={label}
-            aria-disabled="true"
-            className="text-ink-muted inline-flex h-11 items-center gap-1.5 rounded-[10px] border border-dashed border-[#9aa19b] px-4 text-sm font-semibold"
-          >
-            {label}
-            <span className="text-ink-faint text-[11px] font-normal">· {copy.comingSoon}</span>
-          </span>
-        ))}
+        <ButtonLink href={ROUTES.register}>{copy.createAccount}</ButtonLink>
+        <ButtonLink href={ROUTES.backup} variant="secondary">
+          {copy.backup}
+        </ButtonLink>
       </div>
       <Link
         href={ROUTES.settings}

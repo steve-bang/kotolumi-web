@@ -16,6 +16,7 @@ import { shiftDay, toLocalDate } from '@/lib/time/local-date';
 import { daysAway, weekdayOf } from '@/lib/habit/habit';
 import { hasSeen, seenKeys } from '@/lib/habit/seen-flag';
 import { recapWeekStart } from '@/lib/recap/model';
+import { backupReminderDays } from '@/lib/export/reminder';
 import { useHabit } from '@/stores/habit';
 import { useSessionStore } from '@/stores/session.store';
 import { useStreak } from '@/features/lesson/use-streak';
@@ -32,11 +33,31 @@ export function HomeScreen() {
       uid={session.uid}
       timeZone={session.profile.timeZone}
       goal={session.profile.dailyGoalMinutes}
+      isGuest={session.account.isGuest}
+      backupEvery={session.profile.backup?.remindEveryDays}
+      lastBackupAt={session.profile.backup?.lastBackupAt?.toDate()}
     />
   );
 }
 
-function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; goal: number }) {
+interface HomeContentProps {
+  uid: string;
+  timeZone: string;
+  goal: number;
+  isGuest: boolean;
+  /** The learner's own reminder interval in days (0 = off); unset falls back to config. */
+  backupEvery?: number;
+  lastBackupAt?: Date;
+}
+
+function HomeContent({
+  uid,
+  timeZone,
+  goal,
+  isGuest,
+  backupEvery,
+  lastBackupAt,
+}: HomeContentProps) {
   const [today] = useState(() => toLocalDate(new Date(), timeZone));
   const { state, retry } = useHomeData(uid, today);
   const streak = useStreak(uid, today, false);
@@ -54,6 +75,17 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
   useEffect(() => {
     if (comeback) router.replace(ROUTES.comeback); // the welcome screen marks itself as seen
   }, [comeback, router]);
+
+  const remindDefault = useConfig(CONFIG.backupRemindDefaultDays);
+  const backupDue = isGuest
+    ? backupReminderDays({
+        everyDays: backupEvery ?? remindDefault,
+        lastBackupDay: lastBackupAt ? toLocalDate(lastBackupAt, timeZone) : null,
+        sinceDay: ready?.activeDays[0] ?? null,
+        today,
+        hasProgress: (ready?.activeDays.length ?? 0) > 0,
+      })
+    : null;
 
   if (state.status === 'loading' || comeback) return <HomeSkeleton />;
   if (state.status === 'error')
@@ -124,6 +156,21 @@ function HomeContent({ uid, timeZone, goal }: { uid: string; timeZone: string; g
             className="border-brand text-brand-deep inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
           >
             {vi.recap.homeCardCta}
+          </Link>
+        </section>
+      )}
+
+      {backupDue !== null && (
+        <section
+          aria-label={vi.backup.reminderBanner(backupDue)}
+          className="bg-gold-bg text-gold-ink flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-[13px] leading-normal"
+        >
+          <strong className="text-sm">{vi.backup.reminderBanner(backupDue)}</strong>
+          <Link
+            href={ROUTES.backup}
+            className="border-gold-ink inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] bg-white px-4 text-sm font-semibold"
+          >
+            {vi.backup.reminderCta}
           </Link>
         </section>
       )}

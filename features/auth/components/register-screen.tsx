@@ -1,0 +1,153 @@
+'use client';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
+import { Button } from '@/components/ui/button';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Notice } from '@/components/ui/notice';
+import { TextField } from '@/components/ui/text-field';
+import { isAcceptablePassword, isValidEmail, normalizeEmail } from '@/lib/account/credentials';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
+import { vi } from '@/lib/copy/vi';
+import { sendResetEmail } from '@/lib/firebase/auth';
+import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { useOnline } from '@/lib/hooks/use-online';
+import { ROUTES } from '@/lib/routes';
+import { register, signInGoogle } from '@/stores/session-actions';
+import { useSessionStore } from '@/stores/session.store';
+import { AuthFrame, AuthHeading, linkClass } from './auth-frame';
+import { GoogleButton, OrDivider } from './google-button';
+import { PasswordMeter } from './password-meter';
+
+const copy = vi.auth;
+
+export function RegisterScreen() {
+  const router = useRouter();
+  const session = useSessionStore();
+  const online = useOnline();
+  const minLength = useConfig(CONFIG.authPasswordMinLength);
+
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
+  const [name, setName] = useState('');
+  const [agreed, setAgreed] = useState(false);
+  const [errors, setErrors] = useState<{ email?: string; password?: string; agree?: string }>({});
+  const [exists, setExists] = useState(false);
+  const [failure, setFailure] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+
+  const signedIn = session.status === 'ready' && !session.account.isGuest;
+  useEffect(() => {
+    if (signedIn) router.replace(ROUTES.account);
+  }, [signedIn, router]);
+
+  const submit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (busy) return;
+    const next = {
+      email: isValidEmail(email) ? undefined : copy.emailInvalid,
+      password: isAcceptablePassword(password, minLength) ? undefined : copy.register.passwordWeak,
+      agree: agreed ? undefined : copy.register.agreeRequired,
+    };
+    setErrors(next);
+    if (next.email || next.password || next.agree) return;
+
+    setBusy(true);
+    setExists(false);
+    setFailure(null);
+    const address = normalizeEmail(email);
+    try {
+      await register({ email: address, password, displayName: name.trim() });
+      router.replace(ROUTES.verify);
+    } catch (err) {
+      const e2 = mapFirebaseError(err);
+      if (e2.code === 'AUTH_EMAIL_EXISTS') {
+        // Say the same thing whether or not the address is taken, and point the owner to a reset.
+        setExists(true);
+        sendResetEmail(address).catch(() => undefined);
+      } else {
+        setFailure(vi.errors[e2.code]);
+      }
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const google = async () => {
+    if (busy) return;
+    setBusy(true);
+    setFailure(null);
+    try {
+      const outcome = await signInGoogle();
+      router.replace(outcome === 'needs-merge' ? ROUTES.merge : ROUTES.home);
+    } catch (err) {
+      const e2 = mapFirebaseError(err);
+      if (e2.code !== 'AUTH_CANCELLED') setFailure(copy.login.googleFail);
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <AuthFrame backHref={ROUTES.login}>
+      <AuthHeading title={copy.register.title} body={copy.register.body} />
+      <GoogleButton onClick={() => void google()} disabled={busy || !online} />
+      <OrDivider />
+      {!online && <Notice tone="warn">{copy.login.offline}</Notice>}
+      {failure && <Notice tone="danger">{failure}</Notice>}
+
+      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-3.5">
+        <TextField
+          label={copy.email}
+          type="email"
+          autoComplete="email"
+          placeholder={copy.emailPlaceholder}
+          value={email}
+          onChange={(e) => setEmail(e.target.value)}
+          error={errors.email}
+        >
+          {exists && <Notice tone="info">{copy.register.exists}</Notice>}
+        </TextField>
+        <TextField
+          label={copy.password}
+          type="password"
+          autoComplete="new-password"
+          placeholder={copy.register.passwordPlaceholder(minLength)}
+          value={password}
+          onChange={(e) => setPassword(e.target.value)}
+          error={errors.password}
+          toggleLabels={{ show: copy.showPassword, hide: copy.hidePassword }}
+        />
+        <PasswordMeter password={password} minLength={minLength} />
+        <TextField
+          label={copy.register.name}
+          autoComplete="given-name"
+          placeholder={copy.register.namePlaceholder}
+          maxLength={60}
+          value={name}
+          onChange={(e) => setName(e.target.value)}
+        />
+        <div>
+          <Checkbox checked={agreed} onChange={setAgreed} error={Boolean(errors.agree)}>
+            {copy.register.agree}{' '}
+            <span className="text-brand-deep underline">{copy.register.terms}</span>{' '}
+            {copy.register.and}{' '}
+            <span className="text-brand-deep underline">{copy.register.privacy}</span>
+          </Checkbox>
+          {errors.agree && <p className="text-danger-ink m-0 text-xs">{errors.agree}</p>}
+        </div>
+        <Button type="submit" size="lg" disabled={busy || !online}>
+          {busy ? copy.register.submitting : copy.register.submit}
+        </Button>
+      </form>
+
+      <p className="text-ink-muted m-0 text-center text-sm">
+        {copy.register.haveAccount}{' '}
+        <Link href={ROUTES.login} className={linkClass}>
+          {copy.register.login}
+        </Link>
+      </p>
+    </AuthFrame>
+  );
+}

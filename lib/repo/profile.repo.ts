@@ -32,7 +32,10 @@ function withLocalOnboarding(uid: string, profile: Profile): Profile {
 }
 
 export type ProfilePatch = Partial<
-  Pick<Profile, 'level' | 'scripts' | 'dailyGoalMinutes' | 'display' | 'habit'>
+  Pick<
+    Profile,
+    'displayName' | 'level' | 'scripts' | 'dailyGoalMinutes' | 'display' | 'habit' | 'backup'
+  >
 >;
 
 /** Saves a settings change. Do not await while offline; show `profile` right away. */

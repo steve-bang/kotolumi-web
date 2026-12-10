@@ -59,13 +59,17 @@ const chip = (on: boolean) =>
 export function HabitSettings() {
   const session = useSessionStore();
   if (session.status !== 'ready') return null; // <SessionGate> guarantees a ready session
-  return <HabitForm uid={session.uid} profile={session.profile} />;
+  return (
+    <HabitForm uid={session.uid} profile={session.profile} isGuest={session.account.isGuest} />
+  );
 }
 
 function HabitForm({
   uid,
   profile,
+  isGuest,
 }: {
+  isGuest: boolean;
   uid: string;
   profile: Extract<ReturnType<typeof useSessionStore.getState>, { status: 'ready' }>['profile'];
 }) {
@@ -243,6 +247,13 @@ function HabitForm({
           <Switch checked={false} onChange={() => {}} label={copy.email} disabled />
         </Row>
       </section>
+      <Link
+        href={isGuest ? ROUTES.backup : ROUTES.account}
+        className="border-line focus-visible:outline-brand flex min-h-14 items-center justify-between rounded-2xl border bg-white px-4 text-[15px] font-medium focus-visible:outline-2"
+      >
+        {isGuest ? vi.account.settingsLinkGuest : vi.account.settingsLink}
+        <span aria-hidden="true">›</span>
+      </Link>
     </main>
   );
 }

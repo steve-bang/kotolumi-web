@@ -4,7 +4,8 @@ import { vi } from '@/lib/copy/vi';
 import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { useSessionStore } from '@/stores/session.store';
-import { bootstrapSession } from './bootstrap';
+import { bootstrapSession } from '@/stores/session-bootstrap';
+import { SessionExpiredScreen } from './components/session-expired-screen';
 
 /** Renders children once a (guest or signed-in) user and profile exist. */
 export function SessionGate({ children }: { children: React.ReactNode }) {
@@ -26,10 +27,13 @@ export function SessionGate({ children }: { children: React.ReactNode }) {
     );
   }
   return (
-    <main aria-busy="true" className="mx-auto flex min-h-dvh max-w-[560px] flex-col gap-3.5 p-4">
-      <Skeleton className="h-2 w-full" />
-      <Skeleton className="mt-1.5 h-6 w-3/5" />
-      <Skeleton className="h-40 w-full rounded-[20px]" />
-    </main>
+    <>
+      <main aria-busy="true" className="mx-auto flex min-h-dvh max-w-[560px] flex-col gap-3.5 p-4">
+        <Skeleton className="h-2 w-full" />
+        <Skeleton className="mt-1.5 h-6 w-3/5" />
+        <Skeleton className="h-40 w-full rounded-[20px]" />
+      </main>
+      {state.status === 'expired' && <SessionExpiredScreen />}
+    </>
   );
 }

@@ -176,3 +176,33 @@ export function shiftIso(day: string, delta: number): string {
     .toISOString()
     .slice(0, 10);
 }
+
+const AUTH = 'http://127.0.0.1:9099/emulator/v1/projects/demo-kotolumi';
+
+/** The newest out-of-band action link the Auth emulator "emailed" to an address. */
+export async function latestActionLink(email: string, requestType: string): Promise<string> {
+  const res = await fetch(`${AUTH}/oobCodes`);
+  const json = (await res.json()) as {
+    oobCodes: { email: string; requestType: string; oobLink: string }[];
+  };
+  const hit = json.oobCodes
+    .filter((c) => c.email === email && c.requestType === requestType)
+    .at(-1);
+  if (!hit) throw new Error(`no ${requestType} email for ${email}`);
+  // The emulator builds the link against its own host; the app handles it on the hosting origin.
+  const url = new URL(hit.oobLink);
+  return `/auth/action/?${url.searchParams.toString()}`;
+}
+
+export const TEST_PASSWORD = 'matkhau123';
+
+/** Creates an account on the guest session through the Register screen. */
+export async function registerAccount(page: Page, email: string, password = TEST_PASSWORD) {
+  await page.goto('/register/');
+  await page.getByLabel('Email', { exact: true }).fill(email);
+  await page.getByLabel('Mật khẩu', { exact: true }).fill(password);
+  // The native checkbox is visually hidden behind its styled box: click the label's start.
+  await page.locator('label', { hasText: 'Tôi đồng ý' }).click({ position: { x: 6, y: 10 } });
+  await page.getByRole('button', { name: 'Tạo tài khoản' }).click();
+  await page.waitForURL(/\/verify\/$/);
+}

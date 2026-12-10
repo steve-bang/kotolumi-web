@@ -78,7 +78,7 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 |---|---|
 | Ôn tập có thêm bước "Hiện đáp án" | Thêm so với thiết kế |
 | Luyện tập mới có 2 chế độ (Nghe→chọn chữ, Nhìn chữ→cách đọc); thiếu "Ghép chữ với âm" và danh sách "Gần đây" | Làm sau |
-| Hành trình: hàng "Nghe" hiện "Chưa có dữ liệu"; nút Tạo tài khoản / Sao lưu ở thẻ khách chưa bấm được | Chờ màn auth (Giai đoạn 4) |
+| Hành trình: hàng "Nghe" hiện "Chưa có dữ liệu" | Chờ dữ liệu nghe |
 | Màn "Bạn đã làm được gì" (JourneyCanDo) | Chưa làm |
 | Bảo vệ chuỗi tính theo tuần (`streak.freeze_per_week`), không phải "tối đa 2 lần/tháng" như thiết kế; chưa đếm số lần đã dùng | Cần chốt lại quy tắc |
 | Comeback chỉ hiện biến thể "chuỗi mới" trừ khi có bảo vệ chuỗi | |
@@ -87,12 +87,26 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 | Nhắc qua email bị khoá (cần tài khoản); thông báo trình duyệt chỉ chạy khi app đang mở; lịch `.ics` là cách nhắc ngoài app | Push thật cần Functions (Giai đoạn 7) |
 | Banner "Hôm nay bạn chưa học" và thẻ Recap trên Home không có trong thiết kế | Thêm mới |
 
-### Giai đoạn 4 – Tài khoản, xuất nhập dữ liệu
-- Đăng ký (`linkWithCredential` từ khách), đăng nhập email và Google với thông báo lỗi trung tính, quên/đặt lại mật khẩu, xác minh email qua trang `/auth/action`, đăng xuất, phiên hết hạn.
-- **Thiết kế mới cần làm trước:** màn xác nhận lại mật khẩu (đổi mật khẩu, xóa tài khoản) và màn gộp/bỏ dữ liệu khách khi đăng nhập vào tài khoản đã có.
-- Xóa tài khoản (client xóa theo lô rồi `deleteUser`). Xuất JSON có `schemaVersion` và checksum, nhập có xem trước và báo lỗi rõ ràng.
-- Cấu hình: Email Enumeration Protection, mẫu email và action URL, chính sách mật khẩu, App Check.
-- **Nghiệm thu (M4):** khách đăng ký không mất tiến độ, đăng nhập máy khác thấy đúng dữ liệu, quên mật khẩu và xác minh email chạy qua giao diện của app, xóa tài khoản xóa sạch dữ liệu.
+### Giai đoạn 4 – Tài khoản, xuất nhập dữ liệu (đã làm xong phần code)
+Đã làm: đăng ký bằng `linkWithCredential` (giữ nguyên uid khách), đăng nhập email/Google với lỗi trung tính, khóa tạm sau N lần sai, quên/đặt lại mật khẩu, xác minh email qua `/auth/action`, đăng xuất (hỏi khi còn mục chưa đồng bộ), phiên hết hạn, gộp dữ liệu khách khi đăng nhập, màn Tài khoản, thẻ trạng thái đồng bộ ở sidebar, Sao lưu/Khôi phục (xem trước, lỗi rõ ràng, checksum), nhắc sao lưu trên Home, Xóa tài khoản (gõ XÓA, xác nhận lại đăng nhập nếu quá cũ). Test: unit, e2e (auth, backup/xóa), axe.
+
+| Khác thiết kế / chưa làm | Ghi chú |
+|---|---|
+| Không có "Đổi email" ở màn Verify và trong Tài khoản | Chưa làm |
+| Điều khoản / Chính sách chỉ là chữ gạch chân, chưa có trang | Giai đoạn 6 |
+| Đăng nhập Google chưa e2e được (popup); chỉ test ánh xạ lỗi | |
+| Hạn liên kết đặt lại lấy từ `auth.reset_link_minutes` (60, đúng thực tế Firebase) thay vì 30 trong thiết kế | |
+| Hộp xác nhận lại mật khẩu và hộp đổi mật khẩu chưa có thiết kế, dùng lại style dialog | Cần vẽ |
+| Danh sách thiết bị ở "Dữ liệu và đồng bộ" bỏ (Firebase không liệt kê được thiết bị nếu không có Functions) | |
+| Merge / Xóa / Khôi phục là lớp phủ toàn màn hình, không thấy app mờ phía sau | |
+| Trạng thái đồng bộ "lỗi" không đếm số lần thử; "Thử lại" chỉ xóa lỗi | |
+| Màn phiên hết hạn nằm trên khung chờ thay vì app bị làm mờ; chưa có e2e và chưa chụp ảnh | |
+| Tên tệp sao lưu `kotolumi-YYYY-MM-DD.json` (thiết kế ghi `nihongo-journey-`) | |
+| Khóa đăng nhập chỉ ở phía client (làm chậm, không phải bảo mật); Firebase vẫn tự giới hạn | |
+| Tài khoản khách bỏ không dùng sẽ tích lũy, cần dọn bằng job (xem tài liệu Firebase) | |
+| Cấu hình console (Email Enumeration Protection, mẫu email, action URL, App Check) chưa đặt, không phải code | Việc của bạn trên console |
+
+**Nghiệm thu (M4):** đăng ký giữ nguyên tiến độ (e2e), quên mật khẩu và xác minh email chạy qua giao diện (e2e), xóa tài khoản xóa sạch dữ liệu (e2e). Đăng nhập máy khác xem đúng dữ liệu: kiểm tra tay trên bản thật.
 
 ### Giai đoạn 5 – Nội dung đời thường
 Hub 3 nhóm (Biển hiệu, Thực đơn, Tên ga; Tên ga mở khóa theo quy tắc trong dữ liệu), các màn tình huống và kết quả, tiến độ lưu `realLife/{itemCode}`. Biển, thực đơn, tấm tên ga vẽ bằng code. Rà soát tiếng Nhật bắt buộc trước khi mở.

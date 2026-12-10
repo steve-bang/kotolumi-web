@@ -12,6 +12,15 @@ describe('mapFirebaseError', () => {
     expect(mapFirebaseError({ code: 'auth/wrong-password' }).code).toBe('AUTH_INVALID');
     expect(mapFirebaseError({ code: 'auth/user-not-found' }).code).toBe('AUTH_INVALID');
   });
+  it('should tell a taken email from a provider conflict and an expired link', () => {
+    expect(mapFirebaseError({ code: 'auth/email-already-in-use' }).code).toBe('AUTH_EMAIL_EXISTS');
+    expect(mapFirebaseError({ code: 'auth/credential-already-in-use' }).code).toBe(
+      'AUTH_PROVIDER_CONFLICT',
+    );
+    expect(mapFirebaseError({ code: 'auth/expired-action-code' }).code).toBe('AUTH_LINK_EXPIRED');
+    expect(mapFirebaseError({ code: 'auth/popup-closed-by-user' }).code).toBe('AUTH_CANCELLED');
+    expect(mapFirebaseError({ code: 'auth/user-token-expired' }).code).toBe('AUTH_SESSION_EXPIRED');
+  });
   it('should fall back to UNKNOWN and keep AppError as is', () => {
     expect(mapFirebaseError(new Error('x')).code).toBe('UNKNOWN');
     const a = new AppError('NOT_FOUND');

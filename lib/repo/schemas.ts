@@ -22,6 +22,13 @@ export const habitSchema = z.object({
   streakProtection: z.boolean().optional(),
 });
 
+/** Backup reminders: how often to nudge a guest, and when they last saved a file. */
+export const backupPrefsSchema = z.object({
+  /** 0 turns the reminder off; unset falls back to the Remote Config default. */
+  remindEveryDays: z.number().int().min(0).max(365).optional(),
+  lastBackupAt: ts.optional(),
+});
+
 export const profileSchema = z.object({
   schemaVersion: z.number().int().default(1),
   displayName: z.string().max(60).default(''),
@@ -32,6 +39,7 @@ export const profileSchema = z.object({
   dailyGoalMinutes: z.number().int().min(1).max(120).default(20),
   display: displaySchema.default({ romaji: true, furigana: true, autoPronounce: false }),
   habit: habitSchema.optional(),
+  backup: backupPrefsSchema.optional(),
   /** Set when the learner finishes (or skips) onboarding. */
   onboardedAt: ts.optional(),
   createdAt: ts.optional(),
@@ -48,10 +56,11 @@ export const itemSchema = z.object({
   lapses: z.number().int().min(0),
 });
 
-export const daySchema = z.object({
+export const dayDataSchema = z.object({
   lessons: z.number().int().min(0).default(0),
   reviews: z.number().int().min(0).default(0),
   minutes: z.number().min(0).default(0),
+  points: z.number().min(0).default(0),
 });
 
 export const progressSchema = z.object({

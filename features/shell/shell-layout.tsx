@@ -13,6 +13,7 @@ const SECTIONS: [string, NavId][] = [
   [ROUTES.review, 'review'],
   [ROUTES.journey, 'journey'],
   [ROUTES.settings, 'settings'],
+  [ROUTES.account, 'settings'],
 ];
 
 function activeNav(pathname: string): NavId {

@@ -1,0 +1,21 @@
+import { CONFIG, type ConfigKey } from './keys';
+
+/** Fallback values used when Remote Config is unavailable. The only place defaults live. */
+export const DEFAULTS = {
+  [CONFIG.practiceMinLearnedChars]: 5,
+  [CONFIG.reviewFirstIntervalHours]: 24,
+  [CONFIG.reviewLeitnerIntervalsDays]: [1, 3, 7, 14, 30],
+  [CONFIG.reviewSessionSize]: 20,
+  [CONFIG.uiToastDurationMs]: 4000,
+  [CONFIG.authResendCooldownSeconds]: 60,
+  [CONFIG.accountDeletionGraceDays]: 7,
+  [CONFIG.streakFreezePerWeek]: 1,
+  [CONFIG.featurePlacementTest]: false,
+  [CONFIG.featureRealLife]: true,
+} as const satisfies Record<ConfigKey, number | boolean | readonly number[]>;
+
+export type ConfigValue<K extends ConfigKey> = (typeof DEFAULTS)[K] extends readonly number[]
+  ? number[]
+  : (typeof DEFAULTS)[K] extends boolean
+    ? boolean
+    : number;

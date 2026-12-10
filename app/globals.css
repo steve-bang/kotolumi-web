@@ -1,0 +1,26 @@
+@import 'tailwindcss';
+
+/* Design tokens. Source of truth: design/canvas. Replace placeholders when tokens are extracted. */
+:root {
+  --background: #fbfaf7;
+  --foreground: #1f2430;
+  --primary: #3d5afe;
+  --muted: #6b7280;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-muted: var(--muted);
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

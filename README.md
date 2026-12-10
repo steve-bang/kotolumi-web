@@ -6,3 +6,15 @@ Thiết kế UI/UX cho Kotolumi, website học tiếng Nhật miễn phí (từ 
 - `design/generators/`: script Python sinh các màn hình, kèm logo trong `assets/`.
 
 Các con số trong thiết kế (thời gian toast, ngưỡng, số lần thử...) chỉ là giá trị mặc định, khi code hãy đọc từ cấu hình.
+
+## Phát triển
+
+```bash
+npm install
+cp .env.example .env.local   # điền cấu hình Firebase, hoặc đặt NEXT_PUBLIC_USE_EMULATOR=true
+npm run emulators            # Firebase Emulator (Auth + Firestore)
+npm run dev
+```
+
+Kiểm tra: `npm run lint && npm run typecheck && npm test && npm run test:rules && npm run build`.
+Quy ước và cấu trúc thư mục: [docs/conventions.md](docs/conventions.md). Kế hoạch: [docs/implementation-plan.md](docs/implementation-plan.md).

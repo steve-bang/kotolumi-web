@@ -58,7 +58,7 @@ export async function answerQuiz(page: Page, count = ANSWERS.length) {
 /** Walks the whole onboarding with the defaults and lands on the Ready screen. */
 export async function walkOnboardingToReady(page: Page) {
   await page.goto('/');
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   for (let i = 0; i < 4; i++) await page.getByRole('link', { name: 'Tiếp tục' }).click();
 }
 

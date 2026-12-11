@@ -82,6 +82,52 @@ export const vi = {
     startHere: 'Bắt đầu tại đây',
     opensLater: 'Mở dần',
     continueLearning: 'Vào học tiếp',
+    navHow: 'Cách học',
+    navRoadmap: 'Lộ trình',
+    navFaq: 'Hỏi đáp',
+    howTitle: 'Học đúng cách, nhớ lâu hơn',
+    howSub: 'Ba bước lặp lại mỗi ngày, mỗi bước chỉ vài phút.',
+    howStep: (n: number) => `BƯỚC ${n}`,
+    how: [
+      {
+        title: 'Học từng chút',
+        desc: 'Mỗi chữ hoặc từ mới có cách đọc, gợi ý dễ nhớ, ví dụ và giọng đọc. Bài ngắn, vài phút là xong.',
+      },
+      {
+        title: 'Luyện tập ngay',
+        desc: 'Sau mỗi bài là vài câu hỏi ngắn. Đúng sai hiện ngay, kèm giải thích để bạn hiểu vì sao.',
+      },
+      {
+        title: 'Ôn đúng lúc',
+        desc: 'Kotolumi nhắc bạn ôn lại những mục sắp quên theo lịch ngắt quãng, nên nhớ lâu mà không phải học dồn.',
+      },
+    ],
+    roadmapHeading: 'Lộ trình từ Hiragana đến N5',
+    roadmapNote: 'Học theo thứ tự: chặng sau mở khi bạn xong chặng trước. Nội dung được thêm dần.',
+    faqTitle: 'Câu hỏi thường gặp',
+    faq: [
+      {
+        q: 'Kotolumi có thật sự miễn phí không?',
+        a: 'Có. Toàn bộ bài học miễn phí và không có quảng cáo.',
+      },
+      {
+        q: 'Tôi có cần đăng ký tài khoản không?',
+        a: 'Không. Bạn học ngay với tư cách khách, tiến độ được lưu trên thiết bị. Tạo tài khoản sau để giữ tiến độ và học trên mọi thiết bị.',
+      },
+      {
+        q: 'Tôi đã biết một ít tiếng Nhật thì sao?',
+        a: 'Chọn “Mình đã biết một ít tiếng Nhật” để đặt trình độ ở bước đầu. Bài học vẫn đi theo thứ tự để bạn không hổng nền tảng.',
+      },
+      {
+        q: 'Có học được trên điện thoại không?',
+        a: 'Có. Kotolumi chạy ngay trên trình duyệt và được thiết kế cho cả điện thoại, máy tính bảng lẫn máy tính.',
+      },
+    ],
+    ctaTitle: 'Sẵn sàng bắt đầu chưa?',
+    ctaSub: 'Chỉ cần vài phút hôm nay là xong bài đầu tiên. Không cần đăng ký.',
+    footerNote: '© 2026 Kotolumi · Học tiếng Nhật miễn phí cho người Việt',
+    footerNav: 'Liên kết cuối trang',
+    login: 'Đăng nhập',
   },
   onboarding: {
     appName: 'Kotolumi',

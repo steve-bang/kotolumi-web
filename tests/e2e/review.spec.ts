@@ -33,7 +33,7 @@ test('review is empty before anything is learned', async ({ page }) => {
 
 test('finishing a lesson puts its characters into the review queue', async ({ page }) => {
   await onboard(page);
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   await finishLearnStep(page);
   await answerQuiz(page);
   await expect(page.getByRole('heading', { name: 'Hoàn thành bài học!' })).toBeVisible();

@@ -31,7 +31,7 @@ test('the journey starts empty and points at the first lesson', async ({ page })
 
 test('finishing a lesson earns points and shows up on the journey', async ({ page }) => {
   await onboard(page);
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   await finishLearnStep(page);
   await answerQuiz(page);
   await expect(page.getByRole('heading', { name: 'Hoàn thành bài học!' })).toBeVisible();

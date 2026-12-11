@@ -19,7 +19,7 @@ test('new learner starts from the landing page and the choices are saved', async
   await page.goto('/');
   await expect.poll(() => new URL(page.url()).pathname).toBe('/');
   await expect(page.getByRole('heading', { name: 'Học tiếng Nhật từ số 0 đến N5' })).toBeVisible();
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
 
   // Step 1: level, with "new" recommended and preselected
   await expect(page.getByRole('list', { name: 'Bước 1 trên 5' })).toBeVisible();
@@ -65,7 +65,7 @@ test('new learner starts from the landing page and the choices are saved', async
 
 test('skipping keeps the defaults and starts the first lesson', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   await page.getByRole('link', { name: 'Bỏ qua' }).click();
   await expect(page.getByText('15–20 phút mỗi ngày')).toBeVisible();
   await expect(page.getByText('Romaji bật · Furigana bật')).toBeVisible();
@@ -76,7 +76,7 @@ test('skipping keeps the defaults and starts the first lesson', async ({ page })
 
 test('back from a step returns to the previous one', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   await page.getByRole('link', { name: 'Quay lại' }).click();
   await expect(page.getByRole('heading', { name: 'Học tiếng Nhật từ số 0 đến N5' })).toBeVisible();
 });
@@ -90,7 +90,7 @@ test('onboarded learner goes straight to Home; unfinished one is sent back', asy
   await expect(page).toHaveURL(/\/home\/$/);
   // The landing page itself never redirects; on a device that has learned before it offers Home.
   await page.goto('/');
-  await page.getByRole('link', { name: 'Vào học tiếp' }).click();
+  await page.getByRole('link', { name: 'Vào học tiếp' }).first().click();
   await expect(page).toHaveURL(/\/home\/$/);
 });
 
@@ -131,7 +131,7 @@ test('Back from the first lesson does not return to the onboarding summary', asy
 test('first-run Home starts the first lesson', async ({ page }) => {
   await walkOnboardingToReady(page);
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
   await expect(page).toHaveURL(/\/lesson\/lesson\.hira-k\/$/);
 });
 
@@ -228,7 +228,10 @@ test('onboarding and app screens have no accessibility violations', async ({ pag
     'Chọn cách hiển thị',
     'Bạn đã sẵn sàng!',
   ]) {
-    await page.getByRole('link', { name: /^(Bắt đầu học|Tiếp tục)$/ }).click();
+    await page
+      .getByRole('link', { name: /^(Bắt đầu học|Tiếp tục)$/ })
+      .first()
+      .click();
     await expect(page.getByRole('heading', { name: heading })).toBeVisible();
     await scan();
   }

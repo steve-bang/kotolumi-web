@@ -80,12 +80,16 @@ function Hero() {
 }
 
 /** "Lộ trình của bạn" card shown beside the pitch on wide screens. */
-function RoadmapPreview() {
+function RoadmapPreview({ id }: { id?: string }) {
   const { state } = useRoadmapContent();
   if (state.status !== 'ready') return null;
   const phases = state.data.phases;
   return (
-    <section aria-label={copy.roadmapTitle} className="border-line rounded-3xl border bg-white p-6">
+    <section
+      id={id}
+      aria-label={copy.roadmapTitle}
+      className="border-line rounded-3xl border bg-white p-6"
+    >
       <h2 className="m-0 text-lg font-semibold">{copy.roadmapTitle}</h2>
       <p className="text-ink-muted mt-1 mb-4 text-[13px]">{copy.roadmapSub(phases.length)}</p>
       <ol className="m-0 flex list-none flex-col gap-2 p-0">
@@ -123,106 +127,238 @@ function RoadmapPreview() {
 
 const noSubscribe = () => () => {};
 
+const sectionH2 = 'm-0 text-[26px] leading-tight font-bold lg:text-4xl';
+
+function HowSection() {
+  return (
+    <section
+      id="how"
+      aria-labelledby="how-h"
+      className="border-line -mx-5 border-y bg-white px-5 py-10 lg:-mx-10 lg:px-10 lg:py-[72px]"
+    >
+      <div className="mx-auto flex max-w-[1184px] flex-col gap-5 lg:gap-8">
+        <div className="flex flex-col gap-1.5">
+          <h2 id="how-h" className={sectionH2}>
+            {copy.howTitle}
+          </h2>
+          <p className="text-ink-muted m-0 text-[15px] leading-relaxed lg:text-[17px]">
+            {copy.howSub}
+          </p>
+        </div>
+        <ol className="m-0 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3">
+          {copy.how.map((h, i) => (
+            <li
+              key={h.title}
+              className="border-line flex flex-col gap-2 rounded-3xl border bg-white p-6"
+            >
+              <span className="text-brand-deep text-xs font-bold tracking-[0.08em]">
+                {copy.howStep(i + 1)}
+              </span>
+              <h3 className="m-0 text-xl font-bold">{h.title}</h3>
+              <p className="text-ink-muted m-0 text-[15px] leading-relaxed">{h.desc}</p>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  );
+}
+
+function FaqSection() {
+  return (
+    <section
+      id="faq"
+      aria-labelledby="faq-h"
+      className="border-line -mx-5 border-t bg-white px-5 py-10 lg:-mx-10 lg:px-10 lg:py-[72px]"
+    >
+      <div className="mx-auto flex max-w-[820px] flex-col gap-5 lg:gap-7">
+        <h2 id="faq-h" className={cn(sectionH2, 'lg:text-center')}>
+          {copy.faqTitle}
+        </h2>
+        <div className="flex flex-col gap-2.5">
+          {copy.faq.map((f, i) => (
+            <details
+              key={f.q}
+              open={i === 0}
+              className="border-line rounded-2xl border bg-white px-5"
+            >
+              <summary className="focus-visible:outline-brand flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold focus-visible:outline-2 [&::-webkit-details-marker]:hidden">
+                {f.q}
+              </summary>
+              <p className="text-ink-muted mt-0 mb-4 text-[15px] leading-relaxed">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function FinalCta({ returning }: { returning: boolean }) {
+  return (
+    <section
+      aria-labelledby="cta-h"
+      className="bg-brand-deep -mx-5 px-5 py-12 text-white lg:-mx-10 lg:px-10 lg:py-[72px]"
+    >
+      <div className="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-6">
+        <div className="flex flex-col gap-2 lg:max-w-xl">
+          <h2 id="cta-h" className={sectionH2}>
+            {copy.ctaTitle}
+          </h2>
+          <p className="text-brand-tint m-0 text-[15px] leading-relaxed lg:text-[17px]">
+            {copy.ctaSub}
+          </p>
+        </div>
+        <Link
+          href={returning ? ROUTES.home : ROUTES.onboarding.level}
+          className="text-brand-deep focus-visible:outline-brand-tint inline-flex h-[54px] w-full items-center justify-center rounded-xl bg-white px-7 text-base font-semibold focus-visible:outline-2 lg:w-auto"
+        >
+          {returning ? copy.continueLearning : copy.start}
+        </Link>
+      </div>
+    </section>
+  );
+}
+
+function SiteFooter() {
+  return (
+    <footer className="border-line -mx-5 border-t px-5 lg:-mx-10 lg:px-10">
+      <div className="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-x-6 gap-y-1 py-5">
+        <span className="text-ink-muted text-sm">{copy.footerNote}</span>
+        <nav aria-label={copy.footerNav}>
+          <Link href={ROUTES.login} className={cn(loginLink, 'no-underline')}>
+            {copy.login}
+          </Link>
+        </nav>
+      </div>
+    </footer>
+  );
+}
+
 export function LandingScreen() {
   const setLevel = useOnboardingStore((s) => s.setLevel);
   // The page never signs anyone in, so "has learned here before" comes from this device only.
   const returning = useSyncExternalStore(noSubscribe, hasOnboardedHere, () => false);
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-[1184px] flex-col px-5 lg:px-10">
-      <header className="flex items-center justify-between gap-2.5 pt-3 lg:py-6">
-        <div className="flex items-center gap-2.5">
-          <Image
-            src="/brand/mark.png"
-            alt=""
-            width={36}
-            height={29}
-            className="size-9 object-contain"
-          />
-          <span className="text-base font-semibold">{vi.onboarding.appName}</span>
-        </div>
-        <Link href={ROUTES.login} className={cn(loginLink, 'hidden font-medium lg:inline-flex')}>
-          {copy.haveAccount}
-        </Link>
-      </header>
-
-      <div className="flex flex-1 flex-col lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
-        <main className="flex flex-1 flex-col gap-4 pt-4 pb-2 lg:flex-none lg:gap-6">
-          <div className="lg:hidden">
-            <Hero />
+    <div className="mx-auto flex w-full max-w-[1184px] flex-col px-5 lg:px-10">
+      <div className="flex min-h-dvh flex-col">
+        <header className="flex items-center justify-between gap-2.5 pt-3 lg:py-6">
+          <div className="flex items-center gap-2.5">
+            <Image
+              src="/brand/mark.png"
+              alt=""
+              width={36}
+              height={29}
+              className="size-9 object-contain"
+            />
+            <span className="text-base font-semibold">{vi.onboarding.appName}</span>
           </div>
-          <span className="bg-brand-tint text-brand-deep hidden w-fit rounded-full px-3 py-1.5 text-[13px] font-semibold lg:block">
-            {copy.badge}
-          </span>
-          <div>
-            <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:hidden">
-              {copy.title}
-            </h1>
-            <h1 className="m-0 hidden text-5xl leading-[1.15] font-bold tracking-[-0.02em] lg:block">
-              {copy.titleDesktop}
-            </h1>
-            <p className="text-ink-muted mt-2 mb-0 text-[15px] leading-normal lg:text-lg">
-              {copy.sub}
-            </p>
-          </div>
-          <Perks />
-          <div className="hidden gap-3 lg:flex">
-            {returning ? (
-              <ButtonLink
-                href={ROUTES.home}
-                className="h-[54px] min-w-[200px] rounded-xl text-base"
+          <nav aria-label="Điều hướng chính" className="hidden items-center gap-5 lg:flex">
+            {[
+              ['#how', copy.navHow],
+              ['#roadmap', copy.navRoadmap],
+              ['#faq', copy.navFaq],
+            ].map(([href, label]) => (
+              <a
+                key={href}
+                href={href}
+                className="focus-visible:outline-brand inline-flex h-11 items-center text-[15px] font-medium focus-visible:outline-2"
               >
-                {copy.continueLearning}
-              </ButtonLink>
-            ) : (
-              <>
+                {label}
+              </a>
+            ))}
+          </nav>
+          <Link href={ROUTES.login} className={cn(loginLink, 'hidden font-medium lg:inline-flex')}>
+            {copy.haveAccount}
+          </Link>
+        </header>
+
+        <div className="flex flex-1 flex-col lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
+          <main className="flex flex-1 flex-col gap-4 pt-4 pb-2 lg:flex-none lg:gap-6">
+            <div className="lg:hidden">
+              <Hero />
+            </div>
+            <span className="bg-brand-tint text-brand-deep hidden w-fit rounded-full px-3 py-1.5 text-[13px] font-semibold lg:block">
+              {copy.badge}
+            </span>
+            <div>
+              <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:hidden">
+                {copy.title}
+              </h1>
+              <h1 className="m-0 hidden text-5xl leading-[1.15] font-bold tracking-[-0.02em] lg:block">
+                {copy.titleDesktop}
+              </h1>
+              <p className="text-ink-muted mt-2 mb-0 text-[15px] leading-normal lg:text-lg">
+                {copy.sub}
+              </p>
+            </div>
+            <Perks />
+            <div className="hidden gap-3 lg:flex">
+              {returning ? (
                 <ButtonLink
-                  href={ROUTES.onboarding.level}
+                  href={ROUTES.home}
                   className="h-[54px] min-w-[200px] rounded-xl text-base"
                 >
-                  {copy.start}
+                  {copy.continueLearning}
                 </ButtonLink>
-                <Link
-                  href={ROUTES.onboarding.level}
-                  onClick={() => setLevel('some')}
-                  className={buttonClass({
-                    variant: 'secondary',
-                    className: 'h-[54px] rounded-xl text-base',
-                  })}
-                >
-                  {copy.knowSome}
-                </Link>
-              </>
-            )}
+              ) : (
+                <>
+                  <ButtonLink
+                    href={ROUTES.onboarding.level}
+                    className="h-[54px] min-w-[200px] rounded-xl text-base"
+                  >
+                    {copy.start}
+                  </ButtonLink>
+                  <Link
+                    href={ROUTES.onboarding.level}
+                    onClick={() => setLevel('some')}
+                    className={buttonClass({
+                      variant: 'secondary',
+                      className: 'h-[54px] rounded-xl text-base',
+                    })}
+                  >
+                    {copy.knowSome}
+                  </Link>
+                </>
+              )}
+            </div>
+          </main>
+          <div className="hidden lg:block">
+            <RoadmapPreview />
           </div>
-        </main>
-        <div className="hidden lg:block">
-          <RoadmapPreview />
         </div>
-      </div>
 
-      <footer className="mx-auto flex w-full max-w-[480px] flex-col gap-1 pt-2 pb-4 lg:hidden">
-        {returning ? (
-          <ButtonLink size="lg" href={ROUTES.home} className="h-[54px]">
-            {copy.continueLearning}
-          </ButtonLink>
-        ) : (
-          <>
-            <ButtonLink size="lg" href={ROUTES.onboarding.level} className="h-[54px]">
-              {copy.start}
+        <footer className="mx-auto flex w-full max-w-[480px] flex-col gap-1 pt-2 pb-4 lg:hidden">
+          {returning ? (
+            <ButtonLink size="lg" href={ROUTES.home} className="h-[54px]">
+              {copy.continueLearning}
             </ButtonLink>
-            <Link
-              href={ROUTES.onboarding.level}
-              onClick={() => setLevel('some')}
-              className="text-brand-deep flex h-11 items-center justify-center text-sm font-semibold"
-            >
-              {copy.knowSome}
-            </Link>
-          </>
-        )}
-        <Link href={ROUTES.login} className={cn(loginLink, 'justify-center lg:hidden')}>
-          {copy.haveAccount}
-        </Link>
-      </footer>
+          ) : (
+            <>
+              <ButtonLink size="lg" href={ROUTES.onboarding.level} className="h-[54px]">
+                {copy.start}
+              </ButtonLink>
+              <Link
+                href={ROUTES.onboarding.level}
+                onClick={() => setLevel('some')}
+                className="text-brand-deep flex h-11 items-center justify-center text-sm font-semibold"
+              >
+                {copy.knowSome}
+              </Link>
+            </>
+          )}
+          <Link href={ROUTES.login} className={cn(loginLink, 'justify-center lg:hidden')}>
+            {copy.haveAccount}
+          </Link>
+        </footer>
+      </div>
+      <HowSection />
+      <div className="py-10 lg:hidden">
+        <RoadmapPreview />
+      </div>
+      <FaqSection />
+      <FinalCta returning={returning} />
+      <SiteFooter />
     </div>
   );
 }

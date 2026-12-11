@@ -15,7 +15,7 @@ export function BottomNav({ active }: { active: NavId }) {
             key={item.id}
             item={item}
             active={on}
-            className="relative flex min-w-11 flex-1 flex-col items-center justify-center gap-1 text-[11px]"
+            className="relative flex min-w-0 flex-1 flex-col items-center justify-center gap-1 text-[11px]"
             activeClassName="font-semibold text-brand-deep"
             idleClassName="font-medium text-ink-muted"
           >

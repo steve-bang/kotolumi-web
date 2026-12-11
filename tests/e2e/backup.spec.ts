@@ -107,3 +107,12 @@ test('deleting the account needs the word XÓA and wipes the data', async ({ pag
   await expect.poll(() => readDoc(`users/${uid}`), { timeout: 15_000 }).toBeNull();
   expect(await listDocs(`users/${uid}/progress`)).toEqual([]);
 });
+
+test('the backup page has no accessibility violations, including the file picker', async ({
+  page,
+}) => {
+  await onboard(page);
+  await page.goto('/account/backup/');
+  await expect(page.getByLabel('Chọn tệp sao lưu để khôi phục')).toHaveCount(1);
+  expect((await new AxeBuilder({ page }).analyze()).violations).toEqual([]);
+});

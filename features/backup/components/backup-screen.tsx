@@ -166,6 +166,7 @@ function BackupContent({
       type="file"
       accept=".json,application/json"
       data-testid="backup-file"
+      aria-label={copy.fileInputLabel}
       className="sr-only"
       tabIndex={-1}
       onChange={(e) => {

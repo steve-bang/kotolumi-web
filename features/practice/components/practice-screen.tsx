@@ -73,11 +73,15 @@ function PracticeContent({
   const pool = useMemo(() => learnedCodes(data), [data]);
   const mastered = data.items.filter((i) => i.box >= boxCount).length;
   if (pool.length < minChars) {
-    const lessonHref =
-      roadmap.state.status === 'ready' && roadmap.state.data.next
-        ? ROUTES.lesson(roadmap.state.data.next.entry.code)
-        : ROUTES.roadmap;
-    return <PracticeEmpty learned={pool.length} min={minChars} lessonHref={lessonHref} />;
+    const next = roadmap.state.status === 'ready' ? roadmap.state.data.next : undefined;
+    return (
+      <PracticeEmpty
+        learned={pool.length}
+        min={minChars}
+        lessonHref={next ? ROUTES.lesson(next.entry.code) : ROUTES.roadmap}
+        hasNextLesson={!!next}
+      />
+    );
   }
 
   // Questions are drawn once, here, so re-renders of the session never reshuffle them.

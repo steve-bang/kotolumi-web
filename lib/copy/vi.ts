@@ -295,6 +295,7 @@ export const vi = {
       `Cần học ít nhất ${min} chữ để tạo phiên luyện. Bạn đã học ${learned} / ${min} chữ.`,
     emptyNote: (min: number) => `Ngưỡng ${min} chữ là giá trị cấu hình.`,
     continueLesson: 'Học tiếp bài hiện tại',
+    toRoadmap: 'Xem lộ trình',
   },
   recap: {
     kicker: (from: string, to: string) => `TỔNG KẾT TUẦN · ${from}–${to}`,
@@ -305,7 +306,7 @@ export const vi = {
           ? 'Một tuần khá tốt!'
           : activeDays >= 1
             ? 'Bạn đã bắt đầu rồi!'
-            : 'Tuần này chưa có buổi học nào',
+            : 'Tuần qua chưa có buổi học nào',
     close: 'Đóng',
     daysAria: 'Số ngày học',
     daysOf: ' / 7 ngày',
@@ -461,6 +462,7 @@ export const vi = {
     cardAria: 'Thẻ ôn tập',
     exit: 'Thoát phiên ôn',
     progressAria: 'Tiến độ phiên ôn',
+    sessionTitle: 'Phiên ôn tập',
     question: 'Chữ này đọc là gì?',
     listen: (romaji: string) => `Phát âm ${romaji}`,
     reveal: 'Hiện đáp án',
@@ -708,6 +710,7 @@ export const vi = {
     download: 'Tải bản sao lưu',
     restore: 'Khôi phục từ tệp',
     pickFile: 'Chọn tệp .json',
+    fileInputLabel: 'Chọn tệp sao lưu để khôi phục',
     remind: 'Nhắc tôi sao lưu',
     remindHint: 'Hiện một dòng nhắc trên trang chủ khi đến hạn',
     remindOff: 'Tắt',

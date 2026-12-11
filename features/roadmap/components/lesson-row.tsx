@@ -79,7 +79,7 @@ export function LessonRow({ lesson }: { lesson: LessonView }) {
         </svg>
       </span>
       <span className="min-w-0 flex-1">
-        <span lang="ja" className="font-jp block text-[15px] font-semibold">
+        <span lang="ja" className="font-jp block text-[15px] font-semibold text-balance">
           {lesson.entry.title}
         </span>
         <span className="text-ink-muted block text-[11px]">{p.meta}</span>

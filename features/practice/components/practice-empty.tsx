@@ -9,10 +9,13 @@ export function PracticeEmpty({
   learned,
   min,
   lessonHref,
+  hasNextLesson,
 }: {
   learned: number;
   min: number;
   lessonHref: string;
+  /** False when no lesson is left, so `lessonHref` points at the roadmap. */
+  hasNextLesson: boolean;
 }) {
   return (
     <main className="mx-auto flex min-h-[calc(100dvh-72px)] w-full max-w-[480px] flex-col gap-3 px-4 pt-5 pb-4 md:min-h-dvh">
@@ -43,7 +46,7 @@ export function PracticeEmpty({
       </div>
       <div className="flex-1" />
       <Link href={lessonHref} className={buttonClass({ size: 'lg' })}>
-        {copy.continueLesson}
+        {hasNextLesson ? copy.continueLesson : copy.toRoadmap}
       </Link>
     </main>
   );

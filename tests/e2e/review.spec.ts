@@ -182,3 +182,11 @@ test('leaving a review half-way still counts the day, its points and the rated c
       points: { integerValue: '4' }, // two cards, two points each
     });
 });
+
+test('the review session has a page heading on phones', async ({ page }) => {
+  await onboard(page);
+  const uid = await firstUid();
+  await seedItems(uid, ['hira.ka'], new Date(Date.now() - 3_600_000).toISOString());
+  await page.goto('/review/');
+  await expect(page.getByRole('heading', { level: 1, name: 'Phiên ôn tập' })).toHaveCount(1);
+});

@@ -66,7 +66,7 @@ export function ActivePhase({ view }: { view: PhaseView }) {
       <div className="flex items-center gap-3">
         <Badge n={phase.number} tone="active" />
         <div className="min-w-0 flex-1">
-          <h2 className="m-0 text-base font-semibold">{phase.title}</h2>
+          <h2 className="m-0 text-base font-semibold [overflow-wrap:anywhere]">{phase.title}</h2>
           <div className="text-ink-muted mt-0.5 text-xs">
             {total !== null ? copy.inProgress(doneCount, total) : copy.writing}
           </div>
@@ -120,7 +120,7 @@ export function CollapsedPhase({ view }: { view: PhaseView }) {
     >
       <Badge n={phase.number} tone="idle" />
       <div className="min-w-0 flex-1">
-        <h2 className="m-0 text-sm font-semibold">{phase.title}</h2>
+        <h2 className="m-0 text-sm font-semibold [overflow-wrap:anywhere]">{phase.title}</h2>
         <div className="text-ink-muted mt-0.5 text-xs">{meta}</div>
       </div>
       <Icon d={done ? 'M5 12l5 5 9-10' : LOCK_ICON} size={16} stroke="#5f6962" />

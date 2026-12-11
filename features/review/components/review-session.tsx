@@ -91,6 +91,7 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
 
   return (
     <div className="bg-canvas md:border-line fixed inset-0 z-20 flex flex-col md:static md:z-auto md:gap-[18px] md:rounded-3xl md:border md:bg-white md:p-6">
+      <h1 className="sr-only md:hidden">{vi.review.sessionTitle}</h1>
       <header className="flex items-center gap-2 py-2 pr-4 pl-2 md:p-0">
         <Link
           href={ROUTES.home}

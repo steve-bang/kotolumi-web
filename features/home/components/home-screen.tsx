@@ -132,7 +132,7 @@ function HomeContent({
 
   return (
     <main className="mx-auto flex w-full max-w-[640px] flex-col gap-3 p-4 md:mx-0 md:gap-5 md:p-8">
-      <header className="flex items-start justify-between gap-2 pt-1">
+      <header className="flex flex-wrap items-start justify-between gap-2 pt-1">
         <div>
           <p lang="ja" className="text-brand-strong m-0 text-[13px] font-medium">
             {firstRun ? copy.firstRun : copy.welcomeBack}
@@ -225,9 +225,9 @@ function HomeContent({
       {realLifeOn && (
         <section
           aria-label={vi.realLife.entryTitle}
-          className="border-line flex items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5"
+          className="border-line flex flex-wrap items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5"
         >
-          <div>
+          <div className="min-w-0 flex-1 basis-40">
             <div className="text-[15px] font-semibold">{vi.realLife.entryTitle}</div>
             <div className="text-ink-muted mt-0.5 text-xs">{vi.realLife.entryBody}</div>
           </div>

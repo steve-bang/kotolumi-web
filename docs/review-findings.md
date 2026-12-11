@@ -101,12 +101,12 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 
 ## Phát hiện
 
-- **L2-1 (Khó hiểu, truy cập).** Trang Sao lưu: ô chọn tệp ẩn (`data-testid="backup-file"`) không có nhãn, axe báo `label` (WCAG A). Tính năng đang ẩn sau cờ `feature.backup` nên chưa ảnh hưởng người dùng; cần sửa trước khi bật cờ.
-- **L2-2 (Khó hiểu, nội dung).** Tổng kết tuần khi chưa học buổi nào ghi "Tuần này chưa có buổi học nào", trong khi trang tổng kết tuần vừa qua. Nên là "Tuần qua chưa có buổi học nào".
-- **L2-3 (Nhỏ, truy cập).** Ở 320px và chữ 200%, thanh điều hướng dưới tràn ngang (mục "Ôn tập" ra ngoài màn hình) trên mọi trang có thanh này. Home (chip chuỗi, nút "Khám phá") và đầu trang Ôn tập cũng tràn.
-- **L2-4 (Nhỏ).** Lộ trình ở 360px: dãy "か・き・く・け・こ" xuống dòng và để chữ "こ" đứng một mình.
-- **L2-5 (Nhỏ).** Luyện tập khi chưa đủ chữ có nút "Học tiếp bài hiện tại"; khi không còn bài kế tiếp nút dẫn về Lộ trình, nhãn không khớp đích.
-- **L2-6 (Nhỏ).** Màn phiên Ôn tập và Luyện tập không có tiêu đề h1 (không vi phạm WCAG A/AA).
+- **L2-1 (Khó hiểu, truy cập). Đã sửa (2026-12-11): ô chọn tệp có nhãn "Chọn tệp sao lưu để khôi phục", thêm test axe cho trang.** Trang Sao lưu: ô chọn tệp ẩn (`data-testid="backup-file"`) không có nhãn, axe báo `label` (WCAG A). Tính năng đang ẩn sau cờ `feature.backup` nên chưa ảnh hưởng người dùng; cần sửa trước khi bật cờ.
+- **L2-2 (Khó hiểu, nội dung). Đã sửa: "Tuần qua chưa có buổi học nào".** Tổng kết tuần khi chưa học buổi nào ghi "Tuần này chưa có buổi học nào", trong khi trang tổng kết tuần vừa qua. Nên là "Tuần qua chưa có buổi học nào".
+- **L2-3 (Nhỏ, truy cập). Đã sửa: thanh điều hướng dưới bỏ `min-w-11` (rem), Home cho phép xuống dòng ở đầu trang và thẻ "Nhật Bản đời thường", tên Phase xuống dòng được. Test mới `reflow.spec.ts` kiểm tra 6 trang ở 320px với chữ gốc 200%. Cỡ chữ cố định theo px (11–15px) vẫn không phóng theo cài đặt trình duyệt, chưa xử lý.** Ở 320px và chữ 200%, thanh điều hướng dưới tràn ngang (mục "Ôn tập" ra ngoài màn hình) trên mọi trang có thanh này. Home (chip chuỗi, nút "Khám phá") và đầu trang Ôn tập cũng tràn.
+- **L2-4 (Nhỏ). Đã sửa: tên bài dùng `text-balance`, dãy chữ chia đều các dòng.** Lộ trình ở 360px: dãy "か・き・く・け・こ" xuống dòng và để chữ "こ" đứng một mình.
+- **L2-5 (Nhỏ). Đã sửa: khi không còn bài kế tiếp nút ghi "Xem lộ trình".** Luyện tập khi chưa đủ chữ có nút "Học tiếp bài hiện tại"; khi không còn bài kế tiếp nút dẫn về Lộ trình, nhãn không khớp đích.
+- **L2-6 (Nhỏ). Đã sửa một phần: phiên Ôn tập trên điện thoại có h1 ẩn "Phiên ôn tập". Phiên Luyện tập vốn đã có h1 (câu hỏi), phát hiện ban đầu về Luyện tập không chính xác.** Màn phiên Ôn tập và Luyện tập không có tiêu đề h1 (không vi phạm WCAG A/AA).
 
 ## Đã tốt (ghi nhận)
 

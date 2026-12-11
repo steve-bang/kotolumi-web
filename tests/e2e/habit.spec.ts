@@ -247,3 +247,9 @@ test('Back in settings returns to the page the learner came from', async ({ page
   await page.getByRole('link', { name: 'Quay lại' }).click();
   await expect(page).toHaveURL(/\/journey\/$/);
 });
+
+test('a recap of a week without lessons talks about the past week', async ({ page }) => {
+  await onboard(page);
+  await page.goto('/recap/');
+  await expect(page.getByRole('heading', { name: 'Tuần qua chưa có buổi học nào' })).toBeVisible();
+});

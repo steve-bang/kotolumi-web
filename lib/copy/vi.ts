@@ -1,5 +1,10 @@
 /** All user-facing strings that are errors/toasts/key labels live here (add other locales later). */
 export const vi = {
+  syncFailed: {
+    message:
+      'Chưa lưu được tiến độ lên máy chủ. Bạn vẫn học tiếp được, tiến độ vẫn nằm trên máy này.',
+    dismiss: 'Đóng',
+  },
   shell: { offline: 'Không có kết nối. Tiến độ lưu trên máy và sẽ đồng bộ khi có mạng.' },
   common: { retry: 'Thử lại', back: 'Quay lại', continue: 'Tiếp tục', skip: 'Bỏ qua' },
   nav: {

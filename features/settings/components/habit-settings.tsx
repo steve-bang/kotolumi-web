@@ -19,7 +19,7 @@ import {
   requestNotificationPermission,
   type NotificationSupport,
 } from '@/lib/habit/notifications';
-import { showToast } from '@/stores/toast.store';
+import { showToast, useToastStore } from '@/stores/toast.store';
 import { syncInBackground, updateProfile, type ProfilePatch } from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
 import { toLocalDate } from '@/lib/time/local-date';
@@ -91,14 +91,16 @@ function HabitForm({
   const save = (patch: ProfilePatch, message: string = vi.toast.habitSaved) => {
     const { profile: next, write } = updateProfile(uid, profile, patch);
     updateSessionProfile(next);
-    syncInBackground(write, () =>
+    syncInBackground(write, () => {
+      // A failed write must not leave "saved" on screen.
+      useToastStore.getState().dismissMessage(message);
       showToast({
         tone: 'error',
         message: vi.toast.saveFailed,
         // Retries the same change; it does not merge edits made since.
         action: { label: vi.toast.retry, run: () => save(patch, message) },
-      }),
-    );
+      });
+    });
     showToast({ tone: 'success', message });
   };
   const saveHabit = (change: Partial<Habit>) => save({ habit: { ...habit, ...change } });

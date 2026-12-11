@@ -11,6 +11,7 @@ import {
   seedItems,
   seedProgress,
   seedSession,
+  setRules,
   shiftIso,
 } from './helpers';
 
@@ -272,4 +273,31 @@ test('the 404 page offers Home and the roadmap', async ({ page }) => {
     '/roadmap/',
   );
   await scan(page);
+});
+
+test('a write the server rejects is reported on every screen, and can be dismissed', async ({
+  page,
+}) => {
+  await onboard(page);
+  await page.goto('/settings/');
+  await expect(page.getByRole('heading', { name: 'Nhắc học và mục tiêu' })).toBeVisible();
+  try {
+    await setRules(
+      'rules_version = "2"; service cloud.firestore { match /{d=**} { allow read; } }',
+    );
+    await page.getByRole('button', { name: /^30 phút/ }).click();
+    const banner = page.getByRole('alert').filter({ hasText: 'Chưa lưu được tiến độ' });
+    await expect(banner).toBeVisible();
+    await expect(page.getByText('Đã lưu mục tiêu mới')).toBeHidden(); // never "saved" after a failure
+    await page
+      .getByRole('link', { name: /Hành trình/ })
+      .first()
+      .click();
+    await expect(banner).toBeVisible(); // still there on another screen
+    await scan(page);
+    await banner.getByRole('button', { name: 'Đóng' }).click();
+    await expect(banner).toBeHidden();
+  } finally {
+    await setRules();
+  }
 });

@@ -206,3 +206,17 @@ export async function registerAccount(page: Page, email: string, password = TEST
   await page.getByRole('button', { name: 'Tạo tài khoản' }).click();
   await page.waitForURL(/\/verify\/$/);
 }
+
+const RULES_URL = 'http://127.0.0.1:8080/emulator/v1/projects/demo-kotolumi:securityRules';
+
+/** Replaces the emulator's Firestore rules. Pass nothing to restore the project's real rules. */
+export async function setRules(source?: string) {
+  const { readFileSync } = await import('node:fs');
+  const body = source ?? readFileSync('firebase/firestore.rules', 'utf8');
+  const res = await fetch(RULES_URL, {
+    method: 'PUT',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ rules: { files: [{ name: 'firestore.rules', content: body }] } }),
+  });
+  if (!res.ok) throw new Error(`setRules failed: ${res.status}`);
+}

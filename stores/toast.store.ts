@@ -12,6 +12,8 @@ interface ToastState {
   toasts: Toast[];
   show: (toast: Omit<Toast, 'id'>) => void;
   dismiss: (id: number) => void;
+  /** Removes every toast showing this message. */
+  dismissMessage: (message: string) => void;
 }
 
 const MAX_VISIBLE = 3;
@@ -29,6 +31,8 @@ export const useToastStore = create<ToastState>((set) => ({
       ].slice(-MAX_VISIBLE),
     })),
   dismiss: (id) => set((s) => ({ toasts: s.toasts.filter((t) => t.id !== id) })),
+  dismissMessage: (message) =>
+    set((s) => ({ toasts: s.toasts.filter((t) => t.message !== message) })),
 }));
 
 /** For code outside React components. */

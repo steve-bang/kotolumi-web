@@ -2,6 +2,7 @@
 import { useEffect } from 'react';
 import { vi } from '@/lib/copy/vi';
 import { Button } from '@/components/ui/button';
+import { SyncErrorBanner } from '@/components/feedback/sync-error-banner';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { useSessionStore } from '@/stores/session.store';
 import { bootstrapSession } from '@/stores/session-bootstrap';
@@ -15,7 +16,14 @@ export function SessionGate({ children }: { children: React.ReactNode }) {
     void bootstrapSession();
   }, []);
 
-  if (state.status === 'ready') return <>{children}</>;
+  if (state.status === 'ready') {
+    return (
+      <>
+        {children}
+        <SyncErrorBanner />
+      </>
+    );
+  }
   if (state.status === 'error') {
     return (
       <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-4 p-6 text-center">

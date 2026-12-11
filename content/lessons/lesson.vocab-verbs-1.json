@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-verbs-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hành động cơ bản",
+  "title": "Động từ cơ bản 1",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động từ cơ bản 1",
+      "note": "Động từ dạng lịch sự kết thúc bằng ます. Trợ từ を đứng sau đối tượng của hành động: みずを のみます (uống nước). Trợ từ へ (đọc là え) chỉ hướng đi: がっこうへ いきます.",
+      "chars": [
+        {
+          "code": "vocab.tabemasu",
+          "ch": "たべます",
+          "romaji": "tabemasu",
+          "hint": "Ăn",
+          "example": "さかなを たべます。 (Tôi ăn cá.)"
+        },
+        {
+          "code": "vocab.nomimasu",
+          "ch": "のみます",
+          "romaji": "nomimasu",
+          "hint": "Uống",
+          "example": "みずを のみます。 (Tôi uống nước.)"
+        },
+        {
+          "code": "vocab.mimasu",
+          "ch": "みます",
+          "romaji": "mimasu",
+          "hint": "Xem, nhìn",
+          "example": "テレビを みます。 (Tôi xem tivi.)"
+        },
+        {
+          "code": "vocab.kikimasu",
+          "ch": "ききます",
+          "romaji": "kikimasu",
+          "hint": "Nghe; hỏi",
+          "example": "おんがくを ききます。 (Tôi nghe nhạc.)"
+        },
+        {
+          "code": "vocab.yomimasu",
+          "ch": "よみます",
+          "romaji": "yomimasu",
+          "hint": "Đọc",
+          "example": "しんぶんを よみます。 (Tôi đọc báo.)"
+        },
+        {
+          "code": "vocab.kakimasu",
+          "ch": "かきます",
+          "romaji": "kakimasu",
+          "hint": "Viết",
+          "example": "てがみを かきます。 (Tôi viết thư.)"
+        },
+        {
+          "code": "vocab.ikimasu",
+          "ch": "いきます",
+          "romaji": "ikimasu",
+          "hint": "Đi",
+          "example": "がっこうへ いきます。 (Tôi đến trường.)"
+        },
+        {
+          "code": "vocab.kimasu",
+          "ch": "きます",
+          "romaji": "kimasu",
+          "hint": "Đến",
+          "example": "ともだちが きます。 (Bạn tôi đến.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-verbs-1.1",
+          "prompt": "Từ 「いきます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nomimasu",
+              "ch": "Uống"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "Đến"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "Xem, nhìn"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "Đi"
+            }
+          ],
+          "answer": "vocab.ikimasu",
+          "explain": "「いきます」 (ikimasu) nghĩa là \"Đi\". Ví dụ: がっこうへ いきます。 (Tôi đến trường.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.2",
+          "prompt": "Từ nào nghĩa là \"Nghe; hỏi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kikimasu",
+              "ch": "ききます"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "いきます"
+            },
+            {
+              "code": "vocab.nomimasu",
+              "ch": "のみます"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "みます"
+            }
+          ],
+          "answer": "vocab.kikimasu",
+          "explain": "\"Nghe; hỏi\" là 「ききます」 (kikimasu). Ví dụ: おんがくを ききます。 (Tôi nghe nhạc.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.3",
+          "prompt": "Từ 「よみます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ikimasu",
+              "ch": "ikimasu"
+            },
+            {
+              "code": "vocab.kikimasu",
+              "ch": "kikimasu"
+            },
+            {
+              "code": "vocab.kakimasu",
+              "ch": "kakimasu"
+            },
+            {
+              "code": "vocab.yomimasu",
+              "ch": "yomimasu"
+            }
+          ],
+          "answer": "vocab.yomimasu",
+          "explain": "「よみます」 đọc là \"yomimasu\", nghĩa là đọc."
+        },
+        {
+          "code": "q.vocab-verbs-1.4",
+          "prompt": "Từ 「みます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ikimasu",
+              "ch": "Đi"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "Ăn"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "Xem, nhìn"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "Đến"
+            }
+          ],
+          "answer": "vocab.mimasu",
+          "explain": "「みます」 (mimasu) nghĩa là \"Xem, nhìn\". Ví dụ: テレビを みます。 (Tôi xem tivi.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.5",
+          "prompt": "Từ 「たべます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kakimasu",
+              "ch": "Viết"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "Ăn"
+            },
+            {
+              "code": "vocab.nomimasu",
+              "ch": "Uống"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "Đi"
+            }
+          ],
+          "answer": "vocab.tabemasu",
+          "explain": "「たべます」 (tabemasu) nghĩa là \"Ăn\". Ví dụ: さかなを たべます。 (Tôi ăn cá.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.6",
+          "prompt": "Từ 「みます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kimasu",
+              "ch": "kimasu"
+            },
+            {
+              "code": "vocab.kakimasu",
+              "ch": "kakimasu"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "mimasu"
+            },
+            {
+              "code": "vocab.kikimasu",
+              "ch": "kikimasu"
+            }
+          ],
+          "answer": "vocab.mimasu",
+          "explain": "「みます」 đọc là \"mimasu\", nghĩa là xem, nhìn."
+        },
+        {
+          "code": "q.vocab-verbs-1.7",
+          "prompt": "Từ 「たべます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kikimasu",
+              "ch": "kikimasu"
+            },
+            {
+              "code": "vocab.kakimasu",
+              "ch": "kakimasu"
+            },
+            {
+              "code": "vocab.yomimasu",
+              "ch": "yomimasu"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "tabemasu"
+            }
+          ],
+          "answer": "vocab.tabemasu",
+          "explain": "「たべます」 đọc là \"tabemasu\", nghĩa là ăn."
+        },
+        {
+          "code": "q.vocab-verbs-1.8",
+          "prompt": "Từ 「いきます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kikimasu",
+              "ch": "kikimasu"
+            },
+            {
+              "code": "vocab.kakimasu",
+              "ch": "kakimasu"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "ikimasu"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "mimasu"
+            }
+          ],
+          "answer": "vocab.ikimasu",
+          "explain": "「いきます」 đọc là \"ikimasu\", nghĩa là đi."
+        },
+        {
+          "code": "q.vocab-verbs-1.9",
+          "prompt": "Từ nào nghĩa là \"Viết\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kikimasu",
+              "ch": "ききます"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "いきます"
+            },
+            {
+              "code": "vocab.kakimasu",
+              "ch": "かきます"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "きます"
+            }
+          ],
+          "answer": "vocab.kakimasu",
+          "explain": "\"Viết\" là 「かきます」 (kakimasu). Ví dụ: てがみを かきます。 (Tôi viết thư.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.10",
+          "prompt": "Từ nào nghĩa là \"Đến\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yomimasu",
+              "ch": "よみます"
+            },
+            {
+              "code": "vocab.kikimasu",
+              "ch": "ききます"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "きます"
+            },
+            {
+              "code": "vocab.nomimasu",
+              "ch": "のみます"
+            }
+          ],
+          "answer": "vocab.kimasu",
+          "explain": "\"Đến\" là 「きます」 (kimasu). Ví dụ: ともだちが きます。 (Bạn tôi đến.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.11",
+          "prompt": "Từ 「よみます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yomimasu",
+              "ch": "Đọc"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "Ăn"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "Đến"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "Xem, nhìn"
+            }
+          ],
+          "answer": "vocab.yomimasu",
+          "explain": "「よみます」 (yomimasu) nghĩa là \"Đọc\". Ví dụ: しんぶんを よみます。 (Tôi đọc báo.)"
+        },
+        {
+          "code": "q.vocab-verbs-1.12",
+          "prompt": "Từ nào nghĩa là \"Uống\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kimasu",
+              "ch": "きます"
+            },
+            {
+              "code": "vocab.kikimasu",
+              "ch": "ききます"
+            },
+            {
+              "code": "vocab.ikimasu",
+              "ch": "いきます"
+            },
+            {
+              "code": "vocab.nomimasu",
+              "ch": "のみます"
+            }
+          ],
+          "answer": "vocab.nomimasu",
+          "explain": "\"Uống\" là 「のみます」 (nomimasu). Ví dụ: みずを のみます。 (Tôi uống nước.)"
+        }
+      ]
+    }
+  ]
+}

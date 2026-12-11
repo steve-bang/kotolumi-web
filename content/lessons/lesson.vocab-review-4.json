@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-4",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nơi chốn và di chuyển",
+  "title": "Ôn tập: số, giờ và nơi chốn",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-4.1",
+          "prompt": "Từ 「かいしゃ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ootobai",
+              "ch": "ootobai"
+            },
+            {
+              "code": "vocab.nanji",
+              "ch": "nanji"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "sanjuu"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "kaisha"
+            }
+          ],
+          "answer": "vocab.kaisha",
+          "explain": "「かいしゃ」 đọc là \"kaisha\", nghĩa là công ty."
+        },
+        {
+          "code": "q.vocab-review-4.2",
+          "prompt": "Từ 「バス」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.niji",
+              "ch": "2 giờ"
+            },
+            {
+              "code": "vocab.kuruma",
+              "ch": "Ô tô"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "Xe buýt"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "Số 50"
+            }
+          ],
+          "answer": "vocab.basu",
+          "explain": "「バス」 (basu) nghĩa là \"Xe buýt\". Ví dụ: バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.)"
+        },
+        {
+          "code": "q.vocab-review-4.3",
+          "prompt": "Từ 「うしろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nijuu",
+              "ch": "Số 20"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "Số 30"
+            },
+            {
+              "code": "vocab.ushiro",
+              "ch": "Phía sau"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "Ngân hàng"
+            }
+          ],
+          "answer": "vocab.ushiro",
+          "explain": "「うしろ」 (ushiro) nghĩa là \"Phía sau\". Ví dụ: くるまの うしろに います。 (Tôi ở phía sau xe.)"
+        },
+        {
+          "code": "q.vocab-review-4.4",
+          "prompt": "Từ nào nghĩa là \"1 giờ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ue",
+              "ch": "うえ"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "いちじ"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "にじゅう"
+            },
+            {
+              "code": "vocab.mae",
+              "ch": "まえ"
+            }
+          ],
+          "answer": "vocab.ichiji",
+          "explain": "\"1 giờ\" là 「いちじ」 (ichiji). Ví dụ: いちじに あいましょう。 (Hẹn gặp lúc một giờ.)"
+        },
+        {
+          "code": "q.vocab-review-4.5",
+          "prompt": "Từ 「かいしゃ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.soto",
+              "ch": "Bên ngoài"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "Công ty"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "1 giờ"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "Tàu điện ngầm"
+            }
+          ],
+          "answer": "vocab.kaisha",
+          "explain": "「かいしゃ」 (kaisha) nghĩa là \"Công ty\". Ví dụ: かいしゃは えきの ちかくです。 (Công ty ở gần ga.)"
+        },
+        {
+          "code": "q.vocab-review-4.6",
+          "prompt": "Từ nào nghĩa là \"Ô tô\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kuruma",
+              "ch": "くるま"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "トイレ"
+            },
+            {
+              "code": "vocab.shita",
+              "ch": "した"
+            },
+            {
+              "code": "vocab.jitensha",
+              "ch": "じてんしゃ"
+            }
+          ],
+          "answer": "vocab.kuruma",
+          "explain": "\"Ô tô\" là 「くるま」 (kuruma). Ví dụ: くるまで いきます。 (Tôi đi bằng ô tô.)"
+        },
+        {
+          "code": "q.vocab-review-4.7",
+          "prompt": "Từ 「さんじゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nanji",
+              "ch": "nanji"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "basu"
+            },
+            {
+              "code": "vocab.kuruma",
+              "ch": "kuruma"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "sanjuu"
+            }
+          ],
+          "answer": "vocab.sanjuu",
+          "explain": "「さんじゅう」 đọc là \"sanjuu\", nghĩa là số 30."
+        },
+        {
+          "code": "q.vocab-review-4.8",
+          "prompt": "Từ nào nghĩa là \"Rưỡi (nửa giờ)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.han",
+              "ch": "はん"
+            },
+            {
+              "code": "vocab.kuruma",
+              "ch": "くるま"
+            },
+            {
+              "code": "vocab.eki",
+              "ch": "えき"
+            },
+            {
+              "code": "vocab.niji",
+              "ch": "にじ"
+            }
+          ],
+          "answer": "vocab.han",
+          "explain": "\"Rưỡi (nửa giờ)\" là 「はん」 (han). Ví dụ: さんじはんです。 (Ba giờ rưỡi.)"
+        },
+        {
+          "code": "q.vocab-review-4.9",
+          "prompt": "Từ 「よじ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaisha",
+              "ch": "kaisha"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "yoji"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "shichiji"
+            },
+            {
+              "code": "vocab.jitensha",
+              "ch": "jitensha"
+            }
+          ],
+          "answer": "vocab.yoji",
+          "explain": "「よじ」 đọc là \"yoji\", nghĩa là 4 giờ."
+        },
+        {
+          "code": "q.vocab-review-4.10",
+          "prompt": "Từ 「うしろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kuruma",
+              "ch": "kuruma"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "chikatetsu"
+            },
+            {
+              "code": "vocab.ushiro",
+              "ch": "ushiro"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "ue"
+            }
+          ],
+          "answer": "vocab.ushiro",
+          "explain": "「うしろ」 đọc là \"ushiro\", nghĩa là phía sau."
+        },
+        {
+          "code": "q.vocab-review-4.11",
+          "prompt": "Từ 「はっぴゃく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "Nhà"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "Bên phải"
+            },
+            {
+              "code": "vocab.mise",
+              "ch": "Cửa hàng"
+            }
+          ],
+          "answer": "vocab.happyaku",
+          "explain": "「はっぴゃく」 (happyaku) nghĩa là \"Số 800\". Ví dụ: はっぴゃくえんです。 (Tám trăm yên.)"
+        },
+        {
+          "code": "q.vocab-review-4.12",
+          "prompt": "Từ 「さんじゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.byouin",
+              "ch": "Bệnh viện"
+            },
+            {
+              "code": "vocab.juuni",
+              "ch": "Số 12"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "Số 30"
+            },
+            {
+              "code": "vocab.hoteru",
+              "ch": "Khách sạn"
+            }
+          ],
+          "answer": "vocab.sanjuu",
+          "explain": "「さんじゅう」 (sanjuu) nghĩa là \"Số 30\". Ví dụ: さんじゅうえんです。 (Ba mươi yên.)"
+        },
+        {
+          "code": "q.vocab-review-4.13",
+          "prompt": "Từ nào nghĩa là \"Bên phải\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.roppyaku",
+              "ch": "ろっぴゃく"
+            },
+            {
+              "code": "vocab.hoteru",
+              "ch": "ホテル"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "みぎ"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ぎんこう"
+            }
+          ],
+          "answer": "vocab.migi",
+          "explain": "\"Bên phải\" là 「みぎ」 (migi). Ví dụ: みぎに まがります。 (Rẽ phải.)"
+        },
+        {
+          "code": "q.vocab-review-4.14",
+          "prompt": "Từ nào nghĩa là \"Nhà\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.byouin",
+              "ch": "びょういん"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "ちかてつ"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "いえ"
+            },
+            {
+              "code": "vocab.jitensha",
+              "ch": "じてんしゃ"
+            }
+          ],
+          "answer": "vocab.ie",
+          "explain": "\"Nhà\" là 「いえ」 (ie). Ví dụ: いえに かえります。 (Tôi về nhà.)"
+        },
+        {
+          "code": "q.vocab-review-4.15",
+          "prompt": "Từ nào nghĩa là \"Số 99\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kuji",
+              "ch": "くじ"
+            },
+            {
+              "code": "vocab.niji",
+              "ch": "にじ"
+            },
+            {
+              "code": "vocab.shinkansen",
+              "ch": "しんかんせん"
+            },
+            {
+              "code": "vocab.kyuujuukyuu",
+              "ch": "きゅうじゅうきゅう"
+            }
+          ],
+          "answer": "vocab.kyuujuukyuu",
+          "explain": "\"Số 99\" là 「きゅうじゅうきゅう」 (kyuujuukyuu). Ví dụ: きゅうじゅうきゅうえんです。 (Chín mươi chín yên.)"
+        },
+        {
+          "code": "q.vocab-review-4.16",
+          "prompt": "Từ 「よじ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "Tàu điện ngầm"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "Công ty"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "4 giờ"
+            },
+            {
+              "code": "vocab.niji",
+              "ch": "2 giờ"
+            }
+          ],
+          "answer": "vocab.yoji",
+          "explain": "「よじ」 (yoji) nghĩa là \"4 giờ\". Ví dụ: よじに かえります。 (Tôi về lúc bốn giờ.)"
+        }
+      ]
+    }
+  ]
+}

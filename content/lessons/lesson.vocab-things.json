@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-things",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đồ vật, màu sắc, thiên nhiên",
+  "title": "Đồ dùng hằng ngày",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Đồ dùng hằng ngày",
+      "note": "Đây là những đồ vật bạn gặp mỗi ngày. Thử nhìn quanh và gọi tên những thứ có sẵn bên cạnh.",
+      "chars": [
+        {
+          "code": "vocab.hon",
+          "ch": "ほん",
+          "romaji": "hon",
+          "hint": "Sách",
+          "example": "ほんを よみます。 (Tôi đọc sách.)"
+        },
+        {
+          "code": "vocab.kaban",
+          "ch": "かばん",
+          "romaji": "kaban",
+          "hint": "Cặp, túi xách",
+          "example": "あたらしい かばんを かいます。 (Tôi mua cặp mới.)"
+        },
+        {
+          "code": "vocab.kasa",
+          "ch": "かさ",
+          "romaji": "kasa",
+          "hint": "Cái ô",
+          "example": "かさを もって いきます。 (Tôi mang ô đi.)"
+        },
+        {
+          "code": "vocab.tokei",
+          "ch": "とけい",
+          "romaji": "tokei",
+          "hint": "Đồng hồ",
+          "example": "とけいを みます。 (Tôi nhìn đồng hồ.)"
+        },
+        {
+          "code": "vocab.denwa",
+          "ch": "でんわ",
+          "romaji": "denwa",
+          "hint": "Điện thoại",
+          "example": "でんわを かけます。 (Tôi gọi điện thoại.)"
+        },
+        {
+          "code": "vocab.kutsu",
+          "ch": "くつ",
+          "romaji": "kutsu",
+          "hint": "Giày",
+          "example": "くつを はきます。 (Tôi đi giày.)"
+        },
+        {
+          "code": "vocab.megane",
+          "ch": "めがね",
+          "romaji": "megane",
+          "hint": "Kính mắt",
+          "example": "めがねを かけて います。 (Tôi đang đeo kính.)"
+        },
+        {
+          "code": "vocab.saifu",
+          "ch": "さいふ",
+          "romaji": "saifu",
+          "hint": "Ví tiền",
+          "example": "さいふを わすれました。 (Tôi quên ví.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-things.1",
+          "prompt": "Từ 「かさ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.megane",
+              "ch": "megane"
+            },
+            {
+              "code": "vocab.kaban",
+              "ch": "kaban"
+            },
+            {
+              "code": "vocab.kasa",
+              "ch": "kasa"
+            },
+            {
+              "code": "vocab.saifu",
+              "ch": "saifu"
+            }
+          ],
+          "answer": "vocab.kasa",
+          "explain": "「かさ」 đọc là \"kasa\", nghĩa là cái ô."
+        },
+        {
+          "code": "q.vocab-things.2",
+          "prompt": "Từ 「でんわ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kasa",
+              "ch": "kasa"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "denwa"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "megane"
+            },
+            {
+              "code": "vocab.tokei",
+              "ch": "tokei"
+            }
+          ],
+          "answer": "vocab.denwa",
+          "explain": "「でんわ」 đọc là \"denwa\", nghĩa là điện thoại."
+        },
+        {
+          "code": "q.vocab-things.3",
+          "prompt": "Từ nào nghĩa là \"Cặp, túi xách\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.denwa",
+              "ch": "でんわ"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "ほん"
+            },
+            {
+              "code": "vocab.kaban",
+              "ch": "かばん"
+            },
+            {
+              "code": "vocab.kutsu",
+              "ch": "くつ"
+            }
+          ],
+          "answer": "vocab.kaban",
+          "explain": "\"Cặp, túi xách\" là 「かばん」 (kaban). Ví dụ: あたらしい かばんを かいます。 (Tôi mua cặp mới.)"
+        },
+        {
+          "code": "q.vocab-things.4",
+          "prompt": "Từ nào nghĩa là \"Ví tiền\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kutsu",
+              "ch": "くつ"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "めがね"
+            },
+            {
+              "code": "vocab.saifu",
+              "ch": "さいふ"
+            },
+            {
+              "code": "vocab.kasa",
+              "ch": "かさ"
+            }
+          ],
+          "answer": "vocab.saifu",
+          "explain": "\"Ví tiền\" là 「さいふ」 (saifu). Ví dụ: さいふを わすれました。 (Tôi quên ví.)"
+        },
+        {
+          "code": "q.vocab-things.5",
+          "prompt": "Từ 「でんわ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kasa",
+              "ch": "Cái ô"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "Điện thoại"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "Sách"
+            },
+            {
+              "code": "vocab.saifu",
+              "ch": "Ví tiền"
+            }
+          ],
+          "answer": "vocab.denwa",
+          "explain": "「でんわ」 (denwa) nghĩa là \"Điện thoại\". Ví dụ: でんわを かけます。 (Tôi gọi điện thoại.)"
+        },
+        {
+          "code": "q.vocab-things.6",
+          "prompt": "Từ 「ほん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kasa",
+              "ch": "kasa"
+            },
+            {
+              "code": "vocab.kaban",
+              "ch": "kaban"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "megane"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "hon"
+            }
+          ],
+          "answer": "vocab.hon",
+          "explain": "「ほん」 đọc là \"hon\", nghĩa là sách."
+        },
+        {
+          "code": "q.vocab-things.7",
+          "prompt": "Từ nào nghĩa là \"Giày\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kaban",
+              "ch": "かばん"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "でんわ"
+            },
+            {
+              "code": "vocab.kutsu",
+              "ch": "くつ"
+            },
+            {
+              "code": "vocab.tokei",
+              "ch": "とけい"
+            }
+          ],
+          "answer": "vocab.kutsu",
+          "explain": "\"Giày\" là 「くつ」 (kutsu). Ví dụ: くつを はきます。 (Tôi đi giày.)"
+        },
+        {
+          "code": "q.vocab-things.8",
+          "prompt": "Từ nào nghĩa là \"Đồng hồ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hon",
+              "ch": "ほん"
+            },
+            {
+              "code": "vocab.tokei",
+              "ch": "とけい"
+            },
+            {
+              "code": "vocab.saifu",
+              "ch": "さいふ"
+            },
+            {
+              "code": "vocab.kaban",
+              "ch": "かばん"
+            }
+          ],
+          "answer": "vocab.tokei",
+          "explain": "\"Đồng hồ\" là 「とけい」 (tokei). Ví dụ: とけいを みます。 (Tôi nhìn đồng hồ.)"
+        },
+        {
+          "code": "q.vocab-things.9",
+          "prompt": "Từ 「めがね」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaban",
+              "ch": "kaban"
+            },
+            {
+              "code": "vocab.kasa",
+              "ch": "kasa"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "megane"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "denwa"
+            }
+          ],
+          "answer": "vocab.megane",
+          "explain": "「めがね」 đọc là \"megane\", nghĩa là kính mắt."
+        },
+        {
+          "code": "q.vocab-things.10",
+          "prompt": "Từ 「かさ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tokei",
+              "ch": "Đồng hồ"
+            },
+            {
+              "code": "vocab.kasa",
+              "ch": "Cái ô"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "Sách"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "Kính mắt"
+            }
+          ],
+          "answer": "vocab.kasa",
+          "explain": "「かさ」 (kasa) nghĩa là \"Cái ô\". Ví dụ: かさを もって いきます。 (Tôi mang ô đi.)"
+        },
+        {
+          "code": "q.vocab-things.11",
+          "prompt": "Từ 「めがね」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaban",
+              "ch": "Cặp, túi xách"
+            },
+            {
+              "code": "vocab.megane",
+              "ch": "Kính mắt"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "Sách"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "Điện thoại"
+            }
+          ],
+          "answer": "vocab.megane",
+          "explain": "「めがね」 (megane) nghĩa là \"Kính mắt\". Ví dụ: めがねを かけて います。 (Tôi đang đeo kính.)"
+        },
+        {
+          "code": "q.vocab-things.12",
+          "prompt": "Từ 「ほん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hon",
+              "ch": "Sách"
+            },
+            {
+              "code": "vocab.kaban",
+              "ch": "Cặp, túi xách"
+            },
+            {
+              "code": "vocab.saifu",
+              "ch": "Ví tiền"
+            },
+            {
+              "code": "vocab.tokei",
+              "ch": "Đồng hồ"
+            }
+          ],
+          "answer": "vocab.hon",
+          "explain": "「ほん」 (hon) nghĩa là \"Sách\". Ví dụ: ほんを よみます。 (Tôi đọc sách.)"
+        }
+      ]
+    }
+  ]
+}

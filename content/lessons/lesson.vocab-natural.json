@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-natural",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đồ vật, màu sắc, thiên nhiên",
+  "title": "Thiên nhiên và thời tiết",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Thiên nhiên và thời tiết",
+      "note": "あめ (mưa) và あめ (kẹo) viết giống nhau nhưng cao độ khác nhau, nên người Nhật phân biệt khi nghe. Mục này chỉ học nghĩa \"mưa\".",
+      "chars": [
+        {
+          "code": "vocab.tenki",
+          "ch": "てんき",
+          "romaji": "tenki",
+          "hint": "Thời tiết",
+          "example": "きょうの てんきは いいです。 (Thời tiết hôm nay đẹp.)"
+        },
+        {
+          "code": "vocab.ame",
+          "ch": "あめ",
+          "romaji": "ame",
+          "hint": "Mưa",
+          "example": "あめが ふって います。 (Trời đang mưa.)"
+        },
+        {
+          "code": "vocab.yuki",
+          "ch": "ゆき",
+          "romaji": "yuki",
+          "hint": "Tuyết",
+          "example": "ふゆは ゆきが ふります。 (Mùa đông tuyết rơi.)"
+        },
+        {
+          "code": "vocab.kaze",
+          "ch": "かぜ",
+          "romaji": "kaze",
+          "hint": "Gió",
+          "example": "かぜが つよいです。 (Gió mạnh.)"
+        },
+        {
+          "code": "vocab.sora",
+          "ch": "そら",
+          "romaji": "sora",
+          "hint": "Bầu trời",
+          "example": "そらが きれいです。 (Bầu trời đẹp.)"
+        },
+        {
+          "code": "vocab.yama",
+          "ch": "やま",
+          "romaji": "yama",
+          "hint": "Núi",
+          "example": "やまに のぼります。 (Tôi leo núi.)"
+        },
+        {
+          "code": "vocab.umi",
+          "ch": "うみ",
+          "romaji": "umi",
+          "hint": "Biển",
+          "example": "うみで およぎます。 (Tôi bơi ở biển.)"
+        },
+        {
+          "code": "vocab.kawa",
+          "ch": "かわ",
+          "romaji": "kawa",
+          "hint": "Sông",
+          "example": "かわの そばを あるきます。 (Tôi đi bộ cạnh sông.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-natural.1",
+          "prompt": "Từ 「ゆき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sora",
+              "ch": "Bầu trời"
+            },
+            {
+              "code": "vocab.umi",
+              "ch": "Biển"
+            },
+            {
+              "code": "vocab.yuki",
+              "ch": "Tuyết"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "Sông"
+            }
+          ],
+          "answer": "vocab.yuki",
+          "explain": "「ゆき」 (yuki) nghĩa là \"Tuyết\". Ví dụ: ふゆは ゆきが ふります。 (Mùa đông tuyết rơi.)"
+        },
+        {
+          "code": "q.vocab-natural.2",
+          "prompt": "Từ nào nghĩa là \"Sông\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tenki",
+              "ch": "てんき"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "かわ"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "かぜ"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "やま"
+            }
+          ],
+          "answer": "vocab.kawa",
+          "explain": "\"Sông\" là 「かわ」 (kawa). Ví dụ: かわの そばを あるきます。 (Tôi đi bộ cạnh sông.)"
+        },
+        {
+          "code": "q.vocab-natural.3",
+          "prompt": "Từ 「ゆき」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ame",
+              "ch": "ame"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "yama"
+            },
+            {
+              "code": "vocab.yuki",
+              "ch": "yuki"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "kaze"
+            }
+          ],
+          "answer": "vocab.yuki",
+          "explain": "「ゆき」 đọc là \"yuki\", nghĩa là tuyết."
+        },
+        {
+          "code": "q.vocab-natural.4",
+          "prompt": "Từ 「うみ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yuki",
+              "ch": "yuki"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "tenki"
+            },
+            {
+              "code": "vocab.umi",
+              "ch": "umi"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "kawa"
+            }
+          ],
+          "answer": "vocab.umi",
+          "explain": "「うみ」 đọc là \"umi\", nghĩa là biển."
+        },
+        {
+          "code": "q.vocab-natural.5",
+          "prompt": "Từ 「てんき」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kawa",
+              "ch": "kawa"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "tenki"
+            },
+            {
+              "code": "vocab.sora",
+              "ch": "sora"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "kaze"
+            }
+          ],
+          "answer": "vocab.tenki",
+          "explain": "「てんき」 đọc là \"tenki\", nghĩa là thời tiết."
+        },
+        {
+          "code": "q.vocab-natural.6",
+          "prompt": "Từ 「うみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.umi",
+              "ch": "Biển"
+            },
+            {
+              "code": "vocab.yuki",
+              "ch": "Tuyết"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "Núi"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "Gió"
+            }
+          ],
+          "answer": "vocab.umi",
+          "explain": "「うみ」 (umi) nghĩa là \"Biển\". Ví dụ: うみで およぎます。 (Tôi bơi ở biển.)"
+        },
+        {
+          "code": "q.vocab-natural.7",
+          "prompt": "Từ 「てんき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sora",
+              "ch": "Bầu trời"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "Sông"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "Thời tiết"
+            },
+            {
+              "code": "vocab.yuki",
+              "ch": "Tuyết"
+            }
+          ],
+          "answer": "vocab.tenki",
+          "explain": "「てんき」 (tenki) nghĩa là \"Thời tiết\". Ví dụ: きょうの てんきは いいです。 (Thời tiết hôm nay đẹp.)"
+        },
+        {
+          "code": "q.vocab-natural.8",
+          "prompt": "Từ nào nghĩa là \"Núi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yuki",
+              "ch": "ゆき"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "かぜ"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "やま"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "てんき"
+            }
+          ],
+          "answer": "vocab.yama",
+          "explain": "\"Núi\" là 「やま」 (yama). Ví dụ: やまに のぼります。 (Tôi leo núi.)"
+        },
+        {
+          "code": "q.vocab-natural.9",
+          "prompt": "Từ nào nghĩa là \"Mưa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ame",
+              "ch": "あめ"
+            },
+            {
+              "code": "vocab.umi",
+              "ch": "うみ"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "かわ"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "てんき"
+            }
+          ],
+          "answer": "vocab.ame",
+          "explain": "\"Mưa\" là 「あめ」 (ame). Ví dụ: あめが ふって います。 (Trời đang mưa.)"
+        },
+        {
+          "code": "q.vocab-natural.10",
+          "prompt": "Từ 「そら」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ame",
+              "ch": "Mưa"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "Núi"
+            },
+            {
+              "code": "vocab.sora",
+              "ch": "Bầu trời"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "Sông"
+            }
+          ],
+          "answer": "vocab.sora",
+          "explain": "「そら」 (sora) nghĩa là \"Bầu trời\". Ví dụ: そらが きれいです。 (Bầu trời đẹp.)"
+        },
+        {
+          "code": "q.vocab-natural.11",
+          "prompt": "Từ nào nghĩa là \"Gió\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yama",
+              "ch": "やま"
+            },
+            {
+              "code": "vocab.ame",
+              "ch": "あめ"
+            },
+            {
+              "code": "vocab.sora",
+              "ch": "そら"
+            },
+            {
+              "code": "vocab.kaze",
+              "ch": "かぜ"
+            }
+          ],
+          "answer": "vocab.kaze",
+          "explain": "\"Gió\" là 「かぜ」 (kaze). Ví dụ: かぜが つよいです。 (Gió mạnh.)"
+        },
+        {
+          "code": "q.vocab-natural.12",
+          "prompt": "Từ 「そら」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaze",
+              "ch": "kaze"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "yama"
+            },
+            {
+              "code": "vocab.sora",
+              "ch": "sora"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "tenki"
+            }
+          ],
+          "answer": "vocab.sora",
+          "explain": "「そら」 đọc là \"sora\", nghĩa là bầu trời."
+        }
+      ]
+    }
+  ]
+}

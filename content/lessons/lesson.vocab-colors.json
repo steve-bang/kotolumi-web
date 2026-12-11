@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-colors",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đồ vật, màu sắc, thiên nhiên",
+  "title": "Màu sắc",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Màu sắc",
+      "note": "あか, あお, しろ, くろ, きいろ thêm い để làm tính từ: あかい くるま (ô tô đỏ). みどり và ピンク đi với の: みどりの くるま.",
+      "chars": [
+        {
+          "code": "vocab.aka",
+          "ch": "あか",
+          "romaji": "aka",
+          "hint": "Màu đỏ",
+          "example": "あかい りんごです。 (Quả táo đỏ.)"
+        },
+        {
+          "code": "vocab.ao",
+          "ch": "あお",
+          "romaji": "ao",
+          "hint": "Màu xanh dương",
+          "example": "そらは あおいです。 (Bầu trời xanh.)"
+        },
+        {
+          "code": "vocab.shiro",
+          "ch": "しろ",
+          "romaji": "shiro",
+          "hint": "Màu trắng",
+          "example": "しろい くるまです。 (Chiếc ô tô trắng.)"
+        },
+        {
+          "code": "vocab.kuro",
+          "ch": "くろ",
+          "romaji": "kuro",
+          "hint": "Màu đen",
+          "example": "くろい くつを かいます。 (Tôi mua đôi giày đen.)"
+        },
+        {
+          "code": "vocab.kiiro",
+          "ch": "きいろ",
+          "romaji": "kiiro",
+          "hint": "Màu vàng",
+          "example": "きいろい バナナです。 (Quả chuối vàng.)"
+        },
+        {
+          "code": "vocab.midori",
+          "ch": "みどり",
+          "romaji": "midori",
+          "hint": "Màu xanh lá",
+          "example": "みどりの はっぱです。 (Chiếc lá xanh.)"
+        },
+        {
+          "code": "vocab.chairo",
+          "ch": "ちゃいろ",
+          "romaji": "chairo",
+          "hint": "Màu nâu",
+          "example": "ちゃいろの かばんです。 (Chiếc cặp màu nâu.)"
+        },
+        {
+          "code": "vocab.pinku",
+          "ch": "ピンク",
+          "romaji": "pinku",
+          "hint": "Màu hồng",
+          "example": "ピンクの かさです。 (Chiếc ô màu hồng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-colors.1",
+          "prompt": "Từ nào nghĩa là \"Màu đen\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chairo",
+              "ch": "ちゃいろ"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "くろ"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "あか"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "ピンク"
+            }
+          ],
+          "answer": "vocab.kuro",
+          "explain": "\"Màu đen\" là 「くろ」 (kuro). Ví dụ: くろい くつを かいます。 (Tôi mua đôi giày đen.)"
+        },
+        {
+          "code": "q.vocab-colors.2",
+          "prompt": "Từ 「ちゃいろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.pinku",
+              "ch": "Màu hồng"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "Màu đen"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "Màu nâu"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "Màu đỏ"
+            }
+          ],
+          "answer": "vocab.chairo",
+          "explain": "「ちゃいろ」 (chairo) nghĩa là \"Màu nâu\". Ví dụ: ちゃいろの かばんです。 (Chiếc cặp màu nâu.)"
+        },
+        {
+          "code": "q.vocab-colors.3",
+          "prompt": "Từ nào nghĩa là \"Màu xanh lá\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kiiro",
+              "ch": "きいろ"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "ちゃいろ"
+            },
+            {
+              "code": "vocab.midori",
+              "ch": "みどり"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "くろ"
+            }
+          ],
+          "answer": "vocab.midori",
+          "explain": "\"Màu xanh lá\" là 「みどり」 (midori). Ví dụ: みどりの はっぱです。 (Chiếc lá xanh.)"
+        },
+        {
+          "code": "q.vocab-colors.4",
+          "prompt": "Từ nào nghĩa là \"Màu hồng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ao",
+              "ch": "あお"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "きいろ"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "ピンク"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "しろ"
+            }
+          ],
+          "answer": "vocab.pinku",
+          "explain": "\"Màu hồng\" là 「ピンク」 (pinku). Ví dụ: ピンクの かさです。 (Chiếc ô màu hồng.)"
+        },
+        {
+          "code": "q.vocab-colors.5",
+          "prompt": "Từ 「しろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.midori",
+              "ch": "Màu xanh lá"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "Màu nâu"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "Màu trắng"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "Màu đen"
+            }
+          ],
+          "answer": "vocab.shiro",
+          "explain": "「しろ」 (shiro) nghĩa là \"Màu trắng\". Ví dụ: しろい くるまです。 (Chiếc ô tô trắng.)"
+        },
+        {
+          "code": "q.vocab-colors.6",
+          "prompt": "Từ 「あか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shiro",
+              "ch": "Màu trắng"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "Màu vàng"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "Màu đỏ"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "Màu nâu"
+            }
+          ],
+          "answer": "vocab.aka",
+          "explain": "「あか」 (aka) nghĩa là \"Màu đỏ\". Ví dụ: あかい りんごです。 (Quả táo đỏ.)"
+        },
+        {
+          "code": "q.vocab-colors.7",
+          "prompt": "Từ 「しろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kuro",
+              "ch": "kuro"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "shiro"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "aka"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "kiiro"
+            }
+          ],
+          "answer": "vocab.shiro",
+          "explain": "「しろ」 đọc là \"shiro\", nghĩa là màu trắng."
+        },
+        {
+          "code": "q.vocab-colors.8",
+          "prompt": "Từ 「あか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.midori",
+              "ch": "midori"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "kuro"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "kiiro"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "aka"
+            }
+          ],
+          "answer": "vocab.aka",
+          "explain": "「あか」 đọc là \"aka\", nghĩa là màu đỏ."
+        },
+        {
+          "code": "q.vocab-colors.9",
+          "prompt": "Từ 「きいろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chairo",
+              "ch": "Màu nâu"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "Màu trắng"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "Màu vàng"
+            },
+            {
+              "code": "vocab.midori",
+              "ch": "Màu xanh lá"
+            }
+          ],
+          "answer": "vocab.kiiro",
+          "explain": "「きいろ」 (kiiro) nghĩa là \"Màu vàng\". Ví dụ: きいろい バナナです。 (Quả chuối vàng.)"
+        },
+        {
+          "code": "q.vocab-colors.10",
+          "prompt": "Từ nào nghĩa là \"Màu xanh dương\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ao",
+              "ch": "あお"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "ピンク"
+            },
+            {
+              "code": "vocab.midori",
+              "ch": "みどり"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "あか"
+            }
+          ],
+          "answer": "vocab.ao",
+          "explain": "\"Màu xanh dương\" là 「あお」 (ao). Ví dụ: そらは あおいです。 (Bầu trời xanh.)"
+        },
+        {
+          "code": "q.vocab-colors.11",
+          "prompt": "Từ 「ちゃいろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shiro",
+              "ch": "shiro"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "pinku"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "chairo"
+            },
+            {
+              "code": "vocab.ao",
+              "ch": "ao"
+            }
+          ],
+          "answer": "vocab.chairo",
+          "explain": "「ちゃいろ」 đọc là \"chairo\", nghĩa là màu nâu."
+        },
+        {
+          "code": "q.vocab-colors.12",
+          "prompt": "Từ 「きいろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.pinku",
+              "ch": "pinku"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "chairo"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "kiiro"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "kuro"
+            }
+          ],
+          "answer": "vocab.kiiro",
+          "explain": "「きいろ」 đọc là \"kiiro\", nghĩa là màu vàng."
+        }
+      ]
+    }
+  ]
+}

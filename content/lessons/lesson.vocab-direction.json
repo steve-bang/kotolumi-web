@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-direction",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nơi chốn và di chuyển",
+  "title": "Phương hướng và vị trí",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Phương hướng và vị trí",
+      "note": "Mẫu nói vị trí: vật + の + vị trí + に, ví dụ つくえの うえに (ở trên bàn).",
+      "chars": [
+        {
+          "code": "vocab.ue",
+          "ch": "うえ",
+          "romaji": "ue",
+          "hint": "Trên",
+          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+        },
+        {
+          "code": "vocab.shita",
+          "ch": "した",
+          "romaji": "shita",
+          "hint": "Dưới",
+          "example": "つくえの したに ねこが います。 (Dưới bàn có con mèo.)"
+        },
+        {
+          "code": "vocab.mae",
+          "ch": "まえ",
+          "romaji": "mae",
+          "hint": "Phía trước; trước",
+          "example": "えきの まえで あいましょう。 (Hẹn gặp trước nhà ga.)"
+        },
+        {
+          "code": "vocab.ushiro",
+          "ch": "うしろ",
+          "romaji": "ushiro",
+          "hint": "Phía sau",
+          "example": "くるまの うしろに います。 (Tôi ở phía sau xe.)"
+        },
+        {
+          "code": "vocab.naka",
+          "ch": "なか",
+          "romaji": "naka",
+          "hint": "Bên trong",
+          "example": "かばんの なかに あります。 (Nó ở trong cặp.)"
+        },
+        {
+          "code": "vocab.soto",
+          "ch": "そと",
+          "romaji": "soto",
+          "hint": "Bên ngoài",
+          "example": "そとは さむいです。 (Bên ngoài lạnh.)"
+        },
+        {
+          "code": "vocab.migi",
+          "ch": "みぎ",
+          "romaji": "migi",
+          "hint": "Bên phải",
+          "example": "みぎに まがります。 (Rẽ phải.)"
+        },
+        {
+          "code": "vocab.hidari",
+          "ch": "ひだり",
+          "romaji": "hidari",
+          "hint": "Bên trái",
+          "example": "ひだりに ぎんこうが あります。 (Bên trái có ngân hàng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-direction.1",
+          "prompt": "Từ 「まえ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.migi",
+              "ch": "migi"
+            },
+            {
+              "code": "vocab.ushiro",
+              "ch": "ushiro"
+            },
+            {
+              "code": "vocab.mae",
+              "ch": "mae"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "ue"
+            }
+          ],
+          "answer": "vocab.mae",
+          "explain": "「まえ」 đọc là \"mae\", nghĩa là phía trước; trước."
+        },
+        {
+          "code": "q.vocab-direction.2",
+          "prompt": "Từ 「みぎ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mae",
+              "ch": "mae"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "migi"
+            },
+            {
+              "code": "vocab.soto",
+              "ch": "soto"
+            },
+            {
+              "code": "vocab.shita",
+              "ch": "shita"
+            }
+          ],
+          "answer": "vocab.migi",
+          "explain": "「みぎ」 đọc là \"migi\", nghĩa là bên phải."
+        },
+        {
+          "code": "q.vocab-direction.3",
+          "prompt": "Từ 「なか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mae",
+              "ch": "Phía trước; trước"
+            },
+            {
+              "code": "vocab.soto",
+              "ch": "Bên ngoài"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "Bên trong"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "Trên"
+            }
+          ],
+          "answer": "vocab.naka",
+          "explain": "「なか」 (naka) nghĩa là \"Bên trong\". Ví dụ: かばんの なかに あります。 (Nó ở trong cặp.)"
+        },
+        {
+          "code": "q.vocab-direction.4",
+          "prompt": "Từ nào nghĩa là \"Dưới\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.soto",
+              "ch": "そと"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "なか"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "みぎ"
+            },
+            {
+              "code": "vocab.shita",
+              "ch": "した"
+            }
+          ],
+          "answer": "vocab.shita",
+          "explain": "\"Dưới\" là 「した」 (shita). Ví dụ: つくえの したに ねこが います。 (Dưới bàn có con mèo.)"
+        },
+        {
+          "code": "q.vocab-direction.5",
+          "prompt": "Từ 「なか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.soto",
+              "ch": "soto"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "naka"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "migi"
+            },
+            {
+              "code": "vocab.mae",
+              "ch": "mae"
+            }
+          ],
+          "answer": "vocab.naka",
+          "explain": "「なか」 đọc là \"naka\", nghĩa là bên trong."
+        },
+        {
+          "code": "q.vocab-direction.6",
+          "prompt": "Từ 「うえ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ue",
+              "ch": "ue"
+            },
+            {
+              "code": "vocab.ushiro",
+              "ch": "ushiro"
+            },
+            {
+              "code": "vocab.shita",
+              "ch": "shita"
+            },
+            {
+              "code": "vocab.soto",
+              "ch": "soto"
+            }
+          ],
+          "answer": "vocab.ue",
+          "explain": "「うえ」 đọc là \"ue\", nghĩa là trên."
+        },
+        {
+          "code": "q.vocab-direction.7",
+          "prompt": "Từ 「みぎ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ushiro",
+              "ch": "Phía sau"
+            },
+            {
+              "code": "vocab.hidari",
+              "ch": "Bên trái"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "Bên phải"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "Bên trong"
+            }
+          ],
+          "answer": "vocab.migi",
+          "explain": "「みぎ」 (migi) nghĩa là \"Bên phải\". Ví dụ: みぎに まがります。 (Rẽ phải.)"
+        },
+        {
+          "code": "q.vocab-direction.8",
+          "prompt": "Từ 「うえ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ushiro",
+              "ch": "Phía sau"
+            },
+            {
+              "code": "vocab.soto",
+              "ch": "Bên ngoài"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "Trên"
+            },
+            {
+              "code": "vocab.shita",
+              "ch": "Dưới"
+            }
+          ],
+          "answer": "vocab.ue",
+          "explain": "「うえ」 (ue) nghĩa là \"Trên\". Ví dụ: つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+        },
+        {
+          "code": "q.vocab-direction.9",
+          "prompt": "Từ 「まえ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ue",
+              "ch": "Trên"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "Bên trong"
+            },
+            {
+              "code": "vocab.mae",
+              "ch": "Phía trước; trước"
+            },
+            {
+              "code": "vocab.hidari",
+              "ch": "Bên trái"
+            }
+          ],
+          "answer": "vocab.mae",
+          "explain": "「まえ」 (mae) nghĩa là \"Phía trước; trước\". Ví dụ: えきの まえで あいましょう。 (Hẹn gặp trước nhà ga.)"
+        },
+        {
+          "code": "q.vocab-direction.10",
+          "prompt": "Từ nào nghĩa là \"Bên ngoài\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.soto",
+              "ch": "そと"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "なか"
+            },
+            {
+              "code": "vocab.hidari",
+              "ch": "ひだり"
+            },
+            {
+              "code": "vocab.ushiro",
+              "ch": "うしろ"
+            }
+          ],
+          "answer": "vocab.soto",
+          "explain": "\"Bên ngoài\" là 「そと」 (soto). Ví dụ: そとは さむいです。 (Bên ngoài lạnh.)"
+        },
+        {
+          "code": "q.vocab-direction.11",
+          "prompt": "Từ nào nghĩa là \"Phía sau\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ushiro",
+              "ch": "うしろ"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "うえ"
+            },
+            {
+              "code": "vocab.naka",
+              "ch": "なか"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "みぎ"
+            }
+          ],
+          "answer": "vocab.ushiro",
+          "explain": "\"Phía sau\" là 「うしろ」 (ushiro). Ví dụ: くるまの うしろに います。 (Tôi ở phía sau xe.)"
+        },
+        {
+          "code": "q.vocab-direction.12",
+          "prompt": "Từ nào nghĩa là \"Bên trái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shita",
+              "ch": "した"
+            },
+            {
+              "code": "vocab.migi",
+              "ch": "みぎ"
+            },
+            {
+              "code": "vocab.ue",
+              "ch": "うえ"
+            },
+            {
+              "code": "vocab.hidari",
+              "ch": "ひだり"
+            }
+          ],
+          "answer": "vocab.hidari",
+          "explain": "\"Bên trái\" là 「ひだり」 (hidari). Ví dụ: ひだりに ぎんこうが あります。 (Bên trái có ngân hàng.)"
+        }
+      ]
+    }
+  ]
+}

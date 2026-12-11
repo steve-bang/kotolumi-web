@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-5",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hành động cơ bản",
+  "title": "Ôn tập: đồ vật và hành động",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-5.1",
+          "prompt": "Từ nào nghĩa là \"Màu xanh dương\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yuki",
+              "ch": "ゆき"
+            },
+            {
+              "code": "vocab.umi",
+              "ch": "うみ"
+            },
+            {
+              "code": "vocab.ao",
+              "ch": "あお"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "かいます"
+            }
+          ],
+          "answer": "vocab.ao",
+          "explain": "\"Màu xanh dương\" là 「あお」 (ao). Ví dụ: そらは あおいです。 (Bầu trời xanh.)"
+        },
+        {
+          "code": "q.vocab-review-5.2",
+          "prompt": "Từ nào nghĩa là \"Sông\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.okimasu",
+              "ch": "おきます"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "くろ"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "ピンク"
+            },
+            {
+              "code": "vocab.kawa",
+              "ch": "かわ"
+            }
+          ],
+          "answer": "vocab.kawa",
+          "explain": "\"Sông\" là 「かわ」 (kawa). Ví dụ: かわの そばを あるきます。 (Tôi đi bộ cạnh sông.)"
+        },
+        {
+          "code": "q.vocab-review-5.3",
+          "prompt": "Từ nào nghĩa là \"Ăn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shimasu",
+              "ch": "します"
+            },
+            {
+              "code": "vocab.tenki",
+              "ch": "てんき"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "たべます"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "やま"
+            }
+          ],
+          "answer": "vocab.tabemasu",
+          "explain": "\"Ăn\" là 「たべます」 (tabemasu). Ví dụ: さかなを たべます。 (Tôi ăn cá.)"
+        },
+        {
+          "code": "q.vocab-review-5.4",
+          "prompt": "Từ 「のみます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yuki",
+              "ch": "Tuyết"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "Ngủ"
+            },
+            {
+              "code": "vocab.nomimasu",
+              "ch": "Uống"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "Học"
+            }
+          ],
+          "answer": "vocab.nomimasu",
+          "explain": "「のみます」 (nomimasu) nghĩa là \"Uống\". Ví dụ: みずを のみます。 (Tôi uống nước.)"
+        },
+        {
+          "code": "q.vocab-review-5.5",
+          "prompt": "Từ 「ほん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kawa",
+              "ch": "Sông"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "Sách"
+            },
+            {
+              "code": "vocab.ame",
+              "ch": "Mưa"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "Ngủ"
+            }
+          ],
+          "answer": "vocab.hon",
+          "explain": "「ほん」 (hon) nghĩa là \"Sách\". Ví dụ: ほんを よみます。 (Tôi đọc sách.)"
+        },
+        {
+          "code": "q.vocab-review-5.6",
+          "prompt": "Từ 「やま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nomimasu",
+              "ch": "Uống"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "Núi"
+            },
+            {
+              "code": "vocab.mimasu",
+              "ch": "Xem, nhìn"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "Màu trắng"
+            }
+          ],
+          "answer": "vocab.yama",
+          "explain": "「やま」 (yama) nghĩa là \"Núi\". Ví dụ: やまに のぼります。 (Tôi leo núi.)"
+        },
+        {
+          "code": "q.vocab-review-5.7",
+          "prompt": "Từ 「とけい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tokei",
+              "ch": "Đồng hồ"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "Mua"
+            },
+            {
+              "code": "vocab.aka",
+              "ch": "Màu đỏ"
+            }
+          ],
+          "answer": "vocab.tokei",
+          "explain": "「とけい」 (tokei) nghĩa là \"Đồng hồ\". Ví dụ: とけいを みます。 (Tôi nhìn đồng hồ.)"
+        },
+        {
+          "code": "q.vocab-review-5.8",
+          "prompt": "Từ 「かえります」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kimasu",
+              "ch": "kimasu"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "pinku"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "kaerimasu"
+            },
+            {
+              "code": "vocab.yuki",
+              "ch": "yuki"
+            }
+          ],
+          "answer": "vocab.kaerimasu",
+          "explain": "「かえります」 đọc là \"kaerimasu\", nghĩa là về."
+        },
+        {
+          "code": "q.vocab-review-5.9",
+          "prompt": "Từ 「やま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sora",
+              "ch": "sora"
+            },
+            {
+              "code": "vocab.tabemasu",
+              "ch": "tabemasu"
+            },
+            {
+              "code": "vocab.kimasu",
+              "ch": "kimasu"
+            },
+            {
+              "code": "vocab.yama",
+              "ch": "yama"
+            }
+          ],
+          "answer": "vocab.yama",
+          "explain": "「やま」 đọc là \"yama\", nghĩa là núi."
+        },
+        {
+          "code": "q.vocab-review-5.10",
+          "prompt": "Từ 「かえります」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.aka",
+              "ch": "Màu đỏ"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "Làm việc"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "Màu nâu"
+            }
+          ],
+          "answer": "vocab.kaerimasu",
+          "explain": "「かえります」 (kaerimasu) nghĩa là \"Về\". Ví dụ: いえへ かえります。 (Tôi về nhà.)"
+        },
+        {
+          "code": "q.vocab-review-5.11",
+          "prompt": "Từ 「しろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.okimasu",
+              "ch": "okimasu"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "kaerimasu"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "shiro"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "kuro"
+            }
+          ],
+          "answer": "vocab.shiro",
+          "explain": "「しろ」 đọc là \"shiro\", nghĩa là màu trắng."
+        },
+        {
+          "code": "q.vocab-review-5.12",
+          "prompt": "Từ nào nghĩa là \"Thức dậy\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.saifu",
+              "ch": "さいふ"
+            },
+            {
+              "code": "vocab.kuro",
+              "ch": "くろ"
+            },
+            {
+              "code": "vocab.kiiro",
+              "ch": "きいろ"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "おきます"
+            }
+          ],
+          "answer": "vocab.okimasu",
+          "explain": "\"Thức dậy\" là 「おきます」 (okimasu). Ví dụ: ろくじに おきます。 (Tôi dậy lúc sáu giờ.)"
+        },
+        {
+          "code": "q.vocab-review-5.13",
+          "prompt": "Từ 「しろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tokei",
+              "ch": "Đồng hồ"
+            },
+            {
+              "code": "vocab.shiro",
+              "ch": "Màu trắng"
+            },
+            {
+              "code": "vocab.yomimasu",
+              "ch": "Đọc"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "Học"
+            }
+          ],
+          "answer": "vocab.shiro",
+          "explain": "「しろ」 (shiro) nghĩa là \"Màu trắng\". Ví dụ: しろい くるまです。 (Chiếc ô tô trắng.)"
+        },
+        {
+          "code": "q.vocab-review-5.14",
+          "prompt": "Từ 「ほん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.aka",
+              "ch": "aka"
+            },
+            {
+              "code": "vocab.hon",
+              "ch": "hon"
+            },
+            {
+              "code": "vocab.denwa",
+              "ch": "denwa"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "okimasu"
+            }
+          ],
+          "answer": "vocab.hon",
+          "explain": "「ほん」 đọc là \"hon\", nghĩa là sách."
+        },
+        {
+          "code": "q.vocab-review-5.15",
+          "prompt": "Từ nào nghĩa là \"Cái ô\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.megane",
+              "ch": "めがね"
+            },
+            {
+              "code": "vocab.kikimasu",
+              "ch": "ききます"
+            },
+            {
+              "code": "vocab.kasa",
+              "ch": "かさ"
+            },
+            {
+              "code": "vocab.kutsu",
+              "ch": "くつ"
+            }
+          ],
+          "answer": "vocab.kasa",
+          "explain": "\"Cái ô\" là 「かさ」 (kasa). Ví dụ: かさを もって いきます。 (Tôi mang ô đi.)"
+        },
+        {
+          "code": "q.vocab-review-5.16",
+          "prompt": "Từ nào nghĩa là \"Màu nâu\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hon",
+              "ch": "ほん"
+            },
+            {
+              "code": "vocab.tokei",
+              "ch": "とけい"
+            },
+            {
+              "code": "vocab.pinku",
+              "ch": "ピンク"
+            },
+            {
+              "code": "vocab.chairo",
+              "ch": "ちゃいろ"
+            }
+          ],
+          "answer": "vocab.chairo",
+          "explain": "\"Màu nâu\" là 「ちゃいろ」 (chairo). Ví dụ: ちゃいろの かばんです。 (Chiếc cặp màu nâu.)"
+        }
+      ]
+    }
+  ]
+}

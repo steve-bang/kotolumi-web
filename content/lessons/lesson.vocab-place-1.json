@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-place-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nơi chốn và di chuyển",
+  "title": "Nơi chốn quen thuộc",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Nơi chốn quen thuộc",
+      "note": "Hỏi vị trí rất hay dùng mẫu: ___は どこですか。 (___ ở đâu?). Hãy thử với từng từ dưới đây.",
+      "chars": [
+        {
+          "code": "vocab.ie",
+          "ch": "いえ",
+          "romaji": "ie",
+          "hint": "Nhà",
+          "example": "いえに かえります。 (Tôi về nhà.)"
+        },
+        {
+          "code": "vocab.kaisha",
+          "ch": "かいしゃ",
+          "romaji": "kaisha",
+          "hint": "Công ty",
+          "example": "かいしゃは えきの ちかくです。 (Công ty ở gần ga.)"
+        },
+        {
+          "code": "vocab.eki",
+          "ch": "えき",
+          "romaji": "eki",
+          "hint": "Nhà ga",
+          "example": "えきで ともだちに あいます。 (Tôi gặp bạn ở ga.)"
+        },
+        {
+          "code": "vocab.ginkou",
+          "ch": "ぎんこう",
+          "romaji": "ginkou",
+          "hint": "Ngân hàng",
+          "example": "ぎんこうは どこですか。 (Ngân hàng ở đâu?)"
+        },
+        {
+          "code": "vocab.byouin",
+          "ch": "びょういん",
+          "romaji": "byouin",
+          "hint": "Bệnh viện",
+          "example": "びょういんに いきます。 (Tôi đến bệnh viện.)"
+        },
+        {
+          "code": "vocab.mise",
+          "ch": "みせ",
+          "romaji": "mise",
+          "hint": "Cửa hàng",
+          "example": "あの みせは やすいです。 (Cửa hàng kia rẻ.)"
+        },
+        {
+          "code": "vocab.hoteru",
+          "ch": "ホテル",
+          "romaji": "hoteru",
+          "hint": "Khách sạn",
+          "example": "ホテルは えきの そばです。 (Khách sạn ở cạnh ga.)"
+        },
+        {
+          "code": "vocab.toire",
+          "ch": "トイレ",
+          "romaji": "toire",
+          "hint": "Nhà vệ sinh",
+          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-place-1.1",
+          "prompt": "Từ 「えき」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.eki",
+              "ch": "eki"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ginkou"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "toire"
+            },
+            {
+              "code": "vocab.hoteru",
+              "ch": "hoteru"
+            }
+          ],
+          "answer": "vocab.eki",
+          "explain": "「えき」 đọc là \"eki\", nghĩa là nhà ga."
+        },
+        {
+          "code": "q.vocab-place-1.2",
+          "prompt": "Từ 「いえ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.toire",
+              "ch": "toire"
+            },
+            {
+              "code": "vocab.eki",
+              "ch": "eki"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ginkou"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "ie"
+            }
+          ],
+          "answer": "vocab.ie",
+          "explain": "「いえ」 đọc là \"ie\", nghĩa là nhà."
+        },
+        {
+          "code": "q.vocab-place-1.3",
+          "prompt": "Từ nào nghĩa là \"Nhà vệ sinh\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ginkou",
+              "ch": "ぎんこう"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "トイレ"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "いえ"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "かいしゃ"
+            }
+          ],
+          "answer": "vocab.toire",
+          "explain": "\"Nhà vệ sinh\" là 「トイレ」 (toire). Ví dụ: トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+        },
+        {
+          "code": "q.vocab-place-1.4",
+          "prompt": "Từ nào nghĩa là \"Ngân hàng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ginkou",
+              "ch": "ぎんこう"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "トイレ"
+            },
+            {
+              "code": "vocab.mise",
+              "ch": "みせ"
+            },
+            {
+              "code": "vocab.byouin",
+              "ch": "びょういん"
+            }
+          ],
+          "answer": "vocab.ginkou",
+          "explain": "\"Ngân hàng\" là 「ぎんこう」 (ginkou). Ví dụ: ぎんこうは どこですか。 (Ngân hàng ở đâu?)"
+        },
+        {
+          "code": "q.vocab-place-1.5",
+          "prompt": "Từ 「ホテル」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaisha",
+              "ch": "Công ty"
+            },
+            {
+              "code": "vocab.mise",
+              "ch": "Cửa hàng"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "Nhà"
+            },
+            {
+              "code": "vocab.hoteru",
+              "ch": "Khách sạn"
+            }
+          ],
+          "answer": "vocab.hoteru",
+          "explain": "「ホテル」 (hoteru) nghĩa là \"Khách sạn\". Ví dụ: ホテルは えきの そばです。 (Khách sạn ở cạnh ga.)"
+        },
+        {
+          "code": "q.vocab-place-1.6",
+          "prompt": "Từ 「びょういん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ginkou",
+              "ch": "Ngân hàng"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "Nhà"
+            },
+            {
+              "code": "vocab.eki",
+              "ch": "Nhà ga"
+            },
+            {
+              "code": "vocab.byouin",
+              "ch": "Bệnh viện"
+            }
+          ],
+          "answer": "vocab.byouin",
+          "explain": "「びょういん」 (byouin) nghĩa là \"Bệnh viện\". Ví dụ: びょういんに いきます。 (Tôi đến bệnh viện.)"
+        },
+        {
+          "code": "q.vocab-place-1.7",
+          "prompt": "Từ 「ホテル」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hoteru",
+              "ch": "hoteru"
+            },
+            {
+              "code": "vocab.byouin",
+              "ch": "byouin"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "toire"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "ie"
+            }
+          ],
+          "answer": "vocab.hoteru",
+          "explain": "「ホテル」 đọc là \"hoteru\", nghĩa là khách sạn."
+        },
+        {
+          "code": "q.vocab-place-1.8",
+          "prompt": "Từ nào nghĩa là \"Cửa hàng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.toire",
+              "ch": "トイレ"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ぎんこう"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "かいしゃ"
+            },
+            {
+              "code": "vocab.mise",
+              "ch": "みせ"
+            }
+          ],
+          "answer": "vocab.mise",
+          "explain": "\"Cửa hàng\" là 「みせ」 (mise). Ví dụ: あの みせは やすいです。 (Cửa hàng kia rẻ.)"
+        },
+        {
+          "code": "q.vocab-place-1.9",
+          "prompt": "Từ 「いえ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaisha",
+              "ch": "Công ty"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "Nhà vệ sinh"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "Ngân hàng"
+            },
+            {
+              "code": "vocab.ie",
+              "ch": "Nhà"
+            }
+          ],
+          "answer": "vocab.ie",
+          "explain": "「いえ」 (ie) nghĩa là \"Nhà\". Ví dụ: いえに かえります。 (Tôi về nhà.)"
+        },
+        {
+          "code": "q.vocab-place-1.10",
+          "prompt": "Từ 「えき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.eki",
+              "ch": "Nhà ga"
+            },
+            {
+              "code": "vocab.toire",
+              "ch": "Nhà vệ sinh"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "Ngân hàng"
+            },
+            {
+              "code": "vocab.mise",
+              "ch": "Cửa hàng"
+            }
+          ],
+          "answer": "vocab.eki",
+          "explain": "「えき」 (eki) nghĩa là \"Nhà ga\". Ví dụ: えきで ともだちに あいます。 (Tôi gặp bạn ở ga.)"
+        },
+        {
+          "code": "q.vocab-place-1.11",
+          "prompt": "Từ nào nghĩa là \"Công ty\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.eki",
+              "ch": "えき"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ぎんこう"
+            },
+            {
+              "code": "vocab.byouin",
+              "ch": "びょういん"
+            },
+            {
+              "code": "vocab.kaisha",
+              "ch": "かいしゃ"
+            }
+          ],
+          "answer": "vocab.kaisha",
+          "explain": "\"Công ty\" là 「かいしゃ」 (kaisha). Ví dụ: かいしゃは えきの ちかくです。 (Công ty ở gần ga.)"
+        },
+        {
+          "code": "q.vocab-place-1.12",
+          "prompt": "Từ 「びょういん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mise",
+              "ch": "mise"
+            },
+            {
+              "code": "vocab.byouin",
+              "ch": "byouin"
+            },
+            {
+              "code": "vocab.ginkou",
+              "ch": "ginkou"
+            },
+            {
+              "code": "vocab.eki",
+              "ch": "eki"
+            }
+          ],
+          "answer": "vocab.byouin",
+          "explain": "「びょういん」 đọc là \"byouin\", nghĩa là bệnh viện."
+        }
+      ]
+    }
+  ]
+}

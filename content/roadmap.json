@@ -767,6 +767,118 @@
               "steps": ["Ôn tập"]
             }
           ]
+        },
+        {
+          "code": "unit.3-06",
+          "number": 6,
+          "title": "Số đếm nâng cao và giờ giấc",
+          "lessons": [
+            {
+              "code": "lesson.vocab-num-3",
+              "title": "Số đếm 11 đến 999",
+              "minutes": 7,
+              "summary": "Hàng chục và hàng trăm hay dùng khi nói giá tiền",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-time-2",
+              "title": "Giờ giấc",
+              "minutes": 7,
+              "summary": "Nói mấy giờ và giờ rưỡi",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-07",
+          "number": 7,
+          "title": "Nơi chốn và di chuyển",
+          "lessons": [
+            {
+              "code": "lesson.vocab-place-1",
+              "title": "Nơi chốn quen thuộc",
+              "minutes": 6,
+              "summary": "Nhà, công ty, nhà ga, ngân hàng, bệnh viện",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-transport",
+              "title": "Phương tiện đi lại",
+              "minutes": 6,
+              "summary": "Tàu, xe buýt, ô tô, xe đạp và Shinkansen",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-direction",
+              "title": "Phương hướng và vị trí",
+              "minutes": 7,
+              "summary": "Trên, dưới, trước, sau, trái, phải",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-4",
+              "title": "Ôn tập: số, giờ và nơi chốn",
+              "minutes": 6,
+              "summary": "Ôn lại số lớn, giờ giấc, nơi chốn, phương tiện và phương hướng",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-08",
+          "number": 8,
+          "title": "Đồ vật, màu sắc, thiên nhiên",
+          "lessons": [
+            {
+              "code": "lesson.vocab-things",
+              "title": "Đồ dùng hằng ngày",
+              "minutes": 6,
+              "summary": "Sách, cặp, ô, đồng hồ, điện thoại, giày",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-colors",
+              "title": "Màu sắc",
+              "minutes": 6,
+              "summary": "Đỏ, xanh, trắng, đen, vàng và các màu khác",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-natural",
+              "title": "Thiên nhiên và thời tiết",
+              "minutes": 6,
+              "summary": "Thời tiết, mưa, gió, núi, biển, sông",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-09",
+          "number": 9,
+          "title": "Hành động cơ bản",
+          "lessons": [
+            {
+              "code": "lesson.vocab-verbs-1",
+              "title": "Động từ cơ bản 1",
+              "minutes": 7,
+              "summary": "Ăn, uống, xem, nghe, đọc, viết, đi, đến",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-verbs-2",
+              "title": "Động từ cơ bản 2",
+              "minutes": 7,
+              "summary": "Mua, làm, ngủ, dậy, làm việc, học, gặp, về",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-5",
+              "title": "Ôn tập: đồ vật và hành động",
+              "minutes": 7,
+              "summary": "Ôn lại đồ vật, màu sắc, thiên nhiên và động từ",
+              "steps": ["Ôn tập"]
+            }
+          ]
         }
       ]
     },

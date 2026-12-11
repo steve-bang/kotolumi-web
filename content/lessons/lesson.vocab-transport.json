@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-transport",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nơi chốn và di chuyển",
+  "title": "Phương tiện đi lại",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Phương tiện đi lại",
+      "note": "Thêm で sau phương tiện để nói \"bằng\": でんしゃで いきます (đi bằng tàu điện).",
+      "chars": [
+        {
+          "code": "vocab.densha",
+          "ch": "でんしゃ",
+          "romaji": "densha",
+          "hint": "Tàu điện",
+          "example": "でんしゃで いきます。 (Tôi đi bằng tàu điện.)"
+        },
+        {
+          "code": "vocab.basu",
+          "ch": "バス",
+          "romaji": "basu",
+          "hint": "Xe buýt",
+          "example": "バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.)"
+        },
+        {
+          "code": "vocab.kuruma",
+          "ch": "くるま",
+          "romaji": "kuruma",
+          "hint": "Ô tô",
+          "example": "くるまで いきます。 (Tôi đi bằng ô tô.)"
+        },
+        {
+          "code": "vocab.jitensha",
+          "ch": "じてんしゃ",
+          "romaji": "jitensha",
+          "hint": "Xe đạp",
+          "example": "じてんしゃで かいしゃに いきます。 (Tôi đi làm bằng xe đạp.)"
+        },
+        {
+          "code": "vocab.chikatetsu",
+          "ch": "ちかてつ",
+          "romaji": "chikatetsu",
+          "hint": "Tàu điện ngầm",
+          "example": "ちかてつは はやいです。 (Tàu điện ngầm nhanh.)"
+        },
+        {
+          "code": "vocab.shinkansen",
+          "ch": "しんかんせん",
+          "romaji": "shinkansen",
+          "hint": "Tàu cao tốc Shinkansen",
+          "example": "しんかんせんで きょうとへ いきます。 (Tôi đi Kyoto bằng tàu Shinkansen.)"
+        },
+        {
+          "code": "vocab.ootobai",
+          "ch": "オートバイ",
+          "romaji": "ootobai",
+          "hint": "Xe máy, mô tô",
+          "example": "オートバイで いきます。 (Tôi đi bằng xe máy.)"
+        },
+        {
+          "code": "vocab.fune",
+          "ch": "ふね",
+          "romaji": "fune",
+          "hint": "Tàu thuyền",
+          "example": "ふねで しまへ いきます。 (Tôi đi ra đảo bằng thuyền.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-transport.1",
+          "prompt": "Từ nào nghĩa là \"Tàu cao tốc Shinkansen\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.jitensha",
+              "ch": "じてんしゃ"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "でんしゃ"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "ちかてつ"
+            },
+            {
+              "code": "vocab.shinkansen",
+              "ch": "しんかんせん"
+            }
+          ],
+          "answer": "vocab.shinkansen",
+          "explain": "\"Tàu cao tốc Shinkansen\" là 「しんかんせん」 (shinkansen). Ví dụ: しんかんせんで きょうとへ いきます。 (Tôi đi Kyoto bằng tàu Shinkansen.)"
+        },
+        {
+          "code": "q.vocab-transport.2",
+          "prompt": "Từ 「くるま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "chikatetsu"
+            },
+            {
+              "code": "vocab.kuruma",
+              "ch": "kuruma"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "fune"
+            },
+            {
+              "code": "vocab.jitensha",
+              "ch": "jitensha"
+            }
+          ],
+          "answer": "vocab.kuruma",
+          "explain": "「くるま」 đọc là \"kuruma\", nghĩa là ô tô."
+        },
+        {
+          "code": "q.vocab-transport.3",
+          "prompt": "Từ 「ちかてつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "chikatetsu"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "fune"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "basu"
+            },
+            {
+              "code": "vocab.shinkansen",
+              "ch": "shinkansen"
+            }
+          ],
+          "answer": "vocab.chikatetsu",
+          "explain": "「ちかてつ」 đọc là \"chikatetsu\", nghĩa là tàu điện ngầm."
+        },
+        {
+          "code": "q.vocab-transport.4",
+          "prompt": "Từ 「でんしゃ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ootobai",
+              "ch": "ootobai"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "densha"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "basu"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "chikatetsu"
+            }
+          ],
+          "answer": "vocab.densha",
+          "explain": "「でんしゃ」 đọc là \"densha\", nghĩa là tàu điện."
+        },
+        {
+          "code": "q.vocab-transport.5",
+          "prompt": "Từ 「くるま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kuruma",
+              "ch": "Ô tô"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "Tàu điện ngầm"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "Tàu thuyền"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "Tàu điện"
+            }
+          ],
+          "answer": "vocab.kuruma",
+          "explain": "「くるま」 (kuruma) nghĩa là \"Ô tô\". Ví dụ: くるまで いきます。 (Tôi đi bằng ô tô.)"
+        },
+        {
+          "code": "q.vocab-transport.6",
+          "prompt": "Từ 「ちかてつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ootobai",
+              "ch": "Xe máy, mô tô"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "Tàu điện ngầm"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "Tàu thuyền"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "Xe buýt"
+            }
+          ],
+          "answer": "vocab.chikatetsu",
+          "explain": "「ちかてつ」 (chikatetsu) nghĩa là \"Tàu điện ngầm\". Ví dụ: ちかてつは はやいです。 (Tàu điện ngầm nhanh.)"
+        },
+        {
+          "code": "q.vocab-transport.7",
+          "prompt": "Từ nào nghĩa là \"Tàu thuyền\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shinkansen",
+              "ch": "しんかんせん"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "バス"
+            },
+            {
+              "code": "vocab.ootobai",
+              "ch": "オートバイ"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "ふね"
+            }
+          ],
+          "answer": "vocab.fune",
+          "explain": "\"Tàu thuyền\" là 「ふね」 (fune). Ví dụ: ふねで しまへ いきます。 (Tôi đi ra đảo bằng thuyền.)"
+        },
+        {
+          "code": "q.vocab-transport.8",
+          "prompt": "Từ 「でんしゃ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kuruma",
+              "ch": "Ô tô"
+            },
+            {
+              "code": "vocab.ootobai",
+              "ch": "Xe máy, mô tô"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "Tàu điện"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "Tàu thuyền"
+            }
+          ],
+          "answer": "vocab.densha",
+          "explain": "「でんしゃ」 (densha) nghĩa là \"Tàu điện\". Ví dụ: でんしゃで いきます。 (Tôi đi bằng tàu điện.)"
+        },
+        {
+          "code": "q.vocab-transport.9",
+          "prompt": "Từ 「オートバイ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ootobai",
+              "ch": "ootobai"
+            },
+            {
+              "code": "vocab.fune",
+              "ch": "fune"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "chikatetsu"
+            },
+            {
+              "code": "vocab.shinkansen",
+              "ch": "shinkansen"
+            }
+          ],
+          "answer": "vocab.ootobai",
+          "explain": "「オートバイ」 đọc là \"ootobai\", nghĩa là xe máy, mô tô."
+        },
+        {
+          "code": "q.vocab-transport.10",
+          "prompt": "Từ nào nghĩa là \"Xe buýt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "ちかてつ"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "でんしゃ"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "バス"
+            },
+            {
+              "code": "vocab.shinkansen",
+              "ch": "しんかんせん"
+            }
+          ],
+          "answer": "vocab.basu",
+          "explain": "\"Xe buýt\" là 「バス」 (basu). Ví dụ: バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.)"
+        },
+        {
+          "code": "q.vocab-transport.11",
+          "prompt": "Từ nào nghĩa là \"Xe đạp\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "ちかてつ"
+            },
+            {
+              "code": "vocab.densha",
+              "ch": "でんしゃ"
+            },
+            {
+              "code": "vocab.jitensha",
+              "ch": "じてんしゃ"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "バス"
+            }
+          ],
+          "answer": "vocab.jitensha",
+          "explain": "\"Xe đạp\" là 「じてんしゃ」 (jitensha). Ví dụ: じてんしゃで かいしゃに いきます。 (Tôi đi làm bằng xe đạp.)"
+        },
+        {
+          "code": "q.vocab-transport.12",
+          "prompt": "Từ 「オートバイ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kuruma",
+              "ch": "Ô tô"
+            },
+            {
+              "code": "vocab.basu",
+              "ch": "Xe buýt"
+            },
+            {
+              "code": "vocab.ootobai",
+              "ch": "Xe máy, mô tô"
+            },
+            {
+              "code": "vocab.chikatetsu",
+              "ch": "Tàu điện ngầm"
+            }
+          ],
+          "answer": "vocab.ootobai",
+          "explain": "「オートバイ」 (ootobai) nghĩa là \"Xe máy, mô tô\". Ví dụ: オートバイで いきます。 (Tôi đi bằng xe máy.)"
+        }
+      ]
+    }
+  ]
+}

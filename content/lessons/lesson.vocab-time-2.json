@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-time-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Số đếm",
+  "title": "Giờ giấc",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Giờ giấc",
+      "note": "Thêm じ sau số để nói giờ: いちじ (1 giờ). Ba giờ đặc biệt: 4 giờ là よじ (không phải よんじ), 7 giờ là しちじ, 9 giờ là くじ.",
+      "chars": [
+        {
+          "code": "vocab.ichiji",
+          "ch": "いちじ",
+          "romaji": "ichiji",
+          "hint": "1 giờ",
+          "example": "いちじに あいましょう。 (Hẹn gặp lúc một giờ.)"
+        },
+        {
+          "code": "vocab.niji",
+          "ch": "にじ",
+          "romaji": "niji",
+          "hint": "2 giờ",
+          "example": "にじに かいぎが あります。 (Có cuộc họp lúc hai giờ.)"
+        },
+        {
+          "code": "vocab.yoji",
+          "ch": "よじ",
+          "romaji": "yoji",
+          "hint": "4 giờ",
+          "example": "よじに かえります。 (Tôi về lúc bốn giờ.)"
+        },
+        {
+          "code": "vocab.shichiji",
+          "ch": "しちじ",
+          "romaji": "shichiji",
+          "hint": "7 giờ",
+          "example": "しちじに おきます。 (Tôi dậy lúc bảy giờ.)"
+        },
+        {
+          "code": "vocab.kuji",
+          "ch": "くじ",
+          "romaji": "kuji",
+          "hint": "9 giờ",
+          "example": "くじに しごとが はじまります。 (Công việc bắt đầu lúc chín giờ.)"
+        },
+        {
+          "code": "vocab.juuniji",
+          "ch": "じゅうにじ",
+          "romaji": "juuniji",
+          "hint": "12 giờ",
+          "example": "じゅうにじに ひるごはんを たべます。 (Tôi ăn trưa lúc mười hai giờ.)"
+        },
+        {
+          "code": "vocab.han",
+          "ch": "はん",
+          "romaji": "han",
+          "hint": "Rưỡi (nửa giờ)",
+          "example": "さんじはんです。 (Ba giờ rưỡi.)"
+        },
+        {
+          "code": "vocab.nanji",
+          "ch": "なんじ",
+          "romaji": "nanji",
+          "hint": "Mấy giờ?",
+          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-time-2.1",
+          "prompt": "Từ nào nghĩa là \"Mấy giờ?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yoji",
+              "ch": "よじ"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "しちじ"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "いちじ"
+            },
+            {
+              "code": "vocab.nanji",
+              "ch": "なんじ"
+            }
+          ],
+          "answer": "vocab.nanji",
+          "explain": "\"Mấy giờ?\" là 「なんじ」 (nanji). Ví dụ: いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        },
+        {
+          "code": "q.vocab-time-2.2",
+          "prompt": "Từ 「くじ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.niji",
+              "ch": "2 giờ"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "7 giờ"
+            },
+            {
+              "code": "vocab.nanji",
+              "ch": "Mấy giờ?"
+            },
+            {
+              "code": "vocab.kuji",
+              "ch": "9 giờ"
+            }
+          ],
+          "answer": "vocab.kuji",
+          "explain": "「くじ」 (kuji) nghĩa là \"9 giờ\". Ví dụ: くじに しごとが はじまります。 (Công việc bắt đầu lúc chín giờ.)"
+        },
+        {
+          "code": "q.vocab-time-2.3",
+          "prompt": "Từ 「よじ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ichiji",
+              "ch": "ichiji"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "juuniji"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "yoji"
+            },
+            {
+              "code": "vocab.kuji",
+              "ch": "kuji"
+            }
+          ],
+          "answer": "vocab.yoji",
+          "explain": "「よじ」 đọc là \"yoji\", nghĩa là 4 giờ."
+        },
+        {
+          "code": "q.vocab-time-2.4",
+          "prompt": "Từ 「くじ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.juuniji",
+              "ch": "juuniji"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "ichiji"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "shichiji"
+            },
+            {
+              "code": "vocab.kuji",
+              "ch": "kuji"
+            }
+          ],
+          "answer": "vocab.kuji",
+          "explain": "「くじ」 đọc là \"kuji\", nghĩa là 9 giờ."
+        },
+        {
+          "code": "q.vocab-time-2.5",
+          "prompt": "Từ 「はん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ichiji",
+              "ch": "ichiji"
+            },
+            {
+              "code": "vocab.kuji",
+              "ch": "kuji"
+            },
+            {
+              "code": "vocab.nanji",
+              "ch": "nanji"
+            },
+            {
+              "code": "vocab.han",
+              "ch": "han"
+            }
+          ],
+          "answer": "vocab.han",
+          "explain": "「はん」 đọc là \"han\", nghĩa là rưỡi (nửa giờ)."
+        },
+        {
+          "code": "q.vocab-time-2.6",
+          "prompt": "Từ 「いちじ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kuji",
+              "ch": "9 giờ"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "4 giờ"
+            },
+            {
+              "code": "vocab.han",
+              "ch": "Rưỡi (nửa giờ)"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "1 giờ"
+            }
+          ],
+          "answer": "vocab.ichiji",
+          "explain": "「いちじ」 (ichiji) nghĩa là \"1 giờ\". Ví dụ: いちじに あいましょう。 (Hẹn gặp lúc một giờ.)"
+        },
+        {
+          "code": "q.vocab-time-2.7",
+          "prompt": "Từ 「よじ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.niji",
+              "ch": "2 giờ"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "7 giờ"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "4 giờ"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "12 giờ"
+            }
+          ],
+          "answer": "vocab.yoji",
+          "explain": "「よじ」 (yoji) nghĩa là \"4 giờ\". Ví dụ: よじに かえります。 (Tôi về lúc bốn giờ.)"
+        },
+        {
+          "code": "q.vocab-time-2.8",
+          "prompt": "Từ nào nghĩa là \"7 giờ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shichiji",
+              "ch": "しちじ"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "いちじ"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "よじ"
+            },
+            {
+              "code": "vocab.kuji",
+              "ch": "くじ"
+            }
+          ],
+          "answer": "vocab.shichiji",
+          "explain": "\"7 giờ\" là 「しちじ」 (shichiji). Ví dụ: しちじに おきます。 (Tôi dậy lúc bảy giờ.)"
+        },
+        {
+          "code": "q.vocab-time-2.9",
+          "prompt": "Từ nào nghĩa là \"12 giờ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ichiji",
+              "ch": "いちじ"
+            },
+            {
+              "code": "vocab.shichiji",
+              "ch": "しちじ"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "じゅうにじ"
+            },
+            {
+              "code": "vocab.han",
+              "ch": "はん"
+            }
+          ],
+          "answer": "vocab.juuniji",
+          "explain": "\"12 giờ\" là 「じゅうにじ」 (juuniji). Ví dụ: じゅうにじに ひるごはんを たべます。 (Tôi ăn trưa lúc mười hai giờ.)"
+        },
+        {
+          "code": "q.vocab-time-2.10",
+          "prompt": "Từ 「いちじ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kuji",
+              "ch": "kuji"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "juuniji"
+            },
+            {
+              "code": "vocab.ichiji",
+              "ch": "ichiji"
+            },
+            {
+              "code": "vocab.han",
+              "ch": "han"
+            }
+          ],
+          "answer": "vocab.ichiji",
+          "explain": "「いちじ」 đọc là \"ichiji\", nghĩa là 1 giờ."
+        },
+        {
+          "code": "q.vocab-time-2.11",
+          "prompt": "Từ 「はん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shichiji",
+              "ch": "7 giờ"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "12 giờ"
+            },
+            {
+              "code": "vocab.han",
+              "ch": "Rưỡi (nửa giờ)"
+            },
+            {
+              "code": "vocab.yoji",
+              "ch": "4 giờ"
+            }
+          ],
+          "answer": "vocab.han",
+          "explain": "「はん」 (han) nghĩa là \"Rưỡi (nửa giờ)\". Ví dụ: さんじはんです。 (Ba giờ rưỡi.)"
+        },
+        {
+          "code": "q.vocab-time-2.12",
+          "prompt": "Từ nào nghĩa là \"2 giờ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yoji",
+              "ch": "よじ"
+            },
+            {
+              "code": "vocab.nanji",
+              "ch": "なんじ"
+            },
+            {
+              "code": "vocab.juuniji",
+              "ch": "じゅうにじ"
+            },
+            {
+              "code": "vocab.niji",
+              "ch": "にじ"
+            }
+          ],
+          "answer": "vocab.niji",
+          "explain": "\"2 giờ\" là 「にじ」 (niji). Ví dụ: にじに かいぎが あります。 (Có cuộc họp lúc hai giờ.)"
+        }
+      ]
+    }
+  ]
+}

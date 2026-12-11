@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-num-3",
+  "itemKind": "word",
+  "unit": "Từ vựng · Số đếm",
+  "title": "Số đếm 11 đến 999",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Số đếm 11 đến 999",
+      "note": "Hàng chục ghép bằng じゅう: に+じゅう = 20, さん+じゅう = 30. Hàng trăm có biến âm: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく. Các trăm khác đọc đều.",
+      "chars": [
+        {
+          "code": "vocab.juuichi",
+          "ch": "じゅういち",
+          "romaji": "juuichi",
+          "hint": "Số 11",
+          "example": "じゅういちじです。 (Mười một giờ.)"
+        },
+        {
+          "code": "vocab.juuni",
+          "ch": "じゅうに",
+          "romaji": "juuni",
+          "hint": "Số 12",
+          "example": "じゅうにがつです。 (Tháng mười hai.)"
+        },
+        {
+          "code": "vocab.nijuu",
+          "ch": "にじゅう",
+          "romaji": "nijuu",
+          "hint": "Số 20",
+          "example": "にじゅうにん います。 (Có hai mươi người.)"
+        },
+        {
+          "code": "vocab.sanjuu",
+          "ch": "さんじゅう",
+          "romaji": "sanjuu",
+          "hint": "Số 30",
+          "example": "さんじゅうえんです。 (Ba mươi yên.)"
+        },
+        {
+          "code": "vocab.gojuu",
+          "ch": "ごじゅう",
+          "romaji": "gojuu",
+          "hint": "Số 50",
+          "example": "ごじゅうえんです。 (Năm mươi yên.)"
+        },
+        {
+          "code": "vocab.kyuujuukyuu",
+          "ch": "きゅうじゅうきゅう",
+          "romaji": "kyuujuukyuu",
+          "hint": "Số 99",
+          "example": "きゅうじゅうきゅうえんです。 (Chín mươi chín yên.)"
+        },
+        {
+          "code": "vocab.sanbyaku",
+          "ch": "さんびゃく",
+          "romaji": "sanbyaku",
+          "hint": "Số 300",
+          "example": "さんびゃくえんです。 (Ba trăm yên.)"
+        },
+        {
+          "code": "vocab.roppyaku",
+          "ch": "ろっぴゃく",
+          "romaji": "roppyaku",
+          "hint": "Số 600",
+          "example": "ろっぴゃくえんです。 (Sáu trăm yên.)"
+        },
+        {
+          "code": "vocab.happyaku",
+          "ch": "はっぴゃく",
+          "romaji": "happyaku",
+          "hint": "Số 800",
+          "example": "はっぴゃくえんです。 (Tám trăm yên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-num-3.1",
+          "prompt": "Từ 「じゅういち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            },
+            {
+              "code": "vocab.juuichi",
+              "ch": "Số 11"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "Số 30"
+            },
+            {
+              "code": "vocab.sanbyaku",
+              "ch": "Số 300"
+            }
+          ],
+          "answer": "vocab.juuichi",
+          "explain": "「じゅういち」 (juuichi) nghĩa là \"Số 11\". Ví dụ: じゅういちじです。 (Mười một giờ.)"
+        },
+        {
+          "code": "q.vocab-num-3.2",
+          "prompt": "Từ nào nghĩa là \"Số 99\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kyuujuukyuu",
+              "ch": "きゅうじゅうきゅう"
+            },
+            {
+              "code": "vocab.juuichi",
+              "ch": "じゅういち"
+            },
+            {
+              "code": "vocab.roppyaku",
+              "ch": "ろっぴゃく"
+            },
+            {
+              "code": "vocab.juuni",
+              "ch": "じゅうに"
+            }
+          ],
+          "answer": "vocab.kyuujuukyuu",
+          "explain": "\"Số 99\" là 「きゅうじゅうきゅう」 (kyuujuukyuu). Ví dụ: きゅうじゅうきゅうえんです。 (Chín mươi chín yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.3",
+          "prompt": "Từ 「はっぴゃく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.juuichi",
+              "ch": "Số 11"
+            },
+            {
+              "code": "vocab.roppyaku",
+              "ch": "Số 600"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "Số 50"
+            },
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            }
+          ],
+          "answer": "vocab.happyaku",
+          "explain": "「はっぴゃく」 (happyaku) nghĩa là \"Số 800\". Ví dụ: はっぴゃくえんです。 (Tám trăm yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.4",
+          "prompt": "Từ nào nghĩa là \"Số 30\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nijuu",
+              "ch": "にじゅう"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "さんじゅう"
+            },
+            {
+              "code": "vocab.happyaku",
+              "ch": "はっぴゃく"
+            },
+            {
+              "code": "vocab.kyuujuukyuu",
+              "ch": "きゅうじゅうきゅう"
+            }
+          ],
+          "answer": "vocab.sanjuu",
+          "explain": "\"Số 30\" là 「さんじゅう」 (sanjuu). Ví dụ: さんじゅうえんです。 (Ba mươi yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.5",
+          "prompt": "Từ nào nghĩa là \"Số 12\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nijuu",
+              "ch": "にじゅう"
+            },
+            {
+              "code": "vocab.juuni",
+              "ch": "じゅうに"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "ごじゅう"
+            },
+            {
+              "code": "vocab.juuichi",
+              "ch": "じゅういち"
+            }
+          ],
+          "answer": "vocab.juuni",
+          "explain": "\"Số 12\" là 「じゅうに」 (juuni). Ví dụ: じゅうにがつです。 (Tháng mười hai.)"
+        },
+        {
+          "code": "q.vocab-num-3.6",
+          "prompt": "Từ 「ごじゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.juuni",
+              "ch": "Số 12"
+            },
+            {
+              "code": "vocab.sanbyaku",
+              "ch": "Số 300"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "Số 50"
+            },
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            }
+          ],
+          "answer": "vocab.gojuu",
+          "explain": "「ごじゅう」 (gojuu) nghĩa là \"Số 50\". Ví dụ: ごじゅうえんです。 (Năm mươi yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.7",
+          "prompt": "Từ nào nghĩa là \"Số 600\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.roppyaku",
+              "ch": "ろっぴゃく"
+            },
+            {
+              "code": "vocab.juuichi",
+              "ch": "じゅういち"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "ごじゅう"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "にじゅう"
+            }
+          ],
+          "answer": "vocab.roppyaku",
+          "explain": "\"Số 600\" là 「ろっぴゃく」 (roppyaku). Ví dụ: ろっぴゃくえんです。 (Sáu trăm yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.8",
+          "prompt": "Từ 「ごじゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.happyaku",
+              "ch": "happyaku"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "gojuu"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "nijuu"
+            },
+            {
+              "code": "vocab.juuni",
+              "ch": "juuni"
+            }
+          ],
+          "answer": "vocab.gojuu",
+          "explain": "「ごじゅう」 đọc là \"gojuu\", nghĩa là số 50."
+        },
+        {
+          "code": "q.vocab-num-3.9",
+          "prompt": "Từ 「さんびゃく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sanbyaku",
+              "ch": "Số 300"
+            },
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "Số 20"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "Số 30"
+            }
+          ],
+          "answer": "vocab.sanbyaku",
+          "explain": "「さんびゃく」 (sanbyaku) nghĩa là \"Số 300\". Ví dụ: さんびゃくえんです。 (Ba trăm yên.)"
+        },
+        {
+          "code": "q.vocab-num-3.10",
+          "prompt": "Từ 「じゅういち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nijuu",
+              "ch": "nijuu"
+            },
+            {
+              "code": "vocab.juuichi",
+              "ch": "juuichi"
+            },
+            {
+              "code": "vocab.roppyaku",
+              "ch": "roppyaku"
+            },
+            {
+              "code": "vocab.kyuujuukyuu",
+              "ch": "kyuujuukyuu"
+            }
+          ],
+          "answer": "vocab.juuichi",
+          "explain": "「じゅういち」 đọc là \"juuichi\", nghĩa là số 11."
+        },
+        {
+          "code": "q.vocab-num-3.11",
+          "prompt": "Từ 「にじゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.roppyaku",
+              "ch": "Số 600"
+            },
+            {
+              "code": "vocab.happyaku",
+              "ch": "Số 800"
+            },
+            {
+              "code": "vocab.gojuu",
+              "ch": "Số 50"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "Số 20"
+            }
+          ],
+          "answer": "vocab.nijuu",
+          "explain": "「にじゅう」 (nijuu) nghĩa là \"Số 20\". Ví dụ: にじゅうにん います。 (Có hai mươi người.)"
+        },
+        {
+          "code": "q.vocab-num-3.12",
+          "prompt": "Từ 「にじゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.roppyaku",
+              "ch": "roppyaku"
+            },
+            {
+              "code": "vocab.sanjuu",
+              "ch": "sanjuu"
+            },
+            {
+              "code": "vocab.kyuujuukyuu",
+              "ch": "kyuujuukyuu"
+            },
+            {
+              "code": "vocab.nijuu",
+              "ch": "nijuu"
+            }
+          ],
+          "answer": "vocab.nijuu",
+          "explain": "「にじゅう」 đọc là \"nijuu\", nghĩa là số 20."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-verbs-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hành động cơ bản",
+  "title": "Động từ cơ bản 2",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động từ cơ bản 2",
+      "note": "します nghĩa là \"làm\" và ghép với danh từ để thành động từ mới: べんきょうします (học). Đây là cách tạo rất nhiều động từ tiếng Nhật.",
+      "chars": [
+        {
+          "code": "vocab.kaimasu",
+          "ch": "かいます",
+          "romaji": "kaimasu",
+          "hint": "Mua",
+          "example": "パンを かいます。 (Tôi mua bánh mì.)"
+        },
+        {
+          "code": "vocab.shimasu",
+          "ch": "します",
+          "romaji": "shimasu",
+          "hint": "Làm",
+          "example": "しゅくだいを します。 (Tôi làm bài tập.)"
+        },
+        {
+          "code": "vocab.nemasu",
+          "ch": "ねます",
+          "romaji": "nemasu",
+          "hint": "Ngủ",
+          "example": "じゅうじに ねます。 (Tôi ngủ lúc mười giờ.)"
+        },
+        {
+          "code": "vocab.okimasu",
+          "ch": "おきます",
+          "romaji": "okimasu",
+          "hint": "Thức dậy",
+          "example": "ろくじに おきます。 (Tôi dậy lúc sáu giờ.)"
+        },
+        {
+          "code": "vocab.hatarakimasu",
+          "ch": "はたらきます",
+          "romaji": "hatarakimasu",
+          "hint": "Làm việc",
+          "example": "かいしゃで はたらきます。 (Tôi làm việc ở công ty.)"
+        },
+        {
+          "code": "vocab.benkyoushimasu",
+          "ch": "べんきょうします",
+          "romaji": "benkyoushimasu",
+          "hint": "Học",
+          "example": "としょかんで べんきょうします。 (Tôi học ở thư viện.)"
+        },
+        {
+          "code": "vocab.aimasu",
+          "ch": "あいます",
+          "romaji": "aimasu",
+          "hint": "Gặp",
+          "example": "ともだちに あいます。 (Tôi gặp bạn.)"
+        },
+        {
+          "code": "vocab.kaerimasu",
+          "ch": "かえります",
+          "romaji": "kaerimasu",
+          "hint": "Về",
+          "example": "いえへ かえります。 (Tôi về nhà.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-verbs-2.1",
+          "prompt": "Từ nào nghĩa là \"Về\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "かえります"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "おきます"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "はたらきます"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "べんきょうします"
+            }
+          ],
+          "answer": "vocab.kaerimasu",
+          "explain": "\"Về\" là 「かえります」 (kaerimasu). Ví dụ: いえへ かえります。 (Tôi về nhà.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.2",
+          "prompt": "Từ 「ねます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nemasu",
+              "ch": "nemasu"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "hatarakimasu"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "aimasu"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "kaimasu"
+            }
+          ],
+          "answer": "vocab.nemasu",
+          "explain": "「ねます」 đọc là \"nemasu\", nghĩa là ngủ."
+        },
+        {
+          "code": "q.vocab-verbs-2.3",
+          "prompt": "Từ nào nghĩa là \"Học\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.aimasu",
+              "ch": "あいます"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "ねます"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "べんきょうします"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "かえります"
+            }
+          ],
+          "answer": "vocab.benkyoushimasu",
+          "explain": "\"Học\" là 「べんきょうします」 (benkyoushimasu). Ví dụ: としょかんで べんきょうします。 (Tôi học ở thư viện.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.4",
+          "prompt": "Từ 「はたらきます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "Học"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "Gặp"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "Làm việc"
+            }
+          ],
+          "answer": "vocab.hatarakimasu",
+          "explain": "「はたらきます」 (hatarakimasu) nghĩa là \"Làm việc\". Ví dụ: かいしゃで はたらきます。 (Tôi làm việc ở công ty.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.5",
+          "prompt": "Từ nào nghĩa là \"Làm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "べんきょうします"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "おきます"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "かいます"
+            },
+            {
+              "code": "vocab.shimasu",
+              "ch": "します"
+            }
+          ],
+          "answer": "vocab.shimasu",
+          "explain": "\"Làm\" là 「します」 (shimasu). Ví dụ: しゅくだいを します。 (Tôi làm bài tập.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.6",
+          "prompt": "Từ nào nghĩa là \"Thức dậy\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.aimasu",
+              "ch": "あいます"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "おきます"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "べんきょうします"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "はたらきます"
+            }
+          ],
+          "answer": "vocab.okimasu",
+          "explain": "\"Thức dậy\" là 「おきます」 (okimasu). Ví dụ: ろくじに おきます。 (Tôi dậy lúc sáu giờ.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.7",
+          "prompt": "Từ 「あいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "Ngủ"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "Thức dậy"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "Gặp"
+            }
+          ],
+          "answer": "vocab.aimasu",
+          "explain": "「あいます」 (aimasu) nghĩa là \"Gặp\". Ví dụ: ともだちに あいます。 (Tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.8",
+          "prompt": "Từ 「かいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaimasu",
+              "ch": "Mua"
+            },
+            {
+              "code": "vocab.okimasu",
+              "ch": "Thức dậy"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "Ngủ"
+            }
+          ],
+          "answer": "vocab.kaimasu",
+          "explain": "「かいます」 (kaimasu) nghĩa là \"Mua\". Ví dụ: パンを かいます。 (Tôi mua bánh mì.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.9",
+          "prompt": "Từ 「ねます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nemasu",
+              "ch": "Ngủ"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "Gặp"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "Mua"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "Về"
+            }
+          ],
+          "answer": "vocab.nemasu",
+          "explain": "「ねます」 (nemasu) nghĩa là \"Ngủ\". Ví dụ: じゅうじに ねます。 (Tôi ngủ lúc mười giờ.)"
+        },
+        {
+          "code": "q.vocab-verbs-2.10",
+          "prompt": "Từ 「かいます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.aimasu",
+              "ch": "aimasu"
+            },
+            {
+              "code": "vocab.kaimasu",
+              "ch": "kaimasu"
+            },
+            {
+              "code": "vocab.nemasu",
+              "ch": "nemasu"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "kaerimasu"
+            }
+          ],
+          "answer": "vocab.kaimasu",
+          "explain": "「かいます」 đọc là \"kaimasu\", nghĩa là mua."
+        },
+        {
+          "code": "q.vocab-verbs-2.11",
+          "prompt": "Từ 「あいます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "kaerimasu"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "aimasu"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "hatarakimasu"
+            },
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "benkyoushimasu"
+            }
+          ],
+          "answer": "vocab.aimasu",
+          "explain": "「あいます」 đọc là \"aimasu\", nghĩa là gặp."
+        },
+        {
+          "code": "q.vocab-verbs-2.12",
+          "prompt": "Từ 「はたらきます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.benkyoushimasu",
+              "ch": "benkyoushimasu"
+            },
+            {
+              "code": "vocab.aimasu",
+              "ch": "aimasu"
+            },
+            {
+              "code": "vocab.kaerimasu",
+              "ch": "kaerimasu"
+            },
+            {
+              "code": "vocab.hatarakimasu",
+              "ch": "hatarakimasu"
+            }
+          ],
+          "answer": "vocab.hatarakimasu",
+          "explain": "「はたらきます」 đọc là \"hatarakimasu\", nghĩa là làm việc."
+        }
+      ]
+    }
+  ]
+}

@@ -210,3 +210,154 @@ _Ghi chú:_ ごはん vừa là "cơm" vừa là "bữa ăn": あさごはん (b
 | ☐ | くだもの | kudamono | Trái cây | くだものは なにが すきですか。 (Bạn thích trái cây nào?) |
 | ☐ | りんご | ringo | Quả táo | りんごを みっつ ください。 (Cho tôi ba quả táo.) |
 
+## Số đếm 11 đến 999 (`lesson.vocab-num-3`)
+
+_Ghi chú:_ Hàng chục ghép bằng じゅう: に+じゅう = 20, さん+じゅう = 30. Hàng trăm có biến âm: 300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく. Các trăm khác đọc đều.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | じゅういち | juuichi | Số 11 | じゅういちじです。 (Mười một giờ.) |
+| ☐ | じゅうに | juuni | Số 12 | じゅうにがつです。 (Tháng mười hai.) |
+| ☐ | にじゅう | nijuu | Số 20 | にじゅうにん います。 (Có hai mươi người.) |
+| ☐ | さんじゅう | sanjuu | Số 30 | さんじゅうえんです。 (Ba mươi yên.) |
+| ☐ | ごじゅう | gojuu | Số 50 | ごじゅうえんです。 (Năm mươi yên.) |
+| ☐ | きゅうじゅうきゅう | kyuujuukyuu | Số 99 | きゅうじゅうきゅうえんです。 (Chín mươi chín yên.) |
+| ☐ | さんびゃく | sanbyaku | Số 300 | さんびゃくえんです。 (Ba trăm yên.) |
+| ☐ | ろっぴゃく | roppyaku | Số 600 | ろっぴゃくえんです。 (Sáu trăm yên.) |
+| ☐ | はっぴゃく | happyaku | Số 800 | はっぴゃくえんです。 (Tám trăm yên.) |
+
+## Giờ giấc (`lesson.vocab-time-2`)
+
+_Ghi chú:_ Thêm じ sau số để nói giờ: いちじ (1 giờ). Ba giờ đặc biệt: 4 giờ là よじ (không phải よんじ), 7 giờ là しちじ, 9 giờ là くじ.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いちじ | ichiji | 1 giờ | いちじに あいましょう。 (Hẹn gặp lúc một giờ.) |
+| ☐ | にじ | niji | 2 giờ | にじに かいぎが あります。 (Có cuộc họp lúc hai giờ.) |
+| ☐ | よじ | yoji | 4 giờ | よじに かえります。 (Tôi về lúc bốn giờ.) |
+| ☐ | しちじ | shichiji | 7 giờ | しちじに おきます。 (Tôi dậy lúc bảy giờ.) |
+| ☐ | くじ | kuji | 9 giờ | くじに しごとが はじまります。 (Công việc bắt đầu lúc chín giờ.) |
+| ☐ | じゅうにじ | juuniji | 12 giờ | じゅうにじに ひるごはんを たべます。 (Tôi ăn trưa lúc mười hai giờ.) |
+| ☐ | はん | han | Rưỡi (nửa giờ) | さんじはんです。 (Ba giờ rưỡi.) |
+| ☐ | なんじ | nanji | Mấy giờ? | いま、なんじですか。 (Bây giờ là mấy giờ?) |
+
+## Nơi chốn quen thuộc (`lesson.vocab-place-1`)
+
+_Ghi chú:_ Hỏi vị trí rất hay dùng mẫu: ___は どこですか。 (___ ở đâu?). Hãy thử với từng từ dưới đây.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いえ | ie | Nhà | いえに かえります。 (Tôi về nhà.) |
+| ☐ | かいしゃ | kaisha | Công ty | かいしゃは えきの ちかくです。 (Công ty ở gần ga.) |
+| ☐ | えき | eki | Nhà ga | えきで ともだちに あいます。 (Tôi gặp bạn ở ga.) |
+| ☐ | ぎんこう | ginkou | Ngân hàng | ぎんこうは どこですか。 (Ngân hàng ở đâu?) |
+| ☐ | びょういん | byouin | Bệnh viện | びょういんに いきます。 (Tôi đến bệnh viện.) |
+| ☐ | みせ | mise | Cửa hàng | あの みせは やすいです。 (Cửa hàng kia rẻ.) |
+| ☐ | ホテル | hoteru | Khách sạn | ホテルは えきの そばです。 (Khách sạn ở cạnh ga.) |
+| ☐ | トイレ | toire | Nhà vệ sinh | トイレは どこですか。 (Nhà vệ sinh ở đâu?) |
+
+## Phương tiện đi lại (`lesson.vocab-transport`)
+
+_Ghi chú:_ Thêm で sau phương tiện để nói "bằng": でんしゃで いきます (đi bằng tàu điện).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | でんしゃ | densha | Tàu điện | でんしゃで いきます。 (Tôi đi bằng tàu điện.) |
+| ☐ | バス | basu | Xe buýt | バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.) |
+| ☐ | くるま | kuruma | Ô tô | くるまで いきます。 (Tôi đi bằng ô tô.) |
+| ☐ | じてんしゃ | jitensha | Xe đạp | じてんしゃで かいしゃに いきます。 (Tôi đi làm bằng xe đạp.) |
+| ☐ | ちかてつ | chikatetsu | Tàu điện ngầm | ちかてつは はやいです。 (Tàu điện ngầm nhanh.) |
+| ☐ | しんかんせん | shinkansen | Tàu cao tốc Shinkansen | しんかんせんで きょうとへ いきます。 (Tôi đi Kyoto bằng tàu Shinkansen.) |
+| ☐ | オートバイ | ootobai | Xe máy, mô tô | オートバイで いきます。 (Tôi đi bằng xe máy.) |
+| ☐ | ふね | fune | Tàu thuyền | ふねで しまへ いきます。 (Tôi đi ra đảo bằng thuyền.) |
+
+## Phương hướng và vị trí (`lesson.vocab-direction`)
+
+_Ghi chú:_ Mẫu nói vị trí: vật + の + vị trí + に, ví dụ つくえの うえに (ở trên bàn).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | うえ | ue | Trên | つくえの うえに ほんが あります。 (Trên bàn có quyển sách.) |
+| ☐ | した | shita | Dưới | つくえの したに ねこが います。 (Dưới bàn có con mèo.) |
+| ☐ | まえ | mae | Phía trước; trước | えきの まえで あいましょう。 (Hẹn gặp trước nhà ga.) |
+| ☐ | うしろ | ushiro | Phía sau | くるまの うしろに います。 (Tôi ở phía sau xe.) |
+| ☐ | なか | naka | Bên trong | かばんの なかに あります。 (Nó ở trong cặp.) |
+| ☐ | そと | soto | Bên ngoài | そとは さむいです。 (Bên ngoài lạnh.) |
+| ☐ | みぎ | migi | Bên phải | みぎに まがります。 (Rẽ phải.) |
+| ☐ | ひだり | hidari | Bên trái | ひだりに ぎんこうが あります。 (Bên trái có ngân hàng.) |
+
+## Đồ dùng hằng ngày (`lesson.vocab-things`)
+
+_Ghi chú:_ Đây là những đồ vật bạn gặp mỗi ngày. Thử nhìn quanh và gọi tên những thứ có sẵn bên cạnh.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ほん | hon | Sách | ほんを よみます。 (Tôi đọc sách.) |
+| ☐ | かばん | kaban | Cặp, túi xách | あたらしい かばんを かいます。 (Tôi mua cặp mới.) |
+| ☐ | かさ | kasa | Cái ô | かさを もって いきます。 (Tôi mang ô đi.) |
+| ☐ | とけい | tokei | Đồng hồ | とけいを みます。 (Tôi nhìn đồng hồ.) |
+| ☐ | でんわ | denwa | Điện thoại | でんわを かけます。 (Tôi gọi điện thoại.) |
+| ☐ | くつ | kutsu | Giày | くつを はきます。 (Tôi đi giày.) |
+| ☐ | めがね | megane | Kính mắt | めがねを かけて います。 (Tôi đang đeo kính.) |
+| ☐ | さいふ | saifu | Ví tiền | さいふを わすれました。 (Tôi quên ví.) |
+
+## Màu sắc (`lesson.vocab-colors`)
+
+_Ghi chú:_ あか, あお, しろ, くろ, きいろ thêm い để làm tính từ: あかい くるま (ô tô đỏ). みどり và ピンク đi với の: みどりの くるま.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | あか | aka | Màu đỏ | あかい りんごです。 (Quả táo đỏ.) |
+| ☐ | あお | ao | Màu xanh dương | そらは あおいです。 (Bầu trời xanh.) |
+| ☐ | しろ | shiro | Màu trắng | しろい くるまです。 (Chiếc ô tô trắng.) |
+| ☐ | くろ | kuro | Màu đen | くろい くつを かいます。 (Tôi mua đôi giày đen.) |
+| ☐ | きいろ | kiiro | Màu vàng | きいろい バナナです。 (Quả chuối vàng.) |
+| ☐ | みどり | midori | Màu xanh lá | みどりの はっぱです。 (Chiếc lá xanh.) |
+| ☐ | ちゃいろ | chairo | Màu nâu | ちゃいろの かばんです。 (Chiếc cặp màu nâu.) |
+| ☐ | ピンク | pinku | Màu hồng | ピンクの かさです。 (Chiếc ô màu hồng.) |
+
+## Thiên nhiên và thời tiết (`lesson.vocab-natural`)
+
+_Ghi chú:_ あめ (mưa) và あめ (kẹo) viết giống nhau nhưng cao độ khác nhau, nên người Nhật phân biệt khi nghe. Mục này chỉ học nghĩa "mưa".
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | てんき | tenki | Thời tiết | きょうの てんきは いいです。 (Thời tiết hôm nay đẹp.) |
+| ☐ | あめ | ame | Mưa | あめが ふって います。 (Trời đang mưa.) |
+| ☐ | ゆき | yuki | Tuyết | ふゆは ゆきが ふります。 (Mùa đông tuyết rơi.) |
+| ☐ | かぜ | kaze | Gió | かぜが つよいです。 (Gió mạnh.) |
+| ☐ | そら | sora | Bầu trời | そらが きれいです。 (Bầu trời đẹp.) |
+| ☐ | やま | yama | Núi | やまに のぼります。 (Tôi leo núi.) |
+| ☐ | うみ | umi | Biển | うみで およぎます。 (Tôi bơi ở biển.) |
+| ☐ | かわ | kawa | Sông | かわの そばを あるきます。 (Tôi đi bộ cạnh sông.) |
+
+## Động từ cơ bản 1 (`lesson.vocab-verbs-1`)
+
+_Ghi chú:_ Động từ dạng lịch sự kết thúc bằng ます. Trợ từ を đứng sau đối tượng của hành động: みずを のみます (uống nước). Trợ từ へ (đọc là え) chỉ hướng đi: がっこうへ いきます.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | たべます | tabemasu | Ăn | さかなを たべます。 (Tôi ăn cá.) |
+| ☐ | のみます | nomimasu | Uống | みずを のみます。 (Tôi uống nước.) |
+| ☐ | みます | mimasu | Xem, nhìn | テレビを みます。 (Tôi xem tivi.) |
+| ☐ | ききます | kikimasu | Nghe; hỏi | おんがくを ききます。 (Tôi nghe nhạc.) |
+| ☐ | よみます | yomimasu | Đọc | しんぶんを よみます。 (Tôi đọc báo.) |
+| ☐ | かきます | kakimasu | Viết | てがみを かきます。 (Tôi viết thư.) |
+| ☐ | いきます | ikimasu | Đi | がっこうへ いきます。 (Tôi đến trường.) |
+| ☐ | きます | kimasu | Đến | ともだちが きます。 (Bạn tôi đến.) |
+
+## Động từ cơ bản 2 (`lesson.vocab-verbs-2`)
+
+_Ghi chú:_ します nghĩa là "làm" và ghép với danh từ để thành động từ mới: べんきょうします (học). Đây là cách tạo rất nhiều động từ tiếng Nhật.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | かいます | kaimasu | Mua | パンを かいます。 (Tôi mua bánh mì.) |
+| ☐ | します | shimasu | Làm | しゅくだいを します。 (Tôi làm bài tập.) |
+| ☐ | ねます | nemasu | Ngủ | じゅうじに ねます。 (Tôi ngủ lúc mười giờ.) |
+| ☐ | おきます | okimasu | Thức dậy | ろくじに おきます。 (Tôi dậy lúc sáu giờ.) |
+| ☐ | はたらきます | hatarakimasu | Làm việc | かいしゃで はたらきます。 (Tôi làm việc ở công ty.) |
+| ☐ | べんきょうします | benkyoushimasu | Học | としょかんで べんきょうします。 (Tôi học ở thư viện.) |
+| ☐ | あいます | aimasu | Gặp | ともだちに あいます。 (Tôi gặp bạn.) |
+| ☐ | かえります | kaerimasu | Về | いえへ かえります。 (Tôi về nhà.) |
+

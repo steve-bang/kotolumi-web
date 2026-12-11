@@ -207,6 +207,30 @@ Cần: mở rộng schema (`kind` của câu hỏi, giữ tương thích `schema
 
 Gợi ý thứ tự: (3) trộn từ đã học trước, vì ít đụng schema và tận dụng được Luyện tập hiện có; rồi (1) vài dạng dễ nhất (nghe, đúng sai, điền chỗ trống); (2) làm sau cùng vì phụ thuộc vào việc có ảnh hợp lệ. Cần thiết kế trên canvas (`design/canvas`) cho các dạng câu hỏi mới trước khi code.
 
+### Ghi chú tính năng (chưa làm): phần giảng bài như giáo trình
+
+Yêu cầu của chủ dự án (2026-12-11). Mới chỉ ghi lại, chưa thiết kế hay code.
+
+**Hiện trạng (đã xem code):** một bài học gồm bước `learn` (băng chuyền từng chữ hoặc từ, mỗi mục có nghĩa, ví dụ, giọng đọc; kèm một `note` tối đa 500 ký tự) rồi bước `quiz`. Chưa có chỗ nào để "giảng" một khái niệm: người học chỉ xem thẻ rồi bị hỏi. Với kana và từ vựng thì tạm đủ, nhưng với ngữ pháp (Phase 4) và cách đọc kanji (Phase 5) thì không dạy được nếu thiếu phần giải thích.
+
+**Mong muốn:** mỗi bài có một phần bài giảng như giáo viên giảng từng bài. Phần này **tùy chọn**: người học tự đọc, bỏ qua được, và quay lại đọc lúc nào cũng được.
+
+**Hướng làm (để thảo luận):**
+- Thêm loại bước thứ ba `lecture` vào schema bài học, gồm danh sách khối nội dung: tiêu đề, đoạn văn, quy tắc, bảng so sánh, ví dụ kèm giọng đọc và nghĩa, mẹo hoặc lỗi hay gặp, ghi chú văn hóa. Dùng vài kiểu khối cố định thay vì Markdown tự do để kiểm tra được ở build và dễ hiển thị trên điện thoại.
+- Trong lúc học: bước "Bài giảng" đứng trước `learn`, có nút "Bỏ qua, vào học luôn". Người học thấy rõ đây là lựa chọn, không phải điều kiện để qua bài.
+- Quay lại tự học: từ Lộ trình và từ chính bài đó có nút "Đọc bài giảng" mở trang đọc riêng (ví dụ `/lesson/<mã>/guide/`, cần thêm vào `generateStaticParams`), không tạo phiên học, không tính điểm, không ảnh hưởng chuỗi ngày học và hàng ôn tập. Có thể thêm đánh dấu "đã đọc" nhẹ nhàng, tách khỏi tiến độ bài.
+- Cho phép từ bài giảng nhảy sang phần luyện (và ngược lại: từ câu hỏi sai có đường dẫn tới phần giải thích liên quan).
+- Các khối ví dụ dùng lại giọng đọc của trình duyệt như hiện nay; ảnh minh họa dùng chung với tính năng hình ảnh ở mục trước.
+
+**Cần chốt trước:**
+- Khối lượng soạn rất lớn: 73 bài Phase 3, 62 bài kana, rồi toàn bộ Phase 4–7. Nên bắt đầu từ Phase 4 (ngữ pháp, nơi bài giảng cần nhất) và vài bài kana khó (âm đục, âm ghép, trường âm, âm ngắt), còn từ vựng chỉ cần phần giới thiệu ngắn.
+- Chất lượng giảng giải bắt buộc phải có người rành tiếng Nhật rà soát, nặng hơn ví dụ đơn lẻ vì sai ở đây là sai quy tắc.
+- Giọng văn và độ dài: mỗi bài giảng nên đọc xong trong 2–4 phút; cần mẫu viết thống nhất (cấu trúc cố định: mục tiêu, giải thích, ví dụ, lỗi hay gặp, tóm tắt).
+- Thiết kế canvas cho màn đọc (mobile và desktop) và cho chỗ đặt nút "Đọc bài giảng" trước khi code. Giới hạn hiện tại `steps` tối đa 8 và `title` 40 ký tự vẫn đủ dùng, nhưng cần nâng `note` hoặc thay bằng khối.
+- Chi phí offline: bài giảng là văn bản nên nhẹ, nhưng cần xét cache cùng service worker (Giai đoạn 7).
+
+**Liên hệ với các ghi chú khác:** bài giảng nên làm trước tính năng hình ảnh và dạng câu hỏi mới, vì Phase 4 phụ thuộc vào nó; chế độ trộn lộn xộn thì độc lập.
+
 ## 5. Danh sách kiểm tra ra mắt
 
 - Các giai đoạn 0–5 đạt nghiệm thu.

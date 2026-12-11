@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Gia đình và con người",
+  "title": "Ôn tập: thời gian và con người",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-2.1",
+          "prompt": "Từ nào nghĩa là \"Thứ Bảy\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.asa",
+              "ch": "あさ"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "どようび"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "せんせい"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "おかあさん"
+            }
+          ],
+          "answer": "vocab.doyoubi",
+          "explain": "\"Thứ Bảy\" là 「どようび」 (doyoubi). Ví dụ: どようびは やすみです。 (Thứ Bảy là ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-review-2.2",
+          "prompt": "Từ 「もくようび」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "mokuyoubi"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "yoru"
+            },
+            {
+              "code": "vocab.watashi",
+              "ch": "watashi"
+            },
+            {
+              "code": "vocab.kayoubi",
+              "ch": "kayoubi"
+            }
+          ],
+          "answer": "vocab.mokuyoubi",
+          "explain": "「もくようび」 đọc là \"mokuyoubi\", nghĩa là thứ năm."
+        },
+        {
+          "code": "q.vocab-review-2.3",
+          "prompt": "Từ nào nghĩa là \"Buổi trưa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otouto",
+              "ch": "おとうと"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "よる"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "おかあさん"
+            }
+          ],
+          "answer": "vocab.hiru",
+          "explain": "\"Buổi trưa\" là 「ひる」 (hiru). Ví dụ: ひるは ラーメンです。 (Trưa nay tôi ăn ramen.)"
+        },
+        {
+          "code": "q.vocab-review-2.4",
+          "prompt": "Từ 「きんようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "Thứ Sáu"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "Ngày mai"
+            },
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "Thứ mấy?"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            }
+          ],
+          "answer": "vocab.kinyoubi",
+          "explain": "「きんようび」 (kinyoubi) nghĩa là \"Thứ Sáu\". Ví dụ: きんようびは いそがしいです。 (Thứ Sáu tôi bận.)"
+        },
+        {
+          "code": "q.vocab-review-2.5",
+          "prompt": "Từ 「あなた」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "mokuyoubi"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "anata"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "yoru"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "ojisan"
+            }
+          ],
+          "answer": "vocab.anata",
+          "explain": "「あなた」 đọc là \"anata\", nghĩa là bạn (ngôi thứ hai)."
+        },
+        {
+          "code": "q.vocab-review-2.6",
+          "prompt": "Từ 「かぞく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ane",
+              "ch": "Chị gái (của mình)"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            },
+            {
+              "code": "vocab.kazoku",
+              "ch": "Gia đình"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "Buổi trưa"
+            }
+          ],
+          "answer": "vocab.kazoku",
+          "explain": "「かぞく」 (kazoku) nghĩa là \"Gia đình\". Ví dụ: かぞくは ごにんです。 (Gia đình tôi có năm người.)"
+        },
+        {
+          "code": "q.vocab-review-2.7",
+          "prompt": "Từ 「いま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "Thứ Năm"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "Bây giờ"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "Thứ Hai"
+            }
+          ],
+          "answer": "vocab.ima",
+          "explain": "「いま」 (ima) nghĩa là \"Bây giờ\". Ví dụ: いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        },
+        {
+          "code": "q.vocab-review-2.8",
+          "prompt": "Từ 「かぞく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.asa",
+              "ch": "asa"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "mokuyoubi"
+            },
+            {
+              "code": "vocab.ane",
+              "ch": "ane"
+            },
+            {
+              "code": "vocab.kazoku",
+              "ch": "kazoku"
+            }
+          ],
+          "answer": "vocab.kazoku",
+          "explain": "「かぞく」 đọc là \"kazoku\", nghĩa là gia đình."
+        },
+        {
+          "code": "q.vocab-review-2.9",
+          "prompt": "Từ 「あなた」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "Bố mẹ"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "Thứ Năm"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "Bạn (ngôi thứ hai)"
+            }
+          ],
+          "answer": "vocab.anata",
+          "explain": "「あなた」 (anata) nghĩa là \"Bạn (ngôi thứ hai)\". Ví dụ: あなたは がくせいですか。 (Bạn là học sinh à?)"
+        },
+        {
+          "code": "q.vocab-review-2.10",
+          "prompt": "Từ 「おばあさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.obaasan",
+              "ch": "Bà"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "Giáo viên, thầy cô"
+            }
+          ],
+          "answer": "vocab.obaasan",
+          "explain": "「おばあさん」 (obaasan) nghĩa là \"Bà\". Ví dụ: おばあさんは やさしいです。 (Bà rất hiền.)"
+        },
+        {
+          "code": "q.vocab-review-2.11",
+          "prompt": "Từ 「もくようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ima",
+              "ch": "Bây giờ"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "Học sinh, sinh viên"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "Thứ Năm"
+            },
+            {
+              "code": "vocab.kazoku",
+              "ch": "Gia đình"
+            }
+          ],
+          "answer": "vocab.mokuyoubi",
+          "explain": "「もくようび」 (mokuyoubi) nghĩa là \"Thứ Năm\". Ví dụ: もくようびに かいぎが あります。 (Thứ Năm có cuộc họp.)"
+        },
+        {
+          "code": "q.vocab-review-2.12",
+          "prompt": "Từ 「いま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.gakusei",
+              "ch": "gakusei"
+            },
+            {
+              "code": "vocab.ane",
+              "ch": "ane"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "ashita"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "ima"
+            }
+          ],
+          "answer": "vocab.ima",
+          "explain": "「いま」 đọc là \"ima\", nghĩa là bây giờ."
+        },
+        {
+          "code": "q.vocab-review-2.13",
+          "prompt": "Từ nào nghĩa là \"Bố (của người khác; khi gọi bố)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tomodachi",
+              "ch": "ともだち"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "おとうさん"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "もくようび"
+            },
+            {
+              "code": "vocab.obaasan",
+              "ch": "おばあさん"
+            }
+          ],
+          "answer": "vocab.otousan",
+          "explain": "\"Bố (của người khác; khi gọi bố)\" là 「おとうさん」 (otousan). Ví dụ: おとうさんは おげんきですか。 (Bố bạn có khỏe không ạ?)"
+        },
+        {
+          "code": "q.vocab-review-2.14",
+          "prompt": "Từ nào nghĩa là \"Giáo viên, thầy cô\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sensei",
+              "ch": "せんせい"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "あなた"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "おじいさん"
+            }
+          ],
+          "answer": "vocab.sensei",
+          "explain": "\"Giáo viên, thầy cô\" là 「せんせい」 (sensei). Ví dụ: せんせいは にほんじんです。 (Thầy là người Nhật.)"
+        },
+        {
+          "code": "q.vocab-review-2.15",
+          "prompt": "Từ nào nghĩa là \"Hôm qua\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ojisan",
+              "ch": "おじさん"
+            },
+            {
+              "code": "vocab.haha",
+              "ch": "はは"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "きのう"
+            },
+            {
+              "code": "vocab.kyou",
+              "ch": "きょう"
+            }
+          ],
+          "answer": "vocab.kinou",
+          "explain": "\"Hôm qua\" là 「きのう」 (kinou). Ví dụ: きのう えいがを みました。 (Hôm qua tôi đã xem phim.)"
+        },
+        {
+          "code": "q.vocab-review-2.16",
+          "prompt": "Từ nào nghĩa là \"Anh trai (của mình)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ani",
+              "ch": "あに"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "げつようび"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "おじさん"
+            },
+            {
+              "code": "vocab.kaishain",
+              "ch": "かいしゃいん"
+            }
+          ],
+          "answer": "vocab.ani",
+          "explain": "\"Anh trai (của mình)\" là 「あに」 (ani). Ví dụ: あには だいがくせいです。 (Anh trai tôi là sinh viên đại học.)"
+        }
+      ]
+    }
+  ]
+}

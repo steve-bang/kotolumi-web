@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-num-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Số đếm",
+  "title": "Số đếm 0 đến 5",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Số đếm 0 đến 5",
+      "note": "Số 4 đọc よん (cũng có し), số 0 đọc ぜろ (cũng có れい). Khi đếm số đơn, hay dùng よん.",
+      "chars": [
+        {
+          "code": "vocab.zero",
+          "ch": "ぜろ",
+          "romaji": "zero",
+          "hint": "Số 0",
+          "example": "ゼロから はじめましょう。 (Hãy bắt đầu từ số không.)"
+        },
+        {
+          "code": "vocab.ichi",
+          "ch": "いち",
+          "romaji": "ichi",
+          "hint": "Số 1",
+          "example": "いち、に、さん！ (Một, hai, ba!)"
+        },
+        {
+          "code": "vocab.ni",
+          "ch": "に",
+          "romaji": "ni",
+          "hint": "Số 2",
+          "example": "にまい ください。 (Cho tôi hai tờ.)"
+        },
+        {
+          "code": "vocab.san",
+          "ch": "さん",
+          "romaji": "san",
+          "hint": "Số 3",
+          "example": "さんにんです。 (Ba người.)"
+        },
+        {
+          "code": "vocab.yon",
+          "ch": "よん",
+          "romaji": "yon",
+          "hint": "Số 4",
+          "example": "よんさいです。 (Bốn tuổi.)"
+        },
+        {
+          "code": "vocab.go",
+          "ch": "ご",
+          "romaji": "go",
+          "hint": "Số 5",
+          "example": "ごがつです。 (Tháng năm.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-num-1.1",
+          "prompt": "Từ 「よん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.zero",
+              "ch": "zero"
+            },
+            {
+              "code": "vocab.ichi",
+              "ch": "ichi"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "yon"
+            },
+            {
+              "code": "vocab.san",
+              "ch": "san"
+            }
+          ],
+          "answer": "vocab.yon",
+          "explain": "「よん」 đọc là \"yon\", nghĩa là số 4."
+        },
+        {
+          "code": "q.vocab-num-1.2",
+          "prompt": "Từ 「に」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ni",
+              "ch": "ni"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "yon"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "go"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "zero"
+            }
+          ],
+          "answer": "vocab.ni",
+          "explain": "「に」 đọc là \"ni\", nghĩa là số 2."
+        },
+        {
+          "code": "q.vocab-num-1.3",
+          "prompt": "Từ nào nghĩa là \"Số 5\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.zero",
+              "ch": "ぜろ"
+            },
+            {
+              "code": "vocab.ichi",
+              "ch": "いち"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "ご"
+            },
+            {
+              "code": "vocab.san",
+              "ch": "さん"
+            }
+          ],
+          "answer": "vocab.go",
+          "explain": "\"Số 5\" là 「ご」 (go). Ví dụ: ごがつです。 (Tháng năm.)"
+        },
+        {
+          "code": "q.vocab-num-1.4",
+          "prompt": "Từ nào nghĩa là \"Số 3\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ni",
+              "ch": "に"
+            },
+            {
+              "code": "vocab.san",
+              "ch": "さん"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "よん"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "ご"
+            }
+          ],
+          "answer": "vocab.san",
+          "explain": "\"Số 3\" là 「さん」 (san). Ví dụ: さんにんです。 (Ba người.)"
+        },
+        {
+          "code": "q.vocab-num-1.5",
+          "prompt": "Từ 「よん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.san",
+              "ch": "Số 3"
+            },
+            {
+              "code": "vocab.ichi",
+              "ch": "Số 1"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "Số 4"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "Số 0"
+            }
+          ],
+          "answer": "vocab.yon",
+          "explain": "「よん」 (yon) nghĩa là \"Số 4\". Ví dụ: よんさいです。 (Bốn tuổi.)"
+        },
+        {
+          "code": "q.vocab-num-1.6",
+          "prompt": "Từ 「ぜろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.zero",
+              "ch": "zero"
+            },
+            {
+              "code": "vocab.san",
+              "ch": "san"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "yon"
+            },
+            {
+              "code": "vocab.ichi",
+              "ch": "ichi"
+            }
+          ],
+          "answer": "vocab.zero",
+          "explain": "「ぜろ」 đọc là \"zero\", nghĩa là số 0."
+        },
+        {
+          "code": "q.vocab-num-1.7",
+          "prompt": "Từ 「に」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.san",
+              "ch": "Số 3"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "Số 5"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "Số 0"
+            },
+            {
+              "code": "vocab.ni",
+              "ch": "Số 2"
+            }
+          ],
+          "answer": "vocab.ni",
+          "explain": "「に」 (ni) nghĩa là \"Số 2\". Ví dụ: にまい ください。 (Cho tôi hai tờ.)"
+        },
+        {
+          "code": "q.vocab-num-1.8",
+          "prompt": "Từ nào nghĩa là \"Số 1\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ichi",
+              "ch": "いち"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "よん"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "ご"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "ぜろ"
+            }
+          ],
+          "answer": "vocab.ichi",
+          "explain": "\"Số 1\" là 「いち」 (ichi). Ví dụ: いち、に、さん！ (Một, hai, ba!)"
+        },
+        {
+          "code": "q.vocab-num-1.9",
+          "prompt": "Từ 「ぜろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ichi",
+              "ch": "Số 1"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "Số 0"
+            },
+            {
+              "code": "vocab.yon",
+              "ch": "Số 4"
+            },
+            {
+              "code": "vocab.ni",
+              "ch": "Số 2"
+            }
+          ],
+          "answer": "vocab.zero",
+          "explain": "「ぜろ」 (zero) nghĩa là \"Số 0\". Ví dụ: ゼロから はじめましょう。 (Hãy bắt đầu từ số không.)"
+        }
+      ]
+    }
+  ]
+}

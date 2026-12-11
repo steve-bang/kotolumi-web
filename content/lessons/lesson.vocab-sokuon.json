@@ -1,0 +1,431 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-sokuon",
+  "itemKind": "word",
+  "unit": "Từ vựng · Âm ngắt",
+  "title": "Âm ngắt ッ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Từ katakana",
+      "title": "Âm ngắt ッ trong katakana",
+      "note": "ッ nhỏ không có âm riêng: nó dừng lại một nhịp rồi đọc phụ âm kế tiếp, ví dụ サッカー đọc \"sak-kaa\". Romaji ghi đôi phụ âm (kk, pp, dd).",
+      "chars": [
+        {
+          "code": "vocab.sakkaa",
+          "ch": "サッカー",
+          "romaji": "sakkaa",
+          "hint": "Bóng đá",
+          "example": "サッカーを します。 (Tôi chơi bóng đá.)"
+        },
+        {
+          "code": "vocab.koppu",
+          "ch": "コップ",
+          "romaji": "koppu",
+          "hint": "Cái cốc",
+          "example": "コップに みずを いれます。 (Tôi rót nước vào cốc.)"
+        },
+        {
+          "code": "vocab.beddo",
+          "ch": "ベッド",
+          "romaji": "beddo",
+          "hint": "Cái giường",
+          "example": "ベッドで ねます。 (Tôi ngủ trên giường.)"
+        },
+        {
+          "code": "vocab.baggu",
+          "ch": "バッグ",
+          "romaji": "baggu",
+          "hint": "Cái túi",
+          "example": "あたらしい バッグです。 (Một chiếc túi mới.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện katakana",
+      "questions": [
+        {
+          "code": "q.vocab-sokuon.1",
+          "prompt": "Từ 「サッカー」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sakkaa",
+              "ch": "Bóng đá"
+            },
+            {
+              "code": "vocab.beddo",
+              "ch": "Cái giường"
+            },
+            {
+              "code": "vocab.baggu",
+              "ch": "Cái túi"
+            },
+            {
+              "code": "vocab.koppu",
+              "ch": "Cái cốc"
+            }
+          ],
+          "answer": "vocab.sakkaa",
+          "explain": "「サッカー」 (sakkaa) nghĩa là \"Bóng đá\". Ví dụ: サッカーを します。 (Tôi chơi bóng đá.)"
+        },
+        {
+          "code": "q.vocab-sokuon.2",
+          "prompt": "Từ 「ベッド」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.baggu",
+              "ch": "Cái túi"
+            },
+            {
+              "code": "vocab.beddo",
+              "ch": "Cái giường"
+            },
+            {
+              "code": "vocab.koppu",
+              "ch": "Cái cốc"
+            },
+            {
+              "code": "vocab.sakkaa",
+              "ch": "Bóng đá"
+            }
+          ],
+          "answer": "vocab.beddo",
+          "explain": "「ベッド」 (beddo) nghĩa là \"Cái giường\". Ví dụ: ベッドで ねます。 (Tôi ngủ trên giường.)"
+        },
+        {
+          "code": "q.vocab-sokuon.3",
+          "prompt": "Từ nào nghĩa là \"Cái cốc\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.baggu",
+              "ch": "バッグ"
+            },
+            {
+              "code": "vocab.beddo",
+              "ch": "ベッド"
+            },
+            {
+              "code": "vocab.sakkaa",
+              "ch": "サッカー"
+            },
+            {
+              "code": "vocab.koppu",
+              "ch": "コップ"
+            }
+          ],
+          "answer": "vocab.koppu",
+          "explain": "\"Cái cốc\" là 「コップ」 (koppu). Ví dụ: コップに みずを いれます。 (Tôi rót nước vào cốc.)"
+        },
+        {
+          "code": "q.vocab-sokuon.4",
+          "prompt": "Từ 「サッカー」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sakkaa-alt1",
+              "ch": "sakaa",
+              "decoy": true
+            },
+            {
+              "code": "vocab.beddo",
+              "ch": "beddo"
+            },
+            {
+              "code": "vocab.sakkaa",
+              "ch": "sakkaa"
+            },
+            {
+              "code": "vocab.sakkaa-alt2",
+              "ch": "sakka",
+              "decoy": true
+            }
+          ],
+          "answer": "vocab.sakkaa",
+          "explain": "「サッカー」 đọc là \"sakkaa\", nghĩa là bóng đá."
+        },
+        {
+          "code": "q.vocab-sokuon.5",
+          "prompt": "Từ nào nghĩa là \"Cái túi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.koppu",
+              "ch": "コップ"
+            },
+            {
+              "code": "vocab.sakkaa",
+              "ch": "サッカー"
+            },
+            {
+              "code": "vocab.beddo",
+              "ch": "ベッド"
+            },
+            {
+              "code": "vocab.baggu",
+              "ch": "バッグ"
+            }
+          ],
+          "answer": "vocab.baggu",
+          "explain": "\"Cái túi\" là 「バッグ」 (baggu). Ví dụ: あたらしい バッグです。 (Một chiếc túi mới.)"
+        },
+        {
+          "code": "q.vocab-sokuon.6",
+          "prompt": "Từ 「ベッド」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.beddo",
+              "ch": "beddo"
+            },
+            {
+              "code": "vocab.sakkaa",
+              "ch": "sakkaa"
+            },
+            {
+              "code": "vocab.beddo-alt1",
+              "ch": "bedo",
+              "decoy": true
+            },
+            {
+              "code": "vocab.baggu",
+              "ch": "baggu"
+            }
+          ],
+          "answer": "vocab.beddo",
+          "explain": "「ベッド」 đọc là \"beddo\", nghĩa là cái giường."
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Từ hiragana",
+      "title": "Âm ngắt っ trong hiragana",
+      "note": "Hiragana dùng っ nhỏ, cũng ngắt một nhịp trước phụ âm kế tiếp. Chỉ viết nhỏ khi nó đứng giữa từ, ví dụ がっこう (gak-kou).",
+      "chars": [
+        {
+          "code": "vocab.kippu",
+          "ch": "きっぷ",
+          "romaji": "kippu",
+          "hint": "Vé (tàu, xe)",
+          "example": "きっぷを かいます。 (Tôi mua vé.)"
+        },
+        {
+          "code": "vocab.zasshi",
+          "ch": "ざっし",
+          "romaji": "zasshi",
+          "hint": "Tạp chí",
+          "example": "ざっしを よみます。 (Tôi đọc tạp chí.)"
+        },
+        {
+          "code": "vocab.gakkou",
+          "ch": "がっこう",
+          "romaji": "gakkou",
+          "hint": "Trường học",
+          "example": "がっこうに いきます。 (Tôi đến trường.)"
+        },
+        {
+          "code": "vocab.kitte",
+          "ch": "きって",
+          "romaji": "kitte",
+          "hint": "Con tem",
+          "example": "きってを はります。 (Tôi dán tem.)"
+        },
+        {
+          "code": "vocab.nikki",
+          "ch": "にっき",
+          "romaji": "nikki",
+          "hint": "Nhật ký",
+          "example": "まいにち にっきを かきます。 (Mỗi ngày tôi viết nhật ký.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện hiragana",
+      "questions": [
+        {
+          "code": "q.vocab-sokuon.7",
+          "prompt": "Từ 「きっぷ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kitte",
+              "ch": "kitte"
+            },
+            {
+              "code": "vocab.kippu",
+              "ch": "kippu"
+            },
+            {
+              "code": "vocab.nikki",
+              "ch": "nikki"
+            },
+            {
+              "code": "vocab.kippu-alt1",
+              "ch": "kipu",
+              "decoy": true
+            }
+          ],
+          "answer": "vocab.kippu",
+          "explain": "「きっぷ」 đọc là \"kippu\", nghĩa là vé (tàu, xe)."
+        },
+        {
+          "code": "q.vocab-sokuon.8",
+          "prompt": "Từ 「がっこう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kippu",
+              "ch": "Vé (tàu, xe)"
+            },
+            {
+              "code": "vocab.nikki",
+              "ch": "Nhật ký"
+            },
+            {
+              "code": "vocab.zasshi",
+              "ch": "Tạp chí"
+            },
+            {
+              "code": "vocab.gakkou",
+              "ch": "Trường học"
+            }
+          ],
+          "answer": "vocab.gakkou",
+          "explain": "「がっこう」 (gakkou) nghĩa là \"Trường học\". Ví dụ: がっこうに いきます。 (Tôi đến trường.)"
+        },
+        {
+          "code": "q.vocab-sokuon.9",
+          "prompt": "Từ nào nghĩa là \"Con tem\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.zasshi",
+              "ch": "ざっし"
+            },
+            {
+              "code": "vocab.nikki",
+              "ch": "にっき"
+            },
+            {
+              "code": "vocab.gakkou",
+              "ch": "がっこう"
+            },
+            {
+              "code": "vocab.kitte",
+              "ch": "きって"
+            }
+          ],
+          "answer": "vocab.kitte",
+          "explain": "\"Con tem\" là 「きって」 (kitte). Ví dụ: きってを はります。 (Tôi dán tem.)"
+        },
+        {
+          "code": "q.vocab-sokuon.10",
+          "prompt": "Từ 「がっこう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.gakkou-alt1",
+              "ch": "gakko",
+              "decoy": true
+            },
+            {
+              "code": "vocab.gakkou-alt2",
+              "ch": "gakou",
+              "decoy": true
+            },
+            {
+              "code": "vocab.gakkou",
+              "ch": "gakkou"
+            },
+            {
+              "code": "vocab.kippu",
+              "ch": "kippu"
+            }
+          ],
+          "answer": "vocab.gakkou",
+          "explain": "「がっこう」 đọc là \"gakkou\", nghĩa là trường học."
+        },
+        {
+          "code": "q.vocab-sokuon.11",
+          "prompt": "Từ 「にっき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nikki",
+              "ch": "Nhật ký"
+            },
+            {
+              "code": "vocab.zasshi",
+              "ch": "Tạp chí"
+            },
+            {
+              "code": "vocab.kippu",
+              "ch": "Vé (tàu, xe)"
+            },
+            {
+              "code": "vocab.gakkou",
+              "ch": "Trường học"
+            }
+          ],
+          "answer": "vocab.nikki",
+          "explain": "「にっき」 (nikki) nghĩa là \"Nhật ký\". Ví dụ: まいにち にっきを かきます。 (Mỗi ngày tôi viết nhật ký.)"
+        },
+        {
+          "code": "q.vocab-sokuon.12",
+          "prompt": "Từ 「きっぷ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kitte",
+              "ch": "Con tem"
+            },
+            {
+              "code": "vocab.kippu",
+              "ch": "Vé (tàu, xe)"
+            },
+            {
+              "code": "vocab.nikki",
+              "ch": "Nhật ký"
+            },
+            {
+              "code": "vocab.zasshi",
+              "ch": "Tạp chí"
+            }
+          ],
+          "answer": "vocab.kippu",
+          "explain": "「きっぷ」 (kippu) nghĩa là \"Vé (tàu, xe)\". Ví dụ: きっぷを かいます。 (Tôi mua vé.)"
+        },
+        {
+          "code": "q.vocab-sokuon.13",
+          "prompt": "Từ nào nghĩa là \"Tạp chí\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gakkou",
+              "ch": "がっこう"
+            },
+            {
+              "code": "vocab.zasshi",
+              "ch": "ざっし"
+            },
+            {
+              "code": "vocab.kippu",
+              "ch": "きっぷ"
+            },
+            {
+              "code": "vocab.nikki",
+              "ch": "にっき"
+            }
+          ],
+          "answer": "vocab.zasshi",
+          "explain": "\"Tạp chí\" là 「ざっし」 (zasshi). Ví dụ: ざっしを よみます。 (Tôi đọc tạp chí.)"
+        }
+      ]
+    }
+  ]
+}

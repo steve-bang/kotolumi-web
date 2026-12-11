@@ -6,6 +6,7 @@ import { getConfig } from '@/lib/config/config-store';
 import { CONFIG } from '@/lib/config/keys';
 import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
 import { ROUTES } from '@/lib/routes';
+import { cn } from '@/lib/utils/cn';
 import { useStreak } from '../use-streak';
 import type { LessonResult } from '../lesson-machine';
 
@@ -21,10 +22,14 @@ interface Props {
 
 export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Props) {
   const streak = useStreak(uid, today);
+  const word = result.itemKind === 'word';
   const stats = [
     { v: `${result.correct}/${result.total}`, l: vi.lesson.statCorrect },
     { v: vi.lesson.minutes(minutes), l: vi.lesson.statTime },
-    { v: String(result.learnedChars.length), l: vi.lesson.statChars },
+    {
+      v: String(result.learnedChars.length),
+      l: word ? vi.lesson.statWords : vi.lesson.statChars,
+    },
   ];
 
   return (
@@ -76,12 +81,15 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
           className="border-line bg-surface flex flex-col gap-2.5 rounded-2xl border px-4 py-3.5"
         >
           <div className="text-sm font-semibold">{vi.lesson.justLearned}</div>
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-2">
             {result.learnedChars.map((ch) => (
               <span
                 key={ch}
                 lang="ja"
-                className="bg-brand-soft font-jp text-brand-deep flex h-12 flex-1 items-center justify-center rounded-xl text-2xl"
+                className={cn(
+                  'bg-brand-soft font-jp text-brand-deep flex h-12 items-center justify-center rounded-xl',
+                  word ? 'px-3.5 text-lg' : 'flex-1 text-2xl',
+                )}
               >
                 {ch}
               </span>
@@ -92,6 +100,7 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
               {vi.lesson.queuedForReview(
                 result.learnedChars.length,
                 vi.lesson.waitHours(getConfig(CONFIG.reviewFirstIntervalHours)),
+                word ? 'từ' : 'chữ',
               )}
             </p>
           )}

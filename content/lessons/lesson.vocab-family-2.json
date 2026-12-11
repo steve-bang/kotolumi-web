@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-family-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Gia đình và con người",
+  "title": "Gia đình người khác",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Gia đình người khác",
+      "note": "Chú ý độ dài nguyên âm: おじさん (chú, bác) khác おじいさん (ông); おばさん (cô, dì) khác おばあさん (bà). Các từ này cũng dùng để gọi người lạ lớn tuổi.",
+      "chars": [
+        {
+          "code": "vocab.otousan",
+          "ch": "おとうさん",
+          "romaji": "otousan",
+          "hint": "Bố (của người khác; khi gọi bố)",
+          "example": "おとうさんは おげんきですか。 (Bố bạn có khỏe không ạ?)"
+        },
+        {
+          "code": "vocab.okaasan",
+          "ch": "おかあさん",
+          "romaji": "okaasan",
+          "hint": "Mẹ (của người khác; khi gọi mẹ)",
+          "example": "おかあさんの りょうりは おいしいです。 (Món mẹ nấu rất ngon.)"
+        },
+        {
+          "code": "vocab.oniisan",
+          "ch": "おにいさん",
+          "romaji": "oniisan",
+          "hint": "Anh trai (của người khác)",
+          "example": "おにいさんは なんさいですか。 (Anh của bạn bao nhiêu tuổi?)"
+        },
+        {
+          "code": "vocab.oneesan",
+          "ch": "おねえさん",
+          "romaji": "oneesan",
+          "hint": "Chị gái (của người khác)",
+          "example": "おねえさんは きれいですね。 (Chị của bạn xinh nhỉ.)"
+        },
+        {
+          "code": "vocab.ojiisan",
+          "ch": "おじいさん",
+          "romaji": "ojiisan",
+          "hint": "Ông",
+          "example": "おじいさんは こうえんに います。 (Ông đang ở công viên.)"
+        },
+        {
+          "code": "vocab.obaasan",
+          "ch": "おばあさん",
+          "romaji": "obaasan",
+          "hint": "Bà",
+          "example": "おばあさんは やさしいです。 (Bà rất hiền.)"
+        },
+        {
+          "code": "vocab.ojisan",
+          "ch": "おじさん",
+          "romaji": "ojisan",
+          "hint": "Chú, bác",
+          "example": "おじさんは タクシーの うんてんしゅです。 (Chú là tài xế taxi.)"
+        },
+        {
+          "code": "vocab.obasan",
+          "ch": "おばさん",
+          "romaji": "obasan",
+          "hint": "Cô, dì",
+          "example": "おばさんは ケーキを つくります。 (Dì làm bánh ngọt.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-family-2.1",
+          "prompt": "Từ nào nghĩa là \"Chị gái (của người khác)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ojiisan",
+              "ch": "おじいさん"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "おじさん"
+            },
+            {
+              "code": "vocab.oniisan",
+              "ch": "おにいさん"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "おねえさん"
+            }
+          ],
+          "answer": "vocab.oneesan",
+          "explain": "\"Chị gái (của người khác)\" là 「おねえさん」 (oneesan). Ví dụ: おねえさんは きれいですね。 (Chị của bạn xinh nhỉ.)"
+        },
+        {
+          "code": "q.vocab-family-2.2",
+          "prompt": "Từ nào nghĩa là \"Mẹ (của người khác; khi gọi mẹ)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ojisan",
+              "ch": "おじさん"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "おじいさん"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "おねえさん"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "おかあさん"
+            }
+          ],
+          "answer": "vocab.okaasan",
+          "explain": "\"Mẹ (của người khác; khi gọi mẹ)\" là 「おかあさん」 (okaasan). Ví dụ: おかあさんの りょうりは おいしいです。 (Món mẹ nấu rất ngon.)"
+        },
+        {
+          "code": "q.vocab-family-2.3",
+          "prompt": "Từ 「おじさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.obasan",
+              "ch": "Cô, dì"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "Ông"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "Chú, bác"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "Chị gái (của người khác)"
+            }
+          ],
+          "answer": "vocab.ojisan",
+          "explain": "「おじさん」 (ojisan) nghĩa là \"Chú, bác\". Ví dụ: おじさんは タクシーの うんてんしゅです。 (Chú là tài xế taxi.)"
+        },
+        {
+          "code": "q.vocab-family-2.4",
+          "prompt": "Từ 「おにいさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ojiisan",
+              "ch": "Ông"
+            },
+            {
+              "code": "vocab.obaasan",
+              "ch": "Bà"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "Bố (của người khác; khi gọi bố)"
+            },
+            {
+              "code": "vocab.oniisan",
+              "ch": "Anh trai (của người khác)"
+            }
+          ],
+          "answer": "vocab.oniisan",
+          "explain": "「おにいさん」 (oniisan) nghĩa là \"Anh trai (của người khác)\". Ví dụ: おにいさんは なんさいですか。 (Anh của bạn bao nhiêu tuổi?)"
+        },
+        {
+          "code": "q.vocab-family-2.5",
+          "prompt": "Từ 「おじいさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ojiisan",
+              "ch": "Ông"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "Chú, bác"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+            },
+            {
+              "code": "vocab.obaasan",
+              "ch": "Bà"
+            }
+          ],
+          "answer": "vocab.ojiisan",
+          "explain": "「おじいさん」 (ojiisan) nghĩa là \"Ông\". Ví dụ: おじいさんは こうえんに います。 (Ông đang ở công viên.)"
+        },
+        {
+          "code": "q.vocab-family-2.6",
+          "prompt": "Từ 「おじさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.obasan",
+              "ch": "obasan"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "ojisan"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "otousan"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "oneesan"
+            }
+          ],
+          "answer": "vocab.ojisan",
+          "explain": "「おじさん」 đọc là \"ojisan\", nghĩa là chú, bác."
+        },
+        {
+          "code": "q.vocab-family-2.7",
+          "prompt": "Từ 「おにいさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ojiisan",
+              "ch": "ojiisan"
+            },
+            {
+              "code": "vocab.obaasan",
+              "ch": "obaasan"
+            },
+            {
+              "code": "vocab.oniisan",
+              "ch": "oniisan"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "oneesan"
+            }
+          ],
+          "answer": "vocab.oniisan",
+          "explain": "「おにいさん」 đọc là \"oniisan\", nghĩa là anh trai (của người khác)."
+        },
+        {
+          "code": "q.vocab-family-2.8",
+          "prompt": "Từ 「おじいさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ojisan",
+              "ch": "ojisan"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "ojiisan"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "okaasan"
+            },
+            {
+              "code": "vocab.obaasan",
+              "ch": "obaasan"
+            }
+          ],
+          "answer": "vocab.ojiisan",
+          "explain": "「おじいさん」 đọc là \"ojiisan\", nghĩa là ông."
+        },
+        {
+          "code": "q.vocab-family-2.9",
+          "prompt": "Từ 「おとうさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oniisan",
+              "ch": "oniisan"
+            },
+            {
+              "code": "vocab.oneesan",
+              "ch": "oneesan"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "otousan"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "ojiisan"
+            }
+          ],
+          "answer": "vocab.otousan",
+          "explain": "「おとうさん」 đọc là \"otousan\", nghĩa là bố (của người khác; khi gọi bố)."
+        },
+        {
+          "code": "q.vocab-family-2.10",
+          "prompt": "Từ nào nghĩa là \"Bà\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.obaasan",
+              "ch": "おばあさん"
+            },
+            {
+              "code": "vocab.okaasan",
+              "ch": "おかあさん"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "おじいさん"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "おとうさん"
+            }
+          ],
+          "answer": "vocab.obaasan",
+          "explain": "\"Bà\" là 「おばあさん」 (obaasan). Ví dụ: おばあさんは やさしいです。 (Bà rất hiền.)"
+        },
+        {
+          "code": "q.vocab-family-2.11",
+          "prompt": "Từ nào nghĩa là \"Cô, dì\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.obaasan",
+              "ch": "おばあさん"
+            },
+            {
+              "code": "vocab.obasan",
+              "ch": "おばさん"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "おとうさん"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "おじさん"
+            }
+          ],
+          "answer": "vocab.obasan",
+          "explain": "\"Cô, dì\" là 「おばさん」 (obasan). Ví dụ: おばさんは ケーキを つくります。 (Dì làm bánh ngọt.)"
+        },
+        {
+          "code": "q.vocab-family-2.12",
+          "prompt": "Từ 「おとうさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.okaasan",
+              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+            },
+            {
+              "code": "vocab.ojisan",
+              "ch": "Chú, bác"
+            },
+            {
+              "code": "vocab.otousan",
+              "ch": "Bố (của người khác; khi gọi bố)"
+            },
+            {
+              "code": "vocab.ojiisan",
+              "ch": "Ông"
+            }
+          ],
+          "answer": "vocab.otousan",
+          "explain": "「おとうさん」 (otousan) nghĩa là \"Bố (của người khác; khi gọi bố)\". Ví dụ: おとうさんは おげんきですか。 (Bố bạn có khỏe không ạ?)"
+        }
+      ]
+    }
+  ]
+}

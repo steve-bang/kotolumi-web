@@ -90,7 +90,9 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
                 {info.ch}
               </div>
               <div className="min-w-0 flex-1">
-                <div className="text-sm font-medium">{copy.itemName(info.ch, info.romaji)}</div>
+                <div className="text-sm font-medium">
+                  {copy.itemName(info.ch, info.romaji, info.kind === 'word')}
+                </div>
                 <div className="text-ink-muted text-xs">{info.group}</div>
               </div>
               <span

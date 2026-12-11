@@ -77,6 +77,7 @@ describe('lessonReducer – quiz step', () => {
       correct: 2,
       total: 3,
       learnedChars: ['か', 'き', 'く', 'け', 'こ'],
+      itemKind: 'kana',
     });
   });
   it('should restart the quiz without double counting when going back and returning', () => {

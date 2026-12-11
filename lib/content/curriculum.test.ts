@@ -27,7 +27,7 @@ const sound = (romaji: string) => (romaji === 'wo' ? 'o' : romaji);
 
 const SCRIPTS = [
   { name: 'Hiragana', prefix: 'hira.', phase: 0, comingSoon: 0, singles: /^[あ-ん]$/ },
-  { name: 'Katakana', prefix: 'kata.', phase: 1, comingSoon: 2, singles: /^[ア-ン]$/ },
+  { name: 'Katakana', prefix: 'kata.', phase: 1, comingSoon: 0, singles: /^[ア-ン]$/ },
 ];
 
 describe.each(SCRIPTS)('$name curriculum', ({ name, prefix, phase, comingSoon, singles }) => {
@@ -49,8 +49,9 @@ describe.each(SCRIPTS)('$name curriculum', ({ name, prefix, phase, comingSoon, s
   it('should list every written lesson in the roadmap and plan for the ones still to come', () => {
     const entry = roadmap.phases[phase]!;
     const listed = entry.units.flatMap((u) => u.lessons);
-    expect(listed.filter((l) => l.steps)).toHaveLength(mine.length);
-    expect(listed.filter((l) => !l.steps)).toHaveLength(comingSoon);
+    const own = listed.filter((l) => l.code.startsWith(`lesson.${prefix.slice(0, 4)}-`));
+    expect(own.filter((l) => l.steps)).toHaveLength(mine.length);
+    expect(own.filter((l) => !l.steps)).toHaveLength(comingSoon);
     expect(entry.plannedLessons).toBe(listed.length);
   });
 
@@ -98,5 +99,58 @@ describe('quiz options', () => {
   it('should include review-only lessons whose options come from earlier lessons', () => {
     // buildContent throws otherwise; this pins that the check is exercised on the real data.
     expect(lessons.some((l) => l.steps.every((s) => s.kind === 'quiz'))).toBe(true);
+  });
+});
+
+describe('vocabulary curriculum', () => {
+  const vocab = lessons.filter((l) => l.itemKind === 'word');
+  const words = Object.entries(index.chars).filter(
+    ([, c]) => c.kind === 'word' && c.group !== 'Đời thường',
+  );
+  const questions = vocab.flatMap((l) =>
+    l.steps.flatMap((s) => (s.kind === 'quiz' ? s.questions : [])),
+  );
+
+  it('should teach every word once, with a meaning and an example sentence', () => {
+    expect(words.length).toBeGreaterThanOrEqual(100);
+    expect(new Set(words.map(([, c]) => c.ch)).size).toBe(words.length);
+    expect(words.filter(([, c]) => !c.hint || !c.example)).toEqual([]);
+  });
+
+  it('should ask about every word it teaches at least once', () => {
+    const asked = new Set(questions.map((q) => q.answer));
+    const learned = vocab
+      .filter((l) => l.steps.some((s) => s.kind === 'learn'))
+      .flatMap((l) =>
+        l.steps.flatMap((s) => (s.kind === 'learn' ? s.chars.map((c) => c.code) : [])),
+      );
+    expect(learned.filter((code) => !asked.has(code))).toEqual([]);
+  });
+
+  it('should keep every option different and every answer among the options', () => {
+    const bad = questions.filter(
+      (q) =>
+        new Set(q.options.map((o) => o.ch)).size !== q.options.length ||
+        !q.options.some((o) => o.code === q.answer && !o.decoy) ||
+        q.options.length < 3,
+    );
+    expect(bad.map((q) => q.code)).toEqual([]);
+  });
+
+  it('should keep vocabulary lessons short', () => {
+    for (const l of vocab) {
+      const learn = l.steps.filter((s) => s.kind === 'learn').length;
+      const q = l.steps.flatMap((s) => (s.kind === 'quiz' ? s.questions : []));
+      expect(q.length, l.code).toBeLessThanOrEqual(learn === 0 ? 20 : learn > 1 ? 20 : 14);
+    }
+  });
+
+  it('should keep words out of Practice by marking them as words', () => {
+    expect(words.every(([, c]) => c.kind === 'word')).toBe(true);
+    expect(
+      Object.entries(index.chars).filter(
+        ([code, c]) => code.startsWith('hira.') && c.kind === 'word',
+      ),
+    ).toEqual([]);
   });
 });

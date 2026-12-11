@@ -1,4 +1,5 @@
 import { AudioButton } from '@/components/jp/audio-button';
+import { glyphSize } from '@/lib/utils/glyph-size';
 import { vi } from '@/lib/copy/vi';
 import type { CharInfo } from '@/lib/content/schema';
 import { cn } from '@/lib/utils/cn';
@@ -17,14 +18,25 @@ export function ReviewCard({ info, revealed, className }: Props) {
       aria-label={vi.review.cardAria}
       className={cn('flex flex-col items-center justify-center gap-2 text-center', className)}
     >
-      <div className="text-ink-muted text-[13px]">{vi.review.question}</div>
-      <div lang="ja" className="font-jp text-brand-deep text-[112px] leading-[1.15] md:text-[96px]">
+      <div className="text-ink-muted text-[13px]">
+        {info.kind === 'word' ? vi.review.questionWord : vi.review.question}
+      </div>
+      <div
+        lang="ja"
+        className={cn(
+          'font-jp text-brand-deep text-center leading-[1.15] [overflow-wrap:anywhere]',
+          glyphSize(info.ch, 'card'),
+        )}
+      >
         {info.ch}
       </div>
       <div className="bg-line my-1.5 h-px w-4/5 md:w-full" />
       {revealed ? (
         <>
           <div className="text-[32px] font-semibold md:text-[28px]">{info.romaji}</div>
+          {info.kind === 'word' && info.hint && info.hint !== info.example && (
+            <div className="text-ink text-lg font-semibold">{info.hint}</div>
+          )}
           {info.example && (
             <div lang="ja" className="font-jp text-ink-muted text-base">
               {info.example}

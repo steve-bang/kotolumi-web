@@ -116,27 +116,37 @@ function parseRoadmap(json: string, lessons: Lesson[]): Roadmap {
  */
 function checkQuizOptions(lessons: Lesson[], roadmap: Roadmap) {
   const byCode = new Map(lessons.map((l) => [l.code, l]));
-  const taught = new Map<string, string>(); // char code -> glyph
+  const taught = new Map<string, { ch: string; romaji: string; hint: string }>(); // item code -> text
   for (const phase of roadmap.phases) {
     for (const unit of phase.units) {
       for (const entry of unit.lessons) {
         const lesson = byCode.get(entry.code);
         if (!lesson) continue;
         for (const step of lesson.steps) {
-          if (step.kind === 'learn') for (const c of step.chars) taught.set(c.code, c.ch);
+          if (step.kind === 'learn') for (const c of step.chars) taught.set(c.code, c);
         }
         for (const step of lesson.steps) {
           if (step.kind !== 'quiz') continue;
           for (const q of step.questions) {
             for (const o of q.options) {
+              if (o.decoy) {
+                const right = taught.get(q.answer)?.[q.optionShows];
+                if (right === undefined || right === o.ch) {
+                  throw new Error(
+                    `Lesson ${lesson.code}: decoy ${o.code} in ${q.code} must differ from the right answer`,
+                  );
+                }
+                continue;
+              }
               if (!taught.has(o.code)) {
                 throw new Error(
                   `Lesson ${lesson.code}: option ${o.code} in ${q.code} is not taught in this or an earlier lesson`,
                 );
               }
-              if (taught.get(o.code) !== o.ch) {
+              const expected = taught.get(o.code)![q.optionShows];
+              if (expected !== o.ch) {
                 throw new Error(
-                  `Lesson ${lesson.code}: option ${o.code} in ${q.code} shows "${o.ch}" but the lesson taught "${taught.get(o.code)}"`,
+                  `Lesson ${lesson.code}: option ${o.code} in ${q.code} shows "${o.ch}" but the lesson taught "${expected}"`,
                 );
               }
             }
@@ -162,6 +172,7 @@ function buildCharIndex(lessons: Lesson[], groups: RealLifeGroup[]): CharIndex {
           example: c.example,
           audio: c.audio,
           group,
+          kind: lesson.itemKind,
           lesson: lesson.code,
         };
       }
@@ -177,6 +188,7 @@ function buildCharIndex(lessons: Lesson[], groups: RealLifeGroup[]): CharIndex {
         hint: w.meaning,
         example: w.meaning,
         group: REAL_LIFE_INDEX_GROUP,
+        kind: 'word',
         lesson: g.code,
       };
     }

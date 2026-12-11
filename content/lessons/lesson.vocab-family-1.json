@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-family-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Gia đình và con người",
+  "title": "Gia đình của mình",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Gia đình của mình",
+      "note": "Khi nói về gia đình mình với người ngoài, dùng từ khiêm nhường (ちち, はは, あに, あね). Khi nói về gia đình người khác, dùng từ kính trọng (bài sau).",
+      "chars": [
+        {
+          "code": "vocab.chichi",
+          "ch": "ちち",
+          "romaji": "chichi",
+          "hint": "Bố (của mình)",
+          "example": "ちちは かいしゃいんです。 (Bố tôi là nhân viên công ty.)"
+        },
+        {
+          "code": "vocab.haha",
+          "ch": "はは",
+          "romaji": "haha",
+          "hint": "Mẹ (của mình)",
+          "example": "わたしの はは は せんせいです。 (Mẹ tôi là giáo viên.)"
+        },
+        {
+          "code": "vocab.ani",
+          "ch": "あに",
+          "romaji": "ani",
+          "hint": "Anh trai (của mình)",
+          "example": "あには だいがくせいです。 (Anh trai tôi là sinh viên đại học.)"
+        },
+        {
+          "code": "vocab.ane",
+          "ch": "あね",
+          "romaji": "ane",
+          "hint": "Chị gái (của mình)",
+          "example": "あねは ぎんこうで はたらいて います。 (Chị tôi làm ở ngân hàng.)"
+        },
+        {
+          "code": "vocab.otouto",
+          "ch": "おとうと",
+          "romaji": "otouto",
+          "hint": "Em trai (của mình)",
+          "example": "おとうとは ごさいです。 (Em trai tôi năm tuổi.)"
+        },
+        {
+          "code": "vocab.imouto",
+          "ch": "いもうと",
+          "romaji": "imouto",
+          "hint": "Em gái (của mình)",
+          "example": "いもうとは サッカーが すきです。 (Em gái tôi thích bóng đá.)"
+        },
+        {
+          "code": "vocab.kazoku",
+          "ch": "かぞく",
+          "romaji": "kazoku",
+          "hint": "Gia đình",
+          "example": "かぞくは ごにんです。 (Gia đình tôi có năm người.)"
+        },
+        {
+          "code": "vocab.ryoushin",
+          "ch": "りょうしん",
+          "romaji": "ryoushin",
+          "hint": "Bố mẹ",
+          "example": "りょうしんは ベトナムに います。 (Bố mẹ tôi ở Việt Nam.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-family-1.1",
+          "prompt": "Từ 「かぞく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.haha",
+              "ch": "haha"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "otouto"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "imouto"
+            },
+            {
+              "code": "vocab.kazoku",
+              "ch": "kazoku"
+            }
+          ],
+          "answer": "vocab.kazoku",
+          "explain": "「かぞく」 đọc là \"kazoku\", nghĩa là gia đình."
+        },
+        {
+          "code": "q.vocab-family-1.2",
+          "prompt": "Từ 「あに」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.haha",
+              "ch": "haha"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "ryoushin"
+            },
+            {
+              "code": "vocab.ani",
+              "ch": "ani"
+            },
+            {
+              "code": "vocab.ane",
+              "ch": "ane"
+            }
+          ],
+          "answer": "vocab.ani",
+          "explain": "「あに」 đọc là \"ani\", nghĩa là anh trai (của mình)."
+        },
+        {
+          "code": "q.vocab-family-1.3",
+          "prompt": "Từ 「ちち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.haha",
+              "ch": "haha"
+            },
+            {
+              "code": "vocab.chichi",
+              "ch": "chichi"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "imouto"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "otouto"
+            }
+          ],
+          "answer": "vocab.chichi",
+          "explain": "「ちち」 đọc là \"chichi\", nghĩa là bố (của mình)."
+        },
+        {
+          "code": "q.vocab-family-1.4",
+          "prompt": "Từ nào nghĩa là \"Chị gái (của mình)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kazoku",
+              "ch": "かぞく"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "りょうしん"
+            },
+            {
+              "code": "vocab.haha",
+              "ch": "はは"
+            },
+            {
+              "code": "vocab.ane",
+              "ch": "あね"
+            }
+          ],
+          "answer": "vocab.ane",
+          "explain": "\"Chị gái (của mình)\" là 「あね」 (ane). Ví dụ: あねは ぎんこうで はたらいて います。 (Chị tôi làm ở ngân hàng.)"
+        },
+        {
+          "code": "q.vocab-family-1.5",
+          "prompt": "Từ 「あに」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.haha",
+              "ch": "Mẹ (của mình)"
+            },
+            {
+              "code": "vocab.ane",
+              "ch": "Chị gái (của mình)"
+            },
+            {
+              "code": "vocab.ani",
+              "ch": "Anh trai (của mình)"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "Bố mẹ"
+            }
+          ],
+          "answer": "vocab.ani",
+          "explain": "「あに」 (ani) nghĩa là \"Anh trai (của mình)\". Ví dụ: あには だいがくせいです。 (Anh trai tôi là sinh viên đại học.)"
+        },
+        {
+          "code": "q.vocab-family-1.6",
+          "prompt": "Từ 「かぞく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kazoku",
+              "ch": "Gia đình"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "Em gái (của mình)"
+            },
+            {
+              "code": "vocab.ani",
+              "ch": "Anh trai (của mình)"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "Em trai (của mình)"
+            }
+          ],
+          "answer": "vocab.kazoku",
+          "explain": "「かぞく」 (kazoku) nghĩa là \"Gia đình\". Ví dụ: かぞくは ごにんです。 (Gia đình tôi có năm người.)"
+        },
+        {
+          "code": "q.vocab-family-1.7",
+          "prompt": "Từ nào nghĩa là \"Bố mẹ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chichi",
+              "ch": "ちち"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "りょうしん"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "おとうと"
+            },
+            {
+              "code": "vocab.haha",
+              "ch": "はは"
+            }
+          ],
+          "answer": "vocab.ryoushin",
+          "explain": "\"Bố mẹ\" là 「りょうしん」 (ryoushin). Ví dụ: りょうしんは ベトナムに います。 (Bố mẹ tôi ở Việt Nam.)"
+        },
+        {
+          "code": "q.vocab-family-1.8",
+          "prompt": "Từ 「ちち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kazoku",
+              "ch": "Gia đình"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "Em trai (của mình)"
+            },
+            {
+              "code": "vocab.chichi",
+              "ch": "Bố (của mình)"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "Em gái (của mình)"
+            }
+          ],
+          "answer": "vocab.chichi",
+          "explain": "「ちち」 (chichi) nghĩa là \"Bố (của mình)\". Ví dụ: ちちは かいしゃいんです。 (Bố tôi là nhân viên công ty.)"
+        },
+        {
+          "code": "q.vocab-family-1.9",
+          "prompt": "Từ 「おとうと」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.otouto",
+              "ch": "Em trai (của mình)"
+            },
+            {
+              "code": "vocab.haha",
+              "ch": "Mẹ (của mình)"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "Em gái (của mình)"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "Bố mẹ"
+            }
+          ],
+          "answer": "vocab.otouto",
+          "explain": "「おとうと」 (otouto) nghĩa là \"Em trai (của mình)\". Ví dụ: おとうとは ごさいです。 (Em trai tôi năm tuổi.)"
+        },
+        {
+          "code": "q.vocab-family-1.10",
+          "prompt": "Từ nào nghĩa là \"Mẹ (của mình)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ane",
+              "ch": "あね"
+            },
+            {
+              "code": "vocab.haha",
+              "ch": "はは"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "おとうと"
+            },
+            {
+              "code": "vocab.chichi",
+              "ch": "ちち"
+            }
+          ],
+          "answer": "vocab.haha",
+          "explain": "\"Mẹ (của mình)\" là 「はは」 (haha). Ví dụ: わたしの はは は せんせいです。 (Mẹ tôi là giáo viên.)"
+        },
+        {
+          "code": "q.vocab-family-1.11",
+          "prompt": "Từ 「おとうと」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ryoushin",
+              "ch": "ryoushin"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "otouto"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "imouto"
+            },
+            {
+              "code": "vocab.ani",
+              "ch": "ani"
+            }
+          ],
+          "answer": "vocab.otouto",
+          "explain": "「おとうと」 đọc là \"otouto\", nghĩa là em trai (của mình)."
+        },
+        {
+          "code": "q.vocab-family-1.12",
+          "prompt": "Từ nào nghĩa là \"Em gái (của mình)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.haha",
+              "ch": "はは"
+            },
+            {
+              "code": "vocab.otouto",
+              "ch": "おとうと"
+            },
+            {
+              "code": "vocab.ryoushin",
+              "ch": "りょうしん"
+            },
+            {
+              "code": "vocab.imouto",
+              "ch": "いもうと"
+            }
+          ],
+          "answer": "vocab.imouto",
+          "explain": "\"Em gái (của mình)\" là 「いもうと」 (imouto). Ví dụ: いもうとは サッカーが すきです。 (Em gái tôi thích bóng đá.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-food",
+  "itemKind": "word",
+  "unit": "Từ vựng · Ăn uống",
+  "title": "Món ăn",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Món ăn",
+      "note": "ごはん vừa là \"cơm\" vừa là \"bữa ăn\": あさごはん (bữa sáng), ひるごはん (bữa trưa), ばんごはん (bữa tối).",
+      "chars": [
+        {
+          "code": "vocab.gohan",
+          "ch": "ごはん",
+          "romaji": "gohan",
+          "hint": "Cơm; bữa ăn",
+          "example": "ごはんを たべます。 (Tôi ăn cơm.)"
+        },
+        {
+          "code": "vocab.pan",
+          "ch": "パン",
+          "romaji": "pan",
+          "hint": "Bánh mì",
+          "example": "あさは パンを たべます。 (Buổi sáng tôi ăn bánh mì.)"
+        },
+        {
+          "code": "vocab.tamago",
+          "ch": "たまご",
+          "romaji": "tamago",
+          "hint": "Trứng",
+          "example": "たまごを ふたつ ください。 (Cho tôi hai quả trứng.)"
+        },
+        {
+          "code": "vocab.niku",
+          "ch": "にく",
+          "romaji": "niku",
+          "hint": "Thịt",
+          "example": "にくが すきです。 (Tôi thích thịt.)"
+        },
+        {
+          "code": "vocab.sakana",
+          "ch": "さかな",
+          "romaji": "sakana",
+          "hint": "Cá",
+          "example": "さかなを やきます。 (Tôi nướng cá.)"
+        },
+        {
+          "code": "vocab.yasai",
+          "ch": "やさい",
+          "romaji": "yasai",
+          "hint": "Rau",
+          "example": "やさいを たくさん たべます。 (Tôi ăn nhiều rau.)"
+        },
+        {
+          "code": "vocab.kudamono",
+          "ch": "くだもの",
+          "romaji": "kudamono",
+          "hint": "Trái cây",
+          "example": "くだものは なにが すきですか。 (Bạn thích trái cây nào?)"
+        },
+        {
+          "code": "vocab.ringo",
+          "ch": "りんご",
+          "romaji": "ringo",
+          "hint": "Quả táo",
+          "example": "りんごを みっつ ください。 (Cho tôi ba quả táo.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-food.1",
+          "prompt": "Từ nào nghĩa là \"Rau\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kudamono",
+              "ch": "くだもの"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "りんご"
+            },
+            {
+              "code": "vocab.yasai",
+              "ch": "やさい"
+            },
+            {
+              "code": "vocab.niku",
+              "ch": "にく"
+            }
+          ],
+          "answer": "vocab.yasai",
+          "explain": "\"Rau\" là 「やさい」 (yasai). Ví dụ: やさいを たくさん たべます。 (Tôi ăn nhiều rau.)"
+        },
+        {
+          "code": "q.vocab-food.2",
+          "prompt": "Từ 「くだもの」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.gohan",
+              "ch": "gohan"
+            },
+            {
+              "code": "vocab.pan",
+              "ch": "pan"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "kudamono"
+            },
+            {
+              "code": "vocab.tamago",
+              "ch": "tamago"
+            }
+          ],
+          "answer": "vocab.kudamono",
+          "explain": "「くだもの」 đọc là \"kudamono\", nghĩa là trái cây."
+        },
+        {
+          "code": "q.vocab-food.3",
+          "prompt": "Từ 「たまご」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gohan",
+              "ch": "Cơm; bữa ăn"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "Trái cây"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            },
+            {
+              "code": "vocab.tamago",
+              "ch": "Trứng"
+            }
+          ],
+          "answer": "vocab.tamago",
+          "explain": "「たまご」 (tamago) nghĩa là \"Trứng\". Ví dụ: たまごを ふたつ ください。 (Cho tôi hai quả trứng.)"
+        },
+        {
+          "code": "q.vocab-food.4",
+          "prompt": "Từ nào nghĩa là \"Bánh mì\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sakana",
+              "ch": "さかな"
+            },
+            {
+              "code": "vocab.pan",
+              "ch": "パン"
+            },
+            {
+              "code": "vocab.tamago",
+              "ch": "たまご"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "ごはん"
+            }
+          ],
+          "answer": "vocab.pan",
+          "explain": "\"Bánh mì\" là 「パン」 (pan). Ví dụ: あさは パンを たべます。 (Buổi sáng tôi ăn bánh mì.)"
+        },
+        {
+          "code": "q.vocab-food.5",
+          "prompt": "Từ 「ごはん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tamago",
+              "ch": "Trứng"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "Trái cây"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "Cơm; bữa ăn"
+            }
+          ],
+          "answer": "vocab.gohan",
+          "explain": "「ごはん」 (gohan) nghĩa là \"Cơm; bữa ăn\". Ví dụ: ごはんを たべます。 (Tôi ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-food.6",
+          "prompt": "Từ 「くだもの」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "Quả táo"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "Cơm; bữa ăn"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "Trái cây"
+            }
+          ],
+          "answer": "vocab.kudamono",
+          "explain": "「くだもの」 (kudamono) nghĩa là \"Trái cây\". Ví dụ: くだものは なにが すきですか。 (Bạn thích trái cây nào?)"
+        },
+        {
+          "code": "q.vocab-food.7",
+          "prompt": "Từ nào nghĩa là \"Quả táo\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ringo",
+              "ch": "りんご"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "ごはん"
+            },
+            {
+              "code": "vocab.pan",
+              "ch": "パン"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "くだもの"
+            }
+          ],
+          "answer": "vocab.ringo",
+          "explain": "\"Quả táo\" là 「りんご」 (ringo). Ví dụ: りんごを みっつ ください。 (Cho tôi ba quả táo.)"
+        },
+        {
+          "code": "q.vocab-food.8",
+          "prompt": "Từ 「たまご」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.niku",
+              "ch": "niku"
+            },
+            {
+              "code": "vocab.tamago",
+              "ch": "tamago"
+            },
+            {
+              "code": "vocab.yasai",
+              "ch": "yasai"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "sakana"
+            }
+          ],
+          "answer": "vocab.tamago",
+          "explain": "「たまご」 đọc là \"tamago\", nghĩa là trứng."
+        },
+        {
+          "code": "q.vocab-food.9",
+          "prompt": "Từ 「ごはん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sakana",
+              "ch": "sakana"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "kudamono"
+            },
+            {
+              "code": "vocab.yasai",
+              "ch": "yasai"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "gohan"
+            }
+          ],
+          "answer": "vocab.gohan",
+          "explain": "「ごはん」 đọc là \"gohan\", nghĩa là cơm; bữa ăn."
+        },
+        {
+          "code": "q.vocab-food.10",
+          "prompt": "Từ 「さかな」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sakana",
+              "ch": "sakana"
+            },
+            {
+              "code": "vocab.pan",
+              "ch": "pan"
+            },
+            {
+              "code": "vocab.niku",
+              "ch": "niku"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "ringo"
+            }
+          ],
+          "answer": "vocab.sakana",
+          "explain": "「さかな」 đọc là \"sakana\", nghĩa là cá."
+        },
+        {
+          "code": "q.vocab-food.11",
+          "prompt": "Từ nào nghĩa là \"Thịt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.niku",
+              "ch": "にく"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "くだもの"
+            },
+            {
+              "code": "vocab.tamago",
+              "ch": "たまご"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "ごはん"
+            }
+          ],
+          "answer": "vocab.niku",
+          "explain": "\"Thịt\" là 「にく」 (niku). Ví dụ: にくが すきです。 (Tôi thích thịt.)"
+        },
+        {
+          "code": "q.vocab-food.12",
+          "prompt": "Từ 「さかな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gohan",
+              "ch": "Cơm; bữa ăn"
+            },
+            {
+              "code": "vocab.kudamono",
+              "ch": "Trái cây"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            },
+            {
+              "code": "vocab.niku",
+              "ch": "Thịt"
+            }
+          ],
+          "answer": "vocab.sakana",
+          "explain": "「さかな」 (sakana) nghĩa là \"Cá\". Ví dụ: さかなを やきます。 (Tôi nướng cá.)"
+        }
+      ]
+    }
+  ]
+}

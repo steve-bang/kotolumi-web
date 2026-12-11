@@ -97,7 +97,9 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
 
   const nextLabel =
     step.kind === 'learn' && !lastOfStep
-      ? vi.lesson.nextChar
+      ? lesson.itemKind === 'word'
+        ? vi.lesson.nextWord
+        : vi.lesson.nextChar
       : lastOfStep && lastStep
         ? vi.lesson.finish
         : vi.lesson.next;
@@ -114,6 +116,7 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
         {step.kind === 'learn' ? (
           <LearnStep
             step={step}
+            itemKind={lesson.itemKind}
             cursor={state.cursor}
             furthest={state.furthest}
             onSelect={(index) => act({ type: 'selectChar', index })}

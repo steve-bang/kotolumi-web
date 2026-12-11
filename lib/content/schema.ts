@@ -5,11 +5,16 @@ export const codeSchema = z.string().regex(/^[a-z0-9]+(?:[.-][a-z0-9]+)*$/, 'inv
 
 const charSchema = z.object({
   code: codeSchema,
-  ch: z.string().min(1).max(4),
-  romaji: z.string().min(1).max(8),
+  /** A character (`か`, `きゃ`) or, in a vocabulary lesson, a whole word (`ありがとう`). */
+  ch: z.string().min(1).max(16),
+  romaji: z.string().min(1).max(40),
+  /** How to read a character; for a word, its Vietnamese meaning (also what quiz options show). */
   hint: z.string().max(240),
-  /** A short word using the character, shown on review cards, e.g. `かさ (cái ô)`. */
-  example: z.string().max(80).optional(),
+  /**
+   * A short word using the character, shown on review cards, e.g. `かさ (cái ô)`. For a word, an
+   * example sentence with its translation, e.g. `わたしは がくせいです。 (Tôi là học sinh.)`.
+   */
+  example: z.string().max(160).optional(),
   /** Optional recorded audio; when absent the player falls back to speech synthesis. */
   audio: z.string().optional(),
 });
@@ -19,14 +24,31 @@ const learnStepSchema = z.object({
   label: z.string().min(1).max(20),
   title: z.string().min(1).max(80),
   chars: z.array(charSchema).min(1).max(12),
+  /** A short rule or reminder shown above the items, e.g. how a long vowel is written. */
+  note: z.string().max(500).optional(),
 });
 
 const questionSchema = z
   .object({
     code: codeSchema,
     prompt: z.string().min(1).max(120),
+    /**
+     * What each option shows of the item it points to: its characters (default), its romaji, or
+     * its `hint` (the meaning of a word). The build checks the text against the lesson data.
+     */
+    optionShows: z.enum(['ch', 'romaji', 'hint']).default('ch'),
     options: z
-      .array(z.object({ code: codeSchema, ch: z.string().min(1).max(4) }))
+      .array(
+        z.object({
+          code: codeSchema,
+          ch: z.string().min(1).max(60),
+          /**
+           * A wrong reading made up on purpose (e.g. `sakaa` for サッカー, with the doubled sound
+           * dropped). It points at no taught item, so the build only checks it never equals the answer.
+           */
+          decoy: z.boolean().optional(),
+        }),
+      )
       .min(2)
       .max(6),
     answer: codeSchema,
@@ -55,6 +77,8 @@ const quizStepSchema = z.object({
 export const lessonSchema = z.object({
   schemaVersion: z.literal(1),
   code: codeSchema,
+  /** `kana` lessons teach characters; `word` lessons teach vocabulary (not used by Practice). */
+  itemKind: z.enum(['kana', 'word']).default('kana'),
   unit: z.string().min(1).max(80),
   title: z.string().min(1).max(40),
   steps: z
@@ -124,6 +148,8 @@ export const charIndexSchema = z.object({
       audio: z.string().optional(),
       /** Script / group label, e.g. "Hiragana". */
       group: z.string(),
+      /** `word` items are shown with their meaning and are left out of Practice drills. */
+      kind: z.enum(['kana', 'word']).default('kana'),
       /** Lesson that teaches it. */
       lesson: codeSchema,
     }),

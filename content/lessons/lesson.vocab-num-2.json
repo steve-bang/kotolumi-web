@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-num-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Số đếm",
+  "title": "Số đếm 6 đến 10, 100, 1000",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Số đếm 6 đến 10, 100, 1000",
+      "note": "Số 7 đọc なな (cũng có しち), số 9 đọc きゅう (cũng có く). Khi đứng riêng, hay dùng なな và きゅう.",
+      "chars": [
+        {
+          "code": "vocab.roku",
+          "ch": "ろく",
+          "romaji": "roku",
+          "hint": "Số 6",
+          "example": "ろくにん います。 (Có sáu người.)"
+        },
+        {
+          "code": "vocab.nana",
+          "ch": "なな",
+          "romaji": "nana",
+          "hint": "Số 7",
+          "example": "ななにん います。 (Có bảy người.)"
+        },
+        {
+          "code": "vocab.hachi",
+          "ch": "はち",
+          "romaji": "hachi",
+          "hint": "Số 8",
+          "example": "はちにん います。 (Có tám người.)"
+        },
+        {
+          "code": "vocab.kyuu",
+          "ch": "きゅう",
+          "romaji": "kyuu",
+          "hint": "Số 9",
+          "example": "きゅうさいです。 (Chín tuổi.)"
+        },
+        {
+          "code": "vocab.juu",
+          "ch": "じゅう",
+          "romaji": "juu",
+          "hint": "Số 10",
+          "example": "じゅうにん います。 (Có mười người.)"
+        },
+        {
+          "code": "vocab.hyaku",
+          "ch": "ひゃく",
+          "romaji": "hyaku",
+          "hint": "Số 100",
+          "example": "ひゃくえんです。 (Một trăm yên.)"
+        },
+        {
+          "code": "vocab.sen",
+          "ch": "せん",
+          "romaji": "sen",
+          "hint": "Số 1000",
+          "example": "せんえんです。 (Một nghìn yên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-num-2.1",
+          "prompt": "Từ nào nghĩa là \"Số 9\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.juu",
+              "ch": "じゅう"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "ろく"
+            },
+            {
+              "code": "vocab.kyuu",
+              "ch": "きゅう"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "ひゃく"
+            }
+          ],
+          "answer": "vocab.kyuu",
+          "explain": "\"Số 9\" là 「きゅう」 (kyuu). Ví dụ: きゅうさいです。 (Chín tuổi.)"
+        },
+        {
+          "code": "q.vocab-num-2.2",
+          "prompt": "Từ 「ろく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hyaku",
+              "ch": "Số 100"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "Số 8"
+            },
+            {
+              "code": "vocab.kyuu",
+              "ch": "Số 9"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "Số 6"
+            }
+          ],
+          "answer": "vocab.roku",
+          "explain": "「ろく」 (roku) nghĩa là \"Số 6\". Ví dụ: ろくにん います。 (Có sáu người.)"
+        },
+        {
+          "code": "q.vocab-num-2.3",
+          "prompt": "Từ nào nghĩa là \"Số 7\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kyuu",
+              "ch": "きゅう"
+            },
+            {
+              "code": "vocab.nana",
+              "ch": "なな"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "せん"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "じゅう"
+            }
+          ],
+          "answer": "vocab.nana",
+          "explain": "\"Số 7\" là 「なな」 (nana). Ví dụ: ななにん います。 (Có bảy người.)"
+        },
+        {
+          "code": "q.vocab-num-2.4",
+          "prompt": "Từ 「ろく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.juu",
+              "ch": "juu"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "sen"
+            },
+            {
+              "code": "vocab.nana",
+              "ch": "nana"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "roku"
+            }
+          ],
+          "answer": "vocab.roku",
+          "explain": "「ろく」 đọc là \"roku\", nghĩa là số 6."
+        },
+        {
+          "code": "q.vocab-num-2.5",
+          "prompt": "Từ 「はち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nana",
+              "ch": "Số 7"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "Số 8"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "Số 6"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "Số 1000"
+            }
+          ],
+          "answer": "vocab.hachi",
+          "explain": "「はち」 (hachi) nghĩa là \"Số 8\". Ví dụ: はちにん います。 (Có tám người.)"
+        },
+        {
+          "code": "q.vocab-num-2.6",
+          "prompt": "Từ 「じゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hyaku",
+              "ch": "hyaku"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "sen"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "roku"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "juu"
+            }
+          ],
+          "answer": "vocab.juu",
+          "explain": "「じゅう」 đọc là \"juu\", nghĩa là số 10."
+        },
+        {
+          "code": "q.vocab-num-2.7",
+          "prompt": "Từ 「せん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nana",
+              "ch": "nana"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "juu"
+            },
+            {
+              "code": "vocab.kyuu",
+              "ch": "kyuu"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "sen"
+            }
+          ],
+          "answer": "vocab.sen",
+          "explain": "「せん」 đọc là \"sen\", nghĩa là số 1000."
+        },
+        {
+          "code": "q.vocab-num-2.8",
+          "prompt": "Từ 「はち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.roku",
+              "ch": "roku"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "sen"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "hachi"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "juu"
+            }
+          ],
+          "answer": "vocab.hachi",
+          "explain": "「はち」 đọc là \"hachi\", nghĩa là số 8."
+        },
+        {
+          "code": "q.vocab-num-2.9",
+          "prompt": "Từ nào nghĩa là \"Số 100\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hachi",
+              "ch": "はち"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "ろく"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "じゅう"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "ひゃく"
+            }
+          ],
+          "answer": "vocab.hyaku",
+          "explain": "\"Số 100\" là 「ひゃく」 (hyaku). Ví dụ: ひゃくえんです。 (Một trăm yên.)"
+        },
+        {
+          "code": "q.vocab-num-2.10",
+          "prompt": "Từ 「せん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.roku",
+              "ch": "Số 6"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "Số 100"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "Số 10"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "Số 1000"
+            }
+          ],
+          "answer": "vocab.sen",
+          "explain": "「せん」 (sen) nghĩa là \"Số 1000\". Ví dụ: せんえんです。 (Một nghìn yên.)"
+        },
+        {
+          "code": "q.vocab-num-2.11",
+          "prompt": "Từ 「じゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nana",
+              "ch": "Số 7"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "Số 100"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "Số 1000"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "Số 10"
+            }
+          ],
+          "answer": "vocab.juu",
+          "explain": "「じゅう」 (juu) nghĩa là \"Số 10\". Ví dụ: じゅうにん います。 (Có mười người.)"
+        }
+      ]
+    }
+  ]
+}

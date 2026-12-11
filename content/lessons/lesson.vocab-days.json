@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-days",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thời gian",
+  "title": "Các ngày trong tuần",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Các ngày trong tuần",
+      "note": "Mỗi ngày kết thúc bằng ようび (ngày trong tuần). Phần đầu có nghĩa: げつ = trăng, か = lửa, すい = nước, もく = cây, きん = vàng, ど = đất, にち = mặt trời. Các chữ này bạn sẽ gặp lại trong phần Kanji.",
+      "chars": [
+        {
+          "code": "vocab.getsuyoubi",
+          "ch": "げつようび",
+          "romaji": "getsuyoubi",
+          "hint": "Thứ Hai",
+          "example": "げつようびは しごとです。 (Thứ Hai tôi đi làm.)"
+        },
+        {
+          "code": "vocab.kayoubi",
+          "ch": "かようび",
+          "romaji": "kayoubi",
+          "hint": "Thứ Ba",
+          "example": "かようびに テストが あります。 (Thứ Ba có bài kiểm tra.)"
+        },
+        {
+          "code": "vocab.suiyoubi",
+          "ch": "すいようび",
+          "romaji": "suiyoubi",
+          "hint": "Thứ Tư",
+          "example": "すいようびは ひまです。 (Thứ Tư tôi rảnh.)"
+        },
+        {
+          "code": "vocab.mokuyoubi",
+          "ch": "もくようび",
+          "romaji": "mokuyoubi",
+          "hint": "Thứ Năm",
+          "example": "もくようびに かいぎが あります。 (Thứ Năm có cuộc họp.)"
+        },
+        {
+          "code": "vocab.kinyoubi",
+          "ch": "きんようび",
+          "romaji": "kinyoubi",
+          "hint": "Thứ Sáu",
+          "example": "きんようびは いそがしいです。 (Thứ Sáu tôi bận.)"
+        },
+        {
+          "code": "vocab.doyoubi",
+          "ch": "どようび",
+          "romaji": "doyoubi",
+          "hint": "Thứ Bảy",
+          "example": "どようびは やすみです。 (Thứ Bảy là ngày nghỉ.)"
+        },
+        {
+          "code": "vocab.nichiyoubi",
+          "ch": "にちようび",
+          "romaji": "nichiyoubi",
+          "hint": "Chủ nhật",
+          "example": "にちようびは いえに います。 (Chủ nhật tôi ở nhà.)"
+        },
+        {
+          "code": "vocab.nanyoubi",
+          "ch": "なんようび",
+          "romaji": "nanyoubi",
+          "hint": "Thứ mấy?",
+          "example": "きょうは なんようびですか。 (Hôm nay là thứ mấy?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-days.1",
+          "prompt": "Từ 「すいようび」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kayoubi",
+              "ch": "kayoubi"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "getsuyoubi"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "doyoubi"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "suiyoubi"
+            }
+          ],
+          "answer": "vocab.suiyoubi",
+          "explain": "「すいようび」 đọc là \"suiyoubi\", nghĩa là thứ tư."
+        },
+        {
+          "code": "q.vocab-days.2",
+          "prompt": "Từ nào nghĩa là \"Thứ Năm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "げつようび"
+            },
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "なんようび"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "もくようび"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "きんようび"
+            }
+          ],
+          "answer": "vocab.mokuyoubi",
+          "explain": "\"Thứ Năm\" là 「もくようび」 (mokuyoubi). Ví dụ: もくようびに かいぎが あります。 (Thứ Năm có cuộc họp.)"
+        },
+        {
+          "code": "q.vocab-days.3",
+          "prompt": "Từ nào nghĩa là \"Thứ mấy?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "なんようび"
+            },
+            {
+              "code": "vocab.nichiyoubi",
+              "ch": "にちようび"
+            },
+            {
+              "code": "vocab.kayoubi",
+              "ch": "かようび"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "きんようび"
+            }
+          ],
+          "answer": "vocab.nanyoubi",
+          "explain": "\"Thứ mấy?\" là 「なんようび」 (nanyoubi). Ví dụ: きょうは なんようびですか。 (Hôm nay là thứ mấy?)"
+        },
+        {
+          "code": "q.vocab-days.4",
+          "prompt": "Từ nào nghĩa là \"Thứ Ba\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "すいようび"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "げつようび"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "きんようび"
+            },
+            {
+              "code": "vocab.kayoubi",
+              "ch": "かようび"
+            }
+          ],
+          "answer": "vocab.kayoubi",
+          "explain": "\"Thứ Ba\" là 「かようび」 (kayoubi). Ví dụ: かようびに テストが あります。 (Thứ Ba có bài kiểm tra.)"
+        },
+        {
+          "code": "q.vocab-days.5",
+          "prompt": "Từ 「げつようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "Thứ Tư"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "Thứ Hai"
+            },
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "Thứ mấy?"
+            }
+          ],
+          "answer": "vocab.getsuyoubi",
+          "explain": "「げつようび」 (getsuyoubi) nghĩa là \"Thứ Hai\". Ví dụ: げつようびは しごとです。 (Thứ Hai tôi đi làm.)"
+        },
+        {
+          "code": "q.vocab-days.6",
+          "prompt": "Từ 「にちようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "Thứ Sáu"
+            },
+            {
+              "code": "vocab.nichiyoubi",
+              "ch": "Chủ nhật"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "Thứ Tư"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "Thứ Hai"
+            }
+          ],
+          "answer": "vocab.nichiyoubi",
+          "explain": "「にちようび」 (nichiyoubi) nghĩa là \"Chủ nhật\". Ví dụ: にちようびは いえに います。 (Chủ nhật tôi ở nhà.)"
+        },
+        {
+          "code": "q.vocab-days.7",
+          "prompt": "Từ 「きんようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "Thứ Tư"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "Thứ Sáu"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "Thứ Hai"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "Thứ Bảy"
+            }
+          ],
+          "answer": "vocab.kinyoubi",
+          "explain": "「きんようび」 (kinyoubi) nghĩa là \"Thứ Sáu\". Ví dụ: きんようびは いそがしいです。 (Thứ Sáu tôi bận.)"
+        },
+        {
+          "code": "q.vocab-days.8",
+          "prompt": "Từ nào nghĩa là \"Thứ Bảy\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "なんようび"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "すいようび"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "どようび"
+            },
+            {
+              "code": "vocab.kayoubi",
+              "ch": "かようび"
+            }
+          ],
+          "answer": "vocab.doyoubi",
+          "explain": "\"Thứ Bảy\" là 「どようび」 (doyoubi). Ví dụ: どようびは やすみです。 (Thứ Bảy là ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-days.9",
+          "prompt": "Từ 「きんようび」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kayoubi",
+              "ch": "kayoubi"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "suiyoubi"
+            },
+            {
+              "code": "vocab.nichiyoubi",
+              "ch": "nichiyoubi"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "kinyoubi"
+            }
+          ],
+          "answer": "vocab.kinyoubi",
+          "explain": "「きんようび」 đọc là \"kinyoubi\", nghĩa là thứ sáu."
+        },
+        {
+          "code": "q.vocab-days.10",
+          "prompt": "Từ 「にちようび」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nichiyoubi",
+              "ch": "nichiyoubi"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "mokuyoubi"
+            },
+            {
+              "code": "vocab.doyoubi",
+              "ch": "doyoubi"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "suiyoubi"
+            }
+          ],
+          "answer": "vocab.nichiyoubi",
+          "explain": "「にちようび」 đọc là \"nichiyoubi\", nghĩa là chủ nhật."
+        },
+        {
+          "code": "q.vocab-days.11",
+          "prompt": "Từ 「げつようび」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.doyoubi",
+              "ch": "doyoubi"
+            },
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "kinyoubi"
+            },
+            {
+              "code": "vocab.getsuyoubi",
+              "ch": "getsuyoubi"
+            },
+            {
+              "code": "vocab.mokuyoubi",
+              "ch": "mokuyoubi"
+            }
+          ],
+          "answer": "vocab.getsuyoubi",
+          "explain": "「げつようび」 đọc là \"getsuyoubi\", nghĩa là thứ hai."
+        },
+        {
+          "code": "q.vocab-days.12",
+          "prompt": "Từ 「すいようび」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kinyoubi",
+              "ch": "Thứ Sáu"
+            },
+            {
+              "code": "vocab.nichiyoubi",
+              "ch": "Chủ nhật"
+            },
+            {
+              "code": "vocab.nanyoubi",
+              "ch": "Thứ mấy?"
+            },
+            {
+              "code": "vocab.suiyoubi",
+              "ch": "Thứ Tư"
+            }
+          ],
+          "answer": "vocab.suiyoubi",
+          "explain": "「すいようび」 (suiyoubi) nghĩa là \"Thứ Tư\". Ví dụ: すいようびは ひまです。 (Thứ Tư tôi rảnh.)"
+        }
+      ]
+    }
+  ]
+}

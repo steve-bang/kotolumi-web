@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-time",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thời gian",
+  "title": "Thời điểm trong ngày",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Thời điểm trong ngày",
+      "note": "Ba mốc ngày hay dùng: きのう (hôm qua), きょう (hôm nay), あした (ngày mai).",
+      "chars": [
+        {
+          "code": "vocab.kyou",
+          "ch": "きょう",
+          "romaji": "kyou",
+          "hint": "Hôm nay",
+          "example": "きょうは いい てんきです。 (Hôm nay trời đẹp.)"
+        },
+        {
+          "code": "vocab.ashita",
+          "ch": "あした",
+          "romaji": "ashita",
+          "hint": "Ngày mai",
+          "example": "あした また きます。 (Ngày mai tôi lại đến.)"
+        },
+        {
+          "code": "vocab.kinou",
+          "ch": "きのう",
+          "romaji": "kinou",
+          "hint": "Hôm qua",
+          "example": "きのう えいがを みました。 (Hôm qua tôi đã xem phim.)"
+        },
+        {
+          "code": "vocab.asa",
+          "ch": "あさ",
+          "romaji": "asa",
+          "hint": "Buổi sáng",
+          "example": "あさ ごはんを たべます。 (Buổi sáng tôi ăn cơm.)"
+        },
+        {
+          "code": "vocab.hiru",
+          "ch": "ひる",
+          "romaji": "hiru",
+          "hint": "Buổi trưa",
+          "example": "ひるは ラーメンです。 (Trưa nay tôi ăn ramen.)"
+        },
+        {
+          "code": "vocab.yoru",
+          "ch": "よる",
+          "romaji": "yoru",
+          "hint": "Buổi tối, ban đêm",
+          "example": "よる、ともだちと あいます。 (Buổi tối tôi gặp bạn.)"
+        },
+        {
+          "code": "vocab.ima",
+          "ch": "いま",
+          "romaji": "ima",
+          "hint": "Bây giờ",
+          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        },
+        {
+          "code": "vocab.mainichi",
+          "ch": "まいにち",
+          "romaji": "mainichi",
+          "hint": "Mỗi ngày",
+          "example": "まいにち にほんごを べんきょうします。 (Mỗi ngày tôi học tiếng Nhật.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-time.1",
+          "prompt": "Từ 「きのう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ima",
+              "ch": "ima"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "ashita"
+            },
+            {
+              "code": "vocab.asa",
+              "ch": "asa"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "kinou"
+            }
+          ],
+          "answer": "vocab.kinou",
+          "explain": "「きのう」 đọc là \"kinou\", nghĩa là hôm qua."
+        },
+        {
+          "code": "q.vocab-time.2",
+          "prompt": "Từ nào nghĩa là \"Ngày mai\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yoru",
+              "ch": "よる"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "あした"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "いま"
+            },
+            {
+              "code": "vocab.asa",
+              "ch": "あさ"
+            }
+          ],
+          "answer": "vocab.ashita",
+          "explain": "\"Ngày mai\" là 「あした」 (ashita). Ví dụ: あした また きます。 (Ngày mai tôi lại đến.)"
+        },
+        {
+          "code": "q.vocab-time.3",
+          "prompt": "Từ 「いま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ashita",
+              "ch": "ashita"
+            },
+            {
+              "code": "vocab.kyou",
+              "ch": "kyou"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "ima"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "kinou"
+            }
+          ],
+          "answer": "vocab.ima",
+          "explain": "「いま」 đọc là \"ima\", nghĩa là bây giờ."
+        },
+        {
+          "code": "q.vocab-time.4",
+          "prompt": "Từ nào nghĩa là \"Buổi tối, ban đêm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mainichi",
+              "ch": "まいにち"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            },
+            {
+              "code": "vocab.asa",
+              "ch": "あさ"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "よる"
+            }
+          ],
+          "answer": "vocab.yoru",
+          "explain": "\"Buổi tối, ban đêm\" là 「よる」 (yoru). Ví dụ: よる、ともだちと あいます。 (Buổi tối tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-time.5",
+          "prompt": "Từ 「いま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ima",
+              "ch": "Bây giờ"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "Buổi tối, ban đêm"
+            },
+            {
+              "code": "vocab.kyou",
+              "ch": "Hôm nay"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "Ngày mai"
+            }
+          ],
+          "answer": "vocab.ima",
+          "explain": "「いま」 (ima) nghĩa là \"Bây giờ\". Ví dụ: いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        },
+        {
+          "code": "q.vocab-time.6",
+          "prompt": "Từ 「きょう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kinou",
+              "ch": "Hôm qua"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "Ngày mai"
+            },
+            {
+              "code": "vocab.kyou",
+              "ch": "Hôm nay"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "Buổi trưa"
+            }
+          ],
+          "answer": "vocab.kyou",
+          "explain": "「きょう」 (kyou) nghĩa là \"Hôm nay\". Ví dụ: きょうは いい てんきです。 (Hôm nay trời đẹp.)"
+        },
+        {
+          "code": "q.vocab-time.7",
+          "prompt": "Từ nào nghĩa là \"Mỗi ngày\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kinou",
+              "ch": "きのう"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "あした"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "まいにち"
+            }
+          ],
+          "answer": "vocab.mainichi",
+          "explain": "\"Mỗi ngày\" là 「まいにち」 (mainichi). Ví dụ: まいにち にほんごを べんきょうします。 (Mỗi ngày tôi học tiếng Nhật.)"
+        },
+        {
+          "code": "q.vocab-time.8",
+          "prompt": "Từ 「きょう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kyou",
+              "ch": "kyou"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "yoru"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "ashita"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "hiru"
+            }
+          ],
+          "answer": "vocab.kyou",
+          "explain": "「きょう」 đọc là \"kyou\", nghĩa là hôm nay."
+        },
+        {
+          "code": "q.vocab-time.9",
+          "prompt": "Từ 「ひる」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kyou",
+              "ch": "kyou"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "hiru"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "yoru"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "ashita"
+            }
+          ],
+          "answer": "vocab.hiru",
+          "explain": "「ひる」 đọc là \"hiru\", nghĩa là buổi trưa."
+        },
+        {
+          "code": "q.vocab-time.10",
+          "prompt": "Từ nào nghĩa là \"Buổi sáng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.asa",
+              "ch": "あさ"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "いま"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "きのう"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            }
+          ],
+          "answer": "vocab.asa",
+          "explain": "\"Buổi sáng\" là 「あさ」 (asa). Ví dụ: あさ ごはんを たべます。 (Buổi sáng tôi ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-time.11",
+          "prompt": "Từ 「ひる」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hiru",
+              "ch": "Buổi trưa"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "Buổi tối, ban đêm"
+            },
+            {
+              "code": "vocab.asa",
+              "ch": "Buổi sáng"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "Mỗi ngày"
+            }
+          ],
+          "answer": "vocab.hiru",
+          "explain": "「ひる」 (hiru) nghĩa là \"Buổi trưa\". Ví dụ: ひるは ラーメンです。 (Trưa nay tôi ăn ramen.)"
+        },
+        {
+          "code": "q.vocab-time.12",
+          "prompt": "Từ 「きのう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kyou",
+              "ch": "Hôm nay"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "Buổi tối, ban đêm"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "Hôm qua"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "Mỗi ngày"
+            }
+          ],
+          "answer": "vocab.kinou",
+          "explain": "「きのう」 (kinou) nghĩa là \"Hôm qua\". Ví dụ: きのう えいがを みました。 (Hôm qua tôi đã xem phim.)"
+        }
+      ]
+    }
+  ]
+}

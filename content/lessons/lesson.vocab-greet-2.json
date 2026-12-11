@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-greet-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Chào hỏi",
+  "title": "Giao tiếp cơ bản",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Giao tiếp cơ bản",
+      "note": "いただきます nói trước khi ăn, ごちそうさま nói sau khi ăn: người Nhật nói cả khi ăn một mình. ごちそうさま lịch sự đầy đủ là ごちそうさまでした.",
+      "chars": [
+        {
+          "code": "vocab.hai",
+          "ch": "はい",
+          "romaji": "hai",
+          "hint": "Vâng, dạ",
+          "example": "はい、わかりました。 (Vâng, tôi hiểu rồi.)"
+        },
+        {
+          "code": "vocab.iie",
+          "ch": "いいえ",
+          "romaji": "iie",
+          "hint": "Không",
+          "example": "いいえ、ちがいます。 (Không, không phải.)"
+        },
+        {
+          "code": "vocab.onegaishimasu",
+          "ch": "おねがいします",
+          "romaji": "onegaishimasu",
+          "hint": "Làm ơn; nhờ bạn giúp",
+          "example": "これを おねがいします。 (Cho tôi cái này nhé.)"
+        },
+        {
+          "code": "vocab.douitashimashite",
+          "ch": "どういたしまして",
+          "romaji": "douitashimashite",
+          "hint": "Không có gì (đáp lại lời cảm ơn)",
+          "example": "ありがとう。 どういたしまして。 (Cảm ơn. Không có gì.)"
+        },
+        {
+          "code": "vocab.itadakimasu",
+          "ch": "いただきます",
+          "romaji": "itadakimasu",
+          "hint": "Xin mời (nói trước khi ăn)",
+          "example": "いただきます！ (Xin phép được ăn ạ!)"
+        },
+        {
+          "code": "vocab.gochisousama",
+          "ch": "ごちそうさま",
+          "romaji": "gochisousama",
+          "hint": "Cảm ơn bữa ăn (nói sau khi ăn)",
+          "example": "ごちそうさまでした。 (Cảm ơn vì bữa ăn.)"
+        },
+        {
+          "code": "vocab.hajimemashite",
+          "ch": "はじめまして",
+          "romaji": "hajimemashite",
+          "hint": "Rất vui được gặp (lần đầu)",
+          "example": "はじめまして、ミンです。 (Rất vui được gặp, tôi là Minh.)"
+        },
+        {
+          "code": "vocab.yoroshikuonegaishimasu",
+          "ch": "よろしくおねがいします",
+          "romaji": "yoroshiku onegaishimasu",
+          "hint": "Mong được giúp đỡ",
+          "example": "どうぞ よろしく おねがいします。 (Rất mong được bạn giúp đỡ.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-greet-2.1",
+          "prompt": "Từ 「はい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "Không có gì (đáp lại lời cảm ơn)"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "Không"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "Vâng, dạ"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "Xin mời (nói trước khi ăn)"
+            }
+          ],
+          "answer": "vocab.hai",
+          "explain": "「はい」 (hai) nghĩa là \"Vâng, dạ\". Ví dụ: はい、わかりました。 (Vâng, tôi hiểu rồi.)"
+        },
+        {
+          "code": "q.vocab-greet-2.2",
+          "prompt": "Từ 「おねがいします」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "Mong được giúp đỡ"
+            },
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "Không có gì (đáp lại lời cảm ơn)"
+            },
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "Làm ơn; nhờ bạn giúp"
+            },
+            {
+              "code": "vocab.gochisousama",
+              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)"
+            }
+          ],
+          "answer": "vocab.onegaishimasu",
+          "explain": "「おねがいします」 (onegaishimasu) nghĩa là \"Làm ơn; nhờ bạn giúp\". Ví dụ: これを おねがいします。 (Cho tôi cái này nhé.)"
+        },
+        {
+          "code": "q.vocab-greet-2.3",
+          "prompt": "Từ nào nghĩa là \"Không có gì (đáp lại lời cảm ơn)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "どういたしまして"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "よろしくおねがいします"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "はい"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "いただきます"
+            }
+          ],
+          "answer": "vocab.douitashimashite",
+          "explain": "\"Không có gì (đáp lại lời cảm ơn)\" là 「どういたしまして」 (douitashimashite). Ví dụ: ありがとう。 どういたしまして。 (Cảm ơn. Không có gì.)"
+        },
+        {
+          "code": "q.vocab-greet-2.4",
+          "prompt": "Từ 「はい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "onegaishimasu"
+            },
+            {
+              "code": "vocab.gochisousama",
+              "ch": "gochisousama"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "hai"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "iie"
+            }
+          ],
+          "answer": "vocab.hai",
+          "explain": "「はい」 đọc là \"hai\", nghĩa là vâng, dạ."
+        },
+        {
+          "code": "q.vocab-greet-2.5",
+          "prompt": "Từ 「いただきます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.iie",
+              "ch": "Không"
+            },
+            {
+              "code": "vocab.gochisousama",
+              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "Xin mời (nói trước khi ăn)"
+            },
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "Làm ơn; nhờ bạn giúp"
+            }
+          ],
+          "answer": "vocab.itadakimasu",
+          "explain": "「いただきます」 (itadakimasu) nghĩa là \"Xin mời (nói trước khi ăn)\". Ví dụ: いただきます！ (Xin phép được ăn ạ!)"
+        },
+        {
+          "code": "q.vocab-greet-2.6",
+          "prompt": "Từ 「はじめまして」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "itadakimasu"
+            },
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "hajimemashite"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "yoroshiku onegaishimasu"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "hai"
+            }
+          ],
+          "answer": "vocab.hajimemashite",
+          "explain": "「はじめまして」 đọc là \"hajimemashite\", nghĩa là rất vui được gặp (lần đầu)."
+        },
+        {
+          "code": "q.vocab-greet-2.7",
+          "prompt": "Từ 「いただきます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "douitashimashite"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "yoroshiku onegaishimasu"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "itadakimasu"
+            },
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "onegaishimasu"
+            }
+          ],
+          "answer": "vocab.itadakimasu",
+          "explain": "「いただきます」 đọc là \"itadakimasu\", nghĩa là xin mời (nói trước khi ăn)."
+        },
+        {
+          "code": "q.vocab-greet-2.8",
+          "prompt": "Từ 「はじめまして」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "Rất vui được gặp (lần đầu)"
+            },
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "Làm ơn; nhờ bạn giúp"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "Xin mời (nói trước khi ăn)"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "Vâng, dạ"
+            }
+          ],
+          "answer": "vocab.hajimemashite",
+          "explain": "「はじめまして」 (hajimemashite) nghĩa là \"Rất vui được gặp (lần đầu)\". Ví dụ: はじめまして、ミンです。 (Rất vui được gặp, tôi là Minh.)"
+        },
+        {
+          "code": "q.vocab-greet-2.9",
+          "prompt": "Từ nào nghĩa là \"Mong được giúp đỡ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gochisousama",
+              "ch": "ごちそうさま"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "よろしくおねがいします"
+            },
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "どういたしまして"
+            },
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "はじめまして"
+            }
+          ],
+          "answer": "vocab.yoroshikuonegaishimasu",
+          "explain": "\"Mong được giúp đỡ\" là 「よろしくおねがいします」 (yoroshiku onegaishimasu). Ví dụ: どうぞ よろしく おねがいします。 (Rất mong được bạn giúp đỡ.)"
+        },
+        {
+          "code": "q.vocab-greet-2.10",
+          "prompt": "Từ 「おねがいします」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.iie",
+              "ch": "iie"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "hai"
+            },
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "douitashimashite"
+            },
+            {
+              "code": "vocab.onegaishimasu",
+              "ch": "onegaishimasu"
+            }
+          ],
+          "answer": "vocab.onegaishimasu",
+          "explain": "「おねがいします」 đọc là \"onegaishimasu\", nghĩa là làm ơn; nhờ bạn giúp."
+        },
+        {
+          "code": "q.vocab-greet-2.11",
+          "prompt": "Từ nào nghĩa là \"Không\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gochisousama",
+              "ch": "ごちそうさま"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "いいえ"
+            },
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "はじめまして"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "いただきます"
+            }
+          ],
+          "answer": "vocab.iie",
+          "explain": "\"Không\" là 「いいえ」 (iie). Ví dụ: いいえ、ちがいます。 (Không, không phải.)"
+        },
+        {
+          "code": "q.vocab-greet-2.12",
+          "prompt": "Từ nào nghĩa là \"Cảm ơn bữa ăn (nói sau khi ăn)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gochisousama",
+              "ch": "ごちそうさま"
+            },
+            {
+              "code": "vocab.hai",
+              "ch": "はい"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "よろしくおねがいします"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "いいえ"
+            }
+          ],
+          "answer": "vocab.gochisousama",
+          "explain": "\"Cảm ơn bữa ăn (nói sau khi ăn)\" là 「ごちそうさま」 (gochisousama). Ví dụ: ごちそうさまでした。 (Cảm ơn vì bữa ăn.)"
+        }
+      ]
+    }
+  ]
+}

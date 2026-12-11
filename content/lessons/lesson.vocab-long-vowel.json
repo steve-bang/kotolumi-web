@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-long-vowel",
+  "itemKind": "word",
+  "unit": "Từ vựng · Trường âm",
+  "title": "Trường âm ー",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Từ katakana",
+      "title": "Trường âm ー trong katakana",
+      "note": "ー kéo dài nguyên âm đứng trước nó thêm một nhịp, ví dụ コーヒー đọc \"koo-hii\". Romaji ghi nguyên âm lặp lại (oo, ii, aa...). Đọc ngắn thì nghĩa có thể đổi hoặc nghe sai.",
+      "chars": [
+        {
+          "code": "vocab.koohii",
+          "ch": "コーヒー",
+          "romaji": "koohii",
+          "hint": "Cà phê",
+          "example": "コーヒーを ください。 (Cho tôi cà phê.)"
+        },
+        {
+          "code": "vocab.keeki",
+          "ch": "ケーキ",
+          "romaji": "keeki",
+          "hint": "Bánh ngọt",
+          "example": "ケーキを たべます。 (Tôi ăn bánh ngọt.)"
+        },
+        {
+          "code": "vocab.nooto",
+          "ch": "ノート",
+          "romaji": "nooto",
+          "hint": "Vở ghi chép",
+          "example": "ノートを かいます。 (Tôi mua một quyển vở.)"
+        },
+        {
+          "code": "vocab.raamen",
+          "ch": "ラーメン",
+          "romaji": "raamen",
+          "hint": "Mì ramen",
+          "example": "ラーメンが すきです。 (Tôi thích mì ramen.)"
+        },
+        {
+          "code": "vocab.suupaa",
+          "ch": "スーパー",
+          "romaji": "suupaa",
+          "hint": "Siêu thị",
+          "example": "スーパーに いきます。 (Tôi đi siêu thị.)"
+        },
+        {
+          "code": "vocab.takushii",
+          "ch": "タクシー",
+          "romaji": "takushii",
+          "hint": "Taxi",
+          "example": "タクシーで いきます。 (Tôi đi bằng taxi.)"
+        },
+        {
+          "code": "vocab.biiru",
+          "ch": "ビール",
+          "romaji": "biiru",
+          "hint": "Bia",
+          "example": "ビールを のみます。 (Tôi uống bia.)"
+        },
+        {
+          "code": "vocab.teeburu",
+          "ch": "テーブル",
+          "romaji": "teeburu",
+          "hint": "Cái bàn",
+          "example": "テーブルの うえに あります。 (Nó ở trên bàn.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện katakana",
+      "questions": [
+        {
+          "code": "q.vocab-long-vowel.1",
+          "prompt": "Từ nào nghĩa là \"Taxi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.takushii",
+              "ch": "タクシー"
+            },
+            {
+              "code": "vocab.keeki",
+              "ch": "ケーキ"
+            },
+            {
+              "code": "vocab.teeburu",
+              "ch": "テーブル"
+            },
+            {
+              "code": "vocab.suupaa",
+              "ch": "スーパー"
+            }
+          ],
+          "answer": "vocab.takushii",
+          "explain": "\"Taxi\" là 「タクシー」 (takushii). Ví dụ: タクシーで いきます。 (Tôi đi bằng taxi.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.2",
+          "prompt": "Từ nào nghĩa là \"Mì ramen\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.teeburu",
+              "ch": "テーブル"
+            },
+            {
+              "code": "vocab.raamen",
+              "ch": "ラーメン"
+            },
+            {
+              "code": "vocab.nooto",
+              "ch": "ノート"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "コーヒー"
+            }
+          ],
+          "answer": "vocab.raamen",
+          "explain": "\"Mì ramen\" là 「ラーメン」 (raamen). Ví dụ: ラーメンが すきです。 (Tôi thích mì ramen.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.3",
+          "prompt": "Từ 「ノート」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nooto",
+              "ch": "Vở ghi chép"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "Cà phê"
+            },
+            {
+              "code": "vocab.suupaa",
+              "ch": "Siêu thị"
+            },
+            {
+              "code": "vocab.teeburu",
+              "ch": "Cái bàn"
+            }
+          ],
+          "answer": "vocab.nooto",
+          "explain": "「ノート」 (nooto) nghĩa là \"Vở ghi chép\". Ví dụ: ノートを かいます。 (Tôi mua một quyển vở.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.4",
+          "prompt": "Từ nào nghĩa là \"Cái bàn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.teeburu",
+              "ch": "テーブル"
+            },
+            {
+              "code": "vocab.suupaa",
+              "ch": "スーパー"
+            },
+            {
+              "code": "vocab.takushii",
+              "ch": "タクシー"
+            },
+            {
+              "code": "vocab.keeki",
+              "ch": "ケーキ"
+            }
+          ],
+          "answer": "vocab.teeburu",
+          "explain": "\"Cái bàn\" là 「テーブル」 (teeburu). Ví dụ: テーブルの うえに あります。 (Nó ở trên bàn.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.5",
+          "prompt": "Từ nào nghĩa là \"Bánh ngọt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.biiru",
+              "ch": "ビール"
+            },
+            {
+              "code": "vocab.keeki",
+              "ch": "ケーキ"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "コーヒー"
+            },
+            {
+              "code": "vocab.teeburu",
+              "ch": "テーブル"
+            }
+          ],
+          "answer": "vocab.keeki",
+          "explain": "\"Bánh ngọt\" là 「ケーキ」 (keeki). Ví dụ: ケーキを たべます。 (Tôi ăn bánh ngọt.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.6",
+          "prompt": "Từ 「コーヒー」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nooto",
+              "ch": "nooto"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "koohii"
+            },
+            {
+              "code": "vocab.koohii-alt1",
+              "ch": "kohii",
+              "decoy": true
+            },
+            {
+              "code": "vocab.koohii-alt2",
+              "ch": "kohi",
+              "decoy": true
+            }
+          ],
+          "answer": "vocab.koohii",
+          "explain": "「コーヒー」 đọc là \"koohii\", nghĩa là cà phê."
+        },
+        {
+          "code": "q.vocab-long-vowel.7",
+          "prompt": "Từ 「スーパー」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.koohii",
+              "ch": "Cà phê"
+            },
+            {
+              "code": "vocab.raamen",
+              "ch": "Mì ramen"
+            },
+            {
+              "code": "vocab.teeburu",
+              "ch": "Cái bàn"
+            },
+            {
+              "code": "vocab.suupaa",
+              "ch": "Siêu thị"
+            }
+          ],
+          "answer": "vocab.suupaa",
+          "explain": "「スーパー」 (suupaa) nghĩa là \"Siêu thị\". Ví dụ: スーパーに いきます。 (Tôi đi siêu thị.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.8",
+          "prompt": "Từ 「ビール」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.teeburu",
+              "ch": "Cái bàn"
+            },
+            {
+              "code": "vocab.biiru",
+              "ch": "Bia"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "Cà phê"
+            },
+            {
+              "code": "vocab.keeki",
+              "ch": "Bánh ngọt"
+            }
+          ],
+          "answer": "vocab.biiru",
+          "explain": "「ビール」 (biiru) nghĩa là \"Bia\". Ví dụ: ビールを のみます。 (Tôi uống bia.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.9",
+          "prompt": "Từ 「コーヒー」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.takushii",
+              "ch": "Taxi"
+            },
+            {
+              "code": "vocab.biiru",
+              "ch": "Bia"
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "Cà phê"
+            },
+            {
+              "code": "vocab.teeburu",
+              "ch": "Cái bàn"
+            }
+          ],
+          "answer": "vocab.koohii",
+          "explain": "「コーヒー」 (koohii) nghĩa là \"Cà phê\". Ví dụ: コーヒーを ください。 (Cho tôi cà phê.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.10",
+          "prompt": "Từ 「ノート」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nooto-alt1",
+              "ch": "noto",
+              "decoy": true
+            },
+            {
+              "code": "vocab.koohii",
+              "ch": "koohii"
+            },
+            {
+              "code": "vocab.suupaa",
+              "ch": "suupaa"
+            },
+            {
+              "code": "vocab.nooto",
+              "ch": "nooto"
+            }
+          ],
+          "answer": "vocab.nooto",
+          "explain": "「ノート」 đọc là \"nooto\", nghĩa là vở ghi chép."
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Từ hiragana",
+      "title": "Trường âm trong hiragana",
+      "note": "Trong hiragana, không có ー. Nguyên âm kéo dài được viết thêm một chữ: おお (oo), おう (oo), えい (ee), うう (uu). Romaji có thể ghi ou, ei nhưng vẫn đọc kéo dài.",
+      "chars": [
+        {
+          "code": "vocab.ookii",
+          "ch": "おおきい",
+          "romaji": "ookii",
+          "hint": "To, lớn",
+          "example": "おおきい いえです。 (Một ngôi nhà lớn.)"
+        },
+        {
+          "code": "vocab.kouen",
+          "ch": "こうえん",
+          "romaji": "kouen",
+          "hint": "Công viên",
+          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "vocab.hikouki",
+          "ch": "ひこうき",
+          "romaji": "hikouki",
+          "hint": "Máy bay",
+          "example": "ひこうきで いきます。 (Tôi đi bằng máy bay.)"
+        },
+        {
+          "code": "vocab.eiga",
+          "ch": "えいが",
+          "romaji": "eiga",
+          "hint": "Phim",
+          "example": "えいがを みます。 (Tôi xem phim.)"
+        },
+        {
+          "code": "vocab.kuukou",
+          "ch": "くうこう",
+          "romaji": "kuukou",
+          "hint": "Sân bay",
+          "example": "くうこうに つきました。 (Tôi đã đến sân bay.)"
+        },
+        {
+          "code": "vocab.toufu",
+          "ch": "とうふ",
+          "romaji": "toufu",
+          "hint": "Đậu phụ",
+          "example": "とうふが すきです。 (Tôi thích đậu phụ.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện hiragana",
+      "questions": [
+        {
+          "code": "q.vocab-long-vowel.11",
+          "prompt": "Từ nào nghĩa là \"Phim\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ookii",
+              "ch": "おおきい"
+            },
+            {
+              "code": "vocab.kouen",
+              "ch": "こうえん"
+            },
+            {
+              "code": "vocab.eiga",
+              "ch": "えいが"
+            },
+            {
+              "code": "vocab.kuukou",
+              "ch": "くうこう"
+            }
+          ],
+          "answer": "vocab.eiga",
+          "explain": "\"Phim\" là 「えいが」 (eiga). Ví dụ: えいがを みます。 (Tôi xem phim.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.12",
+          "prompt": "Từ 「ひこうき」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.toufu",
+              "ch": "toufu"
+            },
+            {
+              "code": "vocab.hikouki",
+              "ch": "hikouki"
+            },
+            {
+              "code": "vocab.eiga",
+              "ch": "eiga"
+            },
+            {
+              "code": "vocab.hikouki-alt1",
+              "ch": "hikoki",
+              "decoy": true
+            }
+          ],
+          "answer": "vocab.hikouki",
+          "explain": "「ひこうき」 đọc là \"hikouki\", nghĩa là máy bay."
+        },
+        {
+          "code": "q.vocab-long-vowel.13",
+          "prompt": "Từ nào nghĩa là \"Công viên\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ookii",
+              "ch": "おおきい"
+            },
+            {
+              "code": "vocab.hikouki",
+              "ch": "ひこうき"
+            },
+            {
+              "code": "vocab.kouen",
+              "ch": "こうえん"
+            },
+            {
+              "code": "vocab.eiga",
+              "ch": "えいが"
+            }
+          ],
+          "answer": "vocab.kouen",
+          "explain": "\"Công viên\" là 「こうえん」 (kouen). Ví dụ: こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.14",
+          "prompt": "Từ 「おおきい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hikouki",
+              "ch": "Máy bay"
+            },
+            {
+              "code": "vocab.toufu",
+              "ch": "Đậu phụ"
+            },
+            {
+              "code": "vocab.kouen",
+              "ch": "Công viên"
+            },
+            {
+              "code": "vocab.ookii",
+              "ch": "To, lớn"
+            }
+          ],
+          "answer": "vocab.ookii",
+          "explain": "「おおきい」 (ookii) nghĩa là \"To, lớn\". Ví dụ: おおきい いえです。 (Một ngôi nhà lớn.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.15",
+          "prompt": "Từ nào nghĩa là \"Đậu phụ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.toufu",
+              "ch": "とうふ"
+            },
+            {
+              "code": "vocab.kuukou",
+              "ch": "くうこう"
+            },
+            {
+              "code": "vocab.eiga",
+              "ch": "えいが"
+            },
+            {
+              "code": "vocab.hikouki",
+              "ch": "ひこうき"
+            }
+          ],
+          "answer": "vocab.toufu",
+          "explain": "\"Đậu phụ\" là 「とうふ」 (toufu). Ví dụ: とうふが すきです。 (Tôi thích đậu phụ.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.16",
+          "prompt": "Từ 「おおきい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ookii",
+              "ch": "ookii"
+            },
+            {
+              "code": "vocab.kouen",
+              "ch": "kouen"
+            },
+            {
+              "code": "vocab.ookii-alt1",
+              "ch": "okii",
+              "decoy": true
+            },
+            {
+              "code": "vocab.ookii-alt2",
+              "ch": "oki",
+              "decoy": true
+            }
+          ],
+          "answer": "vocab.ookii",
+          "explain": "「おおきい」 đọc là \"ookii\", nghĩa là to, lớn."
+        },
+        {
+          "code": "q.vocab-long-vowel.17",
+          "prompt": "Từ 「くうこう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hikouki",
+              "ch": "Máy bay"
+            },
+            {
+              "code": "vocab.kouen",
+              "ch": "Công viên"
+            },
+            {
+              "code": "vocab.kuukou",
+              "ch": "Sân bay"
+            },
+            {
+              "code": "vocab.ookii",
+              "ch": "To, lớn"
+            }
+          ],
+          "answer": "vocab.kuukou",
+          "explain": "「くうこう」 (kuukou) nghĩa là \"Sân bay\". Ví dụ: くうこうに つきました。 (Tôi đã đến sân bay.)"
+        },
+        {
+          "code": "q.vocab-long-vowel.18",
+          "prompt": "Từ 「ひこうき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kuukou",
+              "ch": "Sân bay"
+            },
+            {
+              "code": "vocab.hikouki",
+              "ch": "Máy bay"
+            },
+            {
+              "code": "vocab.ookii",
+              "ch": "To, lớn"
+            },
+            {
+              "code": "vocab.toufu",
+              "ch": "Đậu phụ"
+            }
+          ],
+          "answer": "vocab.hikouki",
+          "explain": "「ひこうき」 (hikouki) nghĩa là \"Máy bay\". Ví dụ: ひこうきで いきます。 (Tôi đi bằng máy bay.)"
+        }
+      ]
+    }
+  ]
+}

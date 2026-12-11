@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-3",
+  "itemKind": "word",
+  "unit": "Từ vựng · Ăn uống",
+  "title": "Ôn tập: ăn uống và tổng hợp",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-3.1",
+          "prompt": "Từ 「いま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.asa",
+              "ch": "Buổi sáng"
+            },
+            {
+              "code": "vocab.juusu",
+              "ch": "Nước ép, nước ngọt"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "Tạm biệt"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "Bây giờ"
+            }
+          ],
+          "answer": "vocab.ima",
+          "explain": "「いま」 (ima) nghĩa là \"Bây giờ\". Ví dụ: いま、なんじですか。 (Bây giờ là mấy giờ?)"
+        },
+        {
+          "code": "q.vocab-review-3.2",
+          "prompt": "Từ 「ジュース」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konnichiwa",
+              "ch": "Xin chào (ban ngày)"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "Học sinh, sinh viên"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "Bạn (ngôi thứ hai)"
+            },
+            {
+              "code": "vocab.juusu",
+              "ch": "Nước ép, nước ngọt"
+            }
+          ],
+          "answer": "vocab.juusu",
+          "explain": "「ジュース」 (juusu) nghĩa là \"Nước ép, nước ngọt\". Ví dụ: オレンジジュースを ください。 (Cho tôi nước cam.)"
+        },
+        {
+          "code": "q.vocab-review-3.3",
+          "prompt": "Từ 「こども」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konbanwa",
+              "ch": "Chào buổi tối"
+            },
+            {
+              "code": "vocab.sumimasen",
+              "ch": "Xin lỗi; xin phép (khi gọi ai)"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "Trẻ em"
+            },
+            {
+              "code": "vocab.kinou",
+              "ch": "Hôm qua"
+            }
+          ],
+          "answer": "vocab.kodomo",
+          "explain": "「こども」 (kodomo) nghĩa là \"Trẻ em\". Ví dụ: こどもは こうえんで あそんで います。 (Trẻ con đang chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-review-3.4",
+          "prompt": "Từ 「さかな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konbanwa",
+              "ch": "Chào buổi tối"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            },
+            {
+              "code": "vocab.ohayou",
+              "ch": "Chào buổi sáng (thân mật)"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            }
+          ],
+          "answer": "vocab.sakana",
+          "explain": "「さかな」 (sakana) nghĩa là \"Cá\". Ví dụ: さかなを やきます。 (Tôi nướng cá.)"
+        },
+        {
+          "code": "q.vocab-review-3.5",
+          "prompt": "Từ nào nghĩa là \"Ngày mai\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.osake",
+              "ch": "おさけ"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "まいにち"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "いま"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "あした"
+            }
+          ],
+          "answer": "vocab.ashita",
+          "explain": "\"Ngày mai\" là 「あした」 (ashita). Ví dụ: あした また きます。 (Ngày mai tôi lại đến.)"
+        },
+        {
+          "code": "q.vocab-review-3.6",
+          "prompt": "Từ 「すみません」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oyasuminasai",
+              "ch": "oyasuminasai"
+            },
+            {
+              "code": "vocab.asa",
+              "ch": "asa"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "ima"
+            },
+            {
+              "code": "vocab.sumimasen",
+              "ch": "sumimasen"
+            }
+          ],
+          "answer": "vocab.sumimasen",
+          "explain": "「すみません」 đọc là \"sumimasen\", nghĩa là xin lỗi; xin phép (khi gọi ai)."
+        },
+        {
+          "code": "q.vocab-review-3.7",
+          "prompt": "Từ nào nghĩa là \"Cơm; bữa ăn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ashita",
+              "ch": "あした"
+            },
+            {
+              "code": "vocab.gohan",
+              "ch": "ごはん"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "まいにち"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "りんご"
+            }
+          ],
+          "answer": "vocab.gohan",
+          "explain": "\"Cơm; bữa ăn\" là 「ごはん」 (gohan). Ví dụ: ごはんを たべます。 (Tôi ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-review-3.8",
+          "prompt": "Từ nào nghĩa là \"Quả táo\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kudamono",
+              "ch": "くだもの"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "りんご"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "ごめんなさい"
+            },
+            {
+              "code": "vocab.pan",
+              "ch": "パン"
+            }
+          ],
+          "answer": "vocab.ringo",
+          "explain": "\"Quả táo\" là 「りんご」 (ringo). Ví dụ: りんごを みっつ ください。 (Cho tôi ba quả táo.)"
+        },
+        {
+          "code": "q.vocab-review-3.9",
+          "prompt": "Từ 「ジュース」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.juusu",
+              "ch": "juusu"
+            },
+            {
+              "code": "vocab.mainichi",
+              "ch": "mainichi"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "gyuunyuu"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "gomennasai"
+            }
+          ],
+          "answer": "vocab.juusu",
+          "explain": "「ジュース」 đọc là \"juusu\", nghĩa là nước ép, nước ngọt."
+        },
+        {
+          "code": "q.vocab-review-3.10",
+          "prompt": "Từ nào nghĩa là \"Chào buổi sáng (thân mật)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mizu",
+              "ch": "みず"
+            },
+            {
+              "code": "vocab.ohayou",
+              "ch": "おはよう"
+            },
+            {
+              "code": "vocab.konnichiwa",
+              "ch": "こんにちは"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "ぎゅうにゅう"
+            }
+          ],
+          "answer": "vocab.ohayou",
+          "explain": "\"Chào buổi sáng (thân mật)\" là 「おはよう」 (ohayou). Ví dụ: おはよう、ミンさん。 (Chào buổi sáng, Minh.)"
+        },
+        {
+          "code": "q.vocab-review-3.11",
+          "prompt": "Từ 「すみません」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ashita",
+              "ch": "Ngày mai"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "Trẻ em"
+            },
+            {
+              "code": "vocab.sumimasen",
+              "ch": "Xin lỗi; xin phép (khi gọi ai)"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "Cá"
+            }
+          ],
+          "answer": "vocab.sumimasen",
+          "explain": "「すみません」 (sumimasen) nghĩa là \"Xin lỗi; xin phép (khi gọi ai)\". Ví dụ: すみません、トイレは どこですか。 (Xin lỗi, nhà vệ sinh ở đâu ạ?)"
+        },
+        {
+          "code": "q.vocab-review-3.12",
+          "prompt": "Từ 「ぎゅうにゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "Sữa bò"
+            },
+            {
+              "code": "vocab.ashita",
+              "ch": "Ngày mai"
+            },
+            {
+              "code": "vocab.ringo",
+              "ch": "Quả táo"
+            }
+          ],
+          "answer": "vocab.gyuunyuu",
+          "explain": "「ぎゅうにゅう」 (gyuunyuu) nghĩa là \"Sữa bò\". Ví dụ: まいあさ ぎゅうにゅうを のみます。 (Mỗi sáng tôi uống sữa.)"
+        },
+        {
+          "code": "q.vocab-review-3.13",
+          "prompt": "Từ 「こども」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kodomo",
+              "ch": "kodomo"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "sayounara"
+            },
+            {
+              "code": "vocab.yoru",
+              "ch": "yoru"
+            },
+            {
+              "code": "vocab.ima",
+              "ch": "ima"
+            }
+          ],
+          "answer": "vocab.kodomo",
+          "explain": "「こども」 đọc là \"kodomo\", nghĩa là trẻ em."
+        },
+        {
+          "code": "q.vocab-review-3.14",
+          "prompt": "Từ nào nghĩa là \"Rượu vang\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.anata",
+              "ch": "あなた"
+            },
+            {
+              "code": "vocab.wain",
+              "ch": "ワイン"
+            },
+            {
+              "code": "vocab.arigatou",
+              "ch": "ありがとう"
+            },
+            {
+              "code": "vocab.ohayou",
+              "ch": "おはよう"
+            }
+          ],
+          "answer": "vocab.wain",
+          "explain": "\"Rượu vang\" là 「ワイン」 (wain). Ví dụ: ワインを いっぱい ください。 (Cho tôi một ly rượu vang.)"
+        },
+        {
+          "code": "q.vocab-review-3.15",
+          "prompt": "Từ nào nghĩa là \"Học sinh, sinh viên\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gakusei",
+              "ch": "がくせい"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "おゆ"
+            },
+            {
+              "code": "vocab.hiru",
+              "ch": "ひる"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "こども"
+            }
+          ],
+          "answer": "vocab.gakusei",
+          "explain": "\"Học sinh, sinh viên\" là 「がくせい」 (gakusei). Ví dụ: わたしは だいがくの がくせいです。 (Tôi là sinh viên đại học.)"
+        },
+        {
+          "code": "q.vocab-review-3.16",
+          "prompt": "Từ 「さかな」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ohayou",
+              "ch": "ohayou"
+            },
+            {
+              "code": "vocab.kyou",
+              "ch": "kyou"
+            },
+            {
+              "code": "vocab.niku",
+              "ch": "niku"
+            },
+            {
+              "code": "vocab.sakana",
+              "ch": "sakana"
+            }
+          ],
+          "answer": "vocab.sakana",
+          "explain": "「さかな」 đọc là \"sakana\", nghĩa là cá."
+        }
+      ]
+    }
+  ]
+}

@@ -22,8 +22,13 @@ export function usePracticeData(uid: string) {
 
 /** Codes of the learned characters we know how to show. */
 export function learnedCodes(data: PracticeData): string[] {
-  // Real-life words are reviewed, but practice drills are about kana only.
+  // Words (real-life signs, vocabulary) are reviewed, but practice drills are about kana only.
   return data.items
     .map((i) => i.code)
-    .filter((c) => c in data.chars && data.chars[c]!.group !== REAL_LIFE_INDEX_GROUP);
+    .filter(
+      (c) =>
+        c in data.chars &&
+        data.chars[c]!.group !== REAL_LIFE_INDEX_GROUP &&
+        data.chars[c]!.kind === 'kana',
+    );
 }

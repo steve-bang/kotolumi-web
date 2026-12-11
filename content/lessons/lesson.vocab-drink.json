@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-drink",
+  "itemKind": "word",
+  "unit": "Từ vựng · Ăn uống",
+  "title": "Đồ uống",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Đồ uống",
+      "note": "Thêm お phía trước để nói lịch sự: おちゃ, おゆ, おさけ. Mỗi từ có お riêng, bạn nên học luôn cả cụm.",
+      "chars": [
+        {
+          "code": "vocab.mizu",
+          "ch": "みず",
+          "romaji": "mizu",
+          "hint": "Nước lọc",
+          "example": "みずを ください。 (Cho tôi nước.)"
+        },
+        {
+          "code": "vocab.ocha",
+          "ch": "おちゃ",
+          "romaji": "ocha",
+          "hint": "Trà",
+          "example": "あたたかい おちゃを のみます。 (Tôi uống trà nóng.)"
+        },
+        {
+          "code": "vocab.gyuunyuu",
+          "ch": "ぎゅうにゅう",
+          "romaji": "gyuunyuu",
+          "hint": "Sữa bò",
+          "example": "まいあさ ぎゅうにゅうを のみます。 (Mỗi sáng tôi uống sữa.)"
+        },
+        {
+          "code": "vocab.juusu",
+          "ch": "ジュース",
+          "romaji": "juusu",
+          "hint": "Nước ép, nước ngọt",
+          "example": "オレンジジュースを ください。 (Cho tôi nước cam.)"
+        },
+        {
+          "code": "vocab.wain",
+          "ch": "ワイン",
+          "romaji": "wain",
+          "hint": "Rượu vang",
+          "example": "ワインを いっぱい ください。 (Cho tôi một ly rượu vang.)"
+        },
+        {
+          "code": "vocab.osake",
+          "ch": "おさけ",
+          "romaji": "osake",
+          "hint": "Rượu (nói chung, kể cả sake)",
+          "example": "にほんの おさけは おいしいです。 (Rượu của Nhật rất ngon.)"
+        },
+        {
+          "code": "vocab.oyu",
+          "ch": "おゆ",
+          "romaji": "oyu",
+          "hint": "Nước nóng",
+          "example": "おゆを ください。 (Cho tôi nước nóng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-drink.1",
+          "prompt": "Từ nào nghĩa là \"Rượu (nói chung, kể cả sake)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ocha",
+              "ch": "おちゃ"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "ぎゅうにゅう"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "みず"
+            },
+            {
+              "code": "vocab.osake",
+              "ch": "おさけ"
+            }
+          ],
+          "answer": "vocab.osake",
+          "explain": "\"Rượu (nói chung, kể cả sake)\" là 「おさけ」 (osake). Ví dụ: にほんの おさけは おいしいです。 (Rượu của Nhật rất ngon.)"
+        },
+        {
+          "code": "q.vocab-drink.2",
+          "prompt": "Từ 「おゆ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.wain",
+              "ch": "Rượu vang"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "Nước nóng"
+            },
+            {
+              "code": "vocab.osake",
+              "ch": "Rượu (nói chung, kể cả sake)"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "Sữa bò"
+            }
+          ],
+          "answer": "vocab.oyu",
+          "explain": "「おゆ」 (oyu) nghĩa là \"Nước nóng\". Ví dụ: おゆを ください。 (Cho tôi nước nóng.)"
+        },
+        {
+          "code": "q.vocab-drink.3",
+          "prompt": "Từ 「ワイン」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oyu",
+              "ch": "oyu"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "ocha"
+            },
+            {
+              "code": "vocab.wain",
+              "ch": "wain"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "gyuunyuu"
+            }
+          ],
+          "answer": "vocab.wain",
+          "explain": "「ワイン」 đọc là \"wain\", nghĩa là rượu vang."
+        },
+        {
+          "code": "q.vocab-drink.4",
+          "prompt": "Từ 「みず」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oyu",
+              "ch": "oyu"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "mizu"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "gyuunyuu"
+            },
+            {
+              "code": "vocab.osake",
+              "ch": "osake"
+            }
+          ],
+          "answer": "vocab.mizu",
+          "explain": "「みず」 đọc là \"mizu\", nghĩa là nước lọc."
+        },
+        {
+          "code": "q.vocab-drink.5",
+          "prompt": "Từ 「ぎゅうにゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ocha",
+              "ch": "Trà"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "Sữa bò"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "Nước nóng"
+            },
+            {
+              "code": "vocab.juusu",
+              "ch": "Nước ép, nước ngọt"
+            }
+          ],
+          "answer": "vocab.gyuunyuu",
+          "explain": "「ぎゅうにゅう」 (gyuunyuu) nghĩa là \"Sữa bò\". Ví dụ: まいあさ ぎゅうにゅうを のみます。 (Mỗi sáng tôi uống sữa.)"
+        },
+        {
+          "code": "q.vocab-drink.6",
+          "prompt": "Từ 「おゆ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.wain",
+              "ch": "wain"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "oyu"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "ocha"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "mizu"
+            }
+          ],
+          "answer": "vocab.oyu",
+          "explain": "「おゆ」 đọc là \"oyu\", nghĩa là nước nóng."
+        },
+        {
+          "code": "q.vocab-drink.7",
+          "prompt": "Từ 「ワイン」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.oyu",
+              "ch": "Nước nóng"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "Nước lọc"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "Trà"
+            },
+            {
+              "code": "vocab.wain",
+              "ch": "Rượu vang"
+            }
+          ],
+          "answer": "vocab.wain",
+          "explain": "「ワイン」 (wain) nghĩa là \"Rượu vang\". Ví dụ: ワインを いっぱい ください。 (Cho tôi một ly rượu vang.)"
+        },
+        {
+          "code": "q.vocab-drink.8",
+          "prompt": "Từ nào nghĩa là \"Trà\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.wain",
+              "ch": "ワイン"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "みず"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "おちゃ"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "おゆ"
+            }
+          ],
+          "answer": "vocab.ocha",
+          "explain": "\"Trà\" là 「おちゃ」 (ocha). Ví dụ: あたたかい おちゃを のみます。 (Tôi uống trà nóng.)"
+        },
+        {
+          "code": "q.vocab-drink.9",
+          "prompt": "Từ nào nghĩa là \"Nước ép, nước ngọt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oyu",
+              "ch": "おゆ"
+            },
+            {
+              "code": "vocab.osake",
+              "ch": "おさけ"
+            },
+            {
+              "code": "vocab.juusu",
+              "ch": "ジュース"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "おちゃ"
+            }
+          ],
+          "answer": "vocab.juusu",
+          "explain": "\"Nước ép, nước ngọt\" là 「ジュース」 (juusu). Ví dụ: オレンジジュースを ください。 (Cho tôi nước cam.)"
+        },
+        {
+          "code": "q.vocab-drink.10",
+          "prompt": "Từ 「みず」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.osake",
+              "ch": "Rượu (nói chung, kể cả sake)"
+            },
+            {
+              "code": "vocab.ocha",
+              "ch": "Trà"
+            },
+            {
+              "code": "vocab.wain",
+              "ch": "Rượu vang"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "Nước lọc"
+            }
+          ],
+          "answer": "vocab.mizu",
+          "explain": "「みず」 (mizu) nghĩa là \"Nước lọc\". Ví dụ: みずを ください。 (Cho tôi nước.)"
+        },
+        {
+          "code": "q.vocab-drink.11",
+          "prompt": "Từ 「ぎゅうにゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.osake",
+              "ch": "osake"
+            },
+            {
+              "code": "vocab.gyuunyuu",
+              "ch": "gyuunyuu"
+            },
+            {
+              "code": "vocab.mizu",
+              "ch": "mizu"
+            },
+            {
+              "code": "vocab.oyu",
+              "ch": "oyu"
+            }
+          ],
+          "answer": "vocab.gyuunyuu",
+          "explain": "「ぎゅうにゅう」 đọc là \"gyuunyuu\", nghĩa là sữa bò."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-people",
+  "itemKind": "word",
+  "unit": "Từ vựng · Gia đình và con người",
+  "title": "Con người",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Con người",
+      "note": "Người Nhật ít gọi ai là あなた (bạn) vì nghe xa cách. Thường gọi bằng tên kèm さん, ví dụ ミンさん.",
+      "chars": [
+        {
+          "code": "vocab.watashi",
+          "ch": "わたし",
+          "romaji": "watashi",
+          "hint": "Tôi",
+          "example": "わたしは ミンです。 (Tôi là Minh.)"
+        },
+        {
+          "code": "vocab.anata",
+          "ch": "あなた",
+          "romaji": "anata",
+          "hint": "Bạn (ngôi thứ hai)",
+          "example": "あなたは がくせいですか。 (Bạn là học sinh à?)"
+        },
+        {
+          "code": "vocab.tomodachi",
+          "ch": "ともだち",
+          "romaji": "tomodachi",
+          "hint": "Bạn bè",
+          "example": "ともだちと サッカーを します。 (Tôi chơi bóng đá với bạn.)"
+        },
+        {
+          "code": "vocab.sensei",
+          "ch": "せんせい",
+          "romaji": "sensei",
+          "hint": "Giáo viên, thầy cô",
+          "example": "せんせいは にほんじんです。 (Thầy là người Nhật.)"
+        },
+        {
+          "code": "vocab.gakusei",
+          "ch": "がくせい",
+          "romaji": "gakusei",
+          "hint": "Học sinh, sinh viên",
+          "example": "わたしは だいがくの がくせいです。 (Tôi là sinh viên đại học.)"
+        },
+        {
+          "code": "vocab.kaishain",
+          "ch": "かいしゃいん",
+          "romaji": "kaishain",
+          "hint": "Nhân viên công ty",
+          "example": "わたしは かいしゃいんです。 (Tôi là nhân viên công ty.)"
+        },
+        {
+          "code": "vocab.hito",
+          "ch": "ひと",
+          "romaji": "hito",
+          "hint": "Người",
+          "example": "あの ひとは だれですか。 (Người kia là ai?)"
+        },
+        {
+          "code": "vocab.kodomo",
+          "ch": "こども",
+          "romaji": "kodomo",
+          "hint": "Trẻ em",
+          "example": "こどもは こうえんで あそんで います。 (Trẻ con đang chơi ở công viên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-people.1",
+          "prompt": "Từ 「ひと」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaishain",
+              "ch": "Nhân viên công ty"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "Bạn (ngôi thứ hai)"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "Trẻ em"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            }
+          ],
+          "answer": "vocab.hito",
+          "explain": "「ひと」 (hito) nghĩa là \"Người\". Ví dụ: あの ひとは だれですか。 (Người kia là ai?)"
+        },
+        {
+          "code": "q.vocab-people.2",
+          "prompt": "Từ 「がくせい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.gakusei",
+              "ch": "gakusei"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "hito"
+            },
+            {
+              "code": "vocab.tomodachi",
+              "ch": "tomodachi"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "kodomo"
+            }
+          ],
+          "answer": "vocab.gakusei",
+          "explain": "「がくせい」 đọc là \"gakusei\", nghĩa là học sinh, sinh viên."
+        },
+        {
+          "code": "q.vocab-people.3",
+          "prompt": "Từ nào nghĩa là \"Giáo viên, thầy cô\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tomodachi",
+              "ch": "ともだち"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "せんせい"
+            },
+            {
+              "code": "vocab.watashi",
+              "ch": "わたし"
+            },
+            {
+              "code": "vocab.kaishain",
+              "ch": "かいしゃいん"
+            }
+          ],
+          "answer": "vocab.sensei",
+          "explain": "\"Giáo viên, thầy cô\" là 「せんせい」 (sensei). Ví dụ: せんせいは にほんじんです。 (Thầy là người Nhật.)"
+        },
+        {
+          "code": "q.vocab-people.4",
+          "prompt": "Từ nào nghĩa là \"Nhân viên công ty\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kaishain",
+              "ch": "かいしゃいん"
+            },
+            {
+              "code": "vocab.watashi",
+              "ch": "わたし"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "せんせい"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "ひと"
+            }
+          ],
+          "answer": "vocab.kaishain",
+          "explain": "\"Nhân viên công ty\" là 「かいしゃいん」 (kaishain). Ví dụ: わたしは かいしゃいんです。 (Tôi là nhân viên công ty.)"
+        },
+        {
+          "code": "q.vocab-people.5",
+          "prompt": "Từ 「わたし」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.anata",
+              "ch": "anata"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "gakusei"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "hito"
+            },
+            {
+              "code": "vocab.watashi",
+              "ch": "watashi"
+            }
+          ],
+          "answer": "vocab.watashi",
+          "explain": "「わたし」 đọc là \"watashi\", nghĩa là tôi."
+        },
+        {
+          "code": "q.vocab-people.6",
+          "prompt": "Từ 「がくせい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sensei",
+              "ch": "Giáo viên, thầy cô"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "Học sinh, sinh viên"
+            },
+            {
+              "code": "vocab.tomodachi",
+              "ch": "Bạn bè"
+            },
+            {
+              "code": "vocab.kaishain",
+              "ch": "Nhân viên công ty"
+            }
+          ],
+          "answer": "vocab.gakusei",
+          "explain": "「がくせい」 (gakusei) nghĩa là \"Học sinh, sinh viên\". Ví dụ: わたしは だいがくの がくせいです。 (Tôi là sinh viên đại học.)"
+        },
+        {
+          "code": "q.vocab-people.7",
+          "prompt": "Từ nào nghĩa là \"Trẻ em\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gakusei",
+              "ch": "がくせい"
+            },
+            {
+              "code": "vocab.tomodachi",
+              "ch": "ともだち"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "あなた"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "こども"
+            }
+          ],
+          "answer": "vocab.kodomo",
+          "explain": "\"Trẻ em\" là 「こども」 (kodomo). Ví dụ: こどもは こうえんで あそんで います。 (Trẻ con đang chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-people.8",
+          "prompt": "Từ 「ともだち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.tomodachi",
+              "ch": "tomodachi"
+            },
+            {
+              "code": "vocab.kodomo",
+              "ch": "kodomo"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "hito"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "anata"
+            }
+          ],
+          "answer": "vocab.tomodachi",
+          "explain": "「ともだち」 đọc là \"tomodachi\", nghĩa là bạn bè."
+        },
+        {
+          "code": "q.vocab-people.9",
+          "prompt": "Từ 「ひと」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.watashi",
+              "ch": "watashi"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "gakusei"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "hito"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "anata"
+            }
+          ],
+          "answer": "vocab.hito",
+          "explain": "「ひと」 đọc là \"hito\", nghĩa là người."
+        },
+        {
+          "code": "q.vocab-people.10",
+          "prompt": "Từ 「ともだち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "Học sinh, sinh viên"
+            },
+            {
+              "code": "vocab.tomodachi",
+              "ch": "Bạn bè"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "Giáo viên, thầy cô"
+            }
+          ],
+          "answer": "vocab.tomodachi",
+          "explain": "「ともだち」 (tomodachi) nghĩa là \"Bạn bè\". Ví dụ: ともだちと サッカーを します。 (Tôi chơi bóng đá với bạn.)"
+        },
+        {
+          "code": "q.vocab-people.11",
+          "prompt": "Từ nào nghĩa là \"Bạn (ngôi thứ hai)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.watashi",
+              "ch": "わたし"
+            },
+            {
+              "code": "vocab.sensei",
+              "ch": "せんせい"
+            },
+            {
+              "code": "vocab.tomodachi",
+              "ch": "ともだち"
+            },
+            {
+              "code": "vocab.anata",
+              "ch": "あなた"
+            }
+          ],
+          "answer": "vocab.anata",
+          "explain": "\"Bạn (ngôi thứ hai)\" là 「あなた」 (anata). Ví dụ: あなたは がくせいですか。 (Bạn là học sinh à?)"
+        },
+        {
+          "code": "q.vocab-people.12",
+          "prompt": "Từ 「わたし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.anata",
+              "ch": "Bạn (ngôi thứ hai)"
+            },
+            {
+              "code": "vocab.watashi",
+              "ch": "Tôi"
+            },
+            {
+              "code": "vocab.gakusei",
+              "ch": "Học sinh, sinh viên"
+            },
+            {
+              "code": "vocab.hito",
+              "ch": "Người"
+            }
+          ],
+          "answer": "vocab.watashi",
+          "explain": "「わたし」 (watashi) nghĩa là \"Tôi\". Ví dụ: わたしは ミンです。 (Tôi là Minh.)"
+        }
+      ]
+    }
+  ]
+}

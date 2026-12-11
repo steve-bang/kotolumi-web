@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Số đếm",
+  "title": "Ôn tập: chào hỏi và số đếm",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-1.1",
+          "prompt": "Từ 「ごめんなさい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hai",
+              "ch": "hai"
+            },
+            {
+              "code": "vocab.gochisousama",
+              "ch": "gochisousama"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "gomennasai"
+            },
+            {
+              "code": "vocab.oyasuminasai",
+              "ch": "oyasuminasai"
+            }
+          ],
+          "answer": "vocab.gomennasai",
+          "explain": "「ごめんなさい」 đọc là \"gomennasai\", nghĩa là xin lỗi (vì lỗi của mình)."
+        },
+        {
+          "code": "q.vocab-review-1.2",
+          "prompt": "Từ 「さようなら」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nana",
+              "ch": "Số 7"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "Mong được giúp đỡ"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "Tạm biệt"
+            },
+            {
+              "code": "vocab.sen",
+              "ch": "Số 1000"
+            }
+          ],
+          "answer": "vocab.sayounara",
+          "explain": "「さようなら」 (sayounara) nghĩa là \"Tạm biệt\". Ví dụ: せんせい、さようなら。 (Em chào thầy ạ.)"
+        },
+        {
+          "code": "q.vocab-review-1.3",
+          "prompt": "Từ nào nghĩa là \"Số 8\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hai",
+              "ch": "はい"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "いいえ"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "はち"
+            },
+            {
+              "code": "vocab.arigatou",
+              "ch": "ありがとう"
+            }
+          ],
+          "answer": "vocab.hachi",
+          "explain": "\"Số 8\" là 「はち」 (hachi). Ví dụ: はちにん います。 (Có tám người.)"
+        },
+        {
+          "code": "q.vocab-review-1.4",
+          "prompt": "Từ 「ご」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yon",
+              "ch": "yon"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "go"
+            },
+            {
+              "code": "vocab.sumimasen",
+              "ch": "sumimasen"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "gomennasai"
+            }
+          ],
+          "answer": "vocab.go",
+          "explain": "「ご」 đọc là \"go\", nghĩa là số 5."
+        },
+        {
+          "code": "q.vocab-review-1.5",
+          "prompt": "Từ nào nghĩa là \"Rất vui được gặp (lần đầu)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "はじめまして"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "ひゃく"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "よろしくおねがいします"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "いただきます"
+            }
+          ],
+          "answer": "vocab.hajimemashite",
+          "explain": "\"Rất vui được gặp (lần đầu)\" là 「はじめまして」 (hajimemashite). Ví dụ: はじめまして、ミンです。 (Rất vui được gặp, tôi là Minh.)"
+        },
+        {
+          "code": "q.vocab-review-1.6",
+          "prompt": "Từ 「ご」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.go",
+              "ch": "Số 5"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "Số 6"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "Mong được giúp đỡ"
+            },
+            {
+              "code": "vocab.arigatou",
+              "ch": "Cảm ơn (thân mật)"
+            }
+          ],
+          "answer": "vocab.go",
+          "explain": "「ご」 (go) nghĩa là \"Số 5\". Ví dụ: ごがつです。 (Tháng năm.)"
+        },
+        {
+          "code": "q.vocab-review-1.7",
+          "prompt": "Từ nào nghĩa là \"Số 6\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oyasuminasai",
+              "ch": "おやすみなさい"
+            },
+            {
+              "code": "vocab.roku",
+              "ch": "ろく"
+            },
+            {
+              "code": "vocab.go",
+              "ch": "ご"
+            },
+            {
+              "code": "vocab.konbanwa",
+              "ch": "こんばんは"
+            }
+          ],
+          "answer": "vocab.roku",
+          "explain": "\"Số 6\" là 「ろく」 (roku). Ví dụ: ろくにん います。 (Có sáu người.)"
+        },
+        {
+          "code": "q.vocab-review-1.8",
+          "prompt": "Từ 「ぜろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hai",
+              "ch": "Vâng, dạ"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "Tạm biệt"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "Số 0"
+            },
+            {
+              "code": "vocab.konnichiwa",
+              "ch": "Xin chào (ban ngày)"
+            }
+          ],
+          "answer": "vocab.zero",
+          "explain": "「ぜろ」 (zero) nghĩa là \"Số 0\". Ví dụ: ゼロから はじめましょう。 (Hãy bắt đầu từ số không.)"
+        },
+        {
+          "code": "q.vocab-review-1.9",
+          "prompt": "Từ nào nghĩa là \"Mong được giúp đỡ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "どういたしまして"
+            },
+            {
+              "code": "vocab.konnichiwa",
+              "ch": "こんにちは"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "はち"
+            },
+            {
+              "code": "vocab.yoroshikuonegaishimasu",
+              "ch": "よろしくおねがいします"
+            }
+          ],
+          "answer": "vocab.yoroshikuonegaishimasu",
+          "explain": "\"Mong được giúp đỡ\" là 「よろしくおねがいします」 (yoroshiku onegaishimasu). Ví dụ: どうぞ よろしく おねがいします。 (Rất mong được bạn giúp đỡ.)"
+        },
+        {
+          "code": "q.vocab-review-1.10",
+          "prompt": "Từ 「いち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ichi",
+              "ch": "Số 1"
+            },
+            {
+              "code": "vocab.oyasuminasai",
+              "ch": "Chúc ngủ ngon"
+            },
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "Không có gì (đáp lại lời cảm ơn)"
+            },
+            {
+              "code": "vocab.ni",
+              "ch": "Số 2"
+            }
+          ],
+          "answer": "vocab.ichi",
+          "explain": "「いち」 (ichi) nghĩa là \"Số 1\". Ví dụ: いち、に、さん！ (Một, hai, ba!)"
+        },
+        {
+          "code": "q.vocab-review-1.11",
+          "prompt": "Từ 「おはよう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hajimemashite",
+              "ch": "Rất vui được gặp (lần đầu)"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "Không"
+            },
+            {
+              "code": "vocab.douitashimashite",
+              "ch": "Không có gì (đáp lại lời cảm ơn)"
+            },
+            {
+              "code": "vocab.ohayou",
+              "ch": "Chào buổi sáng (thân mật)"
+            }
+          ],
+          "answer": "vocab.ohayou",
+          "explain": "「おはよう」 (ohayou) nghĩa là \"Chào buổi sáng (thân mật)\". Ví dụ: おはよう、ミンさん。 (Chào buổi sáng, Minh.)"
+        },
+        {
+          "code": "q.vocab-review-1.12",
+          "prompt": "Từ nào nghĩa là \"Số 7\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nana",
+              "ch": "なな"
+            },
+            {
+              "code": "vocab.oyasuminasai",
+              "ch": "おやすみなさい"
+            },
+            {
+              "code": "vocab.san",
+              "ch": "さん"
+            },
+            {
+              "code": "vocab.ni",
+              "ch": "に"
+            }
+          ],
+          "answer": "vocab.nana",
+          "explain": "\"Số 7\" là 「なな」 (nana). Ví dụ: ななにん います。 (Có bảy người.)"
+        },
+        {
+          "code": "q.vocab-review-1.13",
+          "prompt": "Từ 「さようなら」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ohayou",
+              "ch": "ohayou"
+            },
+            {
+              "code": "vocab.hachi",
+              "ch": "hachi"
+            },
+            {
+              "code": "vocab.juu",
+              "ch": "juu"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "sayounara"
+            }
+          ],
+          "answer": "vocab.sayounara",
+          "explain": "「さようなら」 đọc là \"sayounara\", nghĩa là tạm biệt."
+        },
+        {
+          "code": "q.vocab-review-1.14",
+          "prompt": "Từ 「ごめんなさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.juu",
+              "ch": "Số 10"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "Xin lỗi (vì lỗi của mình)"
+            },
+            {
+              "code": "vocab.zero",
+              "ch": "Số 0"
+            },
+            {
+              "code": "vocab.sayounara",
+              "ch": "Tạm biệt"
+            }
+          ],
+          "answer": "vocab.gomennasai",
+          "explain": "「ごめんなさい」 (gomennasai) nghĩa là \"Xin lỗi (vì lỗi của mình)\". Ví dụ: おくれて ごめんなさい。 (Xin lỗi vì đến muộn.)"
+        },
+        {
+          "code": "q.vocab-review-1.15",
+          "prompt": "Từ nào nghĩa là \"Không\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.juu",
+              "ch": "じゅう"
+            },
+            {
+              "code": "vocab.gomennasai",
+              "ch": "ごめんなさい"
+            },
+            {
+              "code": "vocab.kyuu",
+              "ch": "きゅう"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "いいえ"
+            }
+          ],
+          "answer": "vocab.iie",
+          "explain": "\"Không\" là 「いいえ」 (iie). Ví dụ: いいえ、ちがいます。 (Không, không phải.)"
+        },
+        {
+          "code": "q.vocab-review-1.16",
+          "prompt": "Từ 「ぜろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.zero",
+              "ch": "zero"
+            },
+            {
+              "code": "vocab.hyaku",
+              "ch": "hyaku"
+            },
+            {
+              "code": "vocab.itadakimasu",
+              "ch": "itadakimasu"
+            },
+            {
+              "code": "vocab.iie",
+              "ch": "iie"
+            }
+          ],
+          "answer": "vocab.zero",
+          "explain": "「ぜろ」 đọc là \"zero\", nghĩa là số 0."
+        }
+      ]
+    }
+  ]
+}

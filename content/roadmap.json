@@ -611,16 +611,18 @@
           "title": "Trường âm và âm ngắt",
           "lessons": [
             {
-              "code": "lesson.kata-long-vowel",
+              "code": "lesson.vocab-long-vowel",
               "title": "Trường âm ー",
               "minutes": 7,
-              "summary": "Kéo dài nguyên âm trong từ mượn"
+              "summary": "Kéo dài nguyên âm trong từ mượn và từ thường",
+              "steps": ["Từ katakana", "Luyện katakana", "Từ hiragana", "Luyện hiragana"]
             },
             {
-              "code": "lesson.kata-sokuon",
+              "code": "lesson.vocab-sokuon",
               "title": "Âm ngắt ッ",
               "minutes": 7,
-              "summary": "Ngắt nhịp trước phụ âm kép"
+              "summary": "Ngắt nhịp trước phụ âm kép",
+              "steps": ["Từ katakana", "Luyện katakana", "Từ hiragana", "Luyện hiragana"]
             }
           ]
         }
@@ -632,7 +634,141 @@
       "title": "Basic Vocabulary",
       "description": "Từ vựng nền tảng theo chủ đề, luôn kèm ví dụ và audio.",
       "plannedLessons": 73,
-      "units": []
+      "units": [
+        {
+          "code": "unit.3-01",
+          "number": 1,
+          "title": "Chào hỏi",
+          "lessons": [
+            {
+              "code": "lesson.vocab-greet-1",
+              "title": "Lời chào hằng ngày",
+              "minutes": 6,
+              "summary": "Chào buổi sáng, tối, cảm ơn và xin lỗi",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-greet-2",
+              "title": "Giao tiếp cơ bản",
+              "minutes": 7,
+              "summary": "Vâng, không, nhờ vả và các câu nói quen thuộc",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-02",
+          "number": 2,
+          "title": "Số đếm",
+          "lessons": [
+            {
+              "code": "lesson.vocab-num-1",
+              "title": "Số đếm 0 đến 5",
+              "minutes": 5,
+              "summary": "Đọc các số từ 0 đến 5",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-num-2",
+              "title": "Số đếm 6 đến 10, 100, 1000",
+              "minutes": 6,
+              "summary": "Đọc các số từ 6 đến 10, trăm và nghìn",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-1",
+              "title": "Ôn tập: chào hỏi và số đếm",
+              "minutes": 6,
+              "summary": "Ôn lại lời chào, câu giao tiếp và số đếm",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-03",
+          "number": 3,
+          "title": "Thời gian",
+          "lessons": [
+            {
+              "code": "lesson.vocab-days",
+              "title": "Các ngày trong tuần",
+              "minutes": 7,
+              "summary": "Từ thứ Hai đến Chủ nhật",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-time",
+              "title": "Thời điểm trong ngày",
+              "minutes": 6,
+              "summary": "Hôm nay, ngày mai, buổi sáng, buổi tối",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-04",
+          "number": 4,
+          "title": "Gia đình và con người",
+          "lessons": [
+            {
+              "code": "lesson.vocab-family-1",
+              "title": "Gia đình của mình",
+              "minutes": 7,
+              "summary": "Nói về bố mẹ, anh chị em của mình",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-family-2",
+              "title": "Gia đình người khác",
+              "minutes": 7,
+              "summary": "Gọi bố mẹ, ông bà và nói về gia đình người khác",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-people",
+              "title": "Con người",
+              "minutes": 7,
+              "summary": "Tôi, bạn, bạn bè, thầy cô và học sinh",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-2",
+              "title": "Ôn tập: thời gian và con người",
+              "minutes": 6,
+              "summary": "Ôn lại ngày tuần, thời điểm, gia đình và con người",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-05",
+          "number": 5,
+          "title": "Ăn uống",
+          "lessons": [
+            {
+              "code": "lesson.vocab-drink",
+              "title": "Đồ uống",
+              "minutes": 6,
+              "summary": "Nước, trà, sữa, nước ép và rượu",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-food",
+              "title": "Món ăn",
+              "minutes": 7,
+              "summary": "Cơm, bánh mì, trứng, thịt, cá, rau và trái cây",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-3",
+              "title": "Ôn tập: ăn uống và tổng hợp",
+              "minutes": 7,
+              "summary": "Ôn lại đồ ăn, đồ uống và các từ đã học",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        }
+      ]
     },
     {
       "code": "phase.4",

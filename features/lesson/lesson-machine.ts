@@ -105,6 +105,7 @@ export interface LessonResult {
   correct: number;
   total: number;
   learnedChars: string[];
+  itemKind: Lesson['itemKind'];
 }
 
 export function lessonResult(lesson: Lesson, s: LessonState): LessonResult {
@@ -118,5 +119,6 @@ export function lessonResult(lesson: Lesson, s: LessonState): LessonResult {
     learnedChars: lesson.steps.flatMap((st) =>
       st.kind === 'learn' ? st.chars.map((c) => c.ch) : [],
     ),
+    itemKind: lesson.itemKind,
   };
 }

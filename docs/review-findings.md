@@ -60,6 +60,7 @@ Thẻ "Giữ tiến độ" với nút "Tạo tài khoản" vẫn hiện ở Hàn
 **Đề xuất:** chỉ hiện cho người chưa liên kết tài khoản.
 
 ### K7. Trên mobile không có lối vào Tài khoản và Cài đặt từ thanh dưới
+**Trạng thái: hoãn (2026-12-11).** Chủ sản phẩm quyết định tạm để nguyên, ghi lại để xử lý sau. Cần quyết định thiết kế trước khi làm.
 Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, Hành trình). Đăng xuất phải đi Hành trình → "Mở cài đặt" → "Tài khoản và dữ liệu" → Tài khoản → Đăng xuất. Desktop có thẻ tài khoản ở sidebar.
 **Đề xuất:** thêm biểu tượng hồ sơ/cài đặt ở đầu Home hoặc Hành trình; cần quyết định thiết kế.
 

@@ -19,6 +19,7 @@ import {
   requestNotificationPermission,
   type NotificationSupport,
 } from '@/lib/habit/notifications';
+import { showToast } from '@/stores/toast.store';
 import { syncInBackground, updateProfile, type ProfilePatch } from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
 import { toLocalDate } from '@/lib/time/local-date';
@@ -87,10 +88,18 @@ function HabitForm({
   const [support, setSupport] = useState<NotificationSupport>(() => notificationSupport());
   const [icsHint, setIcsHint] = useState(false);
 
-  const save = (patch: ProfilePatch) => {
+  const save = (patch: ProfilePatch, message: string = vi.toast.habitSaved) => {
     const { profile: next, write } = updateProfile(uid, profile, patch);
     updateSessionProfile(next);
-    syncInBackground(write);
+    syncInBackground(write, () =>
+      showToast({
+        tone: 'error',
+        message: vi.toast.saveFailed,
+        // Retries the same change; it does not merge edits made since.
+        action: { label: vi.toast.retry, run: () => save(patch, message) },
+      }),
+    );
+    showToast({ tone: 'success', message });
   };
   const saveHabit = (change: Partial<Habit>) => save({ habit: { ...habit, ...change } });
 
@@ -164,7 +173,7 @@ function HabitForm({
               key={n}
               type="button"
               aria-pressed={profile.dailyGoalMinutes === n}
-              onClick={() => save({ dailyGoalMinutes: n })}
+              onClick={() => save({ dailyGoalMinutes: n }, vi.toast.goalSaved)}
               className={cn(
                 chip(profile.dailyGoalMinutes === n),
                 'flex h-16 flex-col justify-center',

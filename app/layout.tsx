@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
+import { ToastHost } from '@/components/ui/toast-host';
 
 export const metadata: Metadata = {
   title: 'Kotolumi – Học tiếng Nhật từ số 0',
@@ -11,7 +12,10 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, them
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="vi">
-      <body className="min-h-dvh antialiased">{children}</body>
+      <body className="min-h-dvh antialiased">
+        {children}
+        <ToastHost />
+      </body>
     </html>
   );
 }

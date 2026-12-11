@@ -253,3 +253,23 @@ test('a recap of a week without lessons talks about the past week', async ({ pag
   await page.goto('/recap/');
   await expect(page.getByRole('heading', { name: 'Tuần qua chưa có buổi học nào' })).toBeVisible();
 });
+
+test('saving a setting shows a confirmation toast that goes away by itself', async ({ page }) => {
+  await onboard(page);
+  await page.goto('/settings/');
+  await page.getByRole('button', { name: /^30 phút/ }).click();
+  const toast = page.getByRole('status').filter({ hasText: 'Đã lưu mục tiêu mới' });
+  await expect(toast).toBeVisible();
+  await expect(toast).toBeHidden({ timeout: 8000 });
+});
+
+test('the 404 page offers Home and the roadmap', async ({ page }) => {
+  await page.goto('/khong-co-trang-nay/');
+  await expect(page.getByRole('heading', { name: 'Không tìm thấy trang này' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Về trang chủ' })).toHaveAttribute('href', '/home/');
+  await expect(page.getByRole('link', { name: 'Xem lộ trình' })).toHaveAttribute(
+    'href',
+    '/roadmap/',
+  );
+  await scan(page);
+});

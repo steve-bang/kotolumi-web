@@ -887,6 +887,26 @@ export const vi = {
     hours: (n: number) => `${n} giờ`,
     days: (n: number) => `${n} ngày`,
   },
+  serverError: {
+    title: 'Có lỗi từ phía mình',
+    body: 'Không phải do bạn. Tiến độ trên máy vẫn an toàn. Thử lại sau ít phút nhé.',
+    codeHint: (code: string) => `Mã lỗi: ${code} · bấm để sao chép khi cần báo cho mình`,
+    home: 'Về trang chủ',
+  },
+  notFoundPage: {
+    title: 'Không tìm thấy trang này',
+    body: 'Đường dẫn có thể đã đổi hoặc gõ sai. Quay về trang chủ để tiếp tục học.',
+    home: 'Về trang chủ',
+    roadmap: 'Xem lộ trình',
+  },
+  toast: {
+    goalSaved: 'Đã lưu mục tiêu mới',
+    habitSaved: 'Đã lưu cài đặt nhắc học',
+    saveFailed: 'Không lưu được. Mình sẽ thử lại.',
+    retry: 'Thử lại',
+    close: 'Đóng thông báo',
+    codeCopied: 'Đã sao chép mã lỗi',
+  },
   errors: {
     OFFLINE: 'Không có kết nối mạng. Tiến độ của bạn vẫn được lưu trên máy và sẽ đồng bộ sau.',
     RATE_LIMITED: 'Bạn thử quá nhiều lần. Vui lòng đợi một lát rồi thử lại.',

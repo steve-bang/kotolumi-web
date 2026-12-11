@@ -1,12 +1,28 @@
-import Link from 'next/link';
+import { ButtonLink } from '@/components/ui/button';
+import { Icon } from '@/components/ui/icon';
+import { vi } from '@/lib/copy/vi';
+import { ROUTES } from '@/lib/routes';
+
+const copy = vi.notFoundPage;
 
 export default function NotFound() {
   return (
-    <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-3 p-6 text-center">
-      <h1 className="text-2xl font-bold">Không tìm thấy trang</h1>
-      <Link className="text-brand underline" href="/">
-        Về trang chủ
-      </Link>
+    <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col gap-3 px-4 pt-5 pb-4">
+      <div className="flex-1" />
+      <div className="flex flex-col items-center gap-3 text-center">
+        <div className="bg-brand-tint text-brand-deep flex size-20 items-center justify-center rounded-full">
+          <Icon name="search" size={36} />
+        </div>
+        <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
+        <p className="text-ink-muted m-0 max-w-[320px] text-sm leading-relaxed">{copy.body}</p>
+      </div>
+      <div className="flex-1" />
+      <ButtonLink href={ROUTES.home} size="lg">
+        {copy.home}
+      </ButtonLink>
+      <ButtonLink href={ROUTES.roadmap} variant="secondary" size="lg">
+        {copy.roadmap}
+      </ButtonLink>
     </main>
   );
 }

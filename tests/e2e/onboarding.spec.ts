@@ -5,6 +5,7 @@ import {
   finishLearnStep,
   firstUid,
   LESSON_URL,
+  listDocs,
   readDoc,
   resetEmulators,
   walkOnboardingToReady,
@@ -14,9 +15,9 @@ test.beforeEach(async () => {
   await resetEmulators();
 });
 
-test('new learner is sent to onboarding and the choices are saved', async ({ page }) => {
+test('new learner starts from the landing page and the choices are saved', async ({ page }) => {
   await page.goto('/');
-  await expect(page).toHaveURL(/\/onboarding\/$/);
+  await expect.poll(() => new URL(page.url()).pathname).toBe('/');
   await expect(page.getByRole('heading', { name: 'Học tiếng Nhật từ số 0 đến N5' })).toBeVisible();
   await page.getByRole('link', { name: 'Bắt đầu học' }).click();
 
@@ -82,12 +83,14 @@ test('back from a step returns to the previous one', async ({ page }) => {
 
 test('onboarded learner goes straight to Home; unfinished one is sent back', async ({ page }) => {
   await page.goto('/home/');
-  await expect(page).toHaveURL(/\/onboarding\/$/);
+  await expect.poll(() => new URL(page.url()).pathname).toBe('/');
 
   await walkOnboardingToReady(page);
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
   await expect(page).toHaveURL(/\/home\/$/);
+  // The landing page itself never redirects; on a device that has learned before it offers Home.
   await page.goto('/');
+  await page.getByRole('link', { name: 'Vào học tiếp' }).click();
   await expect(page).toHaveURL(/\/home\/$/);
 });
 
@@ -97,15 +100,23 @@ test('a learner who finished onboarding is sent Home from every onboarding addre
   await walkOnboardingToReady(page);
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
   await expect(page).toHaveURL(/\/home\/$/);
-  for (const path of [
-    '/onboarding/',
-    '/onboarding/level/',
-    '/onboarding/goal/',
-    '/onboarding/ready/',
-  ]) {
+  for (const path of ['/onboarding/level/', '/onboarding/goal/', '/onboarding/ready/']) {
     await page.goto(path);
     await expect(page).toHaveURL(/\/home\/$/);
   }
+});
+
+test('the landing page is public: it signs nobody in, and the old welcome address leads to it', async ({
+  page,
+}) => {
+  await page.goto('/');
+  await expect(page.getByRole('heading', { name: 'Học tiếng Nhật từ số 0 đến N5' })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Vào học tiếp' })).toHaveCount(0);
+  await page.waitForTimeout(1500);
+  expect(await listDocs('users')).toEqual([]);
+
+  await page.goto('/onboarding/');
+  await expect.poll(() => new URL(page.url()).pathname).toBe('/');
 });
 
 test('Back from the first lesson does not return to the onboarding summary', async ({ page }) => {

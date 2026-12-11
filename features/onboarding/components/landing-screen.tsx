@@ -1,15 +1,16 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
+import { useSyncExternalStore } from 'react';
 import { ButtonLink, buttonClass } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
+import { hasOnboardedHere } from '@/lib/repo';
 import { useRoadmapContent } from '@/lib/roadmap/use-roadmap-view';
 import { cn } from '@/lib/utils/cn';
 import { useOnboardingStore } from '../onboarding.store';
-import { useLeaveIfOnboarded } from '../use-leave-if-onboarded';
 
-const copy = vi.onboarding.welcome;
+const copy = vi.landing;
 
 /** "Already have an account?": quiet text link (header on desktop, under the buttons on mobile). */
 const loginLink =
@@ -120,13 +121,12 @@ function RoadmapPreview() {
   );
 }
 
-export function WelcomeScreen() {
-  const leaving = useLeaveIfOnboarded();
-  return leaving ? null : <WelcomeContent />;
-}
+const noSubscribe = () => () => {};
 
-function WelcomeContent() {
+export function LandingScreen() {
   const setLevel = useOnboardingStore((s) => s.setLevel);
+  // The page never signs anyone in, so "has learned here before" comes from this device only.
+  const returning = useSyncExternalStore(noSubscribe, hasOnboardedHere, () => false);
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[1184px] flex-col px-5 lg:px-10">
       <header className="flex items-center justify-between gap-2.5 pt-3 lg:py-6">
@@ -166,22 +166,33 @@ function WelcomeContent() {
           </div>
           <Perks />
           <div className="hidden gap-3 lg:flex">
-            <ButtonLink
-              href={ROUTES.onboarding.level}
-              className="h-[54px] min-w-[200px] rounded-xl text-base"
-            >
-              {copy.start}
-            </ButtonLink>
-            <Link
-              href={ROUTES.onboarding.level}
-              onClick={() => setLevel('some')}
-              className={buttonClass({
-                variant: 'secondary',
-                className: 'h-[54px] rounded-xl text-base',
-              })}
-            >
-              {copy.knowSome}
-            </Link>
+            {returning ? (
+              <ButtonLink
+                href={ROUTES.home}
+                className="h-[54px] min-w-[200px] rounded-xl text-base"
+              >
+                {copy.continueLearning}
+              </ButtonLink>
+            ) : (
+              <>
+                <ButtonLink
+                  href={ROUTES.onboarding.level}
+                  className="h-[54px] min-w-[200px] rounded-xl text-base"
+                >
+                  {copy.start}
+                </ButtonLink>
+                <Link
+                  href={ROUTES.onboarding.level}
+                  onClick={() => setLevel('some')}
+                  className={buttonClass({
+                    variant: 'secondary',
+                    className: 'h-[54px] rounded-xl text-base',
+                  })}
+                >
+                  {copy.knowSome}
+                </Link>
+              </>
+            )}
           </div>
         </main>
         <div className="hidden lg:block">
@@ -190,16 +201,24 @@ function WelcomeContent() {
       </div>
 
       <footer className="mx-auto flex w-full max-w-[480px] flex-col gap-1 pt-2 pb-4 lg:hidden">
-        <ButtonLink size="lg" href={ROUTES.onboarding.level} className="h-[54px]">
-          {copy.start}
-        </ButtonLink>
-        <Link
-          href={ROUTES.onboarding.level}
-          onClick={() => setLevel('some')}
-          className="text-brand-deep flex h-11 items-center justify-center text-sm font-semibold"
-        >
-          {copy.knowSome}
-        </Link>
+        {returning ? (
+          <ButtonLink size="lg" href={ROUTES.home} className="h-[54px]">
+            {copy.continueLearning}
+          </ButtonLink>
+        ) : (
+          <>
+            <ButtonLink size="lg" href={ROUTES.onboarding.level} className="h-[54px]">
+              {copy.start}
+            </ButtonLink>
+            <Link
+              href={ROUTES.onboarding.level}
+              onClick={() => setLevel('some')}
+              className="text-brand-deep flex h-11 items-center justify-center text-sm font-semibold"
+            >
+              {copy.knowSome}
+            </Link>
+          </>
+        )}
         <Link href={ROUTES.login} className={cn(loginLink, 'justify-center lg:hidden')}>
           {copy.haveAccount}
         </Link>

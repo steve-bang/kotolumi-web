@@ -3,7 +3,8 @@
  * after a quick reload. Finishing onboarding is remembered here synchronously so that the learner
  * is never sent through it twice. Best effort: storage can be unavailable (private mode, quota).
  */
-const key = (uid: string) => `kotolumi.onboarded.${uid}`;
+const PREFIX = 'kotolumi.onboarded.';
+const key = (uid: string) => `${PREFIX}${uid}`;
 
 export function markOnboarded(uid: string, atMs: number): void {
   try {
@@ -11,6 +12,18 @@ export function markOnboarded(uid: string, atMs: number): void {
   } catch {
     // Not critical: the profile write still carries the truth.
   }
+}
+
+/** True if anyone finished onboarding on this device (the learner is not known yet). */
+export function hasOnboardedHere(): boolean {
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      if (localStorage.key(i)?.startsWith(PREFIX)) return true;
+    }
+  } catch {
+    // Storage unavailable: show the first-visit page.
+  }
+  return false;
 }
 
 /** Epoch ms when onboarding finished on this device, or null. */

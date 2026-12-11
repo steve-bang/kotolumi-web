@@ -27,7 +27,7 @@ export function LevelStep() {
   return (
     <OnbStep
       step={1}
-      backHref={ROUTES.onboarding.welcome}
+      backHref={ROUTES.root}
       title={copy.title}
       sub={copy.sub}
       footer={

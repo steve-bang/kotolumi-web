@@ -1,5 +1,7 @@
-import { WelcomeScreen } from '@/features/onboarding/components/welcome-screen';
+import { ClientRedirect } from '@/components/navigation/client-redirect';
+import { ROUTES } from '@/lib/routes';
 
+/** The welcome screen moved to the public landing page at "/". Old links land there. */
 export default function Page() {
-  return <WelcomeScreen />;
+  return <ClientRedirect to={ROUTES.root} />;
 }

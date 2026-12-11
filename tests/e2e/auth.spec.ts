@@ -106,7 +106,7 @@ test('a returning learner can sign in from the welcome screen on a new device', 
   const other = await browser.newContext({ ...devices['Pixel 7'] });
   const p2 = await other.newPage();
   await p2.goto('/');
-  await expect(p2).toHaveURL(/\/onboarding\/$/);
+  await expect.poll(() => new URL(p2.url()).pathname).toBe('/');
   await p2.getByRole('link', { name: 'Đã có tài khoản? Đăng nhập' }).click();
   await expect(p2).toHaveURL(/\/login\/$/);
   await p2.getByLabel('Email', { exact: true }).fill('an@example.com');

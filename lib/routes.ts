@@ -1,5 +1,5 @@
 export const ROUTES = {
-  /** Entry point: sends the learner to onboarding or Home. */
+  /** Public landing page (never signs anyone in). */
   root: '/',
   home: '/home/',
   roadmap: '/roadmap/',
@@ -23,7 +23,6 @@ export const ROUTES = {
   realLifeSituation: (group: string, situation: string) =>
     `/real-life/${group}/${situationSlug(situation)}/`,
   onboarding: {
-    welcome: '/onboarding/',
     level: '/onboarding/level/',
     scripts: '/onboarding/scripts/',
     goal: '/onboarding/goal/',

@@ -11,7 +11,7 @@ export function useOnboardingGuard(): boolean {
   const onboarded = session.status === 'ready' && session.profile.onboardedAt !== undefined;
 
   useEffect(() => {
-    if (session.status === 'ready' && !onboarded) router.replace(ROUTES.onboarding.welcome);
+    if (session.status === 'ready' && !onboarded) router.replace(ROUTES.root);
   }, [session.status, onboarded, router]);
 
   return onboarded;

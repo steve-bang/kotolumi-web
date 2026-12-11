@@ -27,6 +27,7 @@ Ngày: 2026-12-11. Theo `docs/review-criteria.md`. Cách làm: lập bản đồ
 ## Khó hiểu
 
 ### K1. Màn chào không có lối "Đã có tài khoản? Đăng nhập"
+**Trạng thái: đã sửa (2026-12-11).** Canvas có thiết kế sẵn liên kết này (mobile dưới hai nút, desktop góc phải header) nhưng Giai đoạn 2 đã bỏ sót mà không ghi lại; giờ đã thêm đúng theo canvas và có e2e đăng nhập từ màn chào trên máy mới.
 Người đã đăng ký dùng máy mới chỉ thấy "Bắt đầu học" và "Mình đã biết một ít tiếng Nhật". Muốn đăng nhập phải đi hết onboarding thành khách, tạo tài khoản và bấm "Đăng nhập" ở màn đăng ký.
 **Đề xuất:** thêm liên kết "Đăng nhập" ở welcome. Cần kiểm tra canvas có thiết kế chỗ này không.
 

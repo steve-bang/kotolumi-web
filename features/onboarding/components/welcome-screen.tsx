@@ -11,6 +11,10 @@ import { useLeaveIfOnboarded } from '../use-leave-if-onboarded';
 
 const copy = vi.onboarding.welcome;
 
+/** "Already have an account?": quiet text link (header on desktop, under the buttons on mobile). */
+const loginLink =
+  'text-ink-muted focus-visible:outline-brand inline-flex h-11 items-center text-sm underline focus-visible:outline-2';
+
 function Check() {
   return (
     <span className="bg-brand-tint flex size-[22px] flex-none items-center justify-center rounded-full">
@@ -125,15 +129,20 @@ function WelcomeContent() {
   const setLevel = useOnboardingStore((s) => s.setLevel);
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[1184px] flex-col px-5 lg:px-10">
-      <header className="flex items-center gap-2.5 pt-3 lg:py-6">
-        <Image
-          src="/brand/mark.png"
-          alt=""
-          width={36}
-          height={29}
-          className="size-9 object-contain"
-        />
-        <span className="text-base font-semibold">{vi.onboarding.appName}</span>
+      <header className="flex items-center justify-between gap-2.5 pt-3 lg:py-6">
+        <div className="flex items-center gap-2.5">
+          <Image
+            src="/brand/mark.png"
+            alt=""
+            width={36}
+            height={29}
+            className="size-9 object-contain"
+          />
+          <span className="text-base font-semibold">{vi.onboarding.appName}</span>
+        </div>
+        <Link href={ROUTES.login} className={cn(loginLink, 'hidden font-medium lg:inline-flex')}>
+          {copy.haveAccount}
+        </Link>
       </header>
 
       <div className="flex flex-1 flex-col lg:grid lg:grid-cols-2 lg:items-center lg:gap-16">
@@ -190,6 +199,9 @@ function WelcomeContent() {
           className="text-brand-deep flex h-11 items-center justify-center text-sm font-semibold"
         >
           {copy.knowSome}
+        </Link>
+        <Link href={ROUTES.login} className={cn(loginLink, 'justify-center lg:hidden')}>
+          {copy.haveAccount}
         </Link>
       </footer>
     </div>

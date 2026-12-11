@@ -61,6 +61,7 @@ export const vi = {
       ],
       start: 'Bắt đầu học',
       knowSome: 'Mình đã biết một ít tiếng Nhật',
+      haveAccount: 'Đã có tài khoản? Đăng nhập',
       badge: 'Miễn phí · Học ngay, không cần đăng ký',
       titleDesktop: 'Học tiếng Nhật từ số 0 đến N5, mỗi ngày một chút',
       roadmapTitle: 'Lộ trình của bạn',

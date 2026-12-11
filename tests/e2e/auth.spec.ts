@@ -1,5 +1,5 @@
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from '@playwright/test';
+import { devices, expect, test } from '@playwright/test';
 import {
   firstUid,
   latestActionLink,
@@ -7,6 +7,7 @@ import {
   readDoc,
   registerAccount,
   resetEmulators,
+  TEST_PASSWORD,
 } from './helpers';
 
 test.beforeEach(async () => {
@@ -90,4 +91,24 @@ test('login and register screens have no accessibility violations', async ({ pag
     const results = await new AxeBuilder({ page }).analyze();
     expect(results.violations, path).toEqual([]);
   }
+});
+
+test('a returning learner can sign in from the welcome screen on a new device', async ({
+  page,
+  browser,
+}) => {
+  await onboard(page);
+  await registerAccount(page, 'an@example.com');
+
+  const other = await browser.newContext({ ...devices['Pixel 7'] });
+  const p2 = await other.newPage();
+  await p2.goto('/');
+  await expect(p2).toHaveURL(/\/onboarding\/$/);
+  await p2.getByRole('link', { name: 'Đã có tài khoản? Đăng nhập' }).click();
+  await expect(p2).toHaveURL(/\/login\/$/);
+  await p2.getByLabel('Email', { exact: true }).fill('an@example.com');
+  await p2.getByLabel('Mật khẩu', { exact: true }).fill(TEST_PASSWORD);
+  await p2.getByRole('button', { name: 'Đăng nhập', exact: true }).click();
+  await expect(p2).toHaveURL(/\/home\/$/);
+  await other.close();
 });

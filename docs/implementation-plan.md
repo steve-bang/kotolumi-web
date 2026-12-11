@@ -17,7 +17,22 @@ Giả định: một lập trình viên chính (có Claude Code hỗ trợ), là
 | 6 | Hoàn thiện, QA, ra mắt | 2 tuần | M6: Ra mắt beta |
 | 7 | Vận hành và cải tiến sau ra mắt | liên tục | Chỉ số và vòng phản hồi |
 
-Tổng khoảng 10–13 tuần. Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
+Tổng khoảng 10–13 tuần.
+
+### Tình trạng hiện tại (2026-12-11)
+
+| Giai đoạn | Tình trạng |
+|---|---|
+| 0, 1 | Xong. |
+| 2, 3, 4 | Code xong. Hai vòng review trải nghiệm đã chạy ([review-findings.md](./review-findings.md)), phần lớn lỗi đã sửa. |
+| 5 | Code xong, đang **ẩn** bằng cờ `feature.real_life` vì nội dung chưa được người rành tiếng Nhật rà soát. |
+| 6 | **Chưa bắt đầu.** Đã có sẵn: trang 404 và màn lỗi chung, toast, dải báo lỗi lưu, hướng dẫn deploy ([deployment.md](./deployment.md)), kiểm thử phóng chữ 200% ở 320 px. Chưa có: trang công khai, Điều khoản và Chính sách, Lighthouse, ma trận trình duyệt, App Check, audio thu sẵn. |
+| 7 | Chưa bắt đầu. |
+
+Kiểm thử: 219 unit test, 77 e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
+
+**Đường găng thật là nội dung, không phải code.** Hiện chỉ có 1 bài có nội dung (`lesson.hira-k`) trên lộ trình, trong khi Phase 1 dự kiến khoảng 35 bài; nội dung đời thường là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
+ Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
 
 ## 2. Quy trình làm việc
 
@@ -48,23 +63,21 @@ Tổng khoảng 10–13 tuần. Nội dung học chạy song song, không nằm 
 Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã biết một ít" thẳng sang chọn chữ viết), Home (lần đầu và thường), Roadmap, trình phát bài học nhiều bước, 3 loại câu hỏi (đúng/sai có biểu tượng, không chỉ màu), hoàn thành bài, lỗi tải bài và offline.
 **Nghiệm thu (M2):** người chưa biết gì đi hết onboarding, học trọn bài Hiragana đầu tiên, thấy kết quả, quay lại Home thấy bài kế tiếp.
 
-**Tình trạng (2026-12-10):** Giai đoạn 0–1 xong; Giai đoạn 2 xong phần onboarding, Home, Lộ trình, khung điều hướng và trình phát bài. Các mục dưới đây **chưa làm**, ghi lại để không sót:
+**Tình trạng (2026-12-11):** Giai đoạn 2 xong. Các mục trước đây ghi "chưa làm" nay đã có: điểm và cấp (Hành trình, màn hoàn thành bài), "đã thêm N chữ vào ôn tập", link đăng nhập ở Welcome, thẻ tài khoản và trạng thái đồng bộ ở sidebar, thanh điều hướng bấm được đủ mục, thẻ thành tựu "Hiragana Master" (ở Hành trình), rules `items`/`sessions`/`realLife` đã siết kiểu dữ liệu và có test. Còn lại:
 
 | Mục chưa làm | Lý do / phụ thuộc | Làm ở |
 |---|---|---|
-| Nhiệm vụ hôm nay và điểm (+N điểm), "Cấp 3 · 240 điểm" trên Home tablet | Cần hệ thống nhiệm vụ/điểm | Giai đoạn 3 |
-| Hướng dẫn 3 bước (coach-mark) trên Home lần đầu | Thiết kế mới có khung 1/3, cần thiết kế khung 2–3 | Sau khi có thiết kế |
-| "+30 điểm" và "đã thêm vào ôn tập" ở màn hoàn thành bài | Cần điểm và SRS | Giai đoạn 3 |
-| Link "Đã có tài khoản? Đăng nhập" (Welcome), "Tạo tài khoản" (Ready, sidebar) | Chưa có màn auth | Giai đoạn 4 |
-| Thẻ tài khoản ở sidebar chỉ có trạng thái khách (thiếu đã đồng bộ / đang đồng bộ / offline / lỗi) | Cần trạng thái đồng bộ và auth | Giai đoạn 4 |
-| Mục Luyện tập, Ôn tập, Hành trình, Cài đặt trên thanh điều hướng đang mờ, chưa bấm được | Chưa có màn | Giai đoạn 3–4 |
-| Thẻ thành tựu "Hiragana Master" khi xong Phase; biến thể Roadmap "Phase hoàn thành" chỉ làm hàng thu gọn | Chưa có bài nào để hoàn thành cả Phase, nên chưa chụp/kiểm thử được | Khi đủ nội dung Phase 1 |
-| Bài kiểm tra xếp trình độ (`feature.placement_test=false`); mô tả hai mục "đã biết một ít" đã đổi để không hứa hẹn | Quyết định: không làm ở MVP. Còn câu hỏi mở: có bỏ liên kết onboarding → kiểm tra trên canvas không | Sau ra mắt nếu dữ liệu cần |
-| Nội dung Roadmap mới có Unit 03 (3 bài), chỉ bài `lesson.hira-k` có nội dung; 34 bài Phase 1 còn lại và Phase 2–7 | Viết nội dung (xem mục 4) | Song song |
-| Phát âm dùng giọng đọc ja-JP của trình duyệt, chưa có audio thu sẵn | Cần audio | Trước Giai đoạn 6 |
+| Home tablet/desktop vẫn một cột; chưa có khối "Cấp · điểm" như thiết kế | Finding L2-13 | Review layer 2 |
+| Hướng dẫn 3 bước (coach-mark) và "Bỏ qua hướng dẫn" trên Home lần đầu; "Bỏ qua thiết lập" ở onboarding desktop | Thiết kế mới có khung 1/3, cần khung 2–3. Finding L2-14 | Sau khi có thiết kế |
+| Màn mời sau bài học đầu tiên (hiện chỉ có thẻ ở Hành trình) | Finding L2-15 | Review layer 2 |
+| Màn "bài đang khóa" riêng; hiện bài khóa hoặc không có ra trang 404 chung | N3: chỉ có 1 bài nên chưa thử được, địa chỉ lạ 404 trên hosting tĩnh | Khi có thêm bài |
+| Không có lối vào Cài đặt/Tài khoản trên thanh điều hướng mobile | K7: cần quyết định thiết kế | Chờ quyết định |
+| Biến thể Roadmap "Phase hoàn thành" chỉ làm hàng thu gọn | Chưa có bài nào để hoàn thành cả Phase | Khi đủ nội dung Phase 1 |
+| Bài kiểm tra xếp trình độ (`feature.placement_test=false`) | Quyết định: không làm ở MVP. Còn câu hỏi mở: có bỏ liên kết onboarding → kiểm tra trên canvas không | Sau ra mắt nếu dữ liệu cần |
+| Nội dung Roadmap mới có Unit 03 (3 bài), chỉ `lesson.hira-k` có nội dung; khoảng 34 bài Phase 1 còn lại và Phase 2–7 | Viết nội dung (xem mục 4) | Song song, **ưu tiên cao nhất** |
+| Phát âm dùng giọng đọc ja-JP của trình duyệt, chưa có audio thu sẵn | Cần audio và chốt nguồn | Trước Giai đoạn 6 |
 | Tải lại trang khi đang offline chưa chạy (chưa có service worker) | PWA ngoại tuyến | Giai đoạn 7 |
-| Rules `items`, `sessions`, `realLife` mới ở mức "chủ sở hữu", cần siết kiểu dữ liệu | Làm cùng từng tính năng | Giai đoạn 3 và 5 |
-| Hai thiết kế còn thiếu: xác nhận lại mật khẩu; gộp/bỏ dữ liệu khách | Cần làm trước Giai đoạn 4 | Trước Giai đoạn 4 |
+| Hai thiết kế còn thiếu: hộp xác nhận lại mật khẩu; gộp/bỏ dữ liệu khách | Code đang dùng lại style dialog (xem Giai đoạn 4) | Cần vẽ trước khi ra mắt |
 | Nhánh `feat/p0-scaffold` trên remote chưa xoá | Chờ bạn đồng ý | — |
 
 ### Giai đoạn 3 – Ôn tập, luyện tập, động lực
@@ -72,11 +85,11 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 - Màn Ôn tập (đến hạn, đã xong, chưa có gì), Luyện tập (kể cả "chưa đủ chữ"), Hành trình, Nhắc học (cài đặt, lịch .ics), Comeback, Weekly Recap, chuỗi ngày và phần thưởng.
 - **Nghiệm thu (M3):** học xong, ngày hôm sau thấy mục đến hạn đúng lịch; ôn xong thấy "hôm nay đã xong"; chuỗi ngày đúng qua nhiều múi giờ và khi bỏ ngày.
 
-**Tình trạng (2026-12-10):** Giai đoạn 3 xong các màn Ôn tập, Luyện tập, Hành trình, Cài đặt nhắc học (kèm `.ics`), Comeback, Weekly Recap. Mọi ngưỡng và điểm nằm trong Remote Config (`srs.*`, `practice.*`, `points.*`, `journey.*`, `habit.*`, `comeback.*`). Mục **chưa làm hoặc lệch thiết kế**:
+**Tình trạng (2026-12-11):** Giai đoạn 3 xong các màn Ôn tập, Luyện tập, Hành trình, Cài đặt nhắc học (kèm `.ics`), Comeback, Weekly Recap. Mọi ngưỡng và điểm nằm trong Remote Config (`srs.*`, `practice.*`, `points.*`, `journey.*`, `habit.*`, `comeback.*`). Mục **chưa làm hoặc lệch thiết kế**:
 
 | Mục | Ghi chú |
 |---|---|
-| Ôn tập có thêm bước "Hiện đáp án" | Thêm so với thiết kế |
+| Ôn tập có thêm bước "Hiện đáp án" và màn tổng kết (nhớ ngay lần đầu, điểm, về trang chủ) | Thêm so với thiết kế |
 | Luyện tập mới có 2 chế độ (Nghe→chọn chữ, Nhìn chữ→cách đọc); thiếu "Ghép chữ với âm" và danh sách "Gần đây" | Làm sau |
 | Hành trình: hàng "Nghe" hiện "Chưa có dữ liệu" | Chờ dữ liệu nghe |
 | Màn "Bạn đã làm được gì" (JourneyCanDo) | Chưa làm |
@@ -130,6 +143,8 @@ Hub 3 nhóm (Biển hiệu, Thực đơn, Tên ga; Tên ga mở khóa theo quy t
 | Địa chỉ tình huống dùng `sign-1` (không dấu chấm) vì dấu chấm làm router tải lại trang | |
 
 ### Giai đoạn 6 – Hoàn thiện và ra mắt
+**Tình trạng (2026-12-11): chưa bắt đầu.** Đã làm trước một phần: 404 và màn lỗi chung theo thiết kế, toast, dải báo khi máy chủ từ chối ghi, kiểm thử phóng chữ 200% ở 320 px, [deployment.md](./deployment.md). Còn lại: trang công khai, Điều khoản và Chính sách (cần người viết), favicon/SEO, Lighthouse, ma trận trình duyệt và mạng, thử với người học thật, **App Check (có biến `APPCHECK_SITE_KEY` nhưng code chưa triển khai)**, giám sát lỗi, cảnh báo ngân sách, audio, và rà soát tiếng Nhật.
+
 - Hoàn thiện: toàn bộ trạng thái, âm thanh, hiệu năng (Lighthouse mobile), truy cập (axe, bàn phím, trình đọc màn hình, phóng chữ 200%), trang công khai, Điều khoản và Chính sách riêng tư, favicon, SEO cơ bản.
 - QA: ma trận trình duyệt (Chrome, Safari iOS/macOS, Firefox, Edge, Android Chrome), mạng (tốt, chậm, offline, mất mạng giữa bài), kịch bản dữ liệu (người mới, quay lại sau 5 ngày, nhiều múi giờ, nhiều mục đến hạn), kiểm tra bảo mật, thử với 5–10 người học thật.
 - Ra mắt beta: chuyển sang `kotolumi-prod`, trỏ tên miền, cấu hình email gửi từ miền riêng, cảnh báo ngân sách và lỗi, khởi động mềm một nhóm nhỏ trong 1–2 tuần, giữ bản trước để quay lại.
@@ -173,6 +188,8 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 | Phụ thuộc một người | Tắc khi vắng | Tài liệu, test, CI đầy đủ để người khác tiếp nhận được |
 
 ## 7. Việc cần chốt trước khi bắt đầu
+
+Ghi chú 2026-12-11: người rà soát tiếng Nhật và nguồn âm thanh đang chặn việc bật nội dung đời thường và ra mắt.
 
 - Thời gian làm thật sự mỗi tuần (toàn thời gian hay bán thời gian).
 - Tên miền và email gửi đi.

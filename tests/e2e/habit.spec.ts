@@ -146,6 +146,9 @@ test('Home reminds the learner who has not studied today, unless switched off', 
   }
   await page.goto('/home/');
   await expect(page.getByText('Hôm nay bạn chưa học')).toBeVisible();
+  // The only lesson is done, so the reminder must not send the learner to a lesson that is not there.
+  await expect(page.getByText('Bắt đầu một bài ngắn nhé')).toHaveCount(0);
+  await expect(page.getByText('Luyện tập hoặc ôn lại chữ đã học nhé')).toBeVisible();
 
   await page.goto('/settings/');
   const reminderSwitch = page.getByRole('switch', { name: 'Nhắc khi mở app' });

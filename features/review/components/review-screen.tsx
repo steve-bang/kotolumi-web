@@ -65,15 +65,20 @@ function ReviewContent({
   );
   const queue = useMemo(() => buildQueue(items, options), [items, options]);
 
-  const lessonHref =
-    roadmap.state.status === 'ready' && roadmap.state.data.next
-      ? ROUTES.lesson(roadmap.state.data.next.entry.code)
-      : ROUTES.roadmap;
+  const nextLesson = roadmap.state.status === 'ready' ? roadmap.state.data.next : null;
+  const hasNextLesson = nextLesson !== null;
+  const lessonHref = nextLesson ? ROUTES.lesson(nextLesson.entry.code) : ROUTES.roadmap;
 
   if (items.length === 0) return <ReviewEmpty firstLessonHref={lessonHref} />;
   if (queue.length === 0) {
     const next = nextDueAt(items, now);
-    return <ReviewDone wait={next ? formatWait(now, next) : null} nextLessonHref={lessonHref} />;
+    return (
+      <ReviewDone
+        justFinished={finished !== undefined}
+        wait={next ? formatWait(now, next) : null}
+        nextLessonHref={hasNextLesson ? lessonHref : null}
+      />
+    );
   }
 
   const stats = summarize(items, options);

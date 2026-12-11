@@ -38,9 +38,10 @@ test('finishing a lesson puts its characters into the review queue', async ({ pa
   const ka = await readDoc(`users/${uid}/items/hira.ka`);
   expect(ka).toMatchObject({ box: { integerValue: '1' }, algo: { stringValue: 'leitner' } });
 
-  // Nothing is due yet, so Review says it is done and when the next one comes.
+  // Nothing is due yet. Review must not claim the learner has finished: they have not reviewed yet.
   await page.goto('/review/');
-  await expect(page.getByRole('heading', { name: 'Hôm nay bạn đã ôn xong' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Chưa có mục nào đến hạn' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Hôm nay bạn đã ôn xong' })).toHaveCount(0);
   await expect(page.getByText(/sau khoảng \d+ (giờ|ngày)/)).toBeVisible();
 });
 

@@ -32,6 +32,7 @@ Người đã đăng ký dùng máy mới chỉ thấy "Bắt đầu học" và 
 **Đề xuất:** thêm liên kết "Đăng nhập" ở welcome. Cần kiểm tra canvas có thiết kế chỗ này không.
 
 ### K2. Home tự mâu thuẫn khi đã hết bài
+**Trạng thái: đã sửa (2026-12-11).** Khi không còn bài, lời nhắc ở Home đổi thành "Luyện tập hoặc ôn lại chữ đã học nhé"; thẻ "đã học hết" có nút chính "Luyện tập" và nút phụ "Xem lộ trình". Các trạng thái này chưa có trong canvas (lệch có chủ ý).
 Cùng một màn: "Hôm nay bạn chưa học. Mục tiêu 20 phút, bắt đầu một bài ngắn nhé" và bên dưới "Bạn đã học hết nội dung hiện có. Bài mới đang được biên soạn". Nhắc học một bài không tồn tại.
 **Đề xuất:** khi không còn bài, đổi lời nhắc sang việc có thể làm (luyện tập, ôn tập, đời thường).
 
@@ -42,6 +43,7 @@ Cùng một màn: "Hôm nay bạn chưa học. Mục tiêu 20 phút, bắt đầ
 **Đề xuất:** màn hoàn thành thêm câu "5 chữ đã vào hàng ôn tập, sẽ nhắc sau khoảng 24 giờ" và nút "Luyện tập ngay"; khi hết bài, Home gợi ý Luyện tập và Nhật Bản đời thường. Về nội dung: cần thêm bài (đây là vấn đề dữ liệu, không phải UI).
 
 ### K4. Ôn tập chưa tới hạn lại nói "Hôm nay bạn đã ôn xong"
+**Trạng thái: đã sửa (2026-12-11).** Mở Ôn tập khi chưa có mục đến hạn hiện "Chưa có mục nào đến hạn" (biểu tượng đồng hồ); "Hôm nay bạn đã ôn xong" chỉ hiện sau khi vừa xong một phiên. Nút "Học bài tiếp theo" ẩn khi không còn bài. Trạng thái mới chưa có trong canvas (lệch có chủ ý).
 Người vừa học bài, chưa ôn lần nào, mở Ôn tập thấy "đã ôn xong". Sai sự thật.
 **Đề xuất:** tách hai trạng thái: "Chưa có gì đến hạn, lượt ôn đầu sau khoảng 24 giờ" và "Hôm nay bạn đã ôn xong".
 

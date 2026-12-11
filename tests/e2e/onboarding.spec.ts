@@ -168,6 +168,9 @@ test('finishing the lesson updates Home goal, streak and the roadmap', async ({ 
   await expect(
     page.getByRole('heading', { name: 'Bạn đã học hết nội dung hiện có' }),
   ).toBeVisible();
+  // With no lesson left, Home points at Practice instead of a dead-end roadmap.
+  await page.getByRole('main').getByRole('link', { name: 'Luyện tập', exact: true }).click();
+  await expect(page).toHaveURL(/\/practice\/$/);
 });
 
 test('roadmap lists all seven phases and opens an unlocked lesson', async ({ page }) => {

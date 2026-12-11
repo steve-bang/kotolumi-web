@@ -185,7 +185,7 @@ function HomeContent({
         >
           <strong className="text-sm">{vi.settings.reminderTitle}</strong>
           <br />
-          {vi.settings.reminderBody(goal)}
+          {view.next ? vi.settings.reminderBody(goal) : vi.settings.reminderBodyNoLesson(goal)}
         </section>
       )}
 
@@ -249,7 +249,13 @@ function NextCard({ next, first = false }: { next: LessonView | null; first?: bo
       <section className="border-line flex flex-col gap-2.5 rounded-[20px] border bg-white p-[18px]">
         <h2 className="m-0 text-lg font-semibold">{copy.allDone}</h2>
         <p className="text-ink-muted m-0 text-[13px] leading-normal">{copy.allDoneBody}</p>
-        <Link href={ROUTES.roadmap} className={buttonClass({ className: 'mt-1 h-12' })}>
+        <Link href={ROUTES.practice} className={buttonClass({ className: 'mt-1 h-12' })}>
+          {copy.practiceNow}
+        </Link>
+        <Link
+          href={ROUTES.roadmap}
+          className={buttonClass({ variant: 'secondary', className: 'h-12' })}
+        >
           {copy.seeRoadmap}
         </Link>
       </section>

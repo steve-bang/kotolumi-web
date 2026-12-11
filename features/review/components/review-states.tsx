@@ -54,28 +54,44 @@ export function ReviewEmpty({ firstLessonHref }: { firstLessonHref: string }) {
   );
 }
 
-/** Everything due is done. `wait` is the human wait until the next item, if any. */
+const CHECK = 'M5 12l5 5 9-10';
+const CLOCK = 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z';
+
+/**
+ * Nothing left to review. `justFinished`: the learner just completed a session ("all done");
+ * otherwise they simply opened Review with nothing due yet. `wait` is the human wait until the
+ * next item, if any; `nextLessonHref` is null when there is no lesson to offer.
+ */
 export function ReviewDone({
+  justFinished,
   wait,
   nextLessonHref,
 }: {
+  justFinished: boolean;
   wait: string | null;
-  nextLessonHref: string;
+  nextLessonHref: string | null;
 }) {
+  const copy = vi.review;
+  const title = justFinished ? copy.doneTitle : copy.notDueTitle;
+  const body = justFinished
+    ? wait
+      ? copy.doneNext(wait)
+      : copy.doneNoNext
+    : wait
+      ? copy.notDueNext(wait)
+      : copy.notDueNoNext;
   return (
     <Frame>
-      <Hero
-        icon="M5 12l5 5 9-10"
-        title={vi.review.doneTitle}
-        body={wait ? vi.review.doneNext(wait) : vi.review.doneNoNext}
-      />
+      <Hero icon={justFinished ? CHECK : CLOCK} title={title} body={body} />
       <div className="h-3" />
       <Link href={ROUTES.practice} className={buttonClass({ size: 'lg' })}>
-        {vi.review.practiceMore}
+        {copy.practiceMore}
       </Link>
-      <Link href={nextLessonHref} className={buttonClass({ variant: 'secondary', size: 'lg' })}>
-        {vi.review.learnNext}
-      </Link>
+      {nextLessonHref && (
+        <Link href={nextLessonHref} className={buttonClass({ variant: 'secondary', size: 'lg' })}>
+          {copy.learnNext}
+        </Link>
+      )}
     </Frame>
   );
 }

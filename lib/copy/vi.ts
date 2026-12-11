@@ -166,7 +166,9 @@ export const vi = {
     continueCta: 'Tiếp tục học',
     startCta: 'Bắt đầu học',
     allDone: 'Bạn đã học hết nội dung hiện có',
-    allDoneBody: 'Bài mới đang được biên soạn. Bạn có thể xem lại các bài đã học trong lộ trình.',
+    allDoneBody:
+      'Bài mới đang được biên soạn. Trong lúc chờ, bạn có thể luyện tập hoặc xem lại các bài đã học.',
+    practiceNow: 'Luyện tập',
     seeRoadmap: 'Xem lộ trình',
     nothingToReviewTitle: 'Chưa có gì cần ôn.',
     nothingToReviewBody: 'Học bài đầu tiên để mở khóa ôn tập.',
@@ -377,6 +379,8 @@ export const vi = {
     reminderTitle: 'Hôm nay bạn chưa học',
     reminderBody: (minutes: number) =>
       `Mục tiêu hôm nay là ${minutes} phút. Bắt đầu một bài ngắn nhé.`,
+    reminderBodyNoLesson: (minutes: number) =>
+      `Mục tiêu hôm nay là ${minutes} phút. Luyện tập hoặc ôn lại chữ đã học nhé.`,
     reminderCta: 'Học ngay',
   },
   journey: {
@@ -463,6 +467,11 @@ export const vi = {
     doneNext: (wait: string) =>
       `Lượt ôn tiếp theo có sau khoảng ${wait}. Bạn có thể luyện thêm hoặc học bài mới.`,
     doneNoNext: 'Chưa có mục nào đến hạn. Bạn có thể luyện thêm hoặc học bài mới.',
+    // Opened with nothing due and no session just finished: not "done", simply not due yet.
+    notDueTitle: 'Chưa có mục nào đến hạn',
+    notDueNext: (wait: string) =>
+      `Lượt ôn tiếp theo có sau khoảng ${wait}. Trong lúc chờ, bạn có thể luyện tập.`,
+    notDueNoNext: 'Chữ bạn học sẽ vào hàng ôn tập. Trong lúc chờ, bạn có thể luyện tập.',
     practiceMore: 'Luyện thêm',
     learnNext: 'Học bài tiếp theo',
     emptyTitle: 'Chưa có gì để ôn',

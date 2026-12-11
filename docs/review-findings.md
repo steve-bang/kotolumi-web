@@ -66,11 +66,11 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 
 ## Nhỏ
 
-- **N1.** `/auth/action/` thiếu tham số báo "Liên kết đã hết hạn… 60 phút". Liên kết hỏng không phải hết hạn; nên có thông điệp riêng.
-- **N2.** Màn "Xác minh email" có nút "Bắt đầu học" dẫn về Home, nhãn không khớp đích (đặc biệt khi hết bài). Đổi thành "Về trang chủ" hoặc "Tiếp tục".
-- **N3.** Bài không có hoặc bài khóa mở bằng địa chỉ đều ra trang chung "Không tìm thấy trang" (liên kết về `/`). Khi lộ trình có nhiều bài, bài khóa cần màn riêng nói rõ "Xong bài trước để mở".
-- **N4.** "Quay lại" ở Cài đặt luôn về Home dù người dùng đến từ Hành trình.
-- **N5.** Offline: chuyển trang trong app vẫn chạy, nhưng mở trang mới bằng địa chỉ báo lỗi trình duyệt (chưa có service worker, đã biết ở Giai đoạn 7). Trạng thái đồng bộ chỉ hiện ở trang Tài khoản; người học offline không được báo ở chỗ khác.
+- **N1.** *Đã sửa (2026-12-11): màn "Liên kết không hợp lệ" riêng.* `/auth/action/` thiếu tham số báo "Liên kết đã hết hạn… 60 phút". Liên kết hỏng không phải hết hạn; nên có thông điệp riêng.
+- **N2.** *Đã sửa: nút đổi thành "Về trang chủ" (lệch canvas có chủ ý).* Màn "Xác minh email" có nút "Bắt đầu học" dẫn về Home, nhãn không khớp đích (đặc biệt khi hết bài). Đổi thành "Về trang chủ" hoặc "Tiếp tục".
+- **N3.** *Hoãn: hiện chỉ có 1 bài, không có bài khóa để thử; địa chỉ bài lạ không được tạo sẵn khi xuất tĩnh nên hosting trả 404. Làm cùng lúc thêm bài.* Bài không có hoặc bài khóa mở bằng địa chỉ đều ra trang chung "Không tìm thấy trang" (liên kết về `/`). Khi lộ trình có nhiều bài, bài khóa cần màn riêng nói rõ "Xong bài trước để mở".
+- **N4.** *Đã sửa: "Quay lại" dùng lịch sử trình duyệt, chỉ về Home khi đây là trang đầu.* "Quay lại" ở Cài đặt luôn về Home dù người dùng đến từ Hành trình.
+- **N5.** *Đã sửa phần báo trạng thái: dải "Không có kết nối…" hiện ở mọi trang trong app khi offline. Service worker vẫn để Giai đoạn 7.* Offline: chuyển trang trong app vẫn chạy, nhưng mở trang mới bằng địa chỉ báo lỗi trình duyệt (chưa có service worker, đã biết ở Giai đoạn 7). Trạng thái đồng bộ chỉ hiện ở trang Tài khoản; người học offline không được báo ở chỗ khác.
 
 ## Đã tốt (ghi nhận)
 

@@ -36,7 +36,7 @@ test('the verification link marks the email as verified', async ({ page }) => {
 test('a wrong password shows a neutral message and counts attempts', async ({ page }) => {
   await onboard(page);
   await registerAccount(page, 'an@example.com');
-  await page.getByRole('link', { name: 'Bắt đầu học' }).click();
+  await page.getByRole('link', { name: 'Về trang chủ' }).click();
   await page.goto('/account/');
   await page.getByRole('button', { name: 'Đăng xuất' }).first().click();
   await page.waitForURL(/\/login\/$/);
@@ -128,4 +128,10 @@ test('the "keep your progress" card is for guests only', async ({ page }) => {
   await page.goto('/journey/');
   await expect(page.getByRole('heading', { name: 'Hành trình của bạn' })).toBeVisible();
   await expect(page.getByRole('heading', { name: 'Giữ tiến độ của bạn' })).toHaveCount(0);
+});
+
+test('an email link without its code says it is broken, not expired', async ({ page }) => {
+  await page.goto('/auth/action/');
+  await expect(page.getByRole('heading', { name: 'Liên kết không hợp lệ' })).toBeVisible();
+  await expect(page.getByText('đã hết hạn')).toHaveCount(0);
 });

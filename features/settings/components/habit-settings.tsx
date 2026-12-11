@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Switch } from '@/components/ui/switch';
 import { CONFIG } from '@/lib/config/keys';
@@ -73,6 +74,7 @@ function HabitForm({
   uid: string;
   profile: Extract<ReturnType<typeof useSessionStore.getState>, { status: 'ready' }>['profile'];
 }) {
+  const router = useRouter();
   const backupOn = useConfig(CONFIG.featureBackup);
   const goals = useConfig(CONFIG.onboardingGoalOptionsMinutes);
   const freezePerWeek = useConfig(CONFIG.streakFreezePerWeek);
@@ -119,6 +121,13 @@ function HabitForm({
         <Link
           href={ROUTES.home}
           aria-label={copy.back}
+          onClick={(e) => {
+            // Return to wherever the learner came from (Journey, Home...); fall back to Home when this is the first page.
+            if (window.history.length > 1) {
+              e.preventDefault();
+              router.back();
+            }
+          }}
           className="text-ink-muted focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
         >
           <svg

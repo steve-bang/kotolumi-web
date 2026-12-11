@@ -3,7 +3,9 @@ import { useBrowserReminder } from './use-browser-reminder';
 import { usePathname } from 'next/navigation';
 import { AppShell } from '@/components/layout/app-shell';
 import type { NavId } from '@/components/layout/nav-items';
+import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
+import { useSyncStatus } from '@/stores/sync-status';
 import { AccountCard } from './account-card';
 import { useOnboardingGuard } from './use-onboarding-guard';
 
@@ -24,9 +26,18 @@ export function ShellLayout({ children }: { children: React.ReactNode }) {
   const onboarded = useOnboardingGuard();
   useBrowserReminder();
   const pathname = usePathname();
+  const offline = useSyncStatus().state === 'offline';
   if (!onboarded) return null; // redirecting to onboarding
   return (
     <AppShell active={activeNav(pathname)} account={<AccountCard />}>
+      {offline && (
+        <p
+          role="status"
+          className="bg-gold-bg text-gold-ink m-0 px-4 py-2 text-center text-[13px] leading-snug"
+        >
+          {vi.shell.offline}
+        </p>
+      )}
       {children}
     </AppShell>
   );

@@ -4,6 +4,7 @@ import {
   finishLearnStep,
   firstUid,
   LESSON_URL,
+  onboard,
   readDoc,
   resetEmulators,
 } from './helpers';
@@ -34,4 +35,13 @@ test('learner finishes a lesson offline and the data syncs when back online', as
     })
     .toBeTruthy();
   await expect.poll(async () => readDoc(`users/${uid}/days`) !== null).toBe(true);
+});
+
+test('going offline is announced on every page of the app', async ({ page, context }) => {
+  await onboard(page);
+  await expect(page.getByRole('status').filter({ hasText: 'Không có kết nối' })).toHaveCount(0);
+  await context.setOffline(true);
+  await expect(page.getByRole('status').filter({ hasText: 'Không có kết nối' })).toBeVisible();
+  await context.setOffline(false);
+  await expect(page.getByRole('status').filter({ hasText: 'Không có kết nối' })).toHaveCount(0);
 });

@@ -23,7 +23,10 @@ test('review is empty before anything is learned', async ({ page }) => {
   await onboard(page);
   await page.goto('/review/');
   await expect(page.getByRole('heading', { name: 'Chưa có gì để ôn' })).toBeVisible();
-  await page.getByRole('link', { name: 'Học bài đầu tiên' }).click();
+  const first = page.getByRole('link', { name: 'Học bài đầu tiên' });
+  // The link points at the roadmap until the roadmap has loaded; wait for its real target.
+  await expect(first).toHaveAttribute('href', /\/lesson\/lesson\.hira-k\/?$/);
+  await first.click();
   await expect(page).toHaveURL(/\/lesson\/lesson\.hira-k\/$/);
 });
 

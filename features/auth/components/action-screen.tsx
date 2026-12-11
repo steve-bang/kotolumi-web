@@ -64,6 +64,26 @@ function Expired({ verify }: { verify: boolean }) {
   );
 }
 
+function Invalid() {
+  return (
+    <AuthFrame centered>
+      <Badge tone="warn">
+        <Icon name="clock" size={32} />
+      </Badge>
+      <h1 className="m-0 text-center text-2xl font-semibold">{copy.linkInvalid.title}</h1>
+      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+        {copy.linkInvalid.body}
+      </p>
+      <ButtonLink href={ROUTES.forgot} size="lg">
+        {copy.linkExpired.cta}
+      </ButtonLink>
+      <ButtonLink href={ROUTES.login} variant="secondary" size="lg">
+        {copy.backToLogin}
+      </ButtonLink>
+    </AuthFrame>
+  );
+}
+
 function Verified() {
   return (
     <AuthFrame centered>
@@ -187,6 +207,8 @@ export function ActionScreen() {
     [supported, mode, code],
   );
   const { state, retry } = useAsync(load);
+
+  if (!supported) return <Invalid />;
 
   if (state.status === 'loading')
     return (

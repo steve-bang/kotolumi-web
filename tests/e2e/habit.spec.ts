@@ -235,3 +235,15 @@ test('settings pass the accessibility scan', async ({ page }) => {
   await expect(page.getByRole('heading', { name: 'Nhắc học và mục tiêu' })).toBeVisible();
   await scan(page);
 });
+
+test('Back in settings returns to the page the learner came from', async ({ page }) => {
+  await onboard(page);
+  const uid = await firstUid();
+  await seedProgress(uid);
+  await seedDay(uid, await learnerToday(uid), { lessons: 1, minutes: 5, points: 30 });
+  await page.goto('/journey/');
+  await page.getByRole('link', { name: 'Mở cài đặt' }).click();
+  await expect(page).toHaveURL(/\/settings\/$/);
+  await page.getByRole('link', { name: 'Quay lại' }).click();
+  await expect(page).toHaveURL(/\/journey\/$/);
+});

@@ -1,5 +1,6 @@
 /** All user-facing strings that are errors/toasts/key labels live here (add other locales later). */
 export const vi = {
+  shell: { offline: 'Không có kết nối. Tiến độ lưu trên máy và sẽ đồng bộ khi có mạng.' },
   common: { retry: 'Thử lại', back: 'Quay lại', continue: 'Tiếp tục', skip: 'Bỏ qua' },
   nav: {
     main: 'Điều hướng chính',
@@ -554,7 +555,7 @@ export const vi = {
       before: 'Nếu email hợp lệ, mình đã gửi liên kết tới',
       after: '. Bấm vào liên kết trong email để kích hoạt tài khoản.',
       note: 'Bạn vẫn học được trong lúc chờ. Mình sẽ nhắc xác minh sau.',
-      start: 'Bắt đầu học',
+      start: 'Về trang chủ',
       resend: 'Gửi lại email',
       resendIn: (t: string) => `Gửi lại email sau ${t}`,
       resent: 'Đã gửi lại email.',
@@ -596,6 +597,10 @@ export const vi = {
       verifyBody: 'Liên kết xác minh này đã hết hạn hoặc đã được dùng.',
       cta: 'Gửi liên kết mới',
       verifyCta: 'Về trang chủ',
+    },
+    linkInvalid: {
+      title: 'Liên kết không hợp lệ',
+      body: 'Liên kết này thiếu thông tin hoặc bị cắt khi sao chép. Hãy mở lại liên kết trong email, hoặc yêu cầu một liên kết mới.',
     },
     verified: {
       title: 'Email đã được xác minh',

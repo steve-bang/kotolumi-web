@@ -4,7 +4,10 @@ import {
   firstUid,
   latestActionLink,
   onboard,
+  learnerToday,
   readDoc,
+  seedDay,
+  seedProgress,
   registerAccount,
   resetEmulators,
   TEST_PASSWORD,
@@ -111,4 +114,18 @@ test('a returning learner can sign in from the welcome screen on a new device', 
   await p2.getByRole('button', { name: 'Đăng nhập', exact: true }).click();
   await expect(p2).toHaveURL(/\/home\/$/);
   await other.close();
+});
+
+test('the "keep your progress" card is for guests only', async ({ page }) => {
+  await onboard(page);
+  const uid = await firstUid();
+  await seedProgress(uid);
+  await seedDay(uid, await learnerToday(uid), { lessons: 1, minutes: 5, points: 30 });
+  await page.goto('/journey/');
+  await expect(page.getByRole('heading', { name: 'Giữ tiến độ của bạn' })).toBeVisible();
+
+  await registerAccount(page, 'an@example.com');
+  await page.goto('/journey/');
+  await expect(page.getByRole('heading', { name: 'Hành trình của bạn' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Giữ tiến độ của bạn' })).toHaveCount(0);
 });

@@ -42,6 +42,9 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
   const hiraganaTotal = useConfig(CONFIG.journeyHiraganaTotal);
   const boxCount = useConfig(CONFIG.reviewLeitnerIntervalsDays).length;
   const freezePerWeek = useStreakFreeze();
+  // "Keep your progress" only makes sense for a guest; an account already keeps it.
+  const session = useSessionStore();
+  const guest = session.status === 'ready' && session.account.isGuest;
 
   const model = useMemo(
     () =>
@@ -111,7 +114,7 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
         </div>
         <aside className="flex min-w-0 flex-[1_1_300px] flex-col gap-4 md:gap-6">
           <StudyCalendar month={model.month} streak={model.streak} />
-          <KeepProgress />
+          {guest && <KeepProgress />}
         </aside>
       </div>
     </main>

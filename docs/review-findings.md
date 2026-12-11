@@ -52,6 +52,7 @@ Người vừa học bài, chưa ôn lần nào, mở Ôn tập thấy "đã ôn
 **Đề xuất:** chuyển hướng người đã onboarding sang Home, và dùng `router.replace` khi rời màn "Sẵn sàng" để Back không quay lại.
 
 ### K6. Hành trình mời "Tạo tài khoản" cả khi đã có tài khoản
+**Trạng thái: đã sửa (2026-12-11).** Thẻ chỉ hiện cho khách; có e2e. Canvas chỉ thiết kế bản cho khách, nên với người đã có tài khoản hiện chưa có thẻ thay thế (lệch có chủ ý, cần bạn xác nhận nếu muốn một thẻ "Tiến độ đã được lưu").
 Thẻ "Giữ tiến độ" với nút "Tạo tài khoản" vẫn hiện ở Hành trình sau khi đăng ký. Thẻ này chỉ dành cho khách.
 **Đề xuất:** chỉ hiện cho người chưa liên kết tài khoản.
 

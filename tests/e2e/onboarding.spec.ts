@@ -152,6 +152,11 @@ test('finishing the lesson updates Home goal, streak and the roadmap', async ({ 
   await finishLearnStep(page);
   await answerQuiz(page);
   await expect(page.getByRole('heading', { name: 'Hoàn thành bài học!' })).toBeVisible();
+  await expect(page.getByText(/Đã thêm 5 chữ vào hàng ôn tập.*sau 1 ngày/)).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Luyện tập ngay' })).toHaveAttribute(
+    'href',
+    /\/practice\/$/,
+  );
   const uid = await firstUid();
   await expect
     .poll(async () => (await readDoc(`users/${uid}/progress/lesson.hira-k`))?.completedAt)

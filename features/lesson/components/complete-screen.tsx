@@ -1,7 +1,9 @@
 'use client';
-import { ButtonLink, buttonClass } from '@/components/ui/button';
+import { ButtonLink } from '@/components/ui/button';
 import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
+import { getConfig } from '@/lib/config/config-store';
+import { CONFIG } from '@/lib/config/keys';
 import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
 import { ROUTES } from '@/lib/routes';
 import { useStreak } from '../use-streak';
@@ -85,6 +87,14 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
               </span>
             ))}
           </div>
+          {result.learnedChars.length > 0 && (
+            <p className="text-ink-muted m-0 text-[13px] leading-relaxed">
+              {vi.lesson.queuedForReview(
+                result.learnedChars.length,
+                vi.lesson.waitHours(getConfig(CONFIG.reviewFirstIntervalHours)),
+              )}
+            </p>
+          )}
         </section>
 
         {next && (
@@ -119,9 +129,17 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
             </Link>
           </>
         ) : (
-          <Link href={ROUTES.roadmap} className={buttonClass({ size: 'lg' })}>
-            {vi.lesson.toRoadmap}
-          </Link>
+          <>
+            <ButtonLink size="lg" href={ROUTES.practice}>
+              {vi.lesson.practiceNow}
+            </ButtonLink>
+            <Link
+              href={ROUTES.roadmap}
+              className="text-brand-deep flex h-[46px] items-center justify-center text-sm font-semibold"
+            >
+              {vi.lesson.toRoadmap}
+            </Link>
+          </>
         )}
       </footer>
     </div>

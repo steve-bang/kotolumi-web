@@ -37,6 +37,7 @@ Cùng một màn: "Hôm nay bạn chưa học. Mục tiêu 20 phút, bắt đầ
 **Đề xuất:** khi không còn bài, đổi lời nhắc sang việc có thể làm (luyện tập, ôn tập, đời thường).
 
 ### K3. Sau bài đầu tiên hành trình cụt
+**Trạng thái: đã sửa phần giao diện (2026-12-11).** Màn hoàn thành có câu "Đã thêm N chữ vào hàng ôn tập. Mình sẽ nhắc bạn ôn lại sau 1 ngày…" (canvas có sẵn, Phase 1 bỏ sót; thời gian lấy từ Remote Config `review.first_interval_hours`). Khi không còn bài kế tiếp, nút chính là "Luyện tập ngay", nút phụ "Về lộ trình" (nút này chưa có trong canvas, lệch có chủ ý). Còn lại: thêm bài là việc nội dung. Home hết bài đã có Luyện tập từ K2.
 - Màn hoàn thành chỉ có một nút "Về lộ trình". Không nhắc 5 chữ vừa học đã vào hàng ôn tập và khi nào được ôn.
 - Lộ trình sau đó chỉ có bài kế tiếp "Sắp có" và các bài khóa. Home chỉ có "Xem lộ trình". Luyện tập, Ôn tập chỉ nằm ở thanh điều hướng, không có lối dẫn từ màn hoàn thành.
 - Với nội dung hiện tại, người học mất khoảng 7 phút rồi không còn việc rõ ràng để làm.

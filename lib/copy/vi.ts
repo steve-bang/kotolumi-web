@@ -48,6 +48,10 @@ export const vi = {
     nextLesson: 'BÀI TIẾP THEO',
     learnNext: 'Học bài tiếp theo',
     toRoadmap: 'Về lộ trình',
+    queuedForReview: (n: number, wait: string) =>
+      `Đã thêm ${n} chữ vào hàng ôn tập. Mình sẽ nhắc bạn ôn lại sau ${wait} để chữ vào trí nhớ.`,
+    waitHours: (h: number) => (h >= 24 && h % 24 === 0 ? `${h / 24} ngày` : `${h} giờ`),
+    practiceNow: 'Luyện tập ngay',
   },
   onboarding: {
     appName: 'Kotolumi',

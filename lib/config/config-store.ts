@@ -3,11 +3,18 @@ import type { ConfigKey } from './keys';
 
 type Overrides = Partial<Record<ConfigKey, unknown>>;
 let overrides: Overrides = {};
+/**
+ * Coerced values by key. `useSyncExternalStore` calls `getConfig` on every render and needs the
+ * SAME value back until something changes; an array parsed from Remote Config's JSON string is a
+ * new object each time, which made React loop forever (error #185). Cleared on every change.
+ */
+let resolved = new Map<ConfigKey, unknown>();
 const listeners = new Set<() => void>();
 
 /** Called by lib/firebase/remote-config after fetch+activate (or by tests). */
 export function setConfigOverrides(next: Overrides) {
   overrides = next;
+  resolved = new Map();
   listeners.forEach((l) => l());
 }
 
@@ -38,6 +45,9 @@ function coerce<K extends ConfigKey>(key: K, raw: unknown): ConfigValue<K> | und
 }
 
 export function getConfig<K extends ConfigKey>(key: K): ConfigValue<K> {
+  if (resolved.has(key)) return resolved.get(key) as ConfigValue<K>;
   const v = key in overrides ? coerce(key, overrides[key]) : undefined;
-  return (v ?? (DEFAULTS[key] as unknown)) as ConfigValue<K>;
+  const value = (v ?? (DEFAULTS[key] as unknown)) as ConfigValue<K>;
+  resolved.set(key, value);
+  return value;
 }

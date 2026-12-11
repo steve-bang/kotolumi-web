@@ -174,6 +174,10 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 - `ぢ` và `づ` (cũng như `ヂ`, `ヅ`) chưa được dạy thành chữ riêng vì đọc trùng `じ` và `ず` (chỉ nhắc trong gợi ý); Phase 2 xử lý cùng trường âm và âm ngắt.
 - Tổng số chữ Hiragana cho thành tựu "Hiragana Master" lấy từ Remote Config `journey.hiragana_total` (mặc định 102); nếu thêm hay bớt chữ phải đổi cùng lúc.
 
+### Đề xuất đang chờ duyệt: API server
+
+Kế hoạch chuyển truy cập dữ liệu từ client gọi thẳng Firestore sang API của Next.js (REST, hợp đồng Zod dùng chung, phiên cookie, outbox offline, rules từ chối tất cả) nằm ở [api-server-plan.md](./api-server-plan.md). Chưa triển khai; cần chốt các câu hỏi ở mục 13 của tài liệu đó trước. Thay đổi này bỏ `output: 'export'` và cần gói Blaze.
+
 ## 5. Danh sách kiểm tra ra mắt
 
 - Các giai đoạn 0–5 đạt nghiệm thu.

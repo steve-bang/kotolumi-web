@@ -6,7 +6,7 @@ Mục tiêu: ra MVP nhanh, chi phí gần như bằng 0, đủ gọn để một
 
 ## 1. Nguyên tắc
 
-- **Client-first.** Ứng dụng học chạy ở trình duyệt, đọc ghi Firestore trực tiếp với offline persistence. Máy chủ chỉ có khi thật sự cần.
+- **Client-first.** Ứng dụng học chạy ở trình duyệt, đọc ghi Firestore trực tiếp với offline persistence. Máy chủ chỉ có khi thật sự cần. *(Đang có đề xuất đổi sang API server của Next.js: xem [api-server-plan.md](./api-server-plan.md).)*
 - **Một repo, một ứng dụng.** Không monorepo ở MVP.
 - **Không hard-code.** Mọi ngưỡng, thời gian, giới hạn lấy từ Remote Config, có giá trị mặc định trong code.
 - **Chưa làm sớm:** Cloud Functions, Cloud Storage, đa ngôn ngữ, PWA đầy đủ, FSRS.

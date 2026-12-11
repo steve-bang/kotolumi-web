@@ -7,6 +7,7 @@ export * from './real-life.repo';
 export * from './backup.repo';
 export { syncInBackground } from './write';
 export { hasOnboardedHere } from './onboarded-flag';
+export { isReturningHere } from './returning';
 export * from './sync-state';
 export type { Display, Level, Profile, Progress, SessionResult } from './schemas';
 export { LEVELS } from './schemas';

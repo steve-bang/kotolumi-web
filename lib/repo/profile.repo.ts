@@ -26,7 +26,11 @@ export async function getOrCreateProfile(uid: string, timeZone: string): Promise
 
 /** See onboarded-flag.ts: trusts the local flag when the server copy is not up to date yet. */
 function withLocalOnboarding(uid: string, profile: Profile): Profile {
-  if (profile.onboardedAt) return profile;
+  if (profile.onboardedAt) {
+    // Learned from the server (e.g. an account signed in on this device): remember it here too.
+    if (readOnboarded(uid) === null) markOnboarded(uid, profile.onboardedAt.toDate().getTime());
+    return profile;
+  }
   const ms = readOnboarded(uid);
   return ms === null ? profile : { ...profile, onboardedAt: Timestamp.fromMillis(ms) };
 }

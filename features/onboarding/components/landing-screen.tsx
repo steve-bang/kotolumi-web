@@ -1,11 +1,11 @@
 'use client';
 import Image from 'next/image';
 import Link from 'next/link';
-import { useSyncExternalStore } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import { ButtonLink, buttonClass } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
-import { hasOnboardedHere } from '@/lib/repo';
+import { hasOnboardedHere, isReturningHere } from '@/lib/repo';
 import { useRoadmapContent } from '@/lib/roadmap/use-roadmap-view';
 import { cn } from '@/lib/utils/cn';
 import { useOnboardingStore } from '../onboarding.store';
@@ -261,8 +261,19 @@ function SiteFooter() {
 
 export function LandingScreen() {
   const setLevel = useOnboardingStore((s) => s.setLevel);
-  // The page never signs anyone in, so "has learned here before" comes from this device only.
-  const returning = useSyncExternalStore(noSubscribe, hasOnboardedHere, () => false);
+  // The page never signs anyone in. A quick local hint avoids a flash for returning learners, then
+  // the restored sign-in confirms it: after a sign-out the device holds a new guest, and "continue"
+  // would only bounce back here.
+  const hint = useSyncExternalStore(noSubscribe, hasOnboardedHere, () => false);
+  const [confirmed, setConfirmed] = useState<boolean | null>(null);
+  useEffect(() => {
+    let live = true;
+    void isReturningHere().then((v) => live && setConfirmed(v));
+    return () => {
+      live = false;
+    };
+  }, []);
+  const returning = hint && confirmed !== false;
   return (
     <div className="mx-auto flex w-full max-w-[1184px] flex-col px-5 lg:px-10">
       <div className="flex min-h-dvh flex-col">

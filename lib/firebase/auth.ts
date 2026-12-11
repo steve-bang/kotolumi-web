@@ -14,6 +14,7 @@ import {
   sendEmailVerification,
   sendPasswordResetEmail,
   signInAnonymously,
+  signInWithCredential,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
@@ -23,6 +24,7 @@ import {
   type Auth,
   type User,
 } from 'firebase/auth';
+import type { FirebaseError } from 'firebase/app';
 import { getFirebaseApp, useEmulator } from './app';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 
@@ -34,6 +36,13 @@ export function getFirebaseAuth(): Auth {
     if (useEmulator) connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true });
   }
   return auth;
+}
+
+/** The uid Firebase restored from this device, or null. Never signs anyone in (unlike ensureUser). */
+export async function peekSignedInUid(): Promise<string | null> {
+  const a = getFirebaseAuth();
+  await a.authStateReady();
+  return a.currentUser?.uid ?? null;
 }
 
 /** Guest first: every learner has a uid from the very first visit. */
@@ -126,7 +135,13 @@ export function continueWithGoogle(): Promise<{ user: User; signedInToExisting: 
         return { user: (await linkWithPopup(user, provider)).user, signedInToExisting: false };
       } catch (e) {
         if ((e as { code?: string }).code !== 'auth/credential-already-in-use') throw e;
-        return { user: (await signInWithPopup(a, provider)).user, signedInToExisting: true };
+        // The failed link already carries the Google credential. Reuse it: a second popup opened
+        // after an await is not a user gesture, so browsers (Safari, mobile) block it.
+        const credential = GoogleAuthProvider.credentialFromError(e as FirebaseError);
+        const result = credential
+          ? await signInWithCredential(a, credential)
+          : await signInWithPopup(a, provider);
+        return { user: result.user, signedInToExisting: true };
       }
     }
     return { user: (await signInWithPopup(a, provider)).user, signedInToExisting: false };

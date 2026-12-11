@@ -6,7 +6,10 @@ function readConfig() {
   return {
     // The Auth SDK rejects an empty key even against the emulator.
     apiKey: process.env.NEXT_PUBLIC_FIREBASE_API_KEY ?? (useEmulator ? 'demo-api-key' : undefined),
-    authDomain: process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN,
+    // Popups (Google sign-in) need a domain even against the emulator, which serves its own handler.
+    authDomain:
+      process.env.NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN ??
+      (useEmulator ? 'demo-kotolumi.firebaseapp.com' : undefined),
     projectId: process.env.NEXT_PUBLIC_FIREBASE_PROJECT_ID ?? 'demo-kotolumi',
     storageBucket: process.env.NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET,
     messagingSenderId: process.env.NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID,

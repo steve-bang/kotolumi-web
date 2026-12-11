@@ -64,6 +64,19 @@ export const vi = {
     waitHours: (h: number) => (h >= 24 && h % 24 === 0 ? `${h / 24} ngày` : `${h} giờ`),
     practiceNow: 'Luyện tập ngay',
   },
+  seo: {
+    name: 'Kotolumi',
+    titleDefault: 'Kotolumi – Học tiếng Nhật miễn phí từ số 0 đến N5',
+    titleTemplate: '%s · Kotolumi',
+    description:
+      'Học tiếng Nhật miễn phí từ Hiragana đến N5, dành cho người Việt tự học. Học ngay, không cần đăng ký.',
+    courseName: 'Tiếng Nhật từ số 0 đến N5',
+    courseDescription:
+      'Lộ trình tự học tiếng Nhật miễn phí cho người Việt: Hiragana, Katakana, từ vựng nền tảng, mỗi ngày 15–20 phút.',
+    ogAlt: 'Kotolumi: học tiếng Nhật miễn phí từ số 0 đến N5',
+    shortName: 'Kotolumi',
+    notFoundTitle: 'Không tìm thấy trang',
+  },
   landing: {
     title: 'Học tiếng Nhật từ số 0 đến N5',
     sub: 'Mỗi ngày 15–20 phút. Học đúng thứ tự, không bỏ sót nền tảng.',
@@ -76,7 +89,7 @@ export const vi = {
     knowSome: 'Mình đã biết một ít tiếng Nhật',
     haveAccount: 'Đã có tài khoản? Đăng nhập',
     badge: 'Miễn phí · Học ngay, không cần đăng ký',
-    titleDesktop: 'Học tiếng Nhật từ số 0 đến N5, mỗi ngày một chút',
+    titleSuffixDesktop: ', mỗi ngày một chút',
     roadmapTitle: 'Lộ trình của bạn',
     roadmapSub: (n: number) => `${n} chặng · Zero → N5`,
     startHere: 'Bắt đầu tại đây',

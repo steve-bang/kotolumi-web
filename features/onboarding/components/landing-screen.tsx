@@ -282,11 +282,10 @@ export function LandingScreen() {
               {copy.badge}
             </span>
             <div>
-              <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:hidden">
+              {/* One <h1> for every width: the suffix only shows on wide screens. */}
+              <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:text-5xl lg:leading-[1.15] lg:tracking-[-0.02em]">
                 {copy.title}
-              </h1>
-              <h1 className="m-0 hidden text-5xl leading-[1.15] font-bold tracking-[-0.02em] lg:block">
-                {copy.titleDesktop}
+                <span className="hidden lg:inline">{copy.titleSuffixDesktop}</span>
               </h1>
               <p className="text-ink-muted mt-2 mb-0 text-[15px] leading-normal lg:text-lg">
                 {copy.sub}

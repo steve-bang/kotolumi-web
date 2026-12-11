@@ -1,9 +1,12 @@
+import type { Metadata } from 'next';
 import { ButtonLink } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 
 const copy = vi.notFoundPage;
+
+export const metadata: Metadata = { title: vi.seo.notFoundTitle };
 
 export default function NotFound() {
   return (

@@ -25,6 +25,8 @@ Tất cả là `NEXT_PUBLIC_*`, được nhúng vào bản build. Đây là cấ
 | `NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET` | Không | Code đọc nhưng chưa dùng Storage |
 | `NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID` | Không | Chưa dùng push |
 | `NEXT_PUBLIC_APPCHECK_SITE_KEY` | Không | Có trong `.env.example` nhưng **code chưa đọc**; App Check chưa cài |
+| `NEXT_PUBLIC_SITE_URL` | Có (prod) | Tên miền chính thức, không có đường dẫn, ví dụ `https://kotolumi.com`. Dùng cho canonical, sitemap và ảnh chia sẻ |
+| `NEXT_PUBLIC_ALLOW_INDEXING` | Chỉ prod | `true` chỉ ở bản production. Mọi giá trị khác sẽ chặn robots và đặt `noindex`, để dev/preview không lên Google |
 | `NEXT_PUBLIC_USE_EMULATOR` | **Không đặt** | Phải là `false` hoặc bỏ trống khi deploy |
 | `NEXT_PUBLIC_CONFIG_OVERRIDES` | **Không đặt** | Chỉ có tác dụng khi `USE_EMULATOR=true`, dùng cho e2e |
 
@@ -32,7 +34,7 @@ Local: sao chép `.env.example` thành `.env.local` và điền giá trị của
 
 ## 3. Cấu hình GitHub
 
-- **Variables** (Settings → Secrets and variables → Actions → Variables): `DEV_FIREBASE_API_KEY`, `DEV_FIREBASE_AUTH_DOMAIN`, `DEV_FIREBASE_PROJECT_ID`, `DEV_FIREBASE_APP_ID` và bốn biến `PROD_*` tương ứng.
+- **Variables** (Settings → Secrets and variables → Actions → Variables): `DEV_FIREBASE_API_KEY`, `DEV_FIREBASE_AUTH_DOMAIN`, `DEV_FIREBASE_PROJECT_ID`, `DEV_FIREBASE_APP_ID` và bốn biến `PROD_*` tương ứng; thêm `DEV_SITE_URL` và `PROD_SITE_URL`.
 - **Secrets:** `FIREBASE_SERVICE_ACCOUNT_DEV`, `FIREBASE_SERVICE_ACCOUNT_PROD` (JSON của service account có quyền Firebase Hosting Admin, và quyền deploy rules/Remote Config nếu sau này tự động hóa các bước ở mục 4).
 - **Environment** `production` (nên bật required reviewers để có người duyệt trước khi deploy).
 - Workflow `ci.yml` chạy lint, typecheck, unit test, rules test, build và e2e trên mỗi PR và mỗi lần push `main`; chạy xanh trước khi deploy prod.

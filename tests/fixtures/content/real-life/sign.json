@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "code": "sign",
+  "order": 1,
+  "title": "Biển hiệu",
+  "blurb": "Cửa ra, lối vào, nhà vệ sinh",
+  "glyph": "出",
+  "tone": "brand",
+  "reviewed": false,
+  "words": [
+    {
+      "code": "rl.deguchi",
+      "ch": "出口",
+      "reading": "でぐち",
+      "romaji": "deguchi",
+      "meaning": "Cửa ra"
+    },
+    {
+      "code": "rl.iriguchi",
+      "ch": "入口",
+      "reading": "いりぐち",
+      "romaji": "iriguchi",
+      "meaning": "Lối vào"
+    },
+    {
+      "code": "rl.otoko",
+      "ch": "男",
+      "reading": "おとこ",
+      "romaji": "otoko",
+      "meaning": "Nam"
+    },
+    {
+      "code": "rl.onna",
+      "ch": "女",
+      "reading": "おんな",
+      "romaji": "onna",
+      "meaning": "Nữ"
+    },
+    {
+      "code": "rl.osu",
+      "ch": "押す",
+      "reading": "おす",
+      "romaji": "osu",
+      "meaning": "Đẩy"
+    },
+    {
+      "code": "rl.hiku",
+      "ch": "引く",
+      "reading": "ひく",
+      "romaji": "hiku",
+      "meaning": "Kéo"
+    },
+    {
+      "code": "rl.hijouguchi",
+      "ch": "非常口",
+      "reading": "ひじょうぐち",
+      "romaji": "hijōguchi",
+      "meaning": "Lối thoát hiểm"
+    },
+    {
+      "code": "rl.kinen",
+      "ch": "禁煙",
+      "reading": "きんえん",
+      "romaji": "kin'en",
+      "meaning": "Cấm hút thuốc"
+    },
+    {
+      "code": "rl.eigyouchuu",
+      "ch": "営業中",
+      "reading": "えいぎょうちゅう",
+      "romaji": "eigyōchū",
+      "meaning": "Đang mở cửa"
+    },
+    {
+      "code": "rl.junbichuu",
+      "ch": "準備中",
+      "reading": "じゅんびちゅう",
+      "romaji": "junbichū",
+      "meaning": "Đang chuẩn bị, chưa mở"
+    }
+  ],
+  "situations": [
+    {
+      "code": "sign.1",
+      "kind": "sign",
+      "place": "Ở ga tàu",
+      "scene": "BẠN ĐANG ĐỨNG Ở GA",
+      "prompt": "Bạn đang tìm cửa ra. Biển này nghĩa là gì?",
+      "board": {
+        "tone": "green",
+        "arrow": true
+      },
+      "answer": "rl.deguchi",
+      "other": "rl.iriguchi",
+      "tip": "口 giống cái miệng, chỗ để đi ra hoặc đi vào. 出 là ra, 入 là vào."
+    },
+    {
+      "code": "sign.2",
+      "kind": "sign",
+      "place": "Nhà vệ sinh",
+      "scene": "BẠN CẦN VÀO NHÀ VỆ SINH",
+      "prompt": "Bạn là nam. Biển nào là cửa dành cho bạn?",
+      "board": {
+        "tone": "blue",
+        "arrow": false
+      },
+      "answer": "rl.otoko",
+      "other": "rl.onna",
+      "tip": "男 gồm 田 (ruộng) và 力 (sức): sức lực làm ruộng. Cửa nam thường màu xanh, cửa nữ màu đỏ."
+    },
+    {
+      "code": "sign.3",
+      "kind": "sign",
+      "place": "Trước cánh cửa",
+      "scene": "BẠN ĐỨNG TRƯỚC MỘT CÁNH CỬA",
+      "prompt": "Cửa không có tay nắm. Biển này bảo bạn làm gì?",
+      "board": {
+        "tone": "dark",
+        "arrow": false
+      },
+      "answer": "rl.osu",
+      "other": "rl.hiku",
+      "tip": "引 có hình cây cung đang kéo dây: kéo. 押 có bộ tay 扌 ở bên trái: dùng tay đẩy."
+    },
+    {
+      "code": "sign.4",
+      "kind": "sign",
+      "place": "Trong tòa nhà",
+      "scene": "CHUÔNG BÁO ĐỘNG ĐANG KÊU",
+      "prompt": "Bạn cần tìm lối thoát hiểm. Biển nào chỉ đường?",
+      "board": {
+        "tone": "green",
+        "arrow": true
+      },
+      "answer": "rl.hijouguchi",
+      "other": "rl.kinen",
+      "tip": "Biển lối thoát hiểm luôn màu xanh lá và có chữ 口 (cửa) ở cuối."
+    },
+    {
+      "code": "sign.5",
+      "kind": "sign",
+      "place": "Trước cửa hàng",
+      "scene": "BẠN ĐỨNG TRƯỚC MỘT CỬA HÀNG",
+      "prompt": "Bạn muốn vào mua đồ. Biển nào cho biết cửa hàng đang mở?",
+      "board": {
+        "tone": "dark",
+        "arrow": false
+      },
+      "answer": "rl.eigyouchuu",
+      "other": "rl.junbichuu",
+      "tip": "中 nghĩa là \"đang\". 営業中 là đang kinh doanh, 準備中 là đang chuẩn bị nên chưa mở."
+    }
+  ]
+}

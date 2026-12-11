@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-h",
+  "unit": "Hiragana · Hàng H",
+  "title": "は・ひ・ふ・へ・ほ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng H: は ひ ふ へ ほ",
+      "chars": [
+        {
+          "code": "hira.ha",
+          "ch": "は",
+          "romaji": "ha",
+          "hint": "Phụ âm h ghép với nguyên âm a, đọc \"ha\". Khi là trợ từ (như わたしは), は đọc là \"wa\".",
+          "example": "はな (bông hoa)"
+        },
+        {
+          "code": "hira.hi",
+          "ch": "ひ",
+          "romaji": "hi",
+          "hint": "Phụ âm h ghép với nguyên âm i. Đọc gần như \"hi\" trong tiếng Việt.",
+          "example": "ひと (con người)"
+        },
+        {
+          "code": "hira.fu",
+          "ch": "ふ",
+          "romaji": "fu",
+          "hint": "Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới.",
+          "example": "ふね (con thuyền)"
+        },
+        {
+          "code": "hira.he",
+          "ch": "へ",
+          "romaji": "he",
+          "hint": "Phụ âm h ghép với nguyên âm e, đọc \"hê\". Khi là trợ từ chỉ hướng (như うちへ), へ đọc là \"e\".",
+          "example": "へや (căn phòng)"
+        },
+        {
+          "code": "hira.ho",
+          "ch": "ほ",
+          "romaji": "ho",
+          "hint": "Phụ âm h ghép với nguyên âm o. Đọc gần như \"hô\" trong tiếng Việt.",
+          "example": "ほし (ngôi sao)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-h.1",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            }
+          ],
+          "answer": "hira.ha",
+          "explain": "は đọc là \"ha\". Phụ âm h ghép với nguyên âm a, đọc \"ha\"."
+        },
+        {
+          "code": "q.hira-h.2",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            }
+          ],
+          "answer": "hira.he",
+          "explain": "へ đọc là \"he\". Phụ âm h ghép với nguyên âm e, đọc \"hê\"."
+        },
+        {
+          "code": "q.hira-h.3",
+          "prompt": "Chữ nào đọc là \"hi\"?",
+          "options": [
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            }
+          ],
+          "answer": "hira.hi",
+          "explain": "ひ đọc là \"hi\". Phụ âm h ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-h.4",
+          "prompt": "Chữ nào đọc là \"ho\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            }
+          ],
+          "answer": "hira.ho",
+          "explain": "ほ đọc là \"ho\". Phụ âm h ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-h.5",
+          "prompt": "Chữ nào đọc là \"fu\"?",
+          "options": [
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            }
+          ],
+          "answer": "hira.fu",
+          "explain": "ふ đọc là \"fu\". Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới."
+        },
+        {
+          "code": "q.hira-h.6",
+          "prompt": "Từ \"はな\" (bông hoa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            }
+          ],
+          "answer": "hira.ha",
+          "explain": "はな (bông hoa) có chữ は, đọc là \"ha\"."
+        },
+        {
+          "code": "q.hira-h.7",
+          "prompt": "Từ \"ふね\" (con thuyền) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            }
+          ],
+          "answer": "hira.fu",
+          "explain": "ふね (con thuyền) có chữ ふ, đọc là \"fu\"."
+        },
+        {
+          "code": "q.hira-h.8",
+          "prompt": "Từ \"ひと\" (con người) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            }
+          ],
+          "answer": "hira.hi",
+          "explain": "ひと (con người) có chữ ひ, đọc là \"hi\"."
+        }
+      ]
+    }
+  ]
+}

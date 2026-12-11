@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-yoon-2",
+  "unit": "Hiragana · Âm ghép",
+  "title": "Âm ghép: ちゃ・にゃ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "ちゃ ちゅ ちょ",
+      "chars": [
+        {
+          "code": "hira.cha",
+          "ch": "ちゃ",
+          "romaji": "cha",
+          "hint": "ち + ゃ nhỏ thành một âm \"cha\", đọc liền một nhịp, gần như \"chia\" đọc nhanh. Không tách thành \"chi-ya\".",
+          "example": "おちゃ (trà)"
+        },
+        {
+          "code": "hira.chu",
+          "ch": "ちゅ",
+          "romaji": "chu",
+          "hint": "ち + ゅ nhỏ thành một âm \"chu\", đọc liền một nhịp, gần như \"chiu\" đọc nhanh. Không tách thành \"chi-yu\".",
+          "example": "ちゅうい (chú ý)"
+        },
+        {
+          "code": "hira.cho",
+          "ch": "ちょ",
+          "romaji": "cho",
+          "hint": "ち + ょ nhỏ thành một âm \"cho\", đọc liền một nhịp, gần như \"chiô\" đọc nhanh. Không tách thành \"chi-yo\".",
+          "example": "ちょきん (tiết kiệm)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "にゃ にゅ にょ",
+      "chars": [
+        {
+          "code": "hira.nya",
+          "ch": "にゃ",
+          "romaji": "nya",
+          "hint": "に + ゃ nhỏ thành một âm \"nya\", đọc liền một nhịp, gần như \"nia\" đọc nhanh. Không tách thành \"ni-ya\".",
+          "example": "こんにゃく (konnyaku)"
+        },
+        {
+          "code": "hira.nyu",
+          "ch": "にゅ",
+          "romaji": "nyu",
+          "hint": "に + ゅ nhỏ thành một âm \"nyu\", đọc liền một nhịp, gần như \"niu\" đọc nhanh. Không tách thành \"ni-yu\".",
+          "example": "ぎゅうにゅう (sữa bò)"
+        },
+        {
+          "code": "hira.nyo",
+          "ch": "にょ",
+          "romaji": "nyo",
+          "hint": "に + ょ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh. Không tách thành \"ni-yo\". Âm này ít gặp."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-yoon-2.1",
+          "prompt": "Chữ nào đọc là \"nyu\"?",
+          "options": [
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            },
+            {
+              "code": "hira.nyu",
+              "ch": "にゅ"
+            },
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            },
+            {
+              "code": "hira.nya",
+              "ch": "にゃ"
+            }
+          ],
+          "answer": "hira.nyu",
+          "explain": "にゅ đọc là \"nyu\". に + ゅ nhỏ thành một âm \"nyu\", đọc liền một nhịp, gần như \"niu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.2",
+          "prompt": "Chữ nào đọc là \"cha\"?",
+          "options": [
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            }
+          ],
+          "answer": "hira.cha",
+          "explain": "ちゃ đọc là \"cha\". ち + ゃ nhỏ thành một âm \"cha\", đọc liền một nhịp, gần như \"chia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.3",
+          "prompt": "Chữ nào đọc là \"chu\"?",
+          "options": [
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            }
+          ],
+          "answer": "hira.chu",
+          "explain": "ちゅ đọc là \"chu\". ち + ゅ nhỏ thành một âm \"chu\", đọc liền một nhịp, gần như \"chiu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.4",
+          "prompt": "Chữ nào đọc là \"cho\"?",
+          "options": [
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            }
+          ],
+          "answer": "hira.cho",
+          "explain": "ちょ đọc là \"cho\". ち + ょ nhỏ thành một âm \"cho\", đọc liền một nhịp, gần như \"chiô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.5",
+          "prompt": "Chữ nào đọc là \"nya\"?",
+          "options": [
+            {
+              "code": "hira.nyu",
+              "ch": "にゅ"
+            },
+            {
+              "code": "hira.nya",
+              "ch": "にゃ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            }
+          ],
+          "answer": "hira.nya",
+          "explain": "にゃ đọc là \"nya\". に + ゃ nhỏ thành một âm \"nya\", đọc liền một nhịp, gần như \"nia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.6",
+          "prompt": "Chữ nào đọc là \"nyo\"?",
+          "options": [
+            {
+              "code": "hira.nya",
+              "ch": "にゃ"
+            },
+            {
+              "code": "hira.nyu",
+              "ch": "にゅ"
+            },
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            }
+          ],
+          "answer": "hira.nyo",
+          "explain": "にょ đọc là \"nyo\". に + ょ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-2.7",
+          "prompt": "Từ \"ちょきん\" (tiết kiệm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            },
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            }
+          ],
+          "answer": "hira.cho",
+          "explain": "ちょきん (tiết kiệm) có chữ ちょ, đọc là \"cho\"."
+        },
+        {
+          "code": "q.hira-yoon-2.8",
+          "prompt": "Từ \"こんにゃく\" (konnyaku) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.nya",
+              "ch": "にゃ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.nyu",
+              "ch": "にゅ"
+            },
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            }
+          ],
+          "answer": "hira.nya",
+          "explain": "こんにゃく (konnyaku) có chữ にゃ, đọc là \"nya\"."
+        },
+        {
+          "code": "q.hira-yoon-2.9",
+          "prompt": "Từ \"ちゅうい\" (chú ý) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            },
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            }
+          ],
+          "answer": "hira.chu",
+          "explain": "ちゅうい (chú ý) có chữ ちゅ, đọc là \"chu\"."
+        }
+      ]
+    }
+  ]
+}

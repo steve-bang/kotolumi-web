@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-yoon-3",
+  "unit": "Hiragana · Âm ghép",
+  "title": "Âm ghép: ひゃ・みゃ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "ひゃ ひゅ ひょ",
+      "chars": [
+        {
+          "code": "hira.hya",
+          "ch": "ひゃ",
+          "romaji": "hya",
+          "hint": "ひ + ゃ nhỏ thành một âm \"hya\", đọc liền một nhịp, gần như \"hia\" đọc nhanh. Không tách thành \"hi-ya\".",
+          "example": "ひゃく (một trăm)"
+        },
+        {
+          "code": "hira.hyu",
+          "ch": "ひゅ",
+          "romaji": "hyu",
+          "hint": "ひ + ゅ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh. Không tách thành \"hi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.hyo",
+          "ch": "ひょ",
+          "romaji": "hyo",
+          "hint": "ひ + ょ nhỏ thành một âm \"hyo\", đọc liền một nhịp, gần như \"hiô\" đọc nhanh. Không tách thành \"hi-yo\".",
+          "example": "ひょう (bảng biểu)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "みゃ みゅ みょ",
+      "chars": [
+        {
+          "code": "hira.mya",
+          "ch": "みゃ",
+          "romaji": "mya",
+          "hint": "み + ゃ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh. Không tách thành \"mi-ya\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.myu",
+          "ch": "みゅ",
+          "romaji": "myu",
+          "hint": "み + ゅ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh. Không tách thành \"mi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.myo",
+          "ch": "みょ",
+          "romaji": "myo",
+          "hint": "み + ょ nhỏ thành một âm \"myo\", đọc liền một nhịp, gần như \"miô\" đọc nhanh. Không tách thành \"mi-yo\".",
+          "example": "みょうじ (họ (tên họ))"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-yoon-3.1",
+          "prompt": "Chữ nào đọc là \"hyo\"?",
+          "options": [
+            {
+              "code": "hira.hya",
+              "ch": "ひゃ"
+            },
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            }
+          ],
+          "answer": "hira.hyo",
+          "explain": "ひょ đọc là \"hyo\". ひ + ょ nhỏ thành một âm \"hyo\", đọc liền một nhịp, gần như \"hiô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.2",
+          "prompt": "Chữ nào đọc là \"mya\"?",
+          "options": [
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.myu",
+              "ch": "みゅ"
+            },
+            {
+              "code": "hira.mya",
+              "ch": "みゃ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            }
+          ],
+          "answer": "hira.mya",
+          "explain": "みゃ đọc là \"mya\". み + ゃ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.3",
+          "prompt": "Chữ nào đọc là \"hyu\"?",
+          "options": [
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            },
+            {
+              "code": "hira.hya",
+              "ch": "ひゃ"
+            }
+          ],
+          "answer": "hira.hyu",
+          "explain": "ひゅ đọc là \"hyu\". ひ + ゅ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.4",
+          "prompt": "Chữ nào đọc là \"myo\"?",
+          "options": [
+            {
+              "code": "hira.mya",
+              "ch": "みゃ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            },
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.myu",
+              "ch": "みゅ"
+            }
+          ],
+          "answer": "hira.myo",
+          "explain": "みょ đọc là \"myo\". み + ょ nhỏ thành một âm \"myo\", đọc liền một nhịp, gần như \"miô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.5",
+          "prompt": "Chữ nào đọc là \"myu\"?",
+          "options": [
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.mya",
+              "ch": "みゃ"
+            },
+            {
+              "code": "hira.myu",
+              "ch": "みゅ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            }
+          ],
+          "answer": "hira.myu",
+          "explain": "みゅ đọc là \"myu\". み + ゅ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.6",
+          "prompt": "Chữ nào đọc là \"hya\"?",
+          "options": [
+            {
+              "code": "hira.hya",
+              "ch": "ひゃ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            },
+            {
+              "code": "hira.myu",
+              "ch": "みゅ"
+            }
+          ],
+          "answer": "hira.hya",
+          "explain": "ひゃ đọc là \"hya\". ひ + ゃ nhỏ thành một âm \"hya\", đọc liền một nhịp, gần như \"hia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-3.7",
+          "prompt": "Từ \"ひょう\" (bảng biểu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            },
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.hya",
+              "ch": "ひゃ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            }
+          ],
+          "answer": "hira.hyo",
+          "explain": "ひょう (bảng biểu) có chữ ひょ, đọc là \"hyo\"."
+        },
+        {
+          "code": "q.hira-yoon-3.8",
+          "prompt": "Từ \"みょうじ\" (họ (tên họ)) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.myo",
+              "ch": "みょ"
+            },
+            {
+              "code": "hira.myu",
+              "ch": "みゅ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            },
+            {
+              "code": "hira.mya",
+              "ch": "みゃ"
+            }
+          ],
+          "answer": "hira.myo",
+          "explain": "みょうじ (họ (tên họ)) có chữ みょ, đọc là \"myo\"."
+        },
+        {
+          "code": "q.hira-yoon-3.9",
+          "prompt": "Từ \"ひゃく\" (một trăm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.hya",
+              "ch": "ひゃ"
+            },
+            {
+              "code": "hira.mya",
+              "ch": "みゃ"
+            },
+            {
+              "code": "hira.hyu",
+              "ch": "ひゅ"
+            },
+            {
+              "code": "hira.hyo",
+              "ch": "ひょ"
+            }
+          ],
+          "answer": "hira.hya",
+          "explain": "ひゃく (một trăm) có chữ ひゃ, đọc là \"hya\"."
+        }
+      ]
+    }
+  ]
+}

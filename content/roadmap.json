@@ -6,11 +6,25 @@
       "number": 1,
       "title": "Hiragana Foundation",
       "description": "Học 46 chữ Hiragana, từ nhận mặt chữ đến đọc thành thạo.",
-      "plannedLessons": 35,
+      "plannedLessons": 31,
       "units": [
         {
-          "code": "unit.1-03",
-          "number": 3,
+          "code": "unit.1-01",
+          "number": 1,
+          "title": "Nguyên âm",
+          "lessons": [
+            {
+              "code": "lesson.hira-a",
+              "title": "あ・い・う・え・お",
+              "minutes": 6,
+              "summary": "Nhận diện và đọc đúng năm nguyên âm",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-02",
+          "number": 2,
           "title": "Hàng K và S",
           "lessons": [
             {
@@ -24,13 +38,267 @@
               "code": "lesson.hira-s",
               "title": "さ・し・す・せ・そ",
               "minutes": 7,
-              "summary": "Nhận diện và đọc đúng hàng S"
+              "summary": "Nhận diện và đọc đúng hàng S",
+              "steps": ["Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-ks-read",
-              "title": "Luyện đọc hàng K và S",
+              "title": "Ôn tập hàng A, K và S",
               "minutes": 8,
-              "summary": "Đọc từ ngắn dùng chữ hàng K và S"
+              "summary": "Nhận mặt chữ nguyên âm, hàng K và hàng S",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-03",
+          "number": 3,
+          "title": "Hàng T và N",
+          "lessons": [
+            {
+              "code": "lesson.hira-t",
+              "title": "た・ち・つ・て・と",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng T",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-n",
+              "title": "な・に・ぬ・ね・の",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng N",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-tn-review",
+              "title": "Ôn tập hàng T và N",
+              "minutes": 7,
+              "summary": "Phân biệt các chữ hàng T và hàng N",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-04",
+          "number": 4,
+          "title": "Hàng H và M",
+          "lessons": [
+            {
+              "code": "lesson.hira-h",
+              "title": "は・ひ・ふ・へ・ほ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-m",
+              "title": "ま・み・む・め・も",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng M",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-hm-review",
+              "title": "Ôn tập hàng H và M",
+              "minutes": 7,
+              "summary": "Phân biệt các chữ hàng H và hàng M",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-05",
+          "number": 5,
+          "title": "Hàng Y và R",
+          "lessons": [
+            {
+              "code": "lesson.hira-y",
+              "title": "や・ゆ・よ",
+              "minutes": 5,
+              "summary": "Nhận diện và đọc đúng hàng Y",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-r",
+              "title": "ら・り・る・れ・ろ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng R",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yr-review",
+              "title": "Ôn tập hàng Y và R",
+              "minutes": 6,
+              "summary": "Phân biệt các chữ hàng Y và hàng R",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-06",
+          "number": 6,
+          "title": "Hàng W, ん và ôn tập",
+          "lessons": [
+            {
+              "code": "lesson.hira-wn",
+              "title": "わ・を・ん",
+              "minutes": 6,
+              "summary": "Đọc わ, を (trợ từ) và ん",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-basic-review-1",
+              "title": "Ôn tập 25 chữ đầu",
+              "minutes": 9,
+              "summary": "Ôn hàng A, K, S, T và N",
+              "steps": ["Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-basic-review-2",
+              "title": "Ôn tập 21 chữ sau",
+              "minutes": 9,
+              "summary": "Ôn hàng H, M, Y, R và W, ん",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-07",
+          "number": 7,
+          "title": "Âm đục: hàng G và Z",
+          "lessons": [
+            {
+              "code": "lesson.hira-g",
+              "title": "が・ぎ・ぐ・げ・ご",
+              "minutes": 7,
+              "summary": "Chữ hàng G: thêm dấu ゛ vào hàng K",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-z",
+              "title": "ざ・じ・ず・ぜ・ぞ",
+              "minutes": 7,
+              "summary": "Chữ hàng Z: thêm dấu ゛ vào hàng S",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-gz-review",
+              "title": "Ôn tập hàng G và Z",
+              "minutes": 7,
+              "summary": "Phân biệt âm đục với âm thường",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-08",
+          "number": 8,
+          "title": "Âm đục: hàng D và B",
+          "lessons": [
+            {
+              "code": "lesson.hira-d",
+              "title": "だ・で・ど",
+              "minutes": 5,
+              "summary": "Chữ hàng D: thêm dấu ゛ vào hàng T",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-b",
+              "title": "ば・び・ぶ・べ・ぼ",
+              "minutes": 7,
+              "summary": "Chữ hàng B: thêm dấu ゛ vào hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-db-review",
+              "title": "Ôn tập hàng D và B",
+              "minutes": 6,
+              "summary": "Phân biệt âm đục với âm thường",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-09",
+          "number": 9,
+          "title": "Âm bán đục: hàng P",
+          "lessons": [
+            {
+              "code": "lesson.hira-p",
+              "title": "ぱ・ぴ・ぷ・ぺ・ぽ",
+              "minutes": 7,
+              "summary": "Chữ hàng P: thêm dấu ゜ vào hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-dakuten-review",
+              "title": "Ôn tập âm đục và bán đục",
+              "minutes": 9,
+              "summary": "Ôn 23 chữ có dấu ゛ và ゜",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-10",
+          "number": 10,
+          "title": "Âm ghép",
+          "lessons": [
+            {
+              "code": "lesson.hira-yoon-1",
+              "title": "Âm ghép: きゃ・しゃ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ky và Sh",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yoon-2",
+              "title": "Âm ghép: ちゃ・にゃ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ch và Ny",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yoon-3",
+              "title": "Âm ghép: ひゃ・みゃ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Hy và My",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yoon-4",
+              "title": "Âm ghép: りゃ・ぎゃ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ry và Gy",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yoon-5",
+              "title": "Âm ghép: じゃ・びゃ・ぴゃ",
+              "minutes": 9,
+              "summary": "Âm ghép: Hàng J, By và Py",
+              "steps": ["Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.hira-yoon-review",
+              "title": "Ôn tập âm ghép",
+              "minutes": 9,
+              "summary": "Phân biệt các âm ghép với ゃ, ゅ, ょ",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.1-11",
+          "number": 11,
+          "title": "Ôn tập Hiragana",
+          "lessons": [
+            {
+              "code": "lesson.hira-final-review",
+              "title": "Ôn tập toàn bộ Hiragana",
+              "minutes": 10,
+              "summary": "Kiểm tra lại cả bảng Hiragana",
+              "steps": ["Luyện tập"]
             }
           ]
         }

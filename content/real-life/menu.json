@@ -132,11 +132,7 @@
           "price": 0
         }
       ],
-      "options": [
-        "rl.ramen",
-        "rl.udon",
-        "rl.curry"
-      ],
+      "options": ["rl.ramen", "rl.udon", "rl.curry"],
       "answer": "rl.ramen"
     },
     {
@@ -163,11 +159,7 @@
           "price": 0
         }
       ],
-      "options": [
-        "rl.ocha",
-        "rl.coffee",
-        "rl.juice"
-      ],
+      "options": ["rl.ocha", "rl.coffee", "rl.juice"],
       "answer": "rl.ocha"
     },
     {
@@ -194,11 +186,7 @@
           "price": 150
         }
       ],
-      "options": [
-        "rl.sakana",
-        "rl.niku",
-        "rl.gohan"
-      ],
+      "options": ["rl.sakana", "rl.niku", "rl.gohan"],
       "answer": "rl.sakana"
     },
     {
@@ -225,11 +213,7 @@
           "price": 0
         }
       ],
-      "options": [
-        "rl.aisu",
-        "rl.keki",
-        "rl.purin"
-      ],
+      "options": ["rl.aisu", "rl.keki", "rl.purin"],
       "answer": "rl.aisu"
     }
   ]

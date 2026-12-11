@@ -7,14 +7,16 @@ import { dirname, join } from 'node:path';
 import { buildContent } from '../lib/content/build';
 
 const root = process.cwd();
-const lessonsDir = join(root, 'content', 'lessons');
+// CONTENT_DIR lets the e2e build use a frozen fixture instead of the real curriculum.
+const contentDir = join(root, process.env.CONTENT_DIR ?? 'content');
+const lessonsDir = join(contentDir, 'lessons');
 const outDir = join(root, 'public', 'content');
 
 const raw = readdirSync(lessonsDir)
   .filter((f) => f.endsWith('.json'))
   .map((file) => ({ file, json: readFileSync(join(lessonsDir, file), 'utf8') }));
 
-const realLifeDir = join(root, 'content', 'real-life');
+const realLifeDir = join(contentDir, 'real-life');
 const realLife = readdirSync(realLifeDir)
   .filter((f) => f.endsWith('.json'))
   .map((file) => ({ file, json: readFileSync(join(realLifeDir, file), 'utf8') }));
@@ -22,7 +24,7 @@ const realLife = readdirSync(realLifeDir)
 const files = buildContent({
   realLife,
   lessons: raw,
-  roadmap: readFileSync(join(root, 'content', 'roadmap.json'), 'utf8'),
+  roadmap: readFileSync(join(contentDir, 'roadmap.json'), 'utf8'),
 });
 
 rmSync(outDir, { recursive: true, force: true });

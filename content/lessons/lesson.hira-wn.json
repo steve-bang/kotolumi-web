@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-wn",
+  "unit": "Hiragana · Hàng W và ん",
+  "title": "わ・を・ん",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "わ・を・ん",
+      "chars": [
+        {
+          "code": "hira.wa",
+          "ch": "わ",
+          "romaji": "wa",
+          "hint": "Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h.",
+          "example": "わたし (tôi)"
+        },
+        {
+          "code": "hira.wo",
+          "ch": "を",
+          "romaji": "wo",
+          "hint": "Đọc là \"o\", giống お. Chỉ dùng làm trợ từ chỉ đối tượng (như ほんを よむ). Ghi là \"wo\" nhưng nghe là \"o\".",
+          "example": "ほんを よむ (đọc sách)"
+        },
+        {
+          "code": "hira.n",
+          "ch": "ん",
+          "romaji": "n",
+          "hint": "Âm mũi, đứng cuối âm tiết. Đọc gần như âm \"n\" cuối của \"ăn\", \"ôn\".",
+          "example": "ほん (quyển sách)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-wn.1",
+          "prompt": "Chữ nào đọc là \"n\"?",
+          "options": [
+            {
+              "code": "hira.wo",
+              "ch": "を"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.n",
+              "ch": "ん"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.n",
+          "explain": "ん đọc là \"n\". Âm mũi, đứng cuối âm tiết."
+        },
+        {
+          "code": "q.hira-wn.2",
+          "prompt": "Chữ nào đọc là \"wa\"?",
+          "options": [
+            {
+              "code": "hira.n",
+              "ch": "ん"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.wa",
+              "ch": "わ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            }
+          ],
+          "answer": "hira.wa",
+          "explain": "わ đọc là \"wa\". Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h."
+        },
+        {
+          "code": "q.hira-wn.3",
+          "prompt": "Chữ nào đọc là \"wo\" (đọc như \"o\")?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.wo",
+              "ch": "を"
+            }
+          ],
+          "answer": "hira.wo",
+          "explain": "を đọc là \"o\" (ghi là \"wo\"), giống お. Chỉ dùng làm trợ từ."
+        },
+        {
+          "code": "q.hira-wn.4",
+          "prompt": "Từ \"ほん\" (quyển sách) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.n",
+              "ch": "ん"
+            },
+            {
+              "code": "hira.wo",
+              "ch": "を"
+            }
+          ],
+          "answer": "hira.n",
+          "explain": "ほん (quyển sách) có chữ ん, đọc là \"n\"."
+        },
+        {
+          "code": "q.hira-wn.5",
+          "prompt": "Từ \"わたし\" (tôi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.wa",
+              "ch": "わ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.wa",
+          "explain": "わたし (tôi) có chữ わ, đọc là \"wa\"."
+        }
+      ]
+    }
+  ]
+}

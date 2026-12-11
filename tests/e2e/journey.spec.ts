@@ -104,7 +104,9 @@ test('levels, streaks and achievements follow the recorded days', async ({ page 
   const items = page.getByRole('region', { name: 'Thành tựu' }).getByRole('listitem');
   for (const name of ['Bài đầu tiên', '100 điểm đầu tiên', 'Chuỗi 3 ngày', 'Chuỗi 7 ngày'])
     await expect(items.filter({ hasText: name })).toContainText('Đã mở khóa');
-  await expect(items.filter({ hasText: 'Hiragana Master' })).toContainText('Chưa mở khóa · 2 / 46');
+  await expect(items.filter({ hasText: 'Hiragana Master' })).toContainText(
+    'Chưa mở khóa · 2 / 102',
+  );
   await expect(items.filter({ hasText: 'Hoàn thành Phase 1' })).toContainText(
     'Chưa mở khóa · 1 / 35',
   );

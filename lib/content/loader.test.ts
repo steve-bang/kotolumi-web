@@ -7,10 +7,10 @@ const files = buildContent({
   lessons: [
     {
       file: 'lesson.hira-k.json',
-      json: readFileSync('content/lessons/lesson.hira-k.json', 'utf8'),
+      json: readFileSync('tests/fixtures/content/lessons/lesson.hira-k.json', 'utf8'),
     },
   ],
-  roadmap: readFileSync('content/roadmap.json', 'utf8'),
+  roadmap: readFileSync('tests/fixtures/content/roadmap.json', 'utf8'),
 });
 const byUrl = new Map(files.map((f) => [`/${f.path}`, f.body]));
 

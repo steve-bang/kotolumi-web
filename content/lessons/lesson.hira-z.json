@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-z",
+  "unit": "Hiragana · Âm đục hàng Z",
+  "title": "ざ・じ・ず・ぜ・ぞ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng Z: ざ じ ず ぜ ぞ",
+      "chars": [
+        {
+          "code": "hira.za",
+          "ch": "ざ",
+          "romaji": "za",
+          "hint": "Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Nam.",
+          "example": "ざぶとん (đệm ngồi)"
+        },
+        {
+          "code": "hira.ji",
+          "ch": "じ",
+          "romaji": "ji",
+          "hint": "Là し thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\". Đọc gần như \"gi\" trong \"gì\", đọc ngắn. Chữ ぢ cũng đọc là \"ji\" nhưng rất ít dùng nên chưa học.",
+          "example": "じかん (thời gian)"
+        },
+        {
+          "code": "hira.zu",
+          "ch": "ず",
+          "romaji": "zu",
+          "hint": "Là す thêm dấu ゛ (tenten), âm \"su\" thành \"zu\". Đọc gần như \"zu\", môi không chu tròn. Chữ づ cũng đọc là \"zu\" nhưng rất ít dùng nên chưa học.",
+          "example": "みず (nước)"
+        },
+        {
+          "code": "hira.ze",
+          "ch": "ぜ",
+          "romaji": "ze",
+          "hint": "Là せ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\". Đọc gần như \"dê\" trong tiếng Việt.",
+          "example": "ぜんぶ (tất cả)"
+        },
+        {
+          "code": "hira.zo",
+          "ch": "ぞ",
+          "romaji": "zo",
+          "hint": "Là そ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\". Đọc gần như \"dô\" trong tiếng Việt.",
+          "example": "ぞう (con voi)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-z.1",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.za",
+          "explain": "ざ đọc là \"za\". Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.hira-z.2",
+          "prompt": "Chữ nào đọc là \"ze\"?",
+          "options": [
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.ze",
+              "ch": "ぜ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            }
+          ],
+          "answer": "hira.ze",
+          "explain": "ぜ đọc là \"ze\". Là せ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\"."
+        },
+        {
+          "code": "q.hira-z.3",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.zo",
+          "explain": "ぞ đọc là \"zo\". Là そ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.hira-z.4",
+          "prompt": "Chữ nào đọc là \"ji\"?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.ji",
+          "explain": "じ đọc là \"ji\". Là し thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\"."
+        },
+        {
+          "code": "q.hira-z.5",
+          "prompt": "Chữ nào đọc là \"zu\"?",
+          "options": [
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            }
+          ],
+          "answer": "hira.zu",
+          "explain": "ず đọc là \"zu\". Là す thêm dấu ゛ (tenten), âm \"su\" thành \"zu\"."
+        },
+        {
+          "code": "q.hira-z.6",
+          "prompt": "Từ \"ぞう\" (con voi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ze",
+              "ch": "ぜ"
+            }
+          ],
+          "answer": "hira.zo",
+          "explain": "ぞう (con voi) có chữ ぞ, đọc là \"zo\"."
+        },
+        {
+          "code": "q.hira-z.7",
+          "prompt": "Từ \"じかん\" (thời gian) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            }
+          ],
+          "answer": "hira.ji",
+          "explain": "じかん (thời gian) có chữ じ, đọc là \"ji\"."
+        },
+        {
+          "code": "q.hira-z.8",
+          "prompt": "Từ \"みず\" (nước) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.ze",
+              "ch": "ぜ"
+            }
+          ],
+          "answer": "hira.zu",
+          "explain": "みず (nước) có chữ ず, đọc là \"zu\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-gz-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập hàng G và Z",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-gz-review.1",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            }
+          ],
+          "answer": "hira.gi",
+          "explain": "ぎ đọc là \"gi\". Là き thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.hira-gz-review.2",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            }
+          ],
+          "answer": "hira.go",
+          "explain": "ご đọc là \"go\". Là こ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.hira-gz-review.3",
+          "prompt": "Chữ nào đọc là \"ze\"?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.ze",
+              "ch": "ぜ"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.ze",
+          "explain": "ぜ đọc là \"ze\". Là せ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\"."
+        },
+        {
+          "code": "q.hira-gz-review.4",
+          "prompt": "Chữ nào đọc là \"ji\"?",
+          "options": [
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.ji",
+          "explain": "じ đọc là \"ji\". Là し thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\"."
+        },
+        {
+          "code": "q.hira-gz-review.5",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.zo",
+          "explain": "ぞ đọc là \"zo\". Là そ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.hira-gz-review.6",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            }
+          ],
+          "answer": "hira.za",
+          "explain": "ざ đọc là \"za\". Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.hira-gz-review.7",
+          "prompt": "Chữ nào đọc là \"zu\"?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            }
+          ],
+          "answer": "hira.zu",
+          "explain": "ず đọc là \"zu\". Là す thêm dấu ゛ (tenten), âm \"su\" thành \"zu\"."
+        },
+        {
+          "code": "q.hira-gz-review.8",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            }
+          ],
+          "answer": "hira.ga",
+          "explain": "が đọc là \"ga\". Là か thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.hira-gz-review.9",
+          "prompt": "Chữ nào đọc là \"gu\"?",
+          "options": [
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            }
+          ],
+          "answer": "hira.gu",
+          "explain": "ぐ đọc là \"gu\". Là く thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\"."
+        },
+        {
+          "code": "q.hira-gz-review.10",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            }
+          ],
+          "answer": "hira.ge",
+          "explain": "げ đọc là \"ge\". Là け thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.hira-gz-review.11",
+          "prompt": "Từ \"がくせい\" (học sinh) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            }
+          ],
+          "answer": "hira.ga",
+          "explain": "がくせい (học sinh) có chữ が, đọc là \"ga\"."
+        },
+        {
+          "code": "q.hira-gz-review.12",
+          "prompt": "Từ \"かぐ\" (đồ nội thất) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            }
+          ],
+          "answer": "hira.gu",
+          "explain": "かぐ (đồ nội thất) có chữ ぐ, đọc là \"gu\"."
+        },
+        {
+          "code": "q.hira-gz-review.13",
+          "prompt": "Từ \"じかん\" (thời gian) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.ji",
+          "explain": "じかん (thời gian) có chữ じ, đọc là \"ji\"."
+        }
+      ]
+    }
+  ]
+}

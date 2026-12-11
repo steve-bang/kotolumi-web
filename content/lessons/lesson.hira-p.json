@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-p",
+  "unit": "Hiragana · Âm bán đục hàng P",
+  "title": "ぱ・ぴ・ぷ・ぺ・ぽ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng P: ぱ ぴ ぷ ぺ ぽ",
+      "chars": [
+        {
+          "code": "hira.pa",
+          "ch": "ぱ",
+          "romaji": "pa",
+          "hint": "Là は thêm dấu ゜ (maru), âm \"ha\" thành \"pa\". Đọc gần như \"pa\" trong tiếng Việt.",
+          "example": "ぱん (bánh mì)"
+        },
+        {
+          "code": "hira.pi",
+          "ch": "ぴ",
+          "romaji": "pi",
+          "hint": "Là ひ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\". Đọc gần như \"pi\" trong tiếng Việt.",
+          "example": "えんぴつ (bút chì)"
+        },
+        {
+          "code": "hira.pu",
+          "ch": "ぷ",
+          "romaji": "pu",
+          "hint": "Là ふ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\". Đọc gần như \"pu\" trong tiếng Việt.",
+          "example": "てんぷら (tempura)"
+        },
+        {
+          "code": "hira.pe",
+          "ch": "ぺ",
+          "romaji": "pe",
+          "hint": "Là へ thêm dấu ゜ (maru), âm \"he\" thành \"pe\". Đọc gần như \"pê\" trong tiếng Việt.",
+          "example": "ぺらぺら (trôi chảy)"
+        },
+        {
+          "code": "hira.po",
+          "ch": "ぽ",
+          "romaji": "po",
+          "hint": "Là ほ thêm dấu ゜ (maru), âm \"ho\" thành \"po\". Đọc gần như \"pô\" trong tiếng Việt.",
+          "example": "さんぽ (đi dạo)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-p.1",
+          "prompt": "Chữ nào đọc là \"pa\"?",
+          "options": [
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            }
+          ],
+          "answer": "hira.pa",
+          "explain": "ぱ đọc là \"pa\". Là は thêm dấu ゜ (maru), âm \"ha\" thành \"pa\"."
+        },
+        {
+          "code": "q.hira-p.2",
+          "prompt": "Chữ nào đọc là \"po\"?",
+          "options": [
+            {
+              "code": "hira.pu",
+              "ch": "ぷ"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            }
+          ],
+          "answer": "hira.po",
+          "explain": "ぽ đọc là \"po\". Là ほ thêm dấu ゜ (maru), âm \"ho\" thành \"po\"."
+        },
+        {
+          "code": "q.hira-p.3",
+          "prompt": "Chữ nào đọc là \"pu\"?",
+          "options": [
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.pu",
+              "ch": "ぷ"
+            }
+          ],
+          "answer": "hira.pu",
+          "explain": "ぷ đọc là \"pu\". Là ふ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\"."
+        },
+        {
+          "code": "q.hira-p.4",
+          "prompt": "Chữ nào đọc là \"pi\"?",
+          "options": [
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            }
+          ],
+          "answer": "hira.pi",
+          "explain": "ぴ đọc là \"pi\". Là ひ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\"."
+        },
+        {
+          "code": "q.hira-p.5",
+          "prompt": "Chữ nào đọc là \"pe\"?",
+          "options": [
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            }
+          ],
+          "answer": "hira.pe",
+          "explain": "ぺ đọc là \"pe\". Là へ thêm dấu ゜ (maru), âm \"he\" thành \"pe\"."
+        },
+        {
+          "code": "q.hira-p.6",
+          "prompt": "Từ \"ぺらぺら\" (trôi chảy) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            }
+          ],
+          "answer": "hira.pe",
+          "explain": "ぺらぺら (trôi chảy) có chữ ぺ, đọc là \"pe\"."
+        },
+        {
+          "code": "q.hira-p.7",
+          "prompt": "Từ \"えんぴつ\" (bút chì) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            }
+          ],
+          "answer": "hira.pi",
+          "explain": "えんぴつ (bút chì) có chữ ぴ, đọc là \"pi\"."
+        },
+        {
+          "code": "q.hira-p.8",
+          "prompt": "Từ \"てんぷら\" (tempura) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            },
+            {
+              "code": "hira.pu",
+              "ch": "ぷ"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            }
+          ],
+          "answer": "hira.pu",
+          "explain": "てんぷら (tempura) có chữ ぷ, đọc là \"pu\"."
+        }
+      ]
+    }
+  ]
+}

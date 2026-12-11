@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-a",
+  "unit": "Hiragana · Nguyên âm",
+  "title": "あ・い・う・え・お",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Nguyên âm: あ い う え お",
+      "chars": [
+        {
+          "code": "hira.a",
+          "ch": "あ",
+          "romaji": "a",
+          "hint": "Nguyên âm a. Đọc như \"a\" trong tiếng Việt.",
+          "example": "あい (tình yêu)"
+        },
+        {
+          "code": "hira.i",
+          "ch": "い",
+          "romaji": "i",
+          "hint": "Nguyên âm i. Đọc như \"i\" trong tiếng Việt, môi kéo ngang nhẹ.",
+          "example": "いえ (ngôi nhà)"
+        },
+        {
+          "code": "hira.u",
+          "ch": "う",
+          "romaji": "u",
+          "hint": "Nguyên âm u. Đọc giống \"u\" nhưng môi không chu tròn, nằm giữa \"u\" và \"ư\".",
+          "example": "うえ (phía trên)"
+        },
+        {
+          "code": "hira.e",
+          "ch": "え",
+          "romaji": "e",
+          "hint": "Nguyên âm e. Đọc gần như \"ê\" trong tiếng Việt.",
+          "example": "え (bức tranh)"
+        },
+        {
+          "code": "hira.o",
+          "ch": "お",
+          "romaji": "o",
+          "hint": "Nguyên âm o. Đọc gần như \"ô\" trong tiếng Việt, môi hơi tròn.",
+          "example": "あおい (màu xanh)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-a.1",
+          "prompt": "Chữ nào đọc là \"o\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            }
+          ],
+          "answer": "hira.o",
+          "explain": "お đọc là \"o\". Nguyên âm o."
+        },
+        {
+          "code": "q.hira-a.2",
+          "prompt": "Chữ nào đọc là \"e\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            },
+            {
+              "code": "hira.i",
+              "ch": "い"
+            }
+          ],
+          "answer": "hira.e",
+          "explain": "え đọc là \"e\". Nguyên âm e."
+        },
+        {
+          "code": "q.hira-a.3",
+          "prompt": "Chữ nào đọc là \"i\"?",
+          "options": [
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.i",
+          "explain": "い đọc là \"i\". Nguyên âm i."
+        },
+        {
+          "code": "q.hira-a.4",
+          "prompt": "Chữ nào đọc là \"a\"?",
+          "options": [
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            }
+          ],
+          "answer": "hira.a",
+          "explain": "あ đọc là \"a\". Nguyên âm a."
+        },
+        {
+          "code": "q.hira-a.5",
+          "prompt": "Chữ nào đọc là \"u\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            },
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            }
+          ],
+          "answer": "hira.u",
+          "explain": "う đọc là \"u\". Nguyên âm u."
+        },
+        {
+          "code": "q.hira-a.6",
+          "prompt": "Từ \"あおい\" (màu xanh) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            }
+          ],
+          "answer": "hira.o",
+          "explain": "あおい (màu xanh) có chữ お, đọc là \"o\"."
+        },
+        {
+          "code": "q.hira-a.7",
+          "prompt": "Từ \"いえ\" (ngôi nhà) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            }
+          ],
+          "answer": "hira.i",
+          "explain": "いえ (ngôi nhà) có chữ い, đọc là \"i\"."
+        },
+        {
+          "code": "q.hira-a.8",
+          "prompt": "Từ \"あい\" (tình yêu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            }
+          ],
+          "answer": "hira.a",
+          "explain": "あい (tình yêu) có chữ あ, đọc là \"a\"."
+        }
+      ]
+    }
+  ]
+}

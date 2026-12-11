@@ -52,36 +52,16 @@ const quizStepSchema = z.object({
   questions: z.array(questionSchema).min(1).max(20),
 });
 
-export const lessonSchema = z
-  .object({
-    schemaVersion: z.literal(1),
-    code: codeSchema,
-    unit: z.string().min(1).max(80),
-    title: z.string().min(1).max(40),
-    steps: z
-      .array(z.discriminatedUnion('kind', [learnStepSchema, quizStepSchema]))
-      .min(1)
-      .max(8),
-  })
-  .superRefine((lesson, ctx) => {
-    for (const [i, step] of lesson.steps.entries()) {
-      if (step.kind !== 'quiz') continue;
-      const known = new Set(
-        lesson.steps.flatMap((s) => (s.kind === 'learn' ? s.chars.map((c) => c.code) : [])),
-      );
-      for (const q of step.questions) {
-        for (const o of q.options) {
-          if (!known.has(o.code)) {
-            ctx.addIssue({
-              code: 'custom',
-              message: `option ${o.code} in ${q.code} is not taught in this lesson`,
-              path: ['steps', i],
-            });
-          }
-        }
-      }
-    }
-  });
+export const lessonSchema = z.object({
+  schemaVersion: z.literal(1),
+  code: codeSchema,
+  unit: z.string().min(1).max(80),
+  title: z.string().min(1).max(40),
+  steps: z
+    .array(z.discriminatedUnion('kind', [learnStepSchema, quizStepSchema]))
+    .min(1)
+    .max(8),
+});
 
 export type Lesson = z.infer<typeof lessonSchema>;
 export type LessonStep = Lesson['steps'][number];

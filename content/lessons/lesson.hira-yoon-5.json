@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-yoon-5",
+  "unit": "Hiragana · Âm ghép",
+  "title": "Âm ghép: じゃ・びゃ・ぴゃ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "じゃ じゅ じょ",
+      "chars": [
+        {
+          "code": "hira.ja",
+          "ch": "じゃ",
+          "romaji": "ja",
+          "hint": "じ + ゃ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh. Không tách thành \"ji-ya\".",
+          "example": "じゃがいも (khoai tây)"
+        },
+        {
+          "code": "hira.ju",
+          "ch": "じゅ",
+          "romaji": "ju",
+          "hint": "じ + ゅ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh. Không tách thành \"ji-yu\".",
+          "example": "じゅぎょう (giờ học)"
+        },
+        {
+          "code": "hira.jo",
+          "ch": "じょ",
+          "romaji": "jo",
+          "hint": "じ + ょ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh. Không tách thành \"ji-yo\".",
+          "example": "じょうず (giỏi)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "びゃ びゅ びょ",
+      "chars": [
+        {
+          "code": "hira.bya",
+          "ch": "びゃ",
+          "romaji": "bya",
+          "hint": "び + ゃ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh. Không tách thành \"bi-ya\".",
+          "example": "さんびゃく (ba trăm)"
+        },
+        {
+          "code": "hira.byu",
+          "ch": "びゅ",
+          "romaji": "byu",
+          "hint": "び + ゅ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.byo",
+          "ch": "びょ",
+          "romaji": "byo",
+          "hint": "び + ょ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh. Không tách thành \"bi-yo\".",
+          "example": "びょういん (bệnh viện)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (3)",
+      "title": "ぴゃ ぴゅ ぴょ",
+      "chars": [
+        {
+          "code": "hira.pya",
+          "ch": "ぴゃ",
+          "romaji": "pya",
+          "hint": "ぴ + ゃ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.pyu",
+          "ch": "ぴゅ",
+          "romaji": "pyu",
+          "hint": "ぴ + ゅ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "hira.pyo",
+          "ch": "ぴょ",
+          "romaji": "pyo",
+          "hint": "ぴ + ょ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-yoon-5.1",
+          "prompt": "Chữ nào đọc là \"jo\"?",
+          "options": [
+            {
+              "code": "hira.ju",
+              "ch": "じゅ"
+            },
+            {
+              "code": "hira.byu",
+              "ch": "びゅ"
+            },
+            {
+              "code": "hira.jo",
+              "ch": "じょ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            }
+          ],
+          "answer": "hira.jo",
+          "explain": "じょ đọc là \"jo\". じ + ょ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.2",
+          "prompt": "Chữ nào đọc là \"pya\"?",
+          "options": [
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            },
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            }
+          ],
+          "answer": "hira.pya",
+          "explain": "ぴゃ đọc là \"pya\". ぴ + ゃ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.3",
+          "prompt": "Chữ nào đọc là \"bya\"?",
+          "options": [
+            {
+              "code": "hira.byo",
+              "ch": "びょ"
+            },
+            {
+              "code": "hira.byu",
+              "ch": "びゅ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            }
+          ],
+          "answer": "hira.bya",
+          "explain": "びゃ đọc là \"bya\". び + ゃ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.4",
+          "prompt": "Chữ nào đọc là \"ja\"?",
+          "options": [
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            },
+            {
+              "code": "hira.ja",
+              "ch": "じゃ"
+            },
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            },
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            }
+          ],
+          "answer": "hira.ja",
+          "explain": "じゃ đọc là \"ja\". じ + ゃ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.5",
+          "prompt": "Chữ nào đọc là \"byo\"?",
+          "options": [
+            {
+              "code": "hira.byo",
+              "ch": "びょ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            },
+            {
+              "code": "hira.byu",
+              "ch": "びゅ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            }
+          ],
+          "answer": "hira.byo",
+          "explain": "びょ đọc là \"byo\". び + ょ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.6",
+          "prompt": "Chữ nào đọc là \"pyu\"?",
+          "options": [
+            {
+              "code": "hira.ju",
+              "ch": "じゅ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            },
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            },
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            }
+          ],
+          "answer": "hira.pyu",
+          "explain": "ぴゅ đọc là \"pyu\". ぴ + ゅ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.7",
+          "prompt": "Chữ nào đọc là \"ju\"?",
+          "options": [
+            {
+              "code": "hira.ja",
+              "ch": "じゃ"
+            },
+            {
+              "code": "hira.ju",
+              "ch": "じゅ"
+            },
+            {
+              "code": "hira.jo",
+              "ch": "じょ"
+            },
+            {
+              "code": "hira.byo",
+              "ch": "びょ"
+            }
+          ],
+          "answer": "hira.ju",
+          "explain": "じゅ đọc là \"ju\". じ + ゅ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.8",
+          "prompt": "Chữ nào đọc là \"pyo\"?",
+          "options": [
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            },
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            }
+          ],
+          "answer": "hira.pyo",
+          "explain": "ぴょ đọc là \"pyo\". ぴ + ょ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.9",
+          "prompt": "Chữ nào đọc là \"byu\"?",
+          "options": [
+            {
+              "code": "hira.byu",
+              "ch": "びゅ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            },
+            {
+              "code": "hira.byo",
+              "ch": "びょ"
+            },
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            }
+          ],
+          "answer": "hira.byu",
+          "explain": "びゅ đọc là \"byu\". び + ゅ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-5.10",
+          "prompt": "Từ \"じゅぎょう\" (giờ học) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            },
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            },
+            {
+              "code": "hira.ju",
+              "ch": "じゅ"
+            },
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            }
+          ],
+          "answer": "hira.ju",
+          "explain": "じゅぎょう (giờ học) có chữ じゅ, đọc là \"ju\"."
+        },
+        {
+          "code": "q.hira-yoon-5.11",
+          "prompt": "Từ \"じょうず\" (giỏi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.pyu",
+              "ch": "ぴゅ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            },
+            {
+              "code": "hira.jo",
+              "ch": "じょ"
+            },
+            {
+              "code": "hira.pya",
+              "ch": "ぴゃ"
+            }
+          ],
+          "answer": "hira.jo",
+          "explain": "じょうず (giỏi) có chữ じょ, đọc là \"jo\"."
+        },
+        {
+          "code": "q.hira-yoon-5.12",
+          "prompt": "Từ \"さんびゃく\" (ba trăm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.byo",
+              "ch": "びょ"
+            },
+            {
+              "code": "hira.jo",
+              "ch": "じょ"
+            },
+            {
+              "code": "hira.byu",
+              "ch": "びゅ"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            }
+          ],
+          "answer": "hira.bya",
+          "explain": "さんびゃく (ba trăm) có chữ びゃ, đọc là \"bya\"."
+        }
+      ]
+    }
+  ]
+}

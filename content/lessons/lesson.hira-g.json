@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-g",
+  "unit": "Hiragana · Âm đục hàng G",
+  "title": "が・ぎ・ぐ・げ・ご",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng G: が ぎ ぐ げ ご",
+      "chars": [
+        {
+          "code": "hira.ga",
+          "ch": "が",
+          "romaji": "ga",
+          "hint": "Là か thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\". Đọc gần như \"ga\" trong tiếng Việt.",
+          "example": "がくせい (học sinh)"
+        },
+        {
+          "code": "hira.gi",
+          "ch": "ぎ",
+          "romaji": "gi",
+          "hint": "Là き thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\". Đọc gần như \"ghi\" trong tiếng Việt.",
+          "example": "ぎんこう (ngân hàng)"
+        },
+        {
+          "code": "hira.gu",
+          "ch": "ぐ",
+          "romaji": "gu",
+          "hint": "Là く thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\". Đọc gần như \"gu\" trong tiếng Việt.",
+          "example": "かぐ (đồ nội thất)"
+        },
+        {
+          "code": "hira.ge",
+          "ch": "げ",
+          "romaji": "ge",
+          "hint": "Là け thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\". Đọc gần như \"ghê\" trong tiếng Việt.",
+          "example": "げんき (khỏe mạnh)"
+        },
+        {
+          "code": "hira.go",
+          "ch": "ご",
+          "romaji": "go",
+          "hint": "Là こ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\". Đọc gần như \"gô\" trong tiếng Việt.",
+          "example": "ごはん (cơm)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-g.1",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            }
+          ],
+          "answer": "hira.ga",
+          "explain": "が đọc là \"ga\". Là か thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.hira-g.2",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            }
+          ],
+          "answer": "hira.ge",
+          "explain": "げ đọc là \"ge\". Là け thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.hira-g.3",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            }
+          ],
+          "answer": "hira.go",
+          "explain": "ご đọc là \"go\". Là こ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.hira-g.4",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            }
+          ],
+          "answer": "hira.gi",
+          "explain": "ぎ đọc là \"gi\". Là き thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.hira-g.5",
+          "prompt": "Chữ nào đọc là \"gu\"?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            }
+          ],
+          "answer": "hira.gu",
+          "explain": "ぐ đọc là \"gu\". Là く thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\"."
+        },
+        {
+          "code": "q.hira-g.6",
+          "prompt": "Từ \"がくせい\" (học sinh) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            }
+          ],
+          "answer": "hira.ga",
+          "explain": "がくせい (học sinh) có chữ が, đọc là \"ga\"."
+        },
+        {
+          "code": "q.hira-g.7",
+          "prompt": "Từ \"ぎんこう\" (ngân hàng) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            },
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            }
+          ],
+          "answer": "hira.gi",
+          "explain": "ぎんこう (ngân hàng) có chữ ぎ, đọc là \"gi\"."
+        },
+        {
+          "code": "q.hira-g.8",
+          "prompt": "Từ \"げんき\" (khỏe mạnh) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            }
+          ],
+          "answer": "hira.ge",
+          "explain": "げんき (khỏe mạnh) có chữ げ, đọc là \"ge\"."
+        }
+      ]
+    }
+  ]
+}

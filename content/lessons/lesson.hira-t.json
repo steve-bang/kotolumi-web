@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-t",
+  "unit": "Hiragana · Hàng T",
+  "title": "た・ち・つ・て・と",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng T: た ち つ て と",
+      "chars": [
+        {
+          "code": "hira.ta",
+          "ch": "た",
+          "romaji": "ta",
+          "hint": "Phụ âm t ghép với nguyên âm a. Đọc gần như \"ta\" trong tiếng Việt.",
+          "example": "たまご (quả trứng)"
+        },
+        {
+          "code": "hira.chi",
+          "ch": "ち",
+          "romaji": "chi",
+          "hint": "Đọc là \"chi\", gần như \"chi\" trong tiếng Việt. Không đọc là \"ti\".",
+          "example": "ちず (bản đồ)"
+        },
+        {
+          "code": "hira.tsu",
+          "ch": "つ",
+          "romaji": "tsu",
+          "hint": "Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn.",
+          "example": "つくえ (cái bàn)"
+        },
+        {
+          "code": "hira.te",
+          "ch": "て",
+          "romaji": "te",
+          "hint": "Phụ âm t ghép với nguyên âm e. Đọc gần như \"tê\" trong tiếng Việt.",
+          "example": "て (bàn tay)"
+        },
+        {
+          "code": "hira.to",
+          "ch": "と",
+          "romaji": "to",
+          "hint": "Phụ âm t ghép với nguyên âm o. Đọc gần như \"tô\" trong tiếng Việt.",
+          "example": "とり (con chim)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-t.1",
+          "prompt": "Chữ nào đọc là \"chi\"?",
+          "options": [
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            }
+          ],
+          "answer": "hira.chi",
+          "explain": "ち đọc là \"chi\". Đọc là \"chi\", gần như \"chi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.hira-t.2",
+          "prompt": "Chữ nào đọc là \"ta\"?",
+          "options": [
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.ta",
+          "explain": "た đọc là \"ta\". Phụ âm t ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-t.3",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.to",
+          "explain": "と đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-t.4",
+          "prompt": "Chữ nào đọc là \"te\"?",
+          "options": [
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.te",
+          "explain": "て đọc là \"te\". Phụ âm t ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-t.5",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            }
+          ],
+          "answer": "hira.tsu",
+          "explain": "つ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.hira-t.6",
+          "prompt": "Từ \"て\" (bàn tay) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.te",
+          "explain": "て (bàn tay) có chữ て, đọc là \"te\"."
+        },
+        {
+          "code": "q.hira-t.7",
+          "prompt": "Từ \"つくえ\" (cái bàn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.tsu",
+          "explain": "つくえ (cái bàn) có chữ つ, đọc là \"tsu\"."
+        }
+      ]
+    }
+  ]
+}

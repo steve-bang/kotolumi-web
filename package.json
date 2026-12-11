@@ -15,7 +15,7 @@
     "content:build": "tsx scripts/build-content.ts",
     "predev": "npm run content:build",
     "prebuild": "npm run content:build",
-    "test:e2e": "NEXT_PUBLIC_USE_EMULATOR=true NEXT_PUBLIC_CONFIG_OVERRIDES='{\"feature.backup\":true,\"feature.real_life\":true,\"real_life.unlock_all\":true}' npm run build && firebase emulators:exec --only auth,firestore,hosting --project demo-kotolumi \"playwright test\""
+    "test:e2e": "CONTENT_DIR=tests/fixtures/content NEXT_PUBLIC_USE_EMULATOR=true NEXT_PUBLIC_CONFIG_OVERRIDES='{\"feature.backup\":true,\"feature.real_life\":true,\"real_life.unlock_all\":true}' npm run build && firebase emulators:exec --only auth,firestore,hosting --project demo-kotolumi \"playwright test\""
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.1",

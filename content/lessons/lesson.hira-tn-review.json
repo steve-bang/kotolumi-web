@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-tn-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập hàng T và N",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-tn-review.1",
+          "prompt": "Chữ nào đọc là \"nu\"?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.no",
+              "ch": "の"
+            }
+          ],
+          "answer": "hira.nu",
+          "explain": "ぬ đọc là \"nu\". Phụ âm n ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-tn-review.2",
+          "prompt": "Chữ nào đọc là \"ne\"?",
+          "options": [
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.ne",
+          "explain": "ね đọc là \"ne\". Phụ âm n ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-tn-review.3",
+          "prompt": "Chữ nào đọc là \"na\"?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.na",
+              "ch": "な"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.na",
+          "explain": "な đọc là \"na\". Phụ âm n ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-tn-review.4",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.to",
+          "explain": "と đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-tn-review.5",
+          "prompt": "Chữ nào đọc là \"ta\"?",
+          "options": [
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.na",
+              "ch": "な"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.ta",
+          "explain": "た đọc là \"ta\". Phụ âm t ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-tn-review.6",
+          "prompt": "Chữ nào đọc là \"te\"?",
+          "options": [
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.te",
+          "explain": "て đọc là \"te\". Phụ âm t ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-tn-review.7",
+          "prompt": "Chữ nào đọc là \"chi\"?",
+          "options": [
+            {
+              "code": "hira.na",
+              "ch": "な"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            }
+          ],
+          "answer": "hira.chi",
+          "explain": "ち đọc là \"chi\". Đọc là \"chi\", gần như \"chi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.hira-tn-review.8",
+          "prompt": "Chữ nào đọc là \"no\"?",
+          "options": [
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.na",
+              "ch": "な"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            }
+          ],
+          "answer": "hira.no",
+          "explain": "の đọc là \"no\". Phụ âm n ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-tn-review.9",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            }
+          ],
+          "answer": "hira.tsu",
+          "explain": "つ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.hira-tn-review.10",
+          "prompt": "Chữ nào đọc là \"ni\"?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            }
+          ],
+          "answer": "hira.ni",
+          "explain": "に đọc là \"ni\". Phụ âm n ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-tn-review.11",
+          "prompt": "Từ \"ねこ\" (con mèo) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            }
+          ],
+          "answer": "hira.ne",
+          "explain": "ねこ (con mèo) có chữ ね, đọc là \"ne\"."
+        },
+        {
+          "code": "q.hira-tn-review.12",
+          "prompt": "Từ \"て\" (bàn tay) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.na",
+              "ch": "な"
+            }
+          ],
+          "answer": "hira.te",
+          "explain": "て (bàn tay) có chữ て, đọc là \"te\"."
+        },
+        {
+          "code": "q.hira-tn-review.13",
+          "prompt": "Từ \"にく\" (thịt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            }
+          ],
+          "answer": "hira.ni",
+          "explain": "にく (thịt) có chữ に, đọc là \"ni\"."
+        }
+      ]
+    }
+  ]
+}

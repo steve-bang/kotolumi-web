@@ -12,7 +12,7 @@ import {
 } from './lesson-machine';
 
 const lesson = lessonSchema.parse(
-  JSON.parse(readFileSync('content/lessons/lesson.hira-k.json', 'utf8')),
+  JSON.parse(readFileSync('tests/fixtures/content/lessons/lesson.hira-k.json', 'utf8')),
 );
 const run = (actions: LessonAction[], from: LessonState = initialState()) =>
   actions.reduce((s, a) => lessonReducer(lesson, s, a), from);

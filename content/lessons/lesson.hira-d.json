@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-d",
+  "unit": "Hiragana · Âm đục hàng D",
+  "title": "だ・で・ど",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng D: だ で ど",
+      "chars": [
+        {
+          "code": "hira.da",
+          "ch": "だ",
+          "romaji": "da",
+          "hint": "Là た thêm dấu ゛ (tenten), âm \"ta\" thành \"da\". Đọc gần như \"đa\" trong tiếng Việt.",
+          "example": "だいがく (đại học)"
+        },
+        {
+          "code": "hira.de",
+          "ch": "で",
+          "romaji": "de",
+          "hint": "Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\". Đọc gần như \"đê\" trong tiếng Việt.",
+          "example": "でんわ (điện thoại)"
+        },
+        {
+          "code": "hira.do",
+          "ch": "ど",
+          "romaji": "do",
+          "hint": "Là と thêm dấu ゛ (tenten), âm \"to\" thành \"do\". Đọc gần như \"đô\" trong tiếng Việt.",
+          "example": "どうぶつ (động vật)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-d.1",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.de",
+          "explain": "で đọc là \"de\". Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.hira-d.2",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.da",
+          "explain": "だ đọc là \"da\". Là た thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.hira-d.3",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            }
+          ],
+          "answer": "hira.do",
+          "explain": "ど đọc là \"do\". Là と thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.hira-d.4",
+          "prompt": "Từ \"だいがく\" (đại học) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            }
+          ],
+          "answer": "hira.da",
+          "explain": "だいがく (đại học) có chữ だ, đọc là \"da\"."
+        },
+        {
+          "code": "q.hira-d.5",
+          "prompt": "Từ \"でんわ\" (điện thoại) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.de",
+          "explain": "でんわ (điện thoại) có chữ で, đọc là \"de\"."
+        }
+      ]
+    }
+  ]
+}

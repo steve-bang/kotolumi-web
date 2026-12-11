@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-hm-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập hàng H và M",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-hm-review.1",
+          "prompt": "Chữ nào đọc là \"mo\"?",
+          "options": [
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            }
+          ],
+          "answer": "hira.mo",
+          "explain": "も đọc là \"mo\". Phụ âm m ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-hm-review.2",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.ha",
+          "explain": "は đọc là \"ha\". Phụ âm h ghép với nguyên âm a, đọc \"ha\"."
+        },
+        {
+          "code": "q.hira-hm-review.3",
+          "prompt": "Chữ nào đọc là \"ma\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            }
+          ],
+          "answer": "hira.ma",
+          "explain": "ま đọc là \"ma\". Phụ âm m ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-hm-review.4",
+          "prompt": "Chữ nào đọc là \"fu\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            }
+          ],
+          "answer": "hira.fu",
+          "explain": "ふ đọc là \"fu\". Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới."
+        },
+        {
+          "code": "q.hira-hm-review.5",
+          "prompt": "Chữ nào đọc là \"mi\"?",
+          "options": [
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            }
+          ],
+          "answer": "hira.mi",
+          "explain": "み đọc là \"mi\". Phụ âm m ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-hm-review.6",
+          "prompt": "Chữ nào đọc là \"ho\"?",
+          "options": [
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            }
+          ],
+          "answer": "hira.ho",
+          "explain": "ほ đọc là \"ho\". Phụ âm h ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-hm-review.7",
+          "prompt": "Chữ nào đọc là \"mu\"?",
+          "options": [
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            }
+          ],
+          "answer": "hira.mu",
+          "explain": "む đọc là \"mu\". Phụ âm m ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-hm-review.8",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            }
+          ],
+          "answer": "hira.me",
+          "explain": "め đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-hm-review.9",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            }
+          ],
+          "answer": "hira.he",
+          "explain": "へ đọc là \"he\". Phụ âm h ghép với nguyên âm e, đọc \"hê\"."
+        },
+        {
+          "code": "q.hira-hm-review.10",
+          "prompt": "Chữ nào đọc là \"hi\"?",
+          "options": [
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            }
+          ],
+          "answer": "hira.hi",
+          "explain": "ひ đọc là \"hi\". Phụ âm h ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-hm-review.11",
+          "prompt": "Từ \"むし\" (côn trùng) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            }
+          ],
+          "answer": "hira.mu",
+          "explain": "むし (côn trùng) có chữ む, đọc là \"mu\"."
+        },
+        {
+          "code": "q.hira-hm-review.12",
+          "prompt": "Từ \"ふね\" (con thuyền) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.fu",
+          "explain": "ふね (con thuyền) có chữ ふ, đọc là \"fu\"."
+        },
+        {
+          "code": "q.hira-hm-review.13",
+          "prompt": "Từ \"はな\" (bông hoa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.ha",
+          "explain": "はな (bông hoa) có chữ は, đọc là \"ha\"."
+        }
+      ]
+    }
+  ]
+}

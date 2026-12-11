@@ -110,6 +110,43 @@ function parseRoadmap(json: string, lessons: Lesson[]): Roadmap {
   return roadmap;
 }
 
+/**
+ * Quiz options must be characters the learner has met: taught by this lesson or by one earlier on
+ * the roadmap. The glyph shown on an option must be the glyph the lesson taught under that code.
+ */
+function checkQuizOptions(lessons: Lesson[], roadmap: Roadmap) {
+  const byCode = new Map(lessons.map((l) => [l.code, l]));
+  const taught = new Map<string, string>(); // char code -> glyph
+  for (const phase of roadmap.phases) {
+    for (const unit of phase.units) {
+      for (const entry of unit.lessons) {
+        const lesson = byCode.get(entry.code);
+        if (!lesson) continue;
+        for (const step of lesson.steps) {
+          if (step.kind === 'learn') for (const c of step.chars) taught.set(c.code, c.ch);
+        }
+        for (const step of lesson.steps) {
+          if (step.kind !== 'quiz') continue;
+          for (const q of step.questions) {
+            for (const o of q.options) {
+              if (!taught.has(o.code)) {
+                throw new Error(
+                  `Lesson ${lesson.code}: option ${o.code} in ${q.code} is not taught in this or an earlier lesson`,
+                );
+              }
+              if (taught.get(o.code) !== o.ch) {
+                throw new Error(
+                  `Lesson ${lesson.code}: option ${o.code} in ${q.code} shows "${o.ch}" but the lesson taught "${taught.get(o.code)}"`,
+                );
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
 function buildCharIndex(lessons: Lesson[], groups: RealLifeGroup[]): CharIndex {
   const chars: CharIndex['chars'] = {};
   for (const lesson of lessons) {
@@ -151,6 +188,7 @@ function buildCharIndex(lessons: Lesson[], groups: RealLifeGroup[]): CharIndex {
 export function buildContent(raw: RawContent): BuiltFile[] {
   const lessons = parseLessons(raw.lessons);
   const roadmap = parseRoadmap(raw.roadmap, lessons);
+  checkQuizOptions(lessons, roadmap);
   const groups = parseRealLife(raw.realLife ?? []);
 
   const lessonBodies = lessons.map((lesson) => ({ lesson, body: JSON.stringify(lesson) }));

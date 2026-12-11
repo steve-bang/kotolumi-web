@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-db-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập hàng D và B",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-db-review.1",
+          "prompt": "Chữ nào đọc là \"bu\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.bu",
+          "explain": "ぶ đọc là \"bu\". Là ふ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\"."
+        },
+        {
+          "code": "q.hira-db-review.2",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            }
+          ],
+          "answer": "hira.de",
+          "explain": "で đọc là \"de\". Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.hira-db-review.3",
+          "prompt": "Chữ nào đọc là \"bo\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            }
+          ],
+          "answer": "hira.bo",
+          "explain": "ぼ đọc là \"bo\". Là ほ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\"."
+        },
+        {
+          "code": "q.hira-db-review.4",
+          "prompt": "Chữ nào đọc là \"bi\"?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.bi",
+          "explain": "び đọc là \"bi\". Là ひ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\"."
+        },
+        {
+          "code": "q.hira-db-review.5",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            }
+          ],
+          "answer": "hira.do",
+          "explain": "ど đọc là \"do\". Là と thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.hira-db-review.6",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            }
+          ],
+          "answer": "hira.be",
+          "explain": "べ đọc là \"be\". Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.hira-db-review.7",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.da",
+          "explain": "だ đọc là \"da\". Là た thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.hira-db-review.8",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.ba",
+          "explain": "ば đọc là \"ba\". Là は thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.hira-db-review.9",
+          "prompt": "Từ \"ばん\" (buổi tối) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.ba",
+          "explain": "ばん (buổi tối) có chữ ば, đọc là \"ba\"."
+        },
+        {
+          "code": "q.hira-db-review.10",
+          "prompt": "Từ \"かびん\" (bình hoa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.bi",
+          "explain": "かびん (bình hoa) có chữ び, đọc là \"bi\"."
+        },
+        {
+          "code": "q.hira-db-review.11",
+          "prompt": "Từ \"どうぶつ\" (động vật) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.do",
+          "explain": "どうぶつ (động vật) có chữ ど, đọc là \"do\"."
+        }
+      ]
+    }
+  ]
+}

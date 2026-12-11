@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-s",
+  "unit": "Hiragana · Hàng S",
+  "title": "さ・し・す・せ・そ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng S: さ し す せ そ",
+      "chars": [
+        {
+          "code": "hira.sa",
+          "ch": "さ",
+          "romaji": "sa",
+          "hint": "Phụ âm s ghép với nguyên âm a. Đọc gần như \"sa\" trong tiếng Việt.",
+          "example": "さかな (con cá)"
+        },
+        {
+          "code": "hira.shi",
+          "ch": "し",
+          "romaji": "shi",
+          "hint": "Đọc là \"shi\", gần như \"xi\" trong tiếng Việt. Không đọc là \"si\".",
+          "example": "しお (muối)"
+        },
+        {
+          "code": "hira.su",
+          "ch": "す",
+          "romaji": "su",
+          "hint": "Phụ âm s ghép với nguyên âm u. Đọc gần \"su\" nhưng môi không chu tròn.",
+          "example": "すし (sushi)"
+        },
+        {
+          "code": "hira.se",
+          "ch": "せ",
+          "romaji": "se",
+          "hint": "Phụ âm s ghép với nguyên âm e. Đọc gần như \"xê\" trong tiếng Việt.",
+          "example": "せかい (thế giới)"
+        },
+        {
+          "code": "hira.so",
+          "ch": "そ",
+          "romaji": "so",
+          "hint": "Phụ âm s ghép với nguyên âm o. Đọc gần như \"xô\" trong tiếng Việt.",
+          "example": "そら (bầu trời)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-s.1",
+          "prompt": "Chữ nào đọc là \"su\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.su",
+          "explain": "す đọc là \"su\". Phụ âm s ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-s.2",
+          "prompt": "Chữ nào đọc là \"se\"?",
+          "options": [
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.se",
+          "explain": "せ đọc là \"se\". Phụ âm s ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-s.3",
+          "prompt": "Chữ nào đọc là \"sa\"?",
+          "options": [
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.sa",
+          "explain": "さ đọc là \"sa\". Phụ âm s ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-s.4",
+          "prompt": "Chữ nào đọc là \"so\"?",
+          "options": [
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            }
+          ],
+          "answer": "hira.so",
+          "explain": "そ đọc là \"so\". Phụ âm s ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-s.5",
+          "prompt": "Chữ nào đọc là \"shi\"?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.shi",
+          "explain": "し đọc là \"shi\". Đọc là \"shi\", gần như \"xi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.hira-s.6",
+          "prompt": "Từ \"すし\" (sushi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            }
+          ],
+          "answer": "hira.su",
+          "explain": "すし (sushi) có chữ す, đọc là \"su\"."
+        },
+        {
+          "code": "q.hira-s.7",
+          "prompt": "Từ \"せかい\" (thế giới) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.se",
+          "explain": "せかい (thế giới) có chữ せ, đọc là \"se\"."
+        },
+        {
+          "code": "q.hira-s.8",
+          "prompt": "Từ \"しお\" (muối) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.shi",
+          "explain": "しお (muối) có chữ し, đọc là \"shi\"."
+        }
+      ]
+    }
+  ]
+}

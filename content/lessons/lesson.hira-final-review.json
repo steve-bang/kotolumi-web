@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-final-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập toàn bộ Hiragana",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-final-review.1",
+          "prompt": "Chữ nào đọc là \"sha\"?",
+          "options": [
+            {
+              "code": "hira.sha",
+              "ch": "しゃ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.sho",
+              "ch": "しょ"
+            },
+            {
+              "code": "hira.shu",
+              "ch": "しゅ"
+            }
+          ],
+          "answer": "hira.sha",
+          "explain": "しゃ đọc là \"sha\". し + ゃ nhỏ thành một âm \"sha\", đọc liền một nhịp, gần như \"xia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-final-review.2",
+          "prompt": "Chữ nào đọc là \"pe\"?",
+          "options": [
+            {
+              "code": "hira.nyo",
+              "ch": "にょ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            }
+          ],
+          "answer": "hira.pe",
+          "explain": "ぺ đọc là \"pe\". Là へ thêm dấu ゜ (maru), âm \"he\" thành \"pe\"."
+        },
+        {
+          "code": "q.hira-final-review.3",
+          "prompt": "Chữ nào đọc là \"e\"?",
+          "options": [
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            },
+            {
+              "code": "hira.bya",
+              "ch": "びゃ"
+            }
+          ],
+          "answer": "hira.e",
+          "explain": "え đọc là \"e\". Nguyên âm e."
+        },
+        {
+          "code": "q.hira-final-review.4",
+          "prompt": "Chữ nào đọc là \"so\"?",
+          "options": [
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.n",
+              "ch": "ん"
+            }
+          ],
+          "answer": "hira.so",
+          "explain": "そ đọc là \"so\". Phụ âm s ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-final-review.5",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            }
+          ],
+          "answer": "hira.ya",
+          "explain": "や đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-final-review.6",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.pyo",
+              "ch": "ぴょ"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            }
+          ],
+          "answer": "hira.to",
+          "explain": "と đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-final-review.7",
+          "prompt": "Chữ nào đọc là \"wo\" (đọc như \"o\")?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.wo",
+              "ch": "を"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.zu",
+              "ch": "ず"
+            }
+          ],
+          "answer": "hira.wo",
+          "explain": "を đọc là \"o\" (ghi là \"wo\"), giống お. Chỉ dùng làm trợ từ."
+        },
+        {
+          "code": "q.hira-final-review.8",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            }
+          ],
+          "answer": "hira.ge",
+          "explain": "げ đọc là \"ge\". Là け thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.hira-final-review.9",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.kyu",
+              "ch": "きゅ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            }
+          ],
+          "answer": "hira.za",
+          "explain": "ざ đọc là \"za\". Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.hira-final-review.10",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            }
+          ],
+          "answer": "hira.ha",
+          "explain": "は đọc là \"ha\". Phụ âm h ghép với nguyên âm a, đọc \"ha\"."
+        },
+        {
+          "code": "q.hira-final-review.11",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            }
+          ],
+          "answer": "hira.de",
+          "explain": "で đọc là \"de\". Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.hira-final-review.12",
+          "prompt": "Chữ nào đọc là \"ne\"?",
+          "options": [
+            {
+              "code": "hira.wa",
+              "ch": "わ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.nyu",
+              "ch": "にゅ"
+            }
+          ],
+          "answer": "hira.ne",
+          "explain": "ね đọc là \"ne\". Phụ âm n ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-final-review.13",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            }
+          ],
+          "answer": "hira.be",
+          "explain": "べ đọc là \"be\". Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.hira-final-review.14",
+          "prompt": "Chữ nào đọc là \"ki\"?",
+          "options": [
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            }
+          ],
+          "answer": "hira.ki",
+          "explain": "き đọc là \"ki\". Phụ âm k ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-final-review.15",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            }
+          ],
+          "answer": "hira.me",
+          "explain": "め đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-final-review.16",
+          "prompt": "Chữ nào đọc là \"kyo\"?",
+          "options": [
+            {
+              "code": "hira.kyo",
+              "ch": "きょ"
+            },
+            {
+              "code": "hira.kya",
+              "ch": "きゃ"
+            },
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            },
+            {
+              "code": "hira.kyu",
+              "ch": "きゅ"
+            }
+          ],
+          "answer": "hira.kyo",
+          "explain": "きょ đọc là \"kyo\". き + ょ nhỏ thành một âm \"kyo\", đọc liền một nhịp, gần như \"kiô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-final-review.17",
+          "prompt": "Chữ nào đọc là \"re\"?",
+          "options": [
+            {
+              "code": "hira.kyo",
+              "ch": "きょ"
+            },
+            {
+              "code": "hira.wa",
+              "ch": "わ"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.ne",
+              "ch": "ね"
+            }
+          ],
+          "answer": "hira.re",
+          "explain": "れ đọc là \"re\". Phụ âm r ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-final-review.18",
+          "prompt": "Từ \"ぎゃく\" (ngược lại) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.gyo",
+              "ch": "ぎょ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            }
+          ],
+          "answer": "hira.gya",
+          "explain": "ぎゃく (ngược lại) có chữ ぎゃ, đọc là \"gya\"."
+        },
+        {
+          "code": "q.hira-final-review.19",
+          "prompt": "Từ \"ちょきん\" (tiết kiệm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.cho",
+              "ch": "ちょ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.chu",
+              "ch": "ちゅ"
+            },
+            {
+              "code": "hira.cha",
+              "ch": "ちゃ"
+            }
+          ],
+          "answer": "hira.cho",
+          "explain": "ちょきん (tiết kiệm) có chữ ちょ, đọc là \"cho\"."
+        },
+        {
+          "code": "q.hira-final-review.20",
+          "prompt": "Từ \"にく\" (thịt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.ni",
+          "explain": "にく (thịt) có chữ に, đọc là \"ni\"."
+        }
+      ]
+    }
+  ]
+}

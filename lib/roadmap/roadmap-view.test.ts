@@ -4,7 +4,7 @@ import { roadmapSchema, type Roadmap } from '@/lib/content/schema';
 import type { Progress } from '@/lib/repo';
 import { buildRoadmapView, lessonAfter } from './roadmap-view';
 
-const base = roadmapSchema.parse(JSON.parse(readFileSync('content/roadmap.json', 'utf8')));
+const base = roadmapSchema.parse(JSON.parse(readFileSync('tests/fixtures/content/roadmap.json', 'utf8')));
 const doneAt = { toDate: () => new Date('2026-12-10') };
 const done = (): Progress => ({ stepIndex: 0, completedAt: doneAt });
 const started = (stepIndex: number): Progress => ({ stepIndex });

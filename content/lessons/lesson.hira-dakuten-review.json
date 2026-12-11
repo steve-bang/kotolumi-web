@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-dakuten-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập âm đục và bán đục",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-dakuten-review.1",
+          "prompt": "Chữ nào đọc là \"pu\"?",
+          "options": [
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.pu",
+              "ch": "ぷ"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            }
+          ],
+          "answer": "hira.pu",
+          "explain": "ぷ đọc là \"pu\". Là ふ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.2",
+          "prompt": "Chữ nào đọc là \"ze\"?",
+          "options": [
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            },
+            {
+              "code": "hira.ze",
+              "ch": "ぜ"
+            }
+          ],
+          "answer": "hira.ze",
+          "explain": "ぜ đọc là \"ze\". Là せ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.3",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.za",
+          "explain": "ざ đọc là \"za\". Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.4",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.de",
+          "explain": "で đọc là \"de\". Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.5",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            }
+          ],
+          "answer": "hira.zo",
+          "explain": "ぞ đọc là \"zo\". Là そ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.6",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.da",
+              "ch": "だ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.da",
+          "explain": "だ đọc là \"da\". Là た thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.7",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            }
+          ],
+          "answer": "hira.gi",
+          "explain": "ぎ đọc là \"gi\". Là き thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.8",
+          "prompt": "Chữ nào đọc là \"po\"?",
+          "options": [
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            }
+          ],
+          "answer": "hira.po",
+          "explain": "ぽ đọc là \"po\". Là ほ thêm dấu ゜ (maru), âm \"ho\" thành \"po\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.9",
+          "prompt": "Chữ nào đọc là \"bi\"?",
+          "options": [
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.bi",
+          "explain": "び đọc là \"bi\". Là ひ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.10",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.do",
+              "ch": "ど"
+            },
+            {
+              "code": "hira.po",
+              "ch": "ぽ"
+            }
+          ],
+          "answer": "hira.do",
+          "explain": "ど đọc là \"do\". Là と thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.11",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "hira.ji",
+              "ch": "じ"
+            },
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.go",
+              "ch": "ご"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            }
+          ],
+          "answer": "hira.go",
+          "explain": "ご đọc là \"go\". Là こ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.12",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            }
+          ],
+          "answer": "hira.be",
+          "explain": "べ đọc là \"be\". Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.13",
+          "prompt": "Chữ nào đọc là \"pe\"?",
+          "options": [
+            {
+              "code": "hira.pe",
+              "ch": "ぺ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            }
+          ],
+          "answer": "hira.pe",
+          "explain": "ぺ đọc là \"pe\". Là へ thêm dấu ゜ (maru), âm \"he\" thành \"pe\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.14",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "hira.ge",
+              "ch": "げ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.pa",
+              "ch": "ぱ"
+            }
+          ],
+          "answer": "hira.ba",
+          "explain": "ば đọc là \"ba\". Là は thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.15",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.gi",
+              "ch": "ぎ"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            }
+          ],
+          "answer": "hira.ga",
+          "explain": "が đọc là \"ga\". Là か thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.16",
+          "prompt": "Chữ nào đọc là \"gu\"?",
+          "options": [
+            {
+              "code": "hira.zo",
+              "ch": "ぞ"
+            },
+            {
+              "code": "hira.gu",
+              "ch": "ぐ"
+            },
+            {
+              "code": "hira.de",
+              "ch": "で"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            }
+          ],
+          "answer": "hira.gu",
+          "explain": "ぐ đọc là \"gu\". Là く thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.17",
+          "prompt": "Từ \"ざぶとん\" (đệm ngồi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            },
+            {
+              "code": "hira.za",
+              "ch": "ざ"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.za",
+          "explain": "ざぶとん (đệm ngồi) có chữ ざ, đọc là \"za\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.18",
+          "prompt": "Từ \"ぶた\" (con lợn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.fu",
+              "ch": "ふ"
+            },
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.pu",
+              "ch": "ぷ"
+            }
+          ],
+          "answer": "hira.bu",
+          "explain": "ぶた (con lợn) có chữ ぶ, đọc là \"bu\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.19",
+          "prompt": "Từ \"かびん\" (bình hoa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.ga",
+              "ch": "が"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            }
+          ],
+          "answer": "hira.bi",
+          "explain": "かびん (bình hoa) có chữ び, đọc là \"bi\"."
+        },
+        {
+          "code": "q.hira-dakuten-review.20",
+          "prompt": "Từ \"えんぴつ\" (bút chì) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.pi",
+              "ch": "ぴ"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            }
+          ],
+          "answer": "hira.pi",
+          "explain": "えんぴつ (bút chì) có chữ ぴ, đọc là \"pi\"."
+        }
+      ]
+    }
+  ]
+}

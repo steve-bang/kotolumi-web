@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-yoon-4",
+  "unit": "Hiragana · Âm ghép",
+  "title": "Âm ghép: りゃ・ぎゃ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "りゃ りゅ りょ",
+      "chars": [
+        {
+          "code": "hira.rya",
+          "ch": "りゃ",
+          "romaji": "rya",
+          "hint": "り + ゃ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh. Không tách thành \"ri-ya\".",
+          "example": "りゃく (viết tắt)"
+        },
+        {
+          "code": "hira.ryu",
+          "ch": "りゅ",
+          "romaji": "ryu",
+          "hint": "り + ゅ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh. Không tách thành \"ri-yu\".",
+          "example": "りゅうがく (du học)"
+        },
+        {
+          "code": "hira.ryo",
+          "ch": "りょ",
+          "romaji": "ryo",
+          "hint": "り + ょ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh. Không tách thành \"ri-yo\".",
+          "example": "りょこう (du lịch)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "ぎゃ ぎゅ ぎょ",
+      "chars": [
+        {
+          "code": "hira.gya",
+          "ch": "ぎゃ",
+          "romaji": "gya",
+          "hint": "ぎ + ゃ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh. Không tách thành \"gi-ya\".",
+          "example": "ぎゃく (ngược lại)"
+        },
+        {
+          "code": "hira.gyu",
+          "ch": "ぎゅ",
+          "romaji": "gyu",
+          "hint": "ぎ + ゅ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh. Không tách thành \"gi-yu\".",
+          "example": "ぎゅうにく (thịt bò)"
+        },
+        {
+          "code": "hira.gyo",
+          "ch": "ぎょ",
+          "romaji": "gyo",
+          "hint": "ぎ + ょ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh. Không tách thành \"gi-yo\".",
+          "example": "ぎょうざ (há cảo)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-yoon-4.1",
+          "prompt": "Chữ nào đọc là \"rya\"?",
+          "options": [
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.ryo",
+              "ch": "りょ"
+            }
+          ],
+          "answer": "hira.rya",
+          "explain": "りゃ đọc là \"rya\". り + ゃ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.2",
+          "prompt": "Chữ nào đọc là \"ryo\"?",
+          "options": [
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.ryo",
+              "ch": "りょ"
+            },
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            }
+          ],
+          "answer": "hira.ryo",
+          "explain": "りょ đọc là \"ryo\". り + ょ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.3",
+          "prompt": "Chữ nào đọc là \"gyu\"?",
+          "options": [
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.gyo",
+              "ch": "ぎょ"
+            }
+          ],
+          "answer": "hira.gyu",
+          "explain": "ぎゅ đọc là \"gyu\". ぎ + ゅ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.4",
+          "prompt": "Chữ nào đọc là \"ryu\"?",
+          "options": [
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.ryo",
+              "ch": "りょ"
+            }
+          ],
+          "answer": "hira.ryu",
+          "explain": "りゅ đọc là \"ryu\". り + ゅ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.5",
+          "prompt": "Chữ nào đọc là \"gyo\"?",
+          "options": [
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.gyo",
+              "ch": "ぎょ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            }
+          ],
+          "answer": "hira.gyo",
+          "explain": "ぎょ đọc là \"gyo\". ぎ + ょ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.6",
+          "prompt": "Chữ nào đọc là \"gya\"?",
+          "options": [
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.gyo",
+              "ch": "ぎょ"
+            },
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            }
+          ],
+          "answer": "hira.gya",
+          "explain": "ぎゃ đọc là \"gya\". ぎ + ゃ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yoon-4.7",
+          "prompt": "Từ \"りゃく\" (viết tắt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.ryo",
+              "ch": "りょ"
+            }
+          ],
+          "answer": "hira.rya",
+          "explain": "りゃく (viết tắt) có chữ りゃ, đọc là \"rya\"."
+        },
+        {
+          "code": "q.hira-yoon-4.8",
+          "prompt": "Từ \"ぎゅうにく\" (thịt bò) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.gya",
+              "ch": "ぎゃ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.gyo",
+              "ch": "ぎょ"
+            }
+          ],
+          "answer": "hira.gyu",
+          "explain": "ぎゅうにく (thịt bò) có chữ ぎゅ, đọc là \"gyu\"."
+        },
+        {
+          "code": "q.hira-yoon-4.9",
+          "prompt": "Từ \"りゅうがく\" (du học) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.rya",
+              "ch": "りゃ"
+            },
+            {
+              "code": "hira.ryu",
+              "ch": "りゅ"
+            },
+            {
+              "code": "hira.gyu",
+              "ch": "ぎゅ"
+            },
+            {
+              "code": "hira.ryo",
+              "ch": "りょ"
+            }
+          ],
+          "answer": "hira.ryu",
+          "explain": "りゅうがく (du học) có chữ りゅ, đọc là \"ryu\"."
+        }
+      ]
+    }
+  ]
+}

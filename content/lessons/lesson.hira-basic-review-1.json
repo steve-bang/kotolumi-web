@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-basic-review-1",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập 25 chữ đầu",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-basic-review-1.1",
+          "prompt": "Chữ nào đọc là \"a\"?",
+          "options": [
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            }
+          ],
+          "answer": "hira.a",
+          "explain": "あ đọc là \"a\". Nguyên âm a."
+        },
+        {
+          "code": "q.hira-basic-review-1.2",
+          "prompt": "Chữ nào đọc là \"no\"?",
+          "options": [
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.no",
+              "ch": "の"
+            }
+          ],
+          "answer": "hira.no",
+          "explain": "の đọc là \"no\". Phụ âm n ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-basic-review-1.3",
+          "prompt": "Chữ nào đọc là \"ko\"?",
+          "options": [
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            }
+          ],
+          "answer": "hira.ko",
+          "explain": "こ đọc là \"ko\". Phụ âm k ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-basic-review-1.4",
+          "prompt": "Chữ nào đọc là \"te\"?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.te",
+          "explain": "て đọc là \"te\". Phụ âm t ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-basic-review-1.5",
+          "prompt": "Chữ nào đọc là \"e\"?",
+          "options": [
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            },
+            {
+              "code": "hira.e",
+              "ch": "え"
+            },
+            {
+              "code": "hira.no",
+              "ch": "の"
+            }
+          ],
+          "answer": "hira.e",
+          "explain": "え đọc là \"e\". Nguyên âm e."
+        },
+        {
+          "code": "q.hira-basic-review-1.6",
+          "prompt": "Chữ nào đọc là \"ni\"?",
+          "options": [
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            }
+          ],
+          "answer": "hira.ni",
+          "explain": "に đọc là \"ni\". Phụ âm n ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-basic-review-1.7",
+          "prompt": "Chữ nào đọc là \"se\"?",
+          "options": [
+            {
+              "code": "hira.no",
+              "ch": "の"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.se",
+          "explain": "せ đọc là \"se\". Phụ âm s ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-basic-review-1.8",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            },
+            {
+              "code": "hira.sa",
+              "ch": "さ"
+            }
+          ],
+          "answer": "hira.to",
+          "explain": "と đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-basic-review-1.9",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.u",
+              "ch": "う"
+            }
+          ],
+          "answer": "hira.tsu",
+          "explain": "つ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.hira-basic-review-1.10",
+          "prompt": "Chữ nào đọc là \"ka\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            }
+          ],
+          "answer": "hira.ka",
+          "explain": "か đọc là \"ka\". Phụ âm k ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-basic-review-1.11",
+          "prompt": "Chữ nào đọc là \"i\"?",
+          "options": [
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            }
+          ],
+          "answer": "hira.i",
+          "explain": "い đọc là \"i\". Nguyên âm i."
+        },
+        {
+          "code": "q.hira-basic-review-1.12",
+          "prompt": "Chữ nào đọc là \"na\"?",
+          "options": [
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.ta",
+              "ch": "た"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.na",
+              "ch": "な"
+            }
+          ],
+          "answer": "hira.na",
+          "explain": "な đọc là \"na\". Phụ âm n ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-basic-review-1.13",
+          "prompt": "Chữ nào đọc là \"ke\"?",
+          "options": [
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.ni",
+              "ch": "に"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.su",
+              "ch": "す"
+            }
+          ],
+          "answer": "hira.ke",
+          "explain": "け đọc là \"ke\". Phụ âm k ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-basic-review-1.14",
+          "prompt": "Chữ nào đọc là \"shi\"?",
+          "options": [
+            {
+              "code": "hira.tsu",
+              "ch": "つ"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.shi",
+          "explain": "し đọc là \"shi\". Đọc là \"shi\", gần như \"xi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.hira-basic-review-1.15",
+          "prompt": "Chữ nào đọc là \"su\"?",
+          "options": [
+            {
+              "code": "hira.su",
+              "ch": "す"
+            },
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.shi",
+              "ch": "し"
+            },
+            {
+              "code": "hira.te",
+              "ch": "て"
+            }
+          ],
+          "answer": "hira.su",
+          "explain": "す đọc là \"su\". Phụ âm s ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-basic-review-1.16",
+          "prompt": "Chữ nào đọc là \"o\"?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.o",
+          "explain": "お đọc là \"o\". Nguyên âm o."
+        },
+        {
+          "code": "q.hira-basic-review-1.17",
+          "prompt": "Từ \"せかい\" (thế giới) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.chi",
+              "ch": "ち"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            },
+            {
+              "code": "hira.se",
+              "ch": "せ"
+            }
+          ],
+          "answer": "hira.se",
+          "explain": "せかい (thế giới) có chữ せ, đọc là \"se\"."
+        },
+        {
+          "code": "q.hira-basic-review-1.18",
+          "prompt": "Từ \"いえ\" (ngôi nhà) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            },
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            }
+          ],
+          "answer": "hira.i",
+          "explain": "いえ (ngôi nhà) có chữ い, đọc là \"i\"."
+        },
+        {
+          "code": "q.hira-basic-review-1.19",
+          "prompt": "Từ \"かさ\" (cái ô) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.i",
+              "ch": "い"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            }
+          ],
+          "answer": "hira.ka",
+          "explain": "かさ (cái ô) có chữ か, đọc là \"ka\"."
+        },
+        {
+          "code": "q.hira-basic-review-1.20",
+          "prompt": "Từ \"あおい\" (màu xanh) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.so",
+              "ch": "そ"
+            },
+            {
+              "code": "hira.to",
+              "ch": "と"
+            },
+            {
+              "code": "hira.nu",
+              "ch": "ぬ"
+            }
+          ],
+          "answer": "hira.o",
+          "explain": "あおい (màu xanh) có chữ お, đọc là \"o\"."
+        }
+      ]
+    }
+  ]
+}

@@ -52,8 +52,16 @@
       "questions": [
         {
           "code": "q.hira-k.1",
-          "prompt": "Chữ nào đọc là \"ka\"?",
+          "prompt": "Chữ nào đọc là \"ke\"?",
           "options": [
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
             {
               "code": "hira.ka",
               "ch": "か"
@@ -61,47 +69,95 @@
             {
               "code": "hira.ki",
               "ch": "き"
+            }
+          ],
+          "answer": "hira.ke",
+          "explain": "け đọc là \"ke\". Phụ âm k ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-k.2",
+          "prompt": "Chữ nào đọc là \"ka\"?",
+          "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
             },
             {
               "code": "hira.ke",
               "ch": "け"
             },
             {
-              "code": "hira.ko",
-              "ch": "こ"
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
             }
           ],
           "answer": "hira.ka",
           "explain": "か đọc là \"ka\". Phụ âm k ghép với nguyên âm a."
         },
         {
-          "code": "q.hira-k.2",
-          "prompt": "Chữ nào đọc là \"ku\"?",
+          "code": "q.hira-k.3",
+          "prompt": "Chữ nào đọc là \"ki\"?",
           "options": [
             {
-              "code": "hira.ka",
-              "ch": "か"
-            },
-            {
-              "code": "hira.ku",
-              "ch": "く"
+              "code": "hira.ki",
+              "ch": "き"
             },
             {
               "code": "hira.ke",
               "ch": "け"
             },
             {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
               "code": "hira.ko",
               "ch": "こ"
             }
           ],
-          "answer": "hira.ku",
-          "explain": "く đọc là \"ku\". Phụ âm k ghép với nguyên âm u."
+          "answer": "hira.ki",
+          "explain": "き đọc là \"ki\". Phụ âm k ghép với nguyên âm i."
         },
         {
-          "code": "q.hira-k.3",
-          "prompt": "Chữ nào đọc là \"ke\"?",
+          "code": "q.hira-k.4",
+          "prompt": "Chữ nào đọc là \"ko\"?",
           "options": [
+            {
+              "code": "hira.ku",
+              "ch": "く"
+            },
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ka",
+              "ch": "か"
+            },
+            {
+              "code": "hira.ki",
+              "ch": "き"
+            }
+          ],
+          "answer": "hira.ko",
+          "explain": "こ đọc là \"ko\". Phụ âm k ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-k.5",
+          "prompt": "Chữ nào đọc là \"ku\"?",
+          "options": [
+            {
+              "code": "hira.ko",
+              "ch": "こ"
+            },
+            {
+              "code": "hira.ke",
+              "ch": "け"
+            },
             {
               "code": "hira.ki",
               "ch": "き"
@@ -109,18 +165,10 @@
             {
               "code": "hira.ku",
               "ch": "く"
-            },
-            {
-              "code": "hira.ke",
-              "ch": "け"
-            },
-            {
-              "code": "hira.ko",
-              "ch": "こ"
             }
           ],
-          "answer": "hira.ke",
-          "explain": "け đọc là \"ke\". Phụ âm k ghép với nguyên âm e."
+          "answer": "hira.ku",
+          "explain": "く đọc là \"ku\". Phụ âm k ghép với nguyên âm u."
         }
       ]
     }

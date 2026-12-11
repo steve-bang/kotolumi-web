@@ -11,7 +11,7 @@ export const DEFAULTS = {
   [CONFIG.pointsPerReviewItem]: 2,
   [CONFIG.pointsPerPracticeAnswer]: 3,
   [CONFIG.pointsPerLevel]: 100,
-  [CONFIG.journeyHiraganaTotal]: 46,
+  [CONFIG.journeyHiraganaTotal]: 102,
   [CONFIG.habitDefaultWeekdays]: [0, 1, 2, 3, 4],
   [CONFIG.habitDefaultReminderMinute]: 1230,
   [CONFIG.comebackMinDaysAway]: 3,

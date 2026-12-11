@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-m",
+  "unit": "Hiragana · Hàng M",
+  "title": "ま・み・む・め・も",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng M: ま み む め も",
+      "chars": [
+        {
+          "code": "hira.ma",
+          "ch": "ま",
+          "romaji": "ma",
+          "hint": "Phụ âm m ghép với nguyên âm a. Đọc gần như \"ma\" trong tiếng Việt.",
+          "example": "まど (cửa sổ)"
+        },
+        {
+          "code": "hira.mi",
+          "ch": "み",
+          "romaji": "mi",
+          "hint": "Phụ âm m ghép với nguyên âm i. Đọc gần như \"mi\" trong tiếng Việt.",
+          "example": "みみ (cái tai)"
+        },
+        {
+          "code": "hira.mu",
+          "ch": "む",
+          "romaji": "mu",
+          "hint": "Phụ âm m ghép với nguyên âm u. Đọc gần \"mu\" nhưng môi không chu tròn.",
+          "example": "むし (côn trùng)"
+        },
+        {
+          "code": "hira.me",
+          "ch": "め",
+          "romaji": "me",
+          "hint": "Phụ âm m ghép với nguyên âm e. Đọc gần như \"mê\" trong tiếng Việt.",
+          "example": "め (con mắt)"
+        },
+        {
+          "code": "hira.mo",
+          "ch": "も",
+          "romaji": "mo",
+          "hint": "Phụ âm m ghép với nguyên âm o. Đọc gần như \"mô\" trong tiếng Việt.",
+          "example": "もも (quả đào)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-m.1",
+          "prompt": "Chữ nào đọc là \"ma\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            }
+          ],
+          "answer": "hira.ma",
+          "explain": "ま đọc là \"ma\". Phụ âm m ghép với nguyên âm a."
+        },
+        {
+          "code": "q.hira-m.2",
+          "prompt": "Chữ nào đọc là \"mi\"?",
+          "options": [
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            }
+          ],
+          "answer": "hira.mi",
+          "explain": "み đọc là \"mi\". Phụ âm m ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-m.3",
+          "prompt": "Chữ nào đọc là \"mo\"?",
+          "options": [
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.mo",
+          "explain": "も đọc là \"mo\". Phụ âm m ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-m.4",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            },
+            {
+              "code": "hira.o",
+              "ch": "お"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.me",
+          "explain": "め đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-m.5",
+          "prompt": "Chữ nào đọc là \"mu\"?",
+          "options": [
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            }
+          ],
+          "answer": "hira.mu",
+          "explain": "む đọc là \"mu\". Phụ âm m ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-m.6",
+          "prompt": "Từ \"みみ\" (cái tai) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.ho",
+              "ch": "ほ"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            }
+          ],
+          "answer": "hira.mi",
+          "explain": "みみ (cái tai) có chữ み, đọc là \"mi\"."
+        },
+        {
+          "code": "q.hira-m.7",
+          "prompt": "Từ \"むし\" (côn trùng) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.a",
+              "ch": "あ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            }
+          ],
+          "answer": "hira.mu",
+          "explain": "むし (côn trùng) có chữ む, đọc là \"mu\"."
+        },
+        {
+          "code": "q.hira-m.8",
+          "prompt": "Từ \"もも\" (quả đào) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.mo",
+              "ch": "も"
+            },
+            {
+              "code": "hira.me",
+              "ch": "め"
+            },
+            {
+              "code": "hira.mi",
+              "ch": "み"
+            },
+            {
+              "code": "hira.mu",
+              "ch": "む"
+            }
+          ],
+          "answer": "hira.mo",
+          "explain": "もも (quả đào) có chữ も, đọc là \"mo\"."
+        }
+      ]
+    }
+  ]
+}

@@ -2,8 +2,8 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { buildContent, type RawContent } from './build';
 
-const lessonJson = readFileSync('content/lessons/lesson.hira-k.json', 'utf8');
-const roadmapJson = readFileSync('content/roadmap.json', 'utf8');
+const lessonJson = readFileSync('tests/fixtures/content/lessons/lesson.hira-k.json', 'utf8');
+const roadmapJson = readFileSync('tests/fixtures/content/roadmap.json', 'utf8');
 type Json = ReturnType<typeof JSON.parse>;
 
 function content(
@@ -62,7 +62,7 @@ describe('buildContent – lessons', () => {
     const raw = content({ lesson: (l) => (l.steps[1].questions[0].answer = 'hira.xx') });
     expect(() => buildContent(raw)).toThrow(/answer not in options/);
   });
-  it('should reject quiz options that the lesson never teaches', () => {
+  it('should reject quiz options that no lesson has taught yet', () => {
     const raw = content({ lesson: (l) => (l.steps[1].questions[0].options[1].code = 'hira.sa') });
     expect(() => buildContent(raw)).toThrow(/not taught/);
   });
@@ -106,5 +106,12 @@ describe('buildContent – roadmap', () => {
   it('should reject a phase listing more lessons than planned', () => {
     const raw = content({ roadmap: (r) => (r.phases[0].plannedLessons = 2) });
     expect(() => buildContent(raw)).toThrow(/plans only/);
+  });
+});
+
+describe('buildContent – quiz options across lessons', () => {
+  it('should reject an option whose glyph differs from the one taught', () => {
+    const raw = content({ lesson: (l) => (l.steps[1].questions[0].options[0].ch = 'さ') });
+    expect(() => buildContent(raw)).toThrow(/shows "さ" but the lesson taught/);
   });
 });

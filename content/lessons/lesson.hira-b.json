@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-b",
+  "unit": "Hiragana · Âm đục hàng B",
+  "title": "ば・び・ぶ・べ・ぼ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng B: ば び ぶ べ ぼ",
+      "chars": [
+        {
+          "code": "hira.ba",
+          "ch": "ば",
+          "romaji": "ba",
+          "hint": "Là は thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\". Đọc gần như \"ba\" trong tiếng Việt.",
+          "example": "ばん (buổi tối)"
+        },
+        {
+          "code": "hira.bi",
+          "ch": "び",
+          "romaji": "bi",
+          "hint": "Là ひ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\". Đọc gần như \"bi\" trong tiếng Việt.",
+          "example": "かびん (bình hoa)"
+        },
+        {
+          "code": "hira.bu",
+          "ch": "ぶ",
+          "romaji": "bu",
+          "hint": "Là ふ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\". Đọc gần như \"bu\" trong tiếng Việt.",
+          "example": "ぶた (con lợn)"
+        },
+        {
+          "code": "hira.be",
+          "ch": "べ",
+          "romaji": "be",
+          "hint": "Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\". Đọc gần như \"bê\" trong tiếng Việt.",
+          "example": "たべる (ăn)"
+        },
+        {
+          "code": "hira.bo",
+          "ch": "ぼ",
+          "romaji": "bo",
+          "hint": "Là ほ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\". Đọc gần như \"bô\" trong tiếng Việt.",
+          "example": "ぼうし (cái mũ)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-b.1",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            }
+          ],
+          "answer": "hira.be",
+          "explain": "べ đọc là \"be\". Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.hira-b.2",
+          "prompt": "Chữ nào đọc là \"bo\"?",
+          "options": [
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.bo",
+          "explain": "ぼ đọc là \"bo\". Là ほ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\"."
+        },
+        {
+          "code": "q.hira-b.3",
+          "prompt": "Chữ nào đọc là \"bu\"?",
+          "options": [
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.bu",
+              "ch": "ぶ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.bu",
+          "explain": "ぶ đọc là \"bu\". Là ふ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\"."
+        },
+        {
+          "code": "q.hira-b.4",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.ba",
+          "explain": "ば đọc là \"ba\". Là は thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.hira-b.5",
+          "prompt": "Chữ nào đọc là \"bi\"?",
+          "options": [
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            }
+          ],
+          "answer": "hira.bi",
+          "explain": "び đọc là \"bi\". Là ひ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\"."
+        },
+        {
+          "code": "q.hira-b.6",
+          "prompt": "Từ \"たべる\" (ăn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.be",
+              "ch": "べ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.be",
+          "explain": "たべる (ăn) có chữ べ, đọc là \"be\"."
+        },
+        {
+          "code": "q.hira-b.7",
+          "prompt": "Từ \"ばん\" (buổi tối) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.bi",
+              "ch": "び"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            },
+            {
+              "code": "hira.ha",
+              "ch": "は"
+            },
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            }
+          ],
+          "answer": "hira.ba",
+          "explain": "ばん (buổi tối) có chữ ば, đọc là \"ba\"."
+        },
+        {
+          "code": "q.hira-b.8",
+          "prompt": "Từ \"ぼうし\" (cái mũ) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ba",
+              "ch": "ば"
+            },
+            {
+              "code": "hira.he",
+              "ch": "へ"
+            },
+            {
+              "code": "hira.hi",
+              "ch": "ひ"
+            },
+            {
+              "code": "hira.bo",
+              "ch": "ぼ"
+            }
+          ],
+          "answer": "hira.bo",
+          "explain": "ぼうし (cái mũ) có chữ ぼ, đọc là \"bo\"."
+        }
+      ]
+    }
+  ]
+}

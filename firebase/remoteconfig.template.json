@@ -9,7 +9,7 @@
     "points.per_review_item": { "defaultValue": { "value": "2" } },
     "points.per_practice_correct": { "defaultValue": { "value": "3" } },
     "points.per_level": { "defaultValue": { "value": "100" } },
-    "journey.hiragana_total": { "defaultValue": { "value": "46" } },
+    "journey.hiragana_total": { "defaultValue": { "value": "102" } },
     "habit.default_weekdays": { "defaultValue": { "value": "[0,1,2,3,4]" } },
     "habit.default_reminder_minute": { "defaultValue": { "value": "1230" } },
     "comeback.min_days_away": { "defaultValue": { "value": "3" } },

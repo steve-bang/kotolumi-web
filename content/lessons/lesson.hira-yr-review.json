@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-yr-review",
+  "unit": "Hiragana · Ôn tập",
+  "title": "Ôn tập hàng Y và R",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-yr-review.1",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            }
+          ],
+          "answer": "hira.ya",
+          "explain": "や đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yr-review.2",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            }
+          ],
+          "answer": "hira.yu",
+          "explain": "ゆ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yr-review.3",
+          "prompt": "Chữ nào đọc là \"yo\"?",
+          "options": [
+            {
+              "code": "hira.ra",
+              "ch": "ら"
+            },
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            }
+          ],
+          "answer": "hira.yo",
+          "explain": "よ đọc là \"yo\". Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-yr-review.4",
+          "prompt": "Chữ nào đọc là \"ru\"?",
+          "options": [
+            {
+              "code": "hira.ru",
+              "ch": "る"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.ra",
+              "ch": "ら"
+            }
+          ],
+          "answer": "hira.ru",
+          "explain": "る đọc là \"ru\". Phụ âm r ghép với nguyên âm u."
+        },
+        {
+          "code": "q.hira-yr-review.5",
+          "prompt": "Chữ nào đọc là \"ri\"?",
+          "options": [
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            }
+          ],
+          "answer": "hira.ri",
+          "explain": "り đọc là \"ri\". Phụ âm r ghép với nguyên âm i."
+        },
+        {
+          "code": "q.hira-yr-review.6",
+          "prompt": "Chữ nào đọc là \"ra\"?",
+          "options": [
+            {
+              "code": "hira.ra",
+              "ch": "ら"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            }
+          ],
+          "answer": "hira.ra",
+          "explain": "ら đọc là \"ra\". Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên."
+        },
+        {
+          "code": "q.hira-yr-review.7",
+          "prompt": "Chữ nào đọc là \"re\"?",
+          "options": [
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            },
+            {
+              "code": "hira.ra",
+              "ch": "ら"
+            }
+          ],
+          "answer": "hira.re",
+          "explain": "れ đọc là \"re\". Phụ âm r ghép với nguyên âm e."
+        },
+        {
+          "code": "q.hira-yr-review.8",
+          "prompt": "Chữ nào đọc là \"ro\"?",
+          "options": [
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.ri",
+              "ch": "り"
+            },
+            {
+              "code": "hira.ru",
+              "ch": "る"
+            }
+          ],
+          "answer": "hira.ro",
+          "explain": "ろ đọc là \"ro\". Phụ âm r ghép với nguyên âm o."
+        },
+        {
+          "code": "q.hira-yr-review.9",
+          "prompt": "Từ \"ろく\" (số sáu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.ru",
+              "ch": "る"
+            }
+          ],
+          "answer": "hira.ro",
+          "explain": "ろく (số sáu) có chữ ろ, đọc là \"ro\"."
+        },
+        {
+          "code": "q.hira-yr-review.10",
+          "prompt": "Từ \"ゆき\" (tuyết) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            },
+            {
+              "code": "hira.ra",
+              "ch": "ら"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            }
+          ],
+          "answer": "hira.yu",
+          "explain": "ゆき (tuyết) có chữ ゆ, đọc là \"yu\"."
+        },
+        {
+          "code": "q.hira-yr-review.11",
+          "prompt": "Từ \"よる\" (ban đêm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ro",
+              "ch": "ろ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.re",
+              "ch": "れ"
+            }
+          ],
+          "answer": "hira.yo",
+          "explain": "よる (ban đêm) có chữ よ, đọc là \"yo\"."
+        }
+      ]
+    }
+  ]
+}

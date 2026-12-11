@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.hira-y",
+  "unit": "Hiragana · Hàng Y",
+  "title": "や・ゆ・よ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng Y: や ゆ よ",
+      "chars": [
+        {
+          "code": "hira.ya",
+          "ch": "や",
+          "romaji": "ya",
+          "hint": "Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh.",
+          "example": "やま (ngọn núi)"
+        },
+        {
+          "code": "hira.yu",
+          "ch": "ゆ",
+          "romaji": "yu",
+          "hint": "Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh.",
+          "example": "ゆき (tuyết)"
+        },
+        {
+          "code": "hira.yo",
+          "ch": "よ",
+          "romaji": "yo",
+          "hint": "Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh.",
+          "example": "よる (ban đêm)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.hira-y.1",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            }
+          ],
+          "answer": "hira.ya",
+          "explain": "や đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-y.2",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            }
+          ],
+          "answer": "hira.yu",
+          "explain": "ゆ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-y.3",
+          "prompt": "Chữ nào đọc là \"yo\"?",
+          "options": [
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            }
+          ],
+          "answer": "hira.yo",
+          "explain": "よ đọc là \"yo\". Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh."
+        },
+        {
+          "code": "q.hira-y.4",
+          "prompt": "Từ \"ゆき\" (tuyết) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            },
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.ma",
+              "ch": "ま"
+            }
+          ],
+          "answer": "hira.yu",
+          "explain": "ゆき (tuyết) có chữ ゆ, đọc là \"yu\"."
+        },
+        {
+          "code": "q.hira-y.5",
+          "prompt": "Từ \"やま\" (ngọn núi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "hira.ya",
+              "ch": "や"
+            },
+            {
+              "code": "hira.yo",
+              "ch": "よ"
+            },
+            {
+              "code": "hira.yu",
+              "ch": "ゆ"
+            }
+          ],
+          "answer": "hira.ya",
+          "explain": "やま (ngọn núi) có chữ や, đọc là \"ya\"."
+        }
+      ]
+    }
+  ]
+}

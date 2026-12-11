@@ -1,0 +1,81 @@
+# Kết quả review lớp 1: hành trình người dùng
+
+Ngày: 2026-12-11. Theo `docs/review-criteria.md`. Cách làm: lập bản đồ lối vào/lối ra từ code, rồi chạy thật bằng Playwright (Pixel 7) các kịch bản dưới đây trên bản build hiện tại, chụp và ghi lại từng bước.
+
+**Đã chạy:** người mới (welcome → onboarding → bài đầu → Home → Ôn tập → Luyện tập → Hành trình → Lộ trình → Cài đặt), đăng ký → xác minh → đăng xuất → đăng nhập máy khác, mở thẳng các địa chỉ (`/merge`, `/verify`, `/auth/action`, `/recap`, `/comeback`, bài khóa, bài không có), vào lại onboarding khi đã xong, offline giữa bài, tải lại ngay sau khi xong bài.
+
+**Chưa chạy (để lớp 2):** hợp nhất tiến độ khi đăng nhập với khách đã có tiến độ, đăng nhập Google, phiên hết hạn, quên mật khẩu đầy đủ, xóa tài khoản đến cùng, Recap/Comeback với dữ liệu thật, bản desktop, khi lộ trình có nhiều bài (hiện chỉ 1 bài có nội dung nên các trạng thái "bài kế tiếp", "bài khóa" chưa thử được), sao lưu và đời thường (đang ẩn bằng cờ).
+
+## Tóm tắt
+
+| Mức | Số lượng |
+|---|---|
+| Chặn | 1 |
+| Khó hiểu | 7 |
+| Nhỏ | 5 |
+
+## Chặn
+
+### C1. Mất điểm, chuỗi và hàng ôn tập nếu tải lại hoặc đóng tab ngay sau khi xong bài
+- **Tái hiện:** xong bài `lesson.hira-k`, màn "Hoàn thành bài học!" hiện ra, tải lại trang ngay. Chờ 6 giây rồi đọc Firestore: `progress` có bài, nhưng `items` = 0, `days` trống, `sessions` = 0.
+- **Hậu quả:** bài được đánh dấu xong nhưng 5 chữ không vào hàng ôn tập, điểm và chuỗi ngày không được tính. Người dùng không hề biết. Trên mobile, chuyển app hoặc khóa máy ngay sau bài là đủ gây ra.
+- **Nguyên nhân khả dĩ:** `ensureItems` đọc danh sách mục (`await listItems`) rồi mới ghi, nên khi trang bị hủy giữa chừng thì lệnh ghi chưa từng được xếp hàng. Ghi `days` và `sessions` cần kiểm tra cùng cách.
+- **Đề xuất:** ghi không cần đọc trước (ghi từng mục với `setDoc` bảo toàn trạng thái đã có bằng quy tắc hoặc `merge`), xếp mọi lệnh ghi đồng bộ ngay lúc bấm "Hoàn thành", rồi thêm e2e "tải lại ngay sau bài vẫn đủ items, ngày, phiên".
+
+## Khó hiểu
+
+### K1. Màn chào không có lối "Đã có tài khoản? Đăng nhập"
+Người đã đăng ký dùng máy mới chỉ thấy "Bắt đầu học" và "Mình đã biết một ít tiếng Nhật". Muốn đăng nhập phải đi hết onboarding thành khách, tạo tài khoản và bấm "Đăng nhập" ở màn đăng ký.
+**Đề xuất:** thêm liên kết "Đăng nhập" ở welcome. Cần kiểm tra canvas có thiết kế chỗ này không.
+
+### K2. Home tự mâu thuẫn khi đã hết bài
+Cùng một màn: "Hôm nay bạn chưa học. Mục tiêu 20 phút, bắt đầu một bài ngắn nhé" và bên dưới "Bạn đã học hết nội dung hiện có. Bài mới đang được biên soạn". Nhắc học một bài không tồn tại.
+**Đề xuất:** khi không còn bài, đổi lời nhắc sang việc có thể làm (luyện tập, ôn tập, đời thường).
+
+### K3. Sau bài đầu tiên hành trình cụt
+- Màn hoàn thành chỉ có một nút "Về lộ trình". Không nhắc 5 chữ vừa học đã vào hàng ôn tập và khi nào được ôn.
+- Lộ trình sau đó chỉ có bài kế tiếp "Sắp có" và các bài khóa. Home chỉ có "Xem lộ trình". Luyện tập, Ôn tập chỉ nằm ở thanh điều hướng, không có lối dẫn từ màn hoàn thành.
+- Với nội dung hiện tại, người học mất khoảng 7 phút rồi không còn việc rõ ràng để làm.
+**Đề xuất:** màn hoàn thành thêm câu "5 chữ đã vào hàng ôn tập, sẽ nhắc sau khoảng 24 giờ" và nút "Luyện tập ngay"; khi hết bài, Home gợi ý Luyện tập và Nhật Bản đời thường. Về nội dung: cần thêm bài (đây là vấn đề dữ liệu, không phải UI).
+
+### K4. Ôn tập chưa tới hạn lại nói "Hôm nay bạn đã ôn xong"
+Người vừa học bài, chưa ôn lần nào, mở Ôn tập thấy "đã ôn xong". Sai sự thật.
+**Đề xuất:** tách hai trạng thái: "Chưa có gì đến hạn, lượt ôn đầu sau khoảng 24 giờ" và "Hôm nay bạn đã ôn xong".
+
+### K5. Onboarding vẫn mở được sau khi xong, và chạy lại sẽ ghi đè
+- Bấm Back từ bài đầu tiên quay về màn "Bạn đã sẵn sàng!" với nút "Bắt đầu bài đầu tiên". Mở thẳng `/onboarding/` và `/onboarding/goal/` cũng vào được.
+- Bấm hoàn tất lần nữa sẽ gọi lại `completeOnboarding`: ghi đè `onboardedAt`, cấp độ, mục tiêu mỗi ngày và hiển thị bằng giá trị mặc định, xóa những gì người dùng chỉnh ở Cài đặt.
+**Đề xuất:** chuyển hướng người đã onboarding sang Home, và dùng `router.replace` khi rời màn "Sẵn sàng" để Back không quay lại.
+
+### K6. Hành trình mời "Tạo tài khoản" cả khi đã có tài khoản
+Thẻ "Giữ tiến độ" với nút "Tạo tài khoản" vẫn hiện ở Hành trình sau khi đăng ký. Thẻ này chỉ dành cho khách.
+**Đề xuất:** chỉ hiện cho người chưa liên kết tài khoản.
+
+### K7. Trên mobile không có lối vào Tài khoản và Cài đặt từ thanh dưới
+Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, Hành trình). Đăng xuất phải đi Hành trình → "Mở cài đặt" → "Tài khoản và dữ liệu" → Tài khoản → Đăng xuất. Desktop có thẻ tài khoản ở sidebar.
+**Đề xuất:** thêm biểu tượng hồ sơ/cài đặt ở đầu Home hoặc Hành trình; cần quyết định thiết kế.
+
+## Nhỏ
+
+- **N1.** `/auth/action/` thiếu tham số báo "Liên kết đã hết hạn… 60 phút". Liên kết hỏng không phải hết hạn; nên có thông điệp riêng.
+- **N2.** Màn "Xác minh email" có nút "Bắt đầu học" dẫn về Home, nhãn không khớp đích (đặc biệt khi hết bài). Đổi thành "Về trang chủ" hoặc "Tiếp tục".
+- **N3.** Bài không có hoặc bài khóa mở bằng địa chỉ đều ra trang chung "Không tìm thấy trang" (liên kết về `/`). Khi lộ trình có nhiều bài, bài khóa cần màn riêng nói rõ "Xong bài trước để mở".
+- **N4.** "Quay lại" ở Cài đặt luôn về Home dù người dùng đến từ Hành trình.
+- **N5.** Offline: chuyển trang trong app vẫn chạy, nhưng mở trang mới bằng địa chỉ báo lỗi trình duyệt (chưa có service worker, đã biết ở Giai đoạn 7). Trạng thái đồng bộ chỉ hiện ở trang Tài khoản; người học offline không được báo ở chỗ khác.
+
+## Đã tốt (ghi nhận)
+
+- Onboarding: Quay lại / Bỏ qua / Tiếp tục nhất quán ở mọi bước; "Bỏ qua" dẫn thẳng tới Sẵn sàng.
+- Bỏ giữa bài rồi quay lại: bài tiếp tục đúng bước câu hỏi.
+- Địa chỉ không hợp lệ (`/merge`, `/verify`, `/recap`, `/comeback`) xử lý hợp lý, không hỏng; `/verify` cho khách chuyển sang đăng ký.
+- Đăng xuất về trang đăng nhập có lối "Tiếp tục với tư cách khách".
+- Offline giữa bài: học và hoàn thành bài vẫn chạy.
+- Không có lỗi JS hay yêu cầu 404 bất ngờ trong các hành trình chính.
+
+## Đề xuất thứ tự sửa
+
+1. **C1** (mất dữ liệu) trước, kèm e2e.
+2. **K5, K1, K6** (cùng loại: luồng vào/ra sai ngữ cảnh), rẻ và rõ.
+3. **K2, K3, K4** (lời nhắc và lối dẫn sau bài học); K3 cần bạn chốt thêm nội dung.
+4. **K7** cần quyết định thiết kế.
+5. Nhỏ gom vào một lượt.

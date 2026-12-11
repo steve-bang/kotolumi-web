@@ -209,9 +209,9 @@ Gợi ý thứ tự: (3) trộn từ đã học trước, vì ít đụng schema
 
 ### Ghi chú tính năng (chưa làm): phần giảng bài như giáo trình
 
-Yêu cầu của chủ dự án (2026-12-11). Mới chỉ ghi lại, chưa thiết kế hay code.
+Yêu cầu của chủ dự án (2026-12-11). **Tình trạng (2026-12-11): đã làm bước `lecture` trong player và schema; đã soạn bài giảng cho 20 bài Hiragana; còn lại chưa có.** Cách soạn: [lecture-authoring.md](./lecture-authoring.md). Các mục dưới đây là phân tích ban đầu; trang đọc riêng `/lesson/<mã>/guide/` chưa làm (hiện xem lại bài giảng bằng cách học lại bài).
 
-**Hiện trạng (đã xem code):** một bài học gồm bước `learn` (băng chuyền từng chữ hoặc từ, mỗi mục có nghĩa, ví dụ, giọng đọc; kèm một `note` tối đa 500 ký tự) rồi bước `quiz`. Chưa có chỗ nào để "giảng" một khái niệm: người học chỉ xem thẻ rồi bị hỏi. Với kana và từ vựng thì tạm đủ, nhưng với ngữ pháp (Phase 4) và cách đọc kanji (Phase 5) thì không dạy được nếu thiếu phần giải thích.
+**Hiện trạng (trước khi làm, đã xem code):** một bài học gồm bước `learn` (băng chuyền từng chữ hoặc từ, mỗi mục có nghĩa, ví dụ, giọng đọc; kèm một `note` tối đa 500 ký tự) rồi bước `quiz`. Chưa có chỗ nào để "giảng" một khái niệm: người học chỉ xem thẻ rồi bị hỏi. Với kana và từ vựng thì tạm đủ, nhưng với ngữ pháp (Phase 4) và cách đọc kanji (Phase 5) thì không dạy được nếu thiếu phần giải thích.
 
 **Mong muốn:** mỗi bài có một phần bài giảng như giáo viên giảng từng bài. Phần này **tùy chọn**: người học tự đọc, bỏ qua được, và quay lại đọc lúc nào cũng được.
 

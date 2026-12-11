@@ -5,6 +5,82 @@
   "title": "や・ゆ・よ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng Y: や ゆ よ",
+      "lead": "Hàng Y chỉ có ba chữ, và nó sẽ quay lại làm âm ghép sau này.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Chỉ có ba chữ",
+          "body": "Hàng Y chỉ có ya, yu, yo. Không có \"yi\" hay \"ye\". Ba chữ này cũng sẽ xuất hiện dưới dạng nhỏ (ゃ ゅ ょ) để ghép với chữ khác tạo âm ghép, ở bài sau."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng Y",
+          "items": [
+            {
+              "ch": "や",
+              "caption": "ya"
+            },
+            {
+              "ch": "ゆ",
+              "caption": "yu"
+            },
+            {
+              "ch": "よ",
+              "caption": "yo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "やま",
+              "romaji": "yama",
+              "vi": "Ngọn núi"
+            },
+            {
+              "jp": "ゆき",
+              "romaji": "yuki",
+              "vi": "Tuyết"
+            },
+            {
+              "jp": "ゆめ",
+              "romaji": "yume",
+              "vi": "Giấc mơ"
+            },
+            {
+              "jp": "やすみ",
+              "romaji": "yasumi",
+              "vi": "Ngày nghỉ"
+            },
+            {
+              "jp": "やさい",
+              "romaji": "yasai",
+              "vi": "Rau"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Từ đây bạn đã học đủ hàng A, K, S, T, N, H, M, Y: đã đọc được rất nhiều từ. Hãy thử tự đọc các biển hiệu hoặc tên món ăn mà bạn gặp."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng Y: や ゆ よ (ya yu yo).",
+            "Không có yi, ye.",
+            "Hàng này sẽ viết nhỏ để tạo âm ghép."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng Y: や ゆ よ",

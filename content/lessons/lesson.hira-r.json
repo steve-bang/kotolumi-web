@@ -5,6 +5,94 @@
   "title": "ら・り・る・れ・ろ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng R: ら り る れ ろ",
+      "lead": "Âm \"r\" của tiếng Nhật không giống r tiếng Việt.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Cách đọc âm R",
+          "body": "Âm R của tiếng Nhật nằm giữa \"r\", \"l\" và \"d\": đầu lưỡi gõ nhẹ một lần lên phần chân răng trên. Đừng cuốn lưỡi như \"r\" miền Bắc và cũng đừng rung như \"r\" miền Nam. Hàng R gồm ra, ri, ru, re, ro."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng R",
+          "items": [
+            {
+              "ch": "ら",
+              "caption": "ra"
+            },
+            {
+              "ch": "り",
+              "caption": "ri"
+            },
+            {
+              "ch": "る",
+              "caption": "ru"
+            },
+            {
+              "ch": "れ",
+              "caption": "re"
+            },
+            {
+              "ch": "ろ",
+              "caption": "ro"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "さくら",
+              "romaji": "sakura",
+              "vi": "Hoa anh đào"
+            },
+            {
+              "jp": "くるま",
+              "romaji": "kuruma",
+              "vi": "Ô tô"
+            },
+            {
+              "jp": "いろ",
+              "romaji": "iro",
+              "vi": "Màu sắc"
+            },
+            {
+              "jp": "てら",
+              "romaji": "tera",
+              "vi": "Ngôi chùa"
+            },
+            {
+              "jp": "りす",
+              "romaji": "risu",
+              "vi": "Con sóc"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Phân biệt",
+          "columns": ["Cặp dễ nhầm", "Điểm khác"],
+          "rows": [
+            ["る và ろ", "る có vòng nhỏ ở cuối nét, ろ không có"],
+            ["れ và ね, わ", "ね có vòng ở cuối, れ kết thúc bằng nét cong hở"]
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng R: ら り る れ ろ (ra ri ru re ro).",
+            "Âm R Nhật: lưỡi gõ nhẹ một lần.",
+            "る có vòng, ろ không có vòng."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng R: ら り る れ ろ",

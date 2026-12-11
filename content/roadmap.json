@@ -18,7 +18,7 @@
               "title": "あ・い・う・え・お",
               "minutes": 6,
               "summary": "Nhận diện và đọc đúng năm nguyên âm",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -32,14 +32,14 @@
               "title": "か・き・く・け・こ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng K",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-s",
               "title": "さ・し・す・せ・そ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng S",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-ks-read",
@@ -60,14 +60,14 @@
               "title": "た・ち・つ・て・と",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng T",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-n",
               "title": "な・に・ぬ・ね・の",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng N",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-tn-review",
@@ -88,14 +88,14 @@
               "title": "は・ひ・ふ・へ・ほ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-m",
               "title": "ま・み・む・め・も",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng M",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-hm-review",
@@ -116,14 +116,14 @@
               "title": "や・ゆ・よ",
               "minutes": 5,
               "summary": "Nhận diện và đọc đúng hàng Y",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-r",
               "title": "ら・り・る・れ・ろ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng R",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yr-review",
@@ -144,7 +144,7 @@
               "title": "わ・を・ん",
               "minutes": 6,
               "summary": "Đọc わ, を (trợ từ) và ん",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-basic-review-1",
@@ -172,14 +172,14 @@
               "title": "が・ぎ・ぐ・げ・ご",
               "minutes": 7,
               "summary": "Chữ hàng G: thêm dấu ゛ vào hàng K",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-z",
               "title": "ざ・じ・ず・ぜ・ぞ",
               "minutes": 7,
               "summary": "Chữ hàng Z: thêm dấu ゛ vào hàng S",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-gz-review",
@@ -200,14 +200,14 @@
               "title": "だ・で・ど",
               "minutes": 5,
               "summary": "Chữ hàng D: thêm dấu ゛ vào hàng T",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-b",
               "title": "ば・び・ぶ・べ・ぼ",
               "minutes": 7,
               "summary": "Chữ hàng B: thêm dấu ゛ vào hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-db-review",
@@ -228,7 +228,7 @@
               "title": "ぱ・ぴ・ぷ・ぺ・ぽ",
               "minutes": 7,
               "summary": "Chữ hàng P: thêm dấu ゜ vào hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.hira-dakuten-review",
@@ -249,35 +249,35 @@
               "title": "Âm ghép: きゃ・しゃ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ky và Sh",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yoon-2",
               "title": "Âm ghép: ちゃ・にゃ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ch và Ny",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yoon-3",
               "title": "Âm ghép: ひゃ・みゃ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Hy và My",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yoon-4",
               "title": "Âm ghép: りゃ・ぎゃ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ry và Gy",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yoon-5",
               "title": "Âm ghép: じゃ・びゃ・ぴゃ",
               "minutes": 9,
               "summary": "Âm ghép: Hàng J, By và Py",
-              "steps": ["Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
             },
             {
               "code": "lesson.hira-yoon-review",

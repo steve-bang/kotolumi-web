@@ -68,6 +68,87 @@ const questionSchema = z
     }
   });
 
+/**
+ * Lecture ("Bài giảng"): the teacher's explanation that comes before the cards. It is made of a few
+ * block types so each lesson can be shown differently (text, big glyph tiles, examples with audio,
+ * a comparison table, a list, a callout, a summary) and every block can be checked at build time.
+ */
+const textBlock = z.object({
+  type: z.literal('text'),
+  heading: z.string().min(1).max(60).optional(),
+  /** Paragraphs are separated by a blank line. */
+  body: z.string().min(1).max(700),
+});
+const glyphsBlock = z.object({
+  type: z.literal('glyphs'),
+  heading: z.string().min(1).max(60).optional(),
+  items: z
+    .array(z.object({ ch: z.string().min(1).max(12), caption: z.string().max(40).optional() }))
+    .min(1)
+    .max(12),
+});
+const examplesBlock = z.object({
+  type: z.literal('examples'),
+  heading: z.string().min(1).max(60).optional(),
+  items: z
+    .array(
+      z.object({
+        jp: z.string().min(1).max(80),
+        romaji: z.string().max(80).optional(),
+        vi: z.string().min(1).max(100),
+        /** Text to speak when it differs from `jp`. */
+        speak: z.string().max(80).optional(),
+      }),
+    )
+    .min(1)
+    .max(6),
+});
+const compareBlock = z.object({
+  type: z.literal('compare'),
+  heading: z.string().min(1).max(60).optional(),
+  columns: z.tuple([z.string().min(1).max(30), z.string().min(1).max(30)]),
+  rows: z
+    .array(z.tuple([z.string().min(1).max(60), z.string().min(1).max(60)]))
+    .min(1)
+    .max(8),
+});
+const listBlock = z.object({
+  type: z.literal('list'),
+  heading: z.string().min(1).max(60).optional(),
+  ordered: z.boolean().optional(),
+  items: z.array(z.string().min(1).max(160)).min(1).max(8),
+});
+const calloutBlock = z.object({
+  type: z.literal('callout'),
+  tone: z.enum(['tip', 'watch', 'culture']),
+  body: z.string().min(1).max(400),
+});
+const summaryBlock = z.object({
+  type: z.literal('summary'),
+  items: z.array(z.string().min(1).max(120)).min(1).max(5),
+});
+export const lectureBlockSchema = z.discriminatedUnion('type', [
+  textBlock,
+  glyphsBlock,
+  examplesBlock,
+  compareBlock,
+  listBlock,
+  calloutBlock,
+  summaryBlock,
+]);
+export type LectureBlock = z.infer<typeof lectureBlockSchema>;
+
+const lectureStepSchema = z.object({
+  kind: z.literal('lecture'),
+  label: z.string().min(1).max(20),
+  title: z.string().min(1).max(80),
+  /** One-sentence goal shown under the title. */
+  lead: z.string().min(1).max(200).optional(),
+  /** Rough reading time in minutes, shown to the learner. */
+  minutes: z.number().int().min(1).max(10).optional(),
+  blocks: z.array(lectureBlockSchema).min(2).max(10),
+});
+
 const quizStepSchema = z.object({
   kind: z.literal('quiz'),
   label: z.string().min(1).max(20),
@@ -82,13 +163,14 @@ export const lessonSchema = z.object({
   unit: z.string().min(1).max(80),
   title: z.string().min(1).max(40),
   steps: z
-    .array(z.discriminatedUnion('kind', [learnStepSchema, quizStepSchema]))
+    .array(z.discriminatedUnion('kind', [lectureStepSchema, learnStepSchema, quizStepSchema]))
     .min(1)
     .max(8),
 });
 
 export type Lesson = z.infer<typeof lessonSchema>;
 export type LessonStep = Lesson['steps'][number];
+export type LectureStep = Extract<LessonStep, { kind: 'lecture' }>;
 export type LearnStep = Extract<LessonStep, { kind: 'learn' }>;
 export type QuizStep = Extract<LessonStep, { kind: 'quiz' }>;
 export type Question = QuizStep['questions'][number];

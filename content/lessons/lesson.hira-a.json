@@ -5,6 +5,101 @@
   "title": "あ・い・う・え・お",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Làm quen với Hiragana",
+      "lead": "Bảng chữ cái đầu tiên của tiếng Nhật, bắt đầu bằng 5 nguyên âm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Hiragana là gì?",
+          "body": "Tiếng Nhật viết bằng ba loại chữ: Hiragana, Katakana và Kanji. Hiragana là bộ chữ mềm, tròn, dùng cho từ thuần Nhật, trợ từ và phần đuôi của động từ.\n\nMỗi chữ Hiragana là một âm tiết ngắn, và chỉ có 46 chữ cơ bản. Học xong bộ này, bạn đọc được âm của hầu hết từ tiếng Nhật."
+        },
+        {
+          "type": "glyphs",
+          "heading": "5 nguyên âm",
+          "items": [
+            {
+              "ch": "あ",
+              "caption": "a"
+            },
+            {
+              "ch": "い",
+              "caption": "i"
+            },
+            {
+              "ch": "う",
+              "caption": "u"
+            },
+            {
+              "ch": "え",
+              "caption": "e"
+            },
+            {
+              "ch": "お",
+              "caption": "o"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Đọc so với tiếng Việt",
+          "items": [
+            "あ đọc như \"a\".",
+            "い đọc như \"i\".",
+            "う đọc gần như \"u\", nhưng môi không chu tròn nhiều.",
+            "え đọc như \"ê\".",
+            "お đọc như \"ô\"."
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Những từ đầu tiên",
+          "items": [
+            {
+              "jp": "あい",
+              "romaji": "ai",
+              "vi": "Tình yêu"
+            },
+            {
+              "jp": "いえ",
+              "romaji": "ie",
+              "vi": "Ngôi nhà"
+            },
+            {
+              "jp": "うえ",
+              "romaji": "ue",
+              "vi": "Phía trên"
+            },
+            {
+              "jp": "あお",
+              "romaji": "ao",
+              "vi": "Màu xanh dương"
+            },
+            {
+              "jp": "いいえ",
+              "romaji": "iie",
+              "vi": "Không"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Tiếng Nhật không dùng 6 thanh điệu như tiếng Việt để đổi nghĩa. Hãy đọc đều và rõ từng âm tiết; lên xuống giọng nhẹ sẽ học sau."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hiragana có 46 chữ cơ bản, mỗi chữ là một âm tiết.",
+            "5 nguyên âm: あ い う え お (a i u e o).",
+            "Các hàng chữ sau là phụ âm ghép với 5 nguyên âm này."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Nguyên âm: あ い う え お",

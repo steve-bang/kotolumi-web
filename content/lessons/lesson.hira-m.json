@@ -5,6 +5,94 @@
   "title": "ま・み・む・め・も",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng M: ま み む め も",
+      "lead": "Hàng M có nhiều chữ nhiều nét cong, hãy tập nhìn kỹ phần đuôi.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Khó nhất là hình chữ",
+          "body": "Hàng M gồm ma, mi, mu, me, mo. Cách đọc đơn giản như tiếng Việt \"ma, mi, mu, mê, mô\". Khó nhất là hình chữ: む có vòng nhỏ cuối nét, め giống ぬ nhưng không có vòng ở đuôi."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng M",
+          "items": [
+            {
+              "ch": "ま",
+              "caption": "ma"
+            },
+            {
+              "ch": "み",
+              "caption": "mi"
+            },
+            {
+              "ch": "む",
+              "caption": "mu"
+            },
+            {
+              "ch": "め",
+              "caption": "me"
+            },
+            {
+              "ch": "も",
+              "caption": "mo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "あめ",
+              "romaji": "ame",
+              "vi": "Mưa; kẹo"
+            },
+            {
+              "jp": "みみ",
+              "romaji": "mimi",
+              "vi": "Cái tai"
+            },
+            {
+              "jp": "もも",
+              "romaji": "momo",
+              "vi": "Quả đào"
+            },
+            {
+              "jp": "まめ",
+              "romaji": "mame",
+              "vi": "Hạt đậu"
+            },
+            {
+              "jp": "むかし",
+              "romaji": "mukashi",
+              "vi": "Ngày xưa"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Phân biệt",
+          "columns": ["Cặp dễ nhầm", "Điểm khác"],
+          "rows": [
+            ["め và ぬ", "ぬ có vòng ở cuối nét, め thì không"],
+            ["も và ね (đã học)", "も có hai nét ngang ngắn, ね có vòng ở cuối"]
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng M: ま み む め も (ma mi mu me mo).",
+            "め khác ぬ ở chỗ không có vòng cuối nét.",
+            "Đọc được あめ, みみ, もも."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng M: ま み む め も",

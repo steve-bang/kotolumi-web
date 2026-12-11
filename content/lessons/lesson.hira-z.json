@@ -5,6 +5,90 @@
   "title": "ざ・じ・ず・ぜ・ぞ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng Z: ざ じ ず ぜ ぞ",
+      "lead": "Thêm ゛ vào hàng S, nhưng nhớ じ đọc là \"ji\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Cùng quy luật, một ngoại lệ",
+          "body": "Thêm ゛ vào hàng S được hàng Z: さ thành ざ (za), し thành じ (ji), す thành ず (zu), せ thành ぜ (ze), そ thành ぞ (zo). Giống し đọc \"shi\", じ đọc \"ji\", không phải \"zi\"."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng Z",
+          "items": [
+            {
+              "ch": "ざ",
+              "caption": "za"
+            },
+            {
+              "ch": "じ",
+              "caption": "ji"
+            },
+            {
+              "ch": "ず",
+              "caption": "zu"
+            },
+            {
+              "ch": "ぜ",
+              "caption": "ze"
+            },
+            {
+              "ch": "ぞ",
+              "caption": "zo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "かぞく",
+              "romaji": "kazoku",
+              "vi": "Gia đình"
+            },
+            {
+              "jp": "じかん",
+              "romaji": "jikan",
+              "vi": "Thời gian"
+            },
+            {
+              "jp": "ぞう",
+              "romaji": "zou",
+              "vi": "Con voi"
+            },
+            {
+              "jp": "すずめ",
+              "romaji": "suzume",
+              "vi": "Chim sẻ"
+            },
+            {
+              "jp": "ひざ",
+              "romaji": "hiza",
+              "vi": "Đầu gối"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Có thêm hai chữ ぢ (ji) và づ (zu) đọc giống じ và ず nhưng rất hiếm dùng. Kotolumi chỉ nhắc đến chúng trong gợi ý, bạn có thể bỏ qua lúc này."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng Z: ざ じ ず ぜ ぞ (za ji zu ze zo).",
+            "じ = \"ji\".",
+            "Đọc được かぞく, じかん."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng Z: ざ じ ず ぜ ぞ",

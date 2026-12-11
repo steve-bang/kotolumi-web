@@ -5,6 +5,101 @@
   "title": "さ・し・す・せ・そ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng S: さ し す せ そ",
+      "lead": "Hàng có một chữ đọc hơi khác quy luật: し là \"shi\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Một ngoại lệ cần nhớ",
+          "body": "Hàng S gồm sa, shi, su, se, so. Chữ し không đọc là \"si\" mà là \"shi\" (giống \"xi\" nhưng môi hơi tròn). Đây là một trong vài chữ không đúng quy luật phụ âm + nguyên âm."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng S",
+          "items": [
+            {
+              "ch": "さ",
+              "caption": "sa"
+            },
+            {
+              "ch": "し",
+              "caption": "shi"
+            },
+            {
+              "ch": "す",
+              "caption": "su"
+            },
+            {
+              "ch": "せ",
+              "caption": "se"
+            },
+            {
+              "ch": "そ",
+              "caption": "so"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "columns": ["Chữ", "Cách đọc"],
+          "rows": [
+            ["さ", "sa"],
+            ["し", "shi (không phải \"si\")"],
+            ["す", "su"],
+            ["せ", "se"],
+            ["そ", "so"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "さけ",
+              "romaji": "sake",
+              "vi": "Rượu sake; cá hồi"
+            },
+            {
+              "jp": "すし",
+              "romaji": "sushi",
+              "vi": "Sushi"
+            },
+            {
+              "jp": "あさ",
+              "romaji": "asa",
+              "vi": "Buổi sáng"
+            },
+            {
+              "jp": "いす",
+              "romaji": "isu",
+              "vi": "Cái ghế"
+            },
+            {
+              "jp": "すき",
+              "romaji": "suki",
+              "vi": "Thích"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Chữ す và む (sắp học) trông gần giống nhau: む có thêm một chấm nhỏ ở bên phải."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng S: さ し す せ そ (sa shi su se so).",
+            "し đọc là \"shi\".",
+            "Đọc được すし, あさ, いす, すき."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng S: さ し す せ そ",

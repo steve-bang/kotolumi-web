@@ -5,6 +5,89 @@
   "title": "Âm ghép: ちゃ・にゃ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: ちゃ・にゃ",
+      "lead": "Tiếp tục với hai nhóm: ch (ちゃ ちゅ ちょ) và ny (にゃ にゅ にょ).",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Cùng quy luật",
+          "body": "Cùng quy luật như bài trước. Với ち (chi), âm ghép đọc cha, chu, cho. Với に (ni), âm ghép đọc nya, nyu, nyo (gần như \"nha, nhu, nhô\" nhưng liền một hơi)."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm",
+          "items": [
+            {
+              "ch": "ちゃ",
+              "caption": "cha"
+            },
+            {
+              "ch": "ちゅ",
+              "caption": "chu"
+            },
+            {
+              "ch": "ちょ",
+              "caption": "cho"
+            },
+            {
+              "ch": "にゃ",
+              "caption": "nya"
+            },
+            {
+              "ch": "にゅ",
+              "caption": "nyu"
+            },
+            {
+              "ch": "にょ",
+              "caption": "nyo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "おちゃ",
+              "romaji": "ocha",
+              "vi": "Trà"
+            },
+            {
+              "jp": "ちゅうごく",
+              "romaji": "chuugoku",
+              "vi": "Trung Quốc"
+            },
+            {
+              "jp": "こんにゃく",
+              "romaji": "konnyaku",
+              "vi": "Khoai nưa"
+            },
+            {
+              "jp": "ちょうちょ",
+              "romaji": "chouchou",
+              "vi": "Con bướm"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Từ おちゃ (trà) bạn sẽ gặp rất thường xuyên: đọc \"o-cha\", chỉ hai nhịp, vì ちゃ là một nhịp."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ちゃ ちゅ ちょ = cha chu cho.",
+            "にゃ にゅ にょ = nya nyu nyo.",
+            "Âm ghép chiếm một nhịp."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "ちゃ ちゅ ちょ",

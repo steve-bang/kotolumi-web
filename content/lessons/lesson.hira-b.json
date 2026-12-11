@@ -5,6 +5,101 @@
   "title": "ば・び・ぶ・べ・ぼ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng B: ば び ぶ べ ぼ",
+      "lead": "Thêm ゛ vào hàng H được hàng B.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Quy luật quen thuộc",
+          "body": "Thêm ゛ vào hàng H: は thành ば (ba), ひ thành び (bi), ふ thành ぶ (bu), へ thành べ (be), ほ thành ぼ (bo). Cùng một quy luật với các hàng đục trước."
+        },
+        {
+          "type": "compare",
+          "columns": ["Chữ gốc", "Thêm ゛"],
+          "rows": [
+            ["は (ha)", "ば (ba)"],
+            ["ひ (hi)", "び (bi)"],
+            ["ふ (fu)", "ぶ (bu)"],
+            ["へ (he)", "べ (be)"],
+            ["ほ (ho)", "ぼ (bo)"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng B",
+          "items": [
+            {
+              "ch": "ば",
+              "caption": "ba"
+            },
+            {
+              "ch": "び",
+              "caption": "bi"
+            },
+            {
+              "ch": "ぶ",
+              "caption": "bu"
+            },
+            {
+              "ch": "べ",
+              "caption": "be"
+            },
+            {
+              "ch": "ぼ",
+              "caption": "bo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "かばん",
+              "romaji": "kaban",
+              "vi": "Cái cặp"
+            },
+            {
+              "jp": "ぼく",
+              "romaji": "boku",
+              "vi": "Tôi (cách nói của nam)"
+            },
+            {
+              "jp": "ぶた",
+              "romaji": "buta",
+              "vi": "Con lợn"
+            },
+            {
+              "jp": "たべる",
+              "romaji": "taberu",
+              "vi": "Ăn"
+            },
+            {
+              "jp": "そば",
+              "romaji": "soba",
+              "vi": "Mì soba"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Ở bài tiếp theo bạn sẽ gặp dấu tròn nhỏ ゜ cũng đặt trên hàng H. Hãy phân biệt: ゛ là hai gạch nhỏ, ゜ là một vòng tròn."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng B: ば び ぶ べ ぼ (ba bi bu be bo).",
+            "Chữ gốc hàng H + ゛ = hàng B.",
+            "Đọc được かばん, たべる."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng B: ば び ぶ べ ぼ",

@@ -5,6 +5,79 @@
   "title": "Âm ghép: ひゃ・みゃ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: ひゃ・みゃ",
+      "lead": "Hai nhóm âm ghép ít gặp hơn nhưng có trong các số đếm và họ tên.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Hai nhóm tiếp theo",
+          "body": "Hàng H ghép với ゃ ゅ ょ cho hya, hyu, hyo; hàng M cho mya, myu, myo. Chúng ít gặp hơn các nhóm trước, nhưng ひゃく (100) là một từ rất quan trọng."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm",
+          "items": [
+            {
+              "ch": "ひゃ",
+              "caption": "hya"
+            },
+            {
+              "ch": "ひゅ",
+              "caption": "hyu"
+            },
+            {
+              "ch": "ひょ",
+              "caption": "hyo"
+            },
+            {
+              "ch": "みゃ",
+              "caption": "mya"
+            },
+            {
+              "ch": "みゅ",
+              "caption": "myu"
+            },
+            {
+              "ch": "みょ",
+              "caption": "myo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "ひゃく",
+              "romaji": "hyaku",
+              "vi": "Một trăm"
+            },
+            {
+              "jp": "ひゃくえん",
+              "romaji": "hyakuen",
+              "vi": "100 yên"
+            },
+            {
+              "jp": "みょうじ",
+              "romaji": "myouji",
+              "vi": "Họ (tên họ)"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ひゃ ひゅ ひょ = hya hyu hyo.",
+            "みゃ みゅ みょ = mya myu myo.",
+            "ひゃく nghĩa là 100."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "ひゃ ひゅ ひょ",

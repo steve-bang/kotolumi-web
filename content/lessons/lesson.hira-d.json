@@ -5,6 +5,81 @@
   "title": "だ・で・ど",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng D: だ で ど",
+      "lead": "Thêm ゛ vào hàng T, nhưng chỉ còn ba chữ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Chỉ còn ba chữ",
+          "body": "Thêm ゛ vào hàng T được hàng D: た thành だ (da), て thành で (de), と thành ど (do). Hai chữ ち và つ đổi thành ぢ và づ nhưng chúng đọc giống じ và ず nên người Nhật gần như không dùng. Vì thế hàng D thực tế chỉ có 3 chữ."
+        },
+        {
+          "type": "compare",
+          "columns": ["Chữ gốc", "Thêm ゛"],
+          "rows": [
+            ["た (ta)", "だ (da)"],
+            ["て (te)", "で (de)"],
+            ["と (to)", "ど (do)"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng D",
+          "items": [
+            {
+              "ch": "だ",
+              "caption": "da"
+            },
+            {
+              "ch": "で",
+              "caption": "de"
+            },
+            {
+              "ch": "ど",
+              "caption": "do"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "だれ",
+              "romaji": "dare",
+              "vi": "Ai"
+            },
+            {
+              "jp": "でんわ",
+              "romaji": "denwa",
+              "vi": "Điện thoại"
+            },
+            {
+              "jp": "どこ",
+              "romaji": "doko",
+              "vi": "Ở đâu"
+            },
+            {
+              "jp": "ともだち",
+              "romaji": "tomodachi",
+              "vi": "Bạn bè"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng D: だ で ど (da de do).",
+            "ぢ và づ đọc giống じ và ず, rất ít dùng.",
+            "だれ, どこ là từ để hỏi bạn sẽ gặp thường xuyên."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng D: だ で ど",

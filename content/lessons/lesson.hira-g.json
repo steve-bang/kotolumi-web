@@ -5,6 +5,97 @@
   "title": "が・ぎ・ぐ・げ・ご",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng G: が ぎ ぐ げ ご",
+      "lead": "Âm đục đầu tiên: thêm hai dấu chấm nhỏ ゛ vào chữ hàng K.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Dấu てんてん",
+          "body": "Hai dấu chấm nhỏ ゛ gọi là てんてん (tenten) hoặc dakuten. Thêm nó vào chữ hàng K, phụ âm k vô thanh sẽ biến thành g hữu thanh: か (ka) thành が (ga). Hình chữ không đổi, chỉ thêm dấu."
+        },
+        {
+          "type": "compare",
+          "heading": "Từ hàng K sang hàng G",
+          "columns": ["Chữ gốc", "Thêm ゛"],
+          "rows": [
+            ["か (ka)", "が (ga)"],
+            ["き (ki)", "ぎ (gi)"],
+            ["く (ku)", "ぐ (gu)"],
+            ["け (ke)", "げ (ge)"],
+            ["こ (ko)", "ご (go)"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng G",
+          "items": [
+            {
+              "ch": "が",
+              "caption": "ga"
+            },
+            {
+              "ch": "ぎ",
+              "caption": "gi"
+            },
+            {
+              "ch": "ぐ",
+              "caption": "gu"
+            },
+            {
+              "ch": "げ",
+              "caption": "ge"
+            },
+            {
+              "ch": "ご",
+              "caption": "go"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "がくせい",
+              "romaji": "gakusei",
+              "vi": "Học sinh, sinh viên"
+            },
+            {
+              "jp": "ごはん",
+              "romaji": "gohan",
+              "vi": "Cơm; bữa ăn"
+            },
+            {
+              "jp": "ぎんこう",
+              "romaji": "ginkou",
+              "vi": "Ngân hàng"
+            },
+            {
+              "jp": "いちご",
+              "romaji": "ichigo",
+              "vi": "Quả dâu tây"
+            },
+            {
+              "jp": "かぎ",
+              "romaji": "kagi",
+              "vi": "Chìa khóa"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Dấu ゛ biến âm vô thanh thành hữu thanh.",
+            "Hàng G: が ぎ ぐ げ ご (ga gi gu ge go).",
+            "Nhìn chữ gốc + てんてん là đọc được."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng G: が ぎ ぐ げ ご",

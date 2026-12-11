@@ -5,6 +5,82 @@
   "title": "わ・を・ん",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng W và chữ ん",
+      "lead": "Ba chữ cuối của bảng cơ bản: わ, を và ん.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Ba chữ khác thường",
+          "body": "Hàng W gần như chỉ còn わ (wa). Chữ を (wo) bây giờ chỉ dùng làm trợ từ chỉ đối tượng của hành động, và đọc là \"o\". Chữ ん là âm mũi duy nhất không đi kèm nguyên âm, đọc \"n\" (có lúc nghe như \"m\" hay \"ng\" tùy âm đứng sau)."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Ba chữ cuối",
+          "items": [
+            {
+              "ch": "わ",
+              "caption": "wa"
+            },
+            {
+              "ch": "を",
+              "caption": "o"
+            },
+            {
+              "ch": "ん",
+              "caption": "n"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "わたし",
+              "romaji": "watashi",
+              "vi": "Tôi"
+            },
+            {
+              "jp": "ほん",
+              "romaji": "hon",
+              "vi": "Quyển sách"
+            },
+            {
+              "jp": "にほん",
+              "romaji": "nihon",
+              "vi": "Nhật Bản"
+            },
+            {
+              "jp": "せんせい",
+              "romaji": "sensei",
+              "vi": "Giáo viên"
+            },
+            {
+              "jp": "みかん",
+              "romaji": "mikan",
+              "vi": "Quả quýt"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ん không bao giờ đứng đầu từ. Nó chiếm trọn một nhịp, như một âm tiết riêng: ほん có hai nhịp (ho-n)."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "わ = \"wa\", を = \"o\" (chỉ làm trợ từ), ん = \"n\".",
+            "ん chiếm một nhịp riêng và không đứng đầu từ.",
+            "Bạn đã học xong 46 chữ cơ bản!"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "わ・を・ん",

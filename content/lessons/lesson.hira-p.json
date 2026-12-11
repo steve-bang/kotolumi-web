@@ -5,6 +5,96 @@
   "title": "ぱ・ぴ・ぷ・ぺ・ぽ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng P: ぱ ぴ ぷ ぺ ぽ",
+      "lead": "Dấu tròn nhỏ ゜ biến hàng H thành hàng P.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Dấu まる",
+          "body": "Dấu tròn nhỏ ゜ gọi là まる (maru) hay handakuten. Thêm vào hàng H được hàng P: は thành ぱ (pa), ひ thành ぴ (pi), ふ thành ぷ (pu), へ thành ぺ (pe), ほ thành ぽ (po)."
+        },
+        {
+          "type": "list",
+          "heading": "Một chữ, ba cách đọc",
+          "items": [
+            "は: ha, ば: ba (゛), ぱ: pa (゜)",
+            "ひ: hi, び: bi (゛), ぴ: pi (゜)",
+            "ふ: fu, ぶ: bu (゛), ぷ: pu (゜)",
+            "へ: he, べ: be (゛), ぺ: pe (゜)",
+            "ほ: ho, ぼ: bo (゛), ぽ: po (゜)"
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng P",
+          "items": [
+            {
+              "ch": "ぱ",
+              "caption": "pa"
+            },
+            {
+              "ch": "ぴ",
+              "caption": "pi"
+            },
+            {
+              "ch": "ぷ",
+              "caption": "pu"
+            },
+            {
+              "ch": "ぺ",
+              "caption": "pe"
+            },
+            {
+              "ch": "ぽ",
+              "caption": "po"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "ぱん",
+              "romaji": "pan",
+              "vi": "Bánh mì"
+            },
+            {
+              "jp": "さんぽ",
+              "romaji": "sanpo",
+              "vi": "Đi dạo"
+            },
+            {
+              "jp": "えんぴつ",
+              "romaji": "enpitsu",
+              "vi": "Bút chì"
+            },
+            {
+              "jp": "てんぷら",
+              "romaji": "tenpura",
+              "vi": "Tempura"
+            },
+            {
+              "jp": "ぷりん",
+              "romaji": "purin",
+              "vi": "Bánh pudding"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "゜ (まる) tạo hàng P từ hàng H.",
+            "Hàng P: ぱ ぴ ぷ ぺ ぽ (pa pi pu pe po).",
+            "Bạn đã học đủ 69 chữ gồm cả âm đục và bán đục."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng P: ぱ ぴ ぷ ぺ ぽ",

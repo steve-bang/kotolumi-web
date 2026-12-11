@@ -5,6 +5,90 @@
   "title": "か・き・く・け・こ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng K: か き く け こ",
+      "lead": "Thêm phụ âm k vào 5 nguyên âm vừa học.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Quy luật của bảng chữ",
+          "body": "Từ bài này, mỗi hàng chữ là một phụ âm ghép với 5 nguyên âm theo đúng thứ tự a, i, u, e, o. Hàng K gồm ka, ki, ku, ke, ko, đọc như \"ca, ki, cu, kê, cô\" nhưng ngắn và gọn hơn."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng K",
+          "items": [
+            {
+              "ch": "か",
+              "caption": "ka"
+            },
+            {
+              "ch": "き",
+              "caption": "ki"
+            },
+            {
+              "ch": "く",
+              "caption": "ku"
+            },
+            {
+              "ch": "け",
+              "caption": "ke"
+            },
+            {
+              "ch": "こ",
+              "caption": "ko"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử bằng chữ đã học",
+          "items": [
+            {
+              "jp": "あか",
+              "romaji": "aka",
+              "vi": "Màu đỏ"
+            },
+            {
+              "jp": "あき",
+              "romaji": "aki",
+              "vi": "Mùa thu"
+            },
+            {
+              "jp": "いけ",
+              "romaji": "ike",
+              "vi": "Cái ao"
+            },
+            {
+              "jp": "かお",
+              "romaji": "kao",
+              "vi": "Khuôn mặt"
+            },
+            {
+              "jp": "こい",
+              "romaji": "koi",
+              "vi": "Cá chép koi"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Chữ く trông như dấu \"<\" quay ngang, rất đơn giản. Chữ け và は (học sau) dễ nhầm với nhau: は có thêm nét cong khép lại ở bên phải."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng K: か き く け こ (ka ki ku ke ko).",
+            "Mỗi hàng = phụ âm + 5 nguyên âm.",
+            "Bạn đã đọc được あか, あき, かお, いけ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng K: か き く け こ",

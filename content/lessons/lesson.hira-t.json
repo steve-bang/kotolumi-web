@@ -5,6 +5,95 @@
   "title": "た・ち・つ・て・と",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng T: た ち つ て と",
+      "lead": "Hàng có hai chữ đọc khác quy luật: ち và つ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Hai chữ đặc biệt",
+          "body": "Hàng T gồm ta, chi, tsu, te, to. Hai chữ cần nhớ riêng: ち đọc \"chi\" (không phải \"ti\") và つ đọc \"tsu\". Với つ, đặt đầu lưỡi sát răng như âm \"ts\" trong từ \"cats\" rồi thêm \"u\"."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng T",
+          "items": [
+            {
+              "ch": "た",
+              "caption": "ta"
+            },
+            {
+              "ch": "ち",
+              "caption": "chi"
+            },
+            {
+              "ch": "つ",
+              "caption": "tsu"
+            },
+            {
+              "ch": "て",
+              "caption": "te"
+            },
+            {
+              "ch": "と",
+              "caption": "to"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "たこ",
+              "romaji": "tako",
+              "vi": "Con bạch tuộc"
+            },
+            {
+              "jp": "て",
+              "romaji": "te",
+              "vi": "Bàn tay"
+            },
+            {
+              "jp": "あした",
+              "romaji": "ashita",
+              "vi": "Ngày mai"
+            },
+            {
+              "jp": "つき",
+              "romaji": "tsuki",
+              "vi": "Mặt trăng"
+            },
+            {
+              "jp": "くつ",
+              "romaji": "kutsu",
+              "vi": "Giày"
+            },
+            {
+              "jp": "こたつ",
+              "romaji": "kotatsu",
+              "vi": "Bàn sưởi kiểu Nhật"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "こたつ là cái bàn thấp có chăn và bộ sưởi bên dưới, rất quen thuộc vào mùa đông ở Nhật."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng T: た ち つ て と (ta chi tsu te to).",
+            "ち = \"chi\", つ = \"tsu\".",
+            "Đọc được あした, つき, くつ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng T: た ち つ て と",

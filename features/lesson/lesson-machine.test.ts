@@ -102,3 +102,32 @@ describe('resumeIndex', () => {
     expect(resumeIndex(lesson, 1.5)).toBe(0);
   });
 });
+
+describe('lecture step', () => {
+  const lecture = {
+    kind: 'lecture' as const,
+    label: 'Bài giảng',
+    title: 'Giới thiệu',
+    blocks: [
+      { type: 'text' as const, body: 'Nội dung' },
+      { type: 'summary' as const, items: ['Ý chính'] },
+    ],
+  };
+  const withLecture = { ...lesson, steps: [lecture, ...lesson.steps] };
+
+  it('should move from the lecture to the first card step on next', () => {
+    const s = lessonReducer(withLecture, initialState(0), next);
+    expect(s).toMatchObject({ stepIndex: 1, cursor: 0, finished: false });
+  });
+
+  it('should return to the lecture from the first card with back', () => {
+    const s = lessonReducer(withLecture, initialState(1), { type: 'back' });
+    expect(s.stepIndex).toBe(0);
+  });
+
+  it('should keep the lecture out of the result', () => {
+    expect(lessonResult(withLecture, initialState(0)).total).toBe(
+      lessonResult(lesson, initialState(0)).total,
+    );
+  });
+});

@@ -80,6 +80,7 @@ export function lessonReducer(lesson: Lesson, s: LessonState, action: LessonActi
       return { ...s, picked: action.optionCode, answers: [...s.answers, answer] };
     }
     case 'next': {
+      if (step.kind === 'lecture') return enterStep(lesson, s, s.stepIndex + 1);
       if (step.kind === 'learn') {
         return s.cursor < step.chars.length - 1
           ? lessonReducer(lesson, s, { type: 'selectChar', index: s.cursor + 1 })

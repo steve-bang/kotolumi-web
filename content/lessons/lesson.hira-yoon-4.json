@@ -5,6 +5,89 @@
   "title": "Âm ghép: りゃ・ぎゃ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: りゃ・ぎゃ",
+      "lead": "Âm ghép với R và với G (âm đục).",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Hai nhóm",
+          "body": "Hàng R cho rya, ryu, ryo. Hàng G cho gya, gyu, gyo: nhớ ゛ nằm ở chữ chính (ぎ), còn ゃ ゅ ょ vẫn nhỏ và không có dấu."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm",
+          "items": [
+            {
+              "ch": "りゃ",
+              "caption": "rya"
+            },
+            {
+              "ch": "りゅ",
+              "caption": "ryu"
+            },
+            {
+              "ch": "りょ",
+              "caption": "ryo"
+            },
+            {
+              "ch": "ぎゃ",
+              "caption": "gya"
+            },
+            {
+              "ch": "ぎゅ",
+              "caption": "gyu"
+            },
+            {
+              "ch": "ぎょ",
+              "caption": "gyo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "りょこう",
+              "romaji": "ryokou",
+              "vi": "Du lịch"
+            },
+            {
+              "jp": "りょうり",
+              "romaji": "ryouri",
+              "vi": "Nấu ăn; món ăn"
+            },
+            {
+              "jp": "りゅう",
+              "romaji": "ryuu",
+              "vi": "Con rồng"
+            },
+            {
+              "jp": "ぎゅうにゅう",
+              "romaji": "gyuunyuu",
+              "vi": "Sữa bò"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "りょうり: cặp りょ + う kéo dài âm \"o\". Bạn sẽ học kỹ phần âm kéo dài ở bài trường âm."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "りゃ りゅ りょ = rya ryu ryo.",
+            "ぎゃ ぎゅ ぎょ = gya gyu gyo.",
+            "Dấu ゛ chỉ nằm trên chữ chính."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "りゃ りゅ りょ",

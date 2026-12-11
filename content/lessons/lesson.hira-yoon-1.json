@@ -5,6 +5,104 @@
   "title": "Âm ghép: きゃ・しゃ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: きゃ・しゃ",
+      "lead": "Một chữ nhỏ ゃ ゅ ょ đi sau chữ khác tạo ra một âm duy nhất.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Quy luật của âm ghép",
+          "body": "Chữ や, ゆ, よ khi viết nhỏ (ゃ ゅ ょ) và đặt sau một chữ hàng I (き, し, ち, ...), hai chữ ghép thành một âm tiết: き + ゃ = きゃ đọc \"kya\" (một nhịp), không đọc là \"ki-ya\"."
+        },
+        {
+          "type": "compare",
+          "heading": "To và nhỏ khác nhau",
+          "columns": ["Cách viết", "Cách đọc"],
+          "rows": [
+            ["きや (ya viết to)", "ki-ya, hai nhịp"],
+            ["きゃ (ゃ viết nhỏ)", "kya, một nhịp"],
+            ["しゅ (ゅ viết nhỏ)", "shu, một nhịp"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm của bài này",
+          "items": [
+            {
+              "ch": "きゃ",
+              "caption": "kya"
+            },
+            {
+              "ch": "きゅ",
+              "caption": "kyu"
+            },
+            {
+              "ch": "きょ",
+              "caption": "kyo"
+            },
+            {
+              "ch": "しゃ",
+              "caption": "sha"
+            },
+            {
+              "ch": "しゅ",
+              "caption": "shu"
+            },
+            {
+              "ch": "しょ",
+              "caption": "sho"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "きゃく",
+              "romaji": "kyaku",
+              "vi": "Khách"
+            },
+            {
+              "jp": "しゃしん",
+              "romaji": "shashin",
+              "vi": "Bức ảnh"
+            },
+            {
+              "jp": "しゅみ",
+              "romaji": "shumi",
+              "vi": "Sở thích"
+            },
+            {
+              "jp": "きょう",
+              "romaji": "kyou",
+              "vi": "Hôm nay"
+            },
+            {
+              "jp": "しょくじ",
+              "romaji": "shokuji",
+              "vi": "Bữa ăn"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Chữ ゃ ゅ ょ luôn nhỏ hơn chữ đứng trước và đặt thấp xuống. Nếu viết to, nó là chữ や ゆ よ bình thường và đọc thành hai nhịp."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Chữ hàng I + ゃ/ゅ/ょ nhỏ = một âm ghép.",
+            "しゃ しゅ しょ đọc sha shu sho.",
+            "きゃ きゅ きょ đọc kya kyu kyo."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "きゃ きゅ きょ",

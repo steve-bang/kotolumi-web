@@ -5,6 +5,94 @@
   "title": "な・に・ぬ・ね・の",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng N: な に ぬ ね の",
+      "lead": "Hàng có ba chữ dễ nhầm nét: ぬ, ね và の.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Chữ bạn sẽ gặp nhiều",
+          "body": "Hàng N gồm na, ni, nu, ne, no. Chữ の rất hay gặp vì nó cũng là trợ từ nghĩa là \"của\" (ví dụ わたしの = \"của tôi\"), bạn sẽ gặp nó ngay ở những bài ngữ pháp đầu."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng N",
+          "items": [
+            {
+              "ch": "な",
+              "caption": "na"
+            },
+            {
+              "ch": "に",
+              "caption": "ni"
+            },
+            {
+              "ch": "ぬ",
+              "caption": "nu"
+            },
+            {
+              "ch": "ね",
+              "caption": "ne"
+            },
+            {
+              "ch": "の",
+              "caption": "no"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "なつ",
+              "romaji": "natsu",
+              "vi": "Mùa hè"
+            },
+            {
+              "jp": "ねこ",
+              "romaji": "neko",
+              "vi": "Con mèo"
+            },
+            {
+              "jp": "にく",
+              "romaji": "niku",
+              "vi": "Thịt"
+            },
+            {
+              "jp": "いぬ",
+              "romaji": "inu",
+              "vi": "Con chó"
+            },
+            {
+              "jp": "のり",
+              "romaji": "nori",
+              "vi": "Rong biển khô"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Cách nhận ra",
+          "columns": ["Hai chữ dễ nhầm", "Cách phân biệt"],
+          "rows": [
+            ["ぬ và め (sắp học)", "ぬ có vòng tròn nhỏ ở cuối nét"],
+            ["ね và れ (sắp học)", "ね có vòng ở cuối nét, れ thì không"]
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng N: な に ぬ ね の (na ni nu ne no).",
+            "の còn là trợ từ \"của\".",
+            "Đọc được ねこ, いぬ, にく, なつ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng N: な に ぬ ね の",

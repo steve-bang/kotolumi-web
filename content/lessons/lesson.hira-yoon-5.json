@@ -5,6 +5,101 @@
   "title": "Âm ghép: じゃ・びゃ・ぴゃ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: じゃ・びゃ・ぴゃ",
+      "lead": "Nhóm âm ghép cuối cùng, kết thúc phần Hiragana.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Ba nhóm cuối",
+          "body": "Ba nhóm cuối đi với chữ có dấu: じゃ じゅ じょ (ja, ju, jo), びゃ びゅ びょ (bya, byu, byo) và ぴゃ ぴゅ ぴょ (pya, pyu, pyo). Âm じゃ đọc \"ja\", không phải \"zya\"."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Ba nhóm",
+          "items": [
+            {
+              "ch": "じゃ",
+              "caption": "ja"
+            },
+            {
+              "ch": "じゅ",
+              "caption": "ju"
+            },
+            {
+              "ch": "じょ",
+              "caption": "jo"
+            },
+            {
+              "ch": "びゃ",
+              "caption": "bya"
+            },
+            {
+              "ch": "びゅ",
+              "caption": "byu"
+            },
+            {
+              "ch": "びょ",
+              "caption": "byo"
+            },
+            {
+              "ch": "ぴゃ",
+              "caption": "pya"
+            },
+            {
+              "ch": "ぴゅ",
+              "caption": "pyu"
+            },
+            {
+              "ch": "ぴょ",
+              "caption": "pyo"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Từ thường gặp",
+          "items": [
+            {
+              "jp": "じゅう",
+              "romaji": "juu",
+              "vi": "Số mười"
+            },
+            {
+              "jp": "じょうず",
+              "romaji": "jouzu",
+              "vi": "Giỏi"
+            },
+            {
+              "jp": "びょういん",
+              "romaji": "byouin",
+              "vi": "Bệnh viện"
+            },
+            {
+              "jp": "びょうき",
+              "romaji": "byouki",
+              "vi": "Bệnh"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "びょういん (bệnh viện) là một trong những từ bạn nên nhớ khi sống hoặc du lịch ở Nhật."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "じゃ じゅ じょ = ja ju jo.",
+            "びゃ びゅ びょ = bya byu byo, ぴゃ ぴゅ ぴょ = pya pyu pyo.",
+            "Bạn đã học xong Hiragana: 46 chữ cơ bản, âm đục, bán đục và âm ghép!"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "じゃ じゅ じょ",

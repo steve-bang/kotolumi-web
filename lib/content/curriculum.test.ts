@@ -154,3 +154,13 @@ describe('vocabulary curriculum', () => {
     ).toEqual([]);
   });
 });
+
+describe('lectures', () => {
+  it('should put the lecture first and give every taught lesson exactly one at most', () => {
+    for (const l of lessons) {
+      const idx = l.steps.map((s, i) => (s.kind === 'lecture' ? i : -1)).filter((i) => i >= 0);
+      expect(idx.length, l.code).toBeLessThanOrEqual(1);
+      if (idx.length === 1) expect(idx[0], l.code).toBe(0);
+    }
+  });
+});

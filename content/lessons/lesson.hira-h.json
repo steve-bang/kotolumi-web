@@ -5,6 +5,90 @@
   "title": "は・ひ・ふ・へ・ほ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng H: は ひ ふ へ ほ",
+      "lead": "Hàng có ふ đọc khác quy luật, và は, へ có cách đọc đặc biệt khi làm trợ từ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Âm \"fu\" của ふ",
+          "body": "Hàng H gồm ha, hi, fu, he, ho. Chữ ふ đọc \"fu\" nhưng nhẹ hơn tiếng Việt: thổi hơi giữa hai môi, không chạm răng vào môi dưới."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng H",
+          "items": [
+            {
+              "ch": "は",
+              "caption": "ha"
+            },
+            {
+              "ch": "ひ",
+              "caption": "hi"
+            },
+            {
+              "ch": "ふ",
+              "caption": "fu"
+            },
+            {
+              "ch": "へ",
+              "caption": "he"
+            },
+            {
+              "ch": "ほ",
+              "caption": "ho"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "はな",
+              "romaji": "hana",
+              "vi": "Hoa; cái mũi"
+            },
+            {
+              "jp": "ひと",
+              "romaji": "hito",
+              "vi": "Người"
+            },
+            {
+              "jp": "ふね",
+              "romaji": "fune",
+              "vi": "Con tàu"
+            },
+            {
+              "jp": "ほし",
+              "romaji": "hoshi",
+              "vi": "Ngôi sao"
+            },
+            {
+              "jp": "はし",
+              "romaji": "hashi",
+              "vi": "Đôi đũa"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Khi は đóng vai trò trợ từ (chỉ chủ đề của câu), nó đọc là \"wa\", không phải \"ha\". Tương tự, trợ từ へ đọc là \"e\". Hiện giờ chỉ cần biết trước điều này, phần ngữ pháp sẽ giải thích sau."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng H: は ひ ふ へ ほ (ha hi fu he ho).",
+            "ふ đọc \"fu\" nhẹ.",
+            "Trợ từ は đọc \"wa\", trợ từ へ đọc \"e\"."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng H: は ひ ふ へ ほ",

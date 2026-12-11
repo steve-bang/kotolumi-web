@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { canonicalJson } from './checksum';
+import { canonicalJson, checksumOf } from './checksum';
 import { backupFileName, createBackup, serializeBackup } from './export';
 import { parseBackup } from './import';
 import { mergeData } from './merge';
@@ -19,6 +19,7 @@ const empty = (): BackupData => ({
   items: {},
   days: {},
   sessions: [],
+  realLife: {},
 });
 
 const sample = (): BackupData => ({
@@ -202,5 +203,38 @@ describe('summarize', () => {
   it('should tell empty data apart', () => {
     expect(isEmptyData(empty())).toBe(true);
     expect(isEmptyData(sample())).toBe(false);
+  });
+});
+
+describe('real-life progress in backups', () => {
+  const seen = (at: string) => ({ lastSeenAt: at });
+
+  it('should merge finished situations from both sides, keeping the later time', () => {
+    const a = { ...empty(), realLife: { 'sign.1': seen('2026-12-01T00:00:00Z') } };
+    const b = {
+      ...empty(),
+      realLife: { 'sign.1': seen('2026-12-05T00:00:00Z'), 'menu.1': seen('2026-12-02T00:00:00Z') },
+    };
+    const merged = mergeData(a, b, 'best');
+    expect(Object.keys(merged.realLife).sort()).toEqual(['menu.1', 'sign.1']);
+    expect(merged.realLife['sign.1']!.lastSeenAt).toBe('2026-12-05T00:00:00Z');
+  });
+
+  it('should not treat a learner with only real-life progress as empty', () => {
+    expect(isEmptyData({ ...empty(), realLife: { 'sign.1': seen('2026-12-01T00:00:00Z') } })).toBe(
+      false,
+    );
+  });
+
+  it('should accept a file made before real-life existed', async () => {
+    const file = await createBackup(empty(), new Date('2026-12-11T00:00:00Z'));
+    const old = JSON.parse(serializeBackup(file)) as {
+      data: Record<string, unknown>;
+      checksum: string;
+    };
+    delete old.data.realLife;
+    old.checksum = await checksumOf(old.data); // what an older app would have written
+    const parsed = await parseBackup(JSON.stringify(old));
+    expect(parsed.ok && parsed.file.data.realLife).toEqual({});
   });
 });

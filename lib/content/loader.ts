@@ -2,11 +2,13 @@ import { AppError } from '../errors/app-error';
 import {
   lessonSchema,
   charIndexSchema,
+  realLifeGroupSchema,
   manifestSchema,
   roadmapSchema,
   type CharIndex,
   type Lesson,
   type Manifest,
+  type RealLifeGroup,
   type Roadmap,
 } from './schema';
 
@@ -14,6 +16,7 @@ const MANIFEST_URL = '/content/manifest.json';
 const MANIFEST_STORAGE_KEY = 'kotolumi.content.manifest';
 
 const lessonCache = new Map<string, Lesson>();
+const realLifeCache = new Map<string, RealLifeGroup>();
 let roadmapCache: Roadmap | undefined;
 let charsCache: CharIndex | undefined;
 let manifestCache: Manifest | undefined;
@@ -120,9 +123,29 @@ export async function getCharIndex(): Promise<CharIndex> {
   return charsCache;
 }
 
+export async function getRealLifeGroup(code: string): Promise<RealLifeGroup> {
+  const hit = realLifeCache.get(code);
+  if (hit) return hit;
+  const group = await withFreshManifest((m) => {
+    const entry = m.realLife[code];
+    if (!entry) throw new AppError('NOT_FOUND', false);
+    return fetchValidated(entry.path, realLifeGroupSchema);
+  });
+  realLifeCache.set(code, group);
+  return group;
+}
+
+/** Every real-life group in hub order. */
+export async function getRealLifeGroups(): Promise<RealLifeGroup[]> {
+  const manifest = await getManifest();
+  const groups = await Promise.all(Object.keys(manifest.realLife).map(getRealLifeGroup));
+  return groups.sort((a, b) => a.order - b.order);
+}
+
 /** Test helper. */
 export function resetContentCache() {
   lessonCache.clear();
+  realLifeCache.clear();
   roadmapCache = undefined;
   charsCache = undefined;
   manifestCache = undefined;

@@ -73,6 +73,13 @@ export const progressSchema = z.object({
 });
 export type Progress = z.infer<typeof progressSchema>;
 
+/** A real-life situation the learner has finished (doc id = situation code, e.g. `sign.1`). */
+export const realLifeSchema = z.object({
+  status: z.literal('done'),
+  lastSeenAt: ts,
+  updatedAt: ts.optional(),
+});
+
 /** A finished review or practice run. Written once at the end; never read back by the app. */
 export const sessionSchema = z.object({
   kind: z.enum(['review', 'practice']),

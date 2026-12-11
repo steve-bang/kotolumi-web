@@ -52,7 +52,8 @@ Mục tiêu: ra MVP nhanh, chi phí gần như bằng 0, đủ gọn để một
 | `account.deletion_grace_days` | 7 | Hạn chờ xóa (khi có Function) |
 | `streak.freeze_per_week` | 1 | Cho phép bỏ một ngày |
 | `feature.placement_test` | false | Bài kiểm tra xếp trình độ (đã hoãn) |
-| `feature.real_life` | true | Nội dung đời thường |
+| `feature.real_life` | false | Nội dung đời thường. Tắt cho đến khi người rành tiếng Nhật rà soát xong |
+| `real_life.unlock_all` | false | Mở mọi nhóm đời thường, bỏ qua quy tắc mở khóa theo Phase |
 
 ## 5. Chi phí
 

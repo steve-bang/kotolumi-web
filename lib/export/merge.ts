@@ -1,4 +1,11 @@
-import type { BackupData, BackupDay, BackupItem, BackupProgress, BackupSession } from './schema';
+import type {
+  BackupData,
+  BackupDay,
+  BackupItem,
+  BackupProgress,
+  BackupRealLife,
+  BackupSession,
+} from './schema';
 
 /** best = keep the stronger result; newest = keep the more recent one. */
 export type MergeStrategy = 'best' | 'newest';
@@ -22,6 +29,9 @@ function pickItem(a: BackupItem, b: BackupItem, s: MergeStrategy): BackupItem {
   if (a.box !== b.box) return a.box > b.box ? a : b;
   return newer;
 }
+
+const newerSeen = (a: BackupRealLife, b: BackupRealLife) =>
+  ms(a.lastSeenAt) >= ms(b.lastSeenAt) ? a : b;
 
 function mergeDay(a: BackupDay, b: BackupDay): BackupDay {
   return {
@@ -67,6 +77,7 @@ export function mergeData(
     progress: mergeKeyed(base.progress, other.progress, (x, y) => pickProgress(x, y, strategy)),
     items: mergeKeyed(base.items, other.items, (x, y) => pickItem(x, y, strategy)),
     days: mergeKeyed(base.days, other.days, mergeDay),
+    realLife: mergeKeyed(base.realLife, other.realLife, newerSeen),
     sessions: [...sessions.values()].sort((x, y) => ms(x.finishedAt) - ms(y.finishedAt)),
   };
 }

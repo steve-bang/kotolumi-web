@@ -20,9 +20,17 @@ import {
   type BackupDay,
   type BackupItem,
   type BackupProgress,
+  type BackupRealLife,
   type BackupSession,
 } from '@/lib/export/schema';
-import { dayDataSchema, itemSchema, profileSchema, progressSchema, sessionSchema } from './schemas';
+import {
+  dayDataSchema,
+  itemSchema,
+  profileSchema,
+  progressSchema,
+  realLifeSchema,
+  sessionSchema,
+} from './schemas';
 
 type Stamp = { toDate(): Date };
 const iso = (t: Stamp) => t.toDate().toISOString();
@@ -40,12 +48,13 @@ export async function readBackupData(uid: string): Promise<BackupData> {
   const db = getDb();
   const read = { serverTimestamps: 'estimate' } as const;
   try {
-    const [profileSnap, progress, items, days, sessions] = await Promise.all([
+    const [profileSnap, progress, items, days, sessions, realLife] = await Promise.all([
       getDoc(doc(db, paths.user(uid))),
       getDocs(collection(db, paths.progress(uid))),
       getDocs(collection(db, paths.items(uid))),
       getDocs(collection(db, paths.days(uid))),
       getDocs(collection(db, paths.sessions(uid))),
+      getDocs(collection(db, paths.realLife(uid))),
     ]);
     const profile = profileSchema.parse(profileSnap.exists() ? profileSnap.data(read) : {});
 
@@ -86,6 +95,10 @@ export async function readBackupData(uid: string): Promise<BackupData> {
       days: collect<BackupDay>(days.docs, (d) => {
         const p = dayDataSchema.safeParse(d.data(read));
         return p.success ? p.data : null;
+      }),
+      realLife: collect<BackupRealLife>(realLife.docs, (d) => {
+        const p = realLifeSchema.safeParse(d.data(read));
+        return p.success ? { lastSeenAt: iso(p.data.lastSeenAt) } : null;
       }),
       sessions: sessions.docs.flatMap((d): BackupSession[] => {
         const raw = d.data(read) as { finishedAt?: Stamp };
@@ -157,6 +170,7 @@ export async function writeBackupData(
       progress: new Set(Object.keys(data.progress)),
       items: new Set(Object.keys(data.items)),
       days: new Set(Object.keys(data.days)),
+      realLife: new Set(Object.keys(data.realLife)),
     };
 
     if (mode === 'replace') {
@@ -168,6 +182,7 @@ export async function writeBackupData(
       await stale(collection(db, paths.progress(uid)), keep.progress);
       await stale(collection(db, paths.items(uid)), keep.items);
       await stale(collection(db, paths.days(uid)), keep.days);
+      await stale(collection(db, paths.realLife(uid)), keep.realLife);
       await stale(collection(db, paths.sessions(uid)), new Set()); // ids are random: rewrite all
     }
 
@@ -191,6 +206,15 @@ export async function writeBackupData(
           lastReviewAt: i.lastReviewAt ? Timestamp.fromDate(new Date(i.lastReviewAt)) : null,
           reps: i.reps,
           lapses: i.lapses,
+          updatedAt: serverTimestamp(),
+        }),
+      );
+    }
+    for (const [situation, r] of Object.entries(data.realLife)) {
+      b.add((w) =>
+        w.set(doc(db, paths.realLifeDoc(uid, situation)), {
+          status: 'done',
+          lastSeenAt: Timestamp.fromDate(new Date(r.lastSeenAt)),
           updatedAt: serverTimestamp(),
         }),
       );

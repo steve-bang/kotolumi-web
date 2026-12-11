@@ -48,11 +48,19 @@ const sessionData = z.object({
   finishedAt: iso,
 });
 
+const realLifeData = z.object({ lastSeenAt: iso });
+
 const code = z.string().min(1).max(100);
 const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
 /** Hard limits so a hand-made file cannot flood the learner's account. */
-export const LIMITS = { progress: 1000, items: 5000, days: 4000, sessions: 5000 } as const;
+export const LIMITS = {
+  progress: 1000,
+  items: 5000,
+  days: 4000,
+  sessions: 5000,
+  realLife: 200,
+} as const;
 
 export const backupDataSchema = z.object({
   profile: profileData,
@@ -60,12 +68,18 @@ export const backupDataSchema = z.object({
   items: z.record(code, itemData).refine((r) => Object.keys(r).length <= LIMITS.items),
   days: z.record(day, dayData).refine((r) => Object.keys(r).length <= LIMITS.days),
   sessions: z.array(sessionData).max(LIMITS.sessions),
+  /** Finished real-life situations. Absent in files made before this existed. */
+  realLife: z
+    .record(code, realLifeData)
+    .refine((r) => Object.keys(r).length <= LIMITS.realLife)
+    .default({}),
 });
 export type BackupData = z.infer<typeof backupDataSchema>;
 export type BackupProgress = z.infer<typeof progressData>;
 export type BackupItem = z.infer<typeof itemData>;
 export type BackupDay = z.infer<typeof dayData>;
 export type BackupSession = z.infer<typeof sessionData>;
+export type BackupRealLife = z.infer<typeof realLifeData>;
 
 export const backupFileSchema = z.object({
   app: z.literal(BACKUP_APP_ID),

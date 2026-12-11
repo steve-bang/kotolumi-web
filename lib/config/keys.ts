@@ -34,6 +34,8 @@ export const CONFIG = {
   /** Backup/restore to a file, the Home backup reminder and the links to them. Hidden for now. */
   featureBackup: 'feature.backup',
   featureRealLife: 'feature.real_life',
+  /** Opens every real-life group, ignoring the phase rule (testing, early access). */
+  realLifeUnlockAll: 'real_life.unlock_all',
   onboardingGoalOptionsMinutes: 'onboarding.goal_options_minutes',
   onboardingGoalDefaultMinutes: 'onboarding.goal_default_minutes',
   onboardingEstimatedWeeks: 'onboarding.estimated_weeks_n5',

@@ -34,7 +34,9 @@ export const DEFAULTS = {
   [CONFIG.streakFreezePerWeek]: 1,
   [CONFIG.featurePlacementTest]: false,
   [CONFIG.featureBackup]: false,
-  [CONFIG.featureRealLife]: true,
+  // Off until a Japanese speaker has reviewed content/real-life (launch checklist).
+  [CONFIG.featureRealLife]: false,
+  [CONFIG.realLifeUnlockAll]: false,
   [CONFIG.onboardingGoalOptionsMinutes]: [10, 20, 30],
   [CONFIG.onboardingGoalDefaultMinutes]: 20,
   [CONFIG.onboardingEstimatedWeeks]: 26,

@@ -1,10 +1,13 @@
 import { createHash } from 'node:crypto';
 import {
   lessonSchema,
+  realLifeGroupSchema,
+  REAL_LIFE_INDEX_GROUP,
   roadmapSchema,
   type CharIndex,
   type Lesson,
   type Manifest,
+  type RealLifeGroup,
   type Roadmap,
 } from './schema';
 
@@ -16,6 +19,8 @@ export interface BuiltFile {
 export interface RawContent {
   lessons: { file: string; json: string }[];
   roadmap: string;
+  /** content/real-life/*.json; omitted when there is none. */
+  realLife?: { file: string; json: string }[];
 }
 
 function parseLessons(raw: RawContent['lessons']): Lesson[] {
@@ -34,6 +39,31 @@ function parseLessons(raw: RawContent['lessons']): Lesson[] {
   const dupe = codes.find((c, i) => codes.indexOf(c) !== i);
   if (dupe) throw new Error(`Duplicate lesson code: ${dupe}`);
   return lessons.sort((a, b) => a.code.localeCompare(b.code));
+}
+
+function parseRealLife(raw: NonNullable<RawContent['realLife']>): RealLifeGroup[] {
+  const groups = raw.map(({ file, json }) => {
+    const parsed = realLifeGroupSchema.safeParse(JSON.parse(json));
+    if (!parsed.success) {
+      const issues = parsed.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join('; ');
+      throw new Error(`Invalid real-life group ${file}: ${issues}`);
+    }
+    if (file !== `${parsed.data.code}.json`) {
+      throw new Error(`File ${file} must be named ${parsed.data.code}.json`);
+    }
+    return parsed.data;
+  });
+  const seen = new Map<string, string>(); // word code -> group
+  for (const g of groups) {
+    for (const w of g.words) {
+      const owner = seen.get(w.code);
+      if (owner) throw new Error(`Word ${w.code} is in both "${owner}" and "${g.code}"`);
+      seen.set(w.code, g.code);
+    }
+  }
+  const orders = groups.map((g) => g.order);
+  if (new Set(orders).size !== orders.length) throw new Error('Real-life groups share an order');
+  return groups.sort((a, b) => a.order - b.order);
 }
 
 function parseRoadmap(json: string, lessons: Lesson[]): Roadmap {
@@ -80,7 +110,7 @@ function parseRoadmap(json: string, lessons: Lesson[]): Roadmap {
   return roadmap;
 }
 
-function buildCharIndex(lessons: Lesson[]): CharIndex {
+function buildCharIndex(lessons: Lesson[], groups: RealLifeGroup[]): CharIndex {
   const chars: CharIndex['chars'] = {};
   for (const lesson of lessons) {
     const group = lesson.unit.split(' · ')[0]!;
@@ -100,6 +130,20 @@ function buildCharIndex(lessons: Lesson[]): CharIndex {
       }
     }
   }
+  // Real-life words are reviewed like characters: the card shows the sign, then reading + meaning.
+  for (const g of groups) {
+    for (const w of g.words) {
+      if (chars[w.code]) throw new Error(`Word ${w.code} clashes with a character code`);
+      chars[w.code] = {
+        ch: w.ch,
+        romaji: w.reading === w.ch ? w.romaji : `${w.reading} · ${w.romaji}`,
+        hint: w.meaning,
+        example: w.meaning,
+        group: REAL_LIFE_INDEX_GROUP,
+        lesson: g.code,
+      };
+    }
+  }
   return { schemaVersion: 1, chars };
 }
 
@@ -107,12 +151,21 @@ function buildCharIndex(lessons: Lesson[]): CharIndex {
 export function buildContent(raw: RawContent): BuiltFile[] {
   const lessons = parseLessons(raw.lessons);
   const roadmap = parseRoadmap(raw.roadmap, lessons);
+  const groups = parseRealLife(raw.realLife ?? []);
 
   const lessonBodies = lessons.map((lesson) => ({ lesson, body: JSON.stringify(lesson) }));
   const roadmapBody = JSON.stringify(roadmap);
-  const charsBody = JSON.stringify(buildCharIndex(lessons));
+  const charsBody = JSON.stringify(buildCharIndex(lessons, groups));
+  const groupBodies = groups.map((group) => ({ group, body: JSON.stringify(group) }));
   const version = createHash('sha256')
-    .update([roadmapBody, charsBody, ...lessonBodies.map((b) => b.body)].join('\n'))
+    .update(
+      [
+        roadmapBody,
+        charsBody,
+        ...lessonBodies.map((b) => b.body),
+        ...groupBodies.map((b) => b.body),
+      ].join('\n'),
+    )
     .digest('hex')
     .slice(0, 10);
 
@@ -121,6 +174,12 @@ export function buildContent(raw: RawContent): BuiltFile[] {
     version,
     roadmap: `/content/v${version}/roadmap.json`,
     chars: `/content/v${version}/chars.json`,
+    realLife: Object.fromEntries(
+      groups.map((g) => [
+        g.code,
+        { title: g.title, path: `/content/v${version}/real-life/${g.code}.json` },
+      ]),
+    ),
     lessons: Object.fromEntries(
       lessonBodies.map(({ lesson }) => [
         lesson.code,
@@ -132,6 +191,10 @@ export function buildContent(raw: RawContent): BuiltFile[] {
   return [
     ...lessonBodies.map(({ lesson, body }) => ({
       path: `content/v${version}/lessons/${lesson.code}.json`,
+      body,
+    })),
+    ...groupBodies.map(({ group, body }) => ({
+      path: `content/v${version}/real-life/${group.code}.json`,
       body,
     })),
     { path: `content/v${version}/roadmap.json`, body: roadmapBody },

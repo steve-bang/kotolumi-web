@@ -118,3 +118,33 @@ describe('items and sessions rules', () => {
     await assertFails(setDoc(ref, { kind: 'practice', total: 5, correct: 4, minutes: 2 }));
   });
 });
+
+describe('realLife rules', () => {
+  const done = (over: Record<string, unknown> = {}) => ({
+    status: 'done',
+    lastSeenAt: Timestamp.now(),
+    ...over,
+  });
+
+  it('should accept a finished situation and its replay', async () => {
+    const db = env.authenticatedContext('alice').firestore();
+    await assertSucceeds(setDoc(doc(db, 'users/alice/realLife/sign.1'), done()));
+    await assertSucceeds(setDoc(doc(db, 'users/alice/realLife/sign.1'), done()));
+  });
+  it('should reject malformed documents', async () => {
+    const db = env.authenticatedContext('alice').firestore();
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/sign.1'), done({ status: 'skipped' })));
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/sign.1'), done({ lastSeenAt: 'now' })));
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/sign.1'), done({ extra: 1 })));
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/sign.1'), { status: 'done' }));
+  });
+  it('should reject codes that are not situation codes', async () => {
+    const db = env.authenticatedContext('alice').firestore();
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/anything'), done()));
+    await assertFails(setDoc(doc(db, 'users/alice/realLife/sign.123'), done()));
+  });
+  it('should keep one learner out of another learner’s progress', async () => {
+    const bob = env.authenticatedContext('bob').firestore();
+    await assertFails(setDoc(doc(bob, 'users/alice/realLife/sign.1'), done()));
+  });
+});

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "code": "station",
+  "order": 3,
+  "title": "Tên ga",
+  "blurb": "Tokyo, Shinjuku, Ueno",
+  "glyph": "駅",
+  "tone": "rose",
+  "unlock": {
+    "phase": 3
+  },
+  "reviewed": false,
+  "words": [
+    {
+      "code": "rl.tokyo",
+      "ch": "東京",
+      "reading": "とうきょう",
+      "romaji": "Tōkyō",
+      "meaning": "Tokyo",
+      "accent": "red"
+    },
+    {
+      "code": "rl.shinjuku",
+      "ch": "新宿",
+      "reading": "しんじゅく",
+      "romaji": "Shinjuku",
+      "meaning": "Shinjuku",
+      "accent": "green"
+    },
+    {
+      "code": "rl.ueno",
+      "ch": "上野",
+      "reading": "うえの",
+      "romaji": "Ueno",
+      "meaning": "Ueno",
+      "accent": "blue"
+    },
+    {
+      "code": "rl.shibuya",
+      "ch": "渋谷",
+      "reading": "しぶや",
+      "romaji": "Shibuya",
+      "meaning": "Shibuya",
+      "accent": "gold"
+    },
+    {
+      "code": "rl.ikebukuro",
+      "ch": "池袋",
+      "reading": "いけぶくろ",
+      "romaji": "Ikebukuro",
+      "meaning": "Ikebukuro",
+      "accent": "red"
+    },
+    {
+      "code": "rl.kyoto",
+      "ch": "京都",
+      "reading": "きょうと",
+      "romaji": "Kyōto",
+      "meaning": "Kyoto",
+      "accent": "green"
+    },
+    {
+      "code": "rl.osaka",
+      "ch": "大阪",
+      "reading": "おおさか",
+      "romaji": "Ōsaka",
+      "meaning": "Osaka",
+      "accent": "blue"
+    }
+  ],
+  "situations": [
+    {
+      "code": "station.1",
+      "kind": "station",
+      "place": "Ở ga tàu",
+      "prompt": "Bạn muốn đến ga とうきょう. Biển nào là ga đó?",
+      "options": [
+        "rl.tokyo",
+        "rl.shinjuku",
+        "rl.ueno"
+      ],
+      "answer": "rl.tokyo",
+      "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
+    },
+    {
+      "code": "station.2",
+      "kind": "station",
+      "place": "Trên tàu",
+      "prompt": "Loa báo ga sắp đến là うえの. Biển nào là ga đó?",
+      "from": "rl.shinjuku",
+      "options": [
+        "rl.tokyo",
+        "rl.shinjuku",
+        "rl.ueno"
+      ],
+      "answer": "rl.ueno",
+      "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
+    },
+    {
+      "code": "station.3",
+      "kind": "station",
+      "place": "Trên tàu",
+      "prompt": "Loa báo ga sắp đến là しぶや. Biển nào là ga đó?",
+      "from": "rl.shinjuku",
+      "options": [
+        "rl.shibuya",
+        "rl.ikebukuro",
+        "rl.shinjuku"
+      ],
+      "answer": "rl.shibuya",
+      "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
+    },
+    {
+      "code": "station.4",
+      "kind": "station",
+      "place": "Ga tàu cao tốc",
+      "prompt": "Bạn muốn đến ga きょうと. Biển nào là ga đó?",
+      "from": "rl.osaka",
+      "options": [
+        "rl.kyoto",
+        "rl.osaka",
+        "rl.tokyo"
+      ],
+      "answer": "rl.kyoto",
+      "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
+    }
+  ]
+}

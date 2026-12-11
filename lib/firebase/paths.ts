@@ -9,4 +9,5 @@ export const paths = {
   days: (uid: string) => `users/${uid}/days`,
   dayDoc: (uid: string, day: string) => `users/${uid}/days/${day}`,
   realLife: (uid: string) => `users/${uid}/realLife`,
+  realLifeDoc: (uid: string, situationCode: string) => `users/${uid}/realLife/${situationCode}`,
 } as const;

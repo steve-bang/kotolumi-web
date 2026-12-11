@@ -1,0 +1,236 @@
+{
+  "schemaVersion": 1,
+  "code": "menu",
+  "order": 2,
+  "title": "Thực đơn",
+  "blurb": "Ramen, cà ri, đồ uống",
+  "glyph": "麺",
+  "tone": "gold",
+  "reviewed": false,
+  "words": [
+    {
+      "code": "rl.ramen",
+      "ch": "ラーメン",
+      "reading": "ラーメン",
+      "romaji": "rāmen",
+      "meaning": "Mì ramen"
+    },
+    {
+      "code": "rl.udon",
+      "ch": "うどん",
+      "reading": "うどん",
+      "romaji": "udon",
+      "meaning": "Mì udon"
+    },
+    {
+      "code": "rl.curry",
+      "ch": "カレー",
+      "reading": "カレー",
+      "romaji": "karē",
+      "meaning": "Cà ri"
+    },
+    {
+      "code": "rl.mizu",
+      "ch": "みず",
+      "reading": "みず",
+      "romaji": "mizu",
+      "meaning": "Nước"
+    },
+    {
+      "code": "rl.ocha",
+      "ch": "お茶",
+      "reading": "おちゃ",
+      "romaji": "ocha",
+      "meaning": "Trà"
+    },
+    {
+      "code": "rl.coffee",
+      "ch": "コーヒー",
+      "reading": "コーヒー",
+      "romaji": "kōhī",
+      "meaning": "Cà phê"
+    },
+    {
+      "code": "rl.juice",
+      "ch": "ジュース",
+      "reading": "ジュース",
+      "romaji": "jūsu",
+      "meaning": "Nước ép"
+    },
+    {
+      "code": "rl.gohan",
+      "ch": "ごはん",
+      "reading": "ごはん",
+      "romaji": "gohan",
+      "meaning": "Cơm"
+    },
+    {
+      "code": "rl.sakana",
+      "ch": "さかな",
+      "reading": "さかな",
+      "romaji": "sakana",
+      "meaning": "Cá"
+    },
+    {
+      "code": "rl.niku",
+      "ch": "にく",
+      "reading": "にく",
+      "romaji": "niku",
+      "meaning": "Thịt"
+    },
+    {
+      "code": "rl.misoshiru",
+      "ch": "みそしる",
+      "reading": "みそしる",
+      "romaji": "misoshiru",
+      "meaning": "Súp miso"
+    },
+    {
+      "code": "rl.aisu",
+      "ch": "アイス",
+      "reading": "アイス",
+      "romaji": "aisu",
+      "meaning": "Kem"
+    },
+    {
+      "code": "rl.keki",
+      "ch": "ケーキ",
+      "reading": "ケーキ",
+      "romaji": "kēki",
+      "meaning": "Bánh ngọt"
+    },
+    {
+      "code": "rl.purin",
+      "ch": "プリン",
+      "reading": "プリン",
+      "romaji": "purin",
+      "meaning": "Bánh flan"
+    }
+  ],
+  "situations": [
+    {
+      "code": "menu.1",
+      "kind": "menu",
+      "place": "Quán mì",
+      "prompt": "Bạn muốn gọi món mì nước có sợi nhỏ, giá 850 yên. Chọn món nào?",
+      "title": "お品書き",
+      "rows": [
+        {
+          "word": "rl.ramen",
+          "price": 850
+        },
+        {
+          "word": "rl.udon",
+          "price": 700
+        },
+        {
+          "word": "rl.curry",
+          "price": 900
+        },
+        {
+          "word": "rl.mizu",
+          "price": 0
+        }
+      ],
+      "options": [
+        "rl.ramen",
+        "rl.udon",
+        "rl.curry"
+      ],
+      "answer": "rl.ramen"
+    },
+    {
+      "code": "menu.2",
+      "kind": "menu",
+      "place": "Quán trà",
+      "prompt": "Bạn khát và muốn một ly trà, giá 150 yên. Chọn món nào?",
+      "title": "お品書き",
+      "rows": [
+        {
+          "word": "rl.ocha",
+          "price": 150
+        },
+        {
+          "word": "rl.coffee",
+          "price": 300
+        },
+        {
+          "word": "rl.juice",
+          "price": 250
+        },
+        {
+          "word": "rl.mizu",
+          "price": 0
+        }
+      ],
+      "options": [
+        "rl.ocha",
+        "rl.coffee",
+        "rl.juice"
+      ],
+      "answer": "rl.ocha"
+    },
+    {
+      "code": "menu.3",
+      "kind": "menu",
+      "place": "Quán cơm",
+      "prompt": "Bạn muốn ăn món cá, giá 600 yên. Chọn món nào?",
+      "title": "お品書き",
+      "rows": [
+        {
+          "word": "rl.sakana",
+          "price": 600
+        },
+        {
+          "word": "rl.niku",
+          "price": 700
+        },
+        {
+          "word": "rl.gohan",
+          "price": 200
+        },
+        {
+          "word": "rl.misoshiru",
+          "price": 150
+        }
+      ],
+      "options": [
+        "rl.sakana",
+        "rl.niku",
+        "rl.gohan"
+      ],
+      "answer": "rl.sakana"
+    },
+    {
+      "code": "menu.4",
+      "kind": "menu",
+      "place": "Quán tráng miệng",
+      "prompt": "Bạn muốn ăn một món lạnh, giá 300 yên. Chọn món nào?",
+      "title": "お品書き",
+      "rows": [
+        {
+          "word": "rl.aisu",
+          "price": 300
+        },
+        {
+          "word": "rl.keki",
+          "price": 450
+        },
+        {
+          "word": "rl.purin",
+          "price": 250
+        },
+        {
+          "word": "rl.mizu",
+          "price": 0
+        }
+      ],
+      "options": [
+        "rl.aisu",
+        "rl.keki",
+        "rl.purin"
+      ],
+      "answer": "rl.aisu"
+    }
+  ]
+}

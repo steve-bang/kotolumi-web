@@ -113,6 +113,22 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 Hub 3 nhóm (Biển hiệu, Thực đơn, Tên ga; Tên ga mở khóa theo quy tắc trong dữ liệu), các màn tình huống và kết quả, tiến độ lưu `realLife/{itemCode}`. Biển, thực đơn, tấm tên ga vẽ bằng code. Rà soát tiếng Nhật bắt buộc trước khi mở.
 **Nghiệm thu (M5):** đủ tính năng MVP, mỗi nhóm có nội dung đã rà soát và mở khóa đúng.
 
+**Trạng thái Giai đoạn 5: code xong, chờ rà soát tiếng Nhật.** Đã làm: hub 3 nhóm, màn Biển hiệu / Thực đơn / Tên ga, màn kết quả, tiến độ `realLife/{situation}` (rules + test), từ vào hàng ôn tập, đưa vào sao lưu/hợp nhất, thẻ vào hub ở Home, e2e và ảnh chụp mobile + desktop.
+
+| Chưa làm / khác thiết kế | Ghi chú |
+|---|---|
+| Nội dung (4–5 tình huống mỗi nhóm, 31 từ) do tôi soạn nháp, `reviewed: false` ở cả 3 tệp; build cảnh báo | **Cần người rành tiếng Nhật rà soát trước khi mở** |
+| Tính năng **ẩn** bằng cờ `feature.real_life` (mặc định tắt) | Bật trong Remote Config sau khi rà soát |
+| Nhóm Tên ga khóa tới khi xong mọi bài của Phase 3 (hiện Phase 3 chưa có bài nên vẫn khóa); cờ `real_life.unlock_all` mở hết | |
+| Thiết kế không có lối vào hub: thêm thẻ "Nhật Bản đời thường" ở Home | Thẻ này chưa có trong canvas |
+| Hub hiện thanh điều hướng dưới trên mobile; màn tình huống nằm ngoài khung (không sidebar desktop) | |
+| Thẻ biển báo chạm để xem cách đọc; nút "Tiếp tục" luôn bấm được | |
+| Đề Tên ga ghi "ga sắp đến" thay "ga tiếp theo" (đúng hơn với loa báo ga) | |
+| Hub chưa có thiết kế cho trạng thái 0 từ đã gặp: dùng câu "Mỗi tình huống đưa từ mới…" | |
+| Tình huống không cộng điểm/chuỗi | |
+| Từ đời thường tính vào "chữ đã thuộc" khi sao lưu, nhưng không vào Hành trình/Luyện tập | |
+| Địa chỉ tình huống dùng `sign-1` (không dấu chấm) vì dấu chấm làm router tải lại trang | |
+
 ### Giai đoạn 6 – Hoàn thiện và ra mắt
 - Hoàn thiện: toàn bộ trạng thái, âm thanh, hiệu năng (Lighthouse mobile), truy cập (axe, bàn phím, trình đọc màn hình, phóng chữ 200%), trang công khai, Điều khoản và Chính sách riêng tư, favicon, SEO cơ bản.
 - QA: ma trận trình duyệt (Chrome, Safari iOS/macOS, Firefox, Edge, Android Chrome), mạng (tốt, chậm, offline, mất mạng giữa bài), kịch bản dữ liệu (người mới, quay lại sau 5 ngày, nhiều múi giờ, nhiều mục đến hạn), kiểm tra bảo mật, thử với 5–10 người học thật.

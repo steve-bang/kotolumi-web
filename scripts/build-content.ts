@@ -14,7 +14,13 @@ const raw = readdirSync(lessonsDir)
   .filter((f) => f.endsWith('.json'))
   .map((file) => ({ file, json: readFileSync(join(lessonsDir, file), 'utf8') }));
 
+const realLifeDir = join(root, 'content', 'real-life');
+const realLife = readdirSync(realLifeDir)
+  .filter((f) => f.endsWith('.json'))
+  .map((file) => ({ file, json: readFileSync(join(realLifeDir, file), 'utf8') }));
+
 const files = buildContent({
+  realLife,
   lessons: raw,
   roadmap: readFileSync(join(root, 'content', 'roadmap.json'), 'utf8'),
 });
@@ -25,4 +31,11 @@ for (const f of files) {
   mkdirSync(dirname(target), { recursive: true });
   writeFileSync(target, f.body);
 }
-console.log(`content: ${raw.length} lesson(s) -> public/content`);
+console.log(
+  `content: ${raw.length} lesson(s), ${realLife.length} real-life group(s) -> public/content`,
+);
+for (const { file, json } of realLife) {
+  if (!(JSON.parse(json) as { reviewed?: boolean }).reviewed) {
+    console.warn(`content: ${file} has not been reviewed by a Japanese speaker yet`);
+  }
+}

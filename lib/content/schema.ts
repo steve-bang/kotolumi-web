@@ -152,6 +152,136 @@ export const charIndexSchema = z.object({
 export type CharIndex = z.infer<typeof charIndexSchema>;
 export type CharInfo = CharIndex['chars'][string];
 
+/** Label of the real-life words in the character index (review shows them next to kana). */
+export const REAL_LIFE_INDEX_GROUP = 'Đời thường';
+
+const wordSchema = z.object({
+  /** e.g. `rl.deguchi`. Also the review item code, so it must stay stable. */
+  code: codeSchema,
+  /** As written on the sign, e.g. `出口`. */
+  ch: z.string().min(1).max(8),
+  /** Reading in kana. Equal to `ch` for words written in kana only. */
+  reading: z.string().min(1).max(16),
+  romaji: z.string().min(1).max(24),
+  /** Vietnamese meaning; for station names the Latin spelling. */
+  meaning: z.string().min(1).max(40),
+  /** Decorative line colour of a station sign. */
+  accent: z.enum(['red', 'green', 'blue', 'gold']).optional(),
+});
+
+const situationBase = {
+  code: codeSchema,
+  /** Where the learner is, e.g. "Ở ga tàu". */
+  place: z.string().min(1).max(30),
+  prompt: z.string().min(1).max(160),
+  tip: z.string().max(200).optional(),
+};
+
+const signSituationSchema = z.object({
+  ...situationBase,
+  kind: z.literal('sign'),
+  /** Small caps line above the prompt, e.g. "BẠN ĐANG ĐỨNG Ở GA". */
+  scene: z.string().min(1).max(40),
+  board: z.object({
+    tone: z.enum(['green', 'blue', 'red', 'dark']),
+    arrow: z.boolean().default(false),
+  }),
+  /** The word written on the board; the first of the two cards. */
+  answer: codeSchema,
+  /** A look-alike or opposite shown as the second card. */
+  other: codeSchema,
+});
+
+const menuSituationSchema = z.object({
+  ...situationBase,
+  kind: z.literal('menu'),
+  /** Heading of the menu board, e.g. `お品書き`. */
+  title: z.string().min(1).max(12),
+  /** Price in yen; 0 means free. */
+  rows: z
+    .array(z.object({ word: codeSchema, price: z.number().int().min(0).max(100000) }))
+    .min(2)
+    .max(6),
+  options: z.array(codeSchema).min(2).max(4),
+  answer: codeSchema,
+});
+
+const stationSituationSchema = z.object({
+  ...situationBase,
+  kind: z.literal('station'),
+  /** Station already passed, shown at the start of the route. Optional. */
+  from: codeSchema.optional(),
+  options: z.array(codeSchema).min(2).max(4),
+  answer: codeSchema,
+});
+
+const situationSchema = z.discriminatedUnion('kind', [
+  signSituationSchema,
+  menuSituationSchema,
+  stationSituationSchema,
+]);
+
+export const realLifeGroupSchema = z
+  .object({
+    schemaVersion: z.literal(1),
+    /** Also the route segment: `sign`, `menu`, `station`. */
+    code: codeSchema,
+    /** Position on the hub. */
+    order: z.number().int().positive(),
+    title: z.string().min(1).max(30),
+    blurb: z.string().min(1).max(60),
+    /** One character shown in the hub tile. */
+    glyph: z.string().min(1).max(2),
+    tone: z.enum(['brand', 'gold', 'rose']),
+    /** Opens once every lesson of this roadmap phase is done. Absent = open from the start. */
+    unlock: z.object({ phase: z.number().int().positive() }).optional(),
+    /** A Japanese speaker has checked the text. The build warns while false (launch checklist). */
+    reviewed: z.boolean(),
+    words: z.array(wordSchema).min(2).max(40),
+    situations: z.array(situationSchema).min(1).max(12),
+  })
+  .superRefine((g, ctx) => {
+    const issue = (message: string, path: (string | number)[]) =>
+      ctx.addIssue({ code: 'custom', message, path });
+    const words = new Map(g.words.map((w) => [w.code, w]));
+    if (words.size !== g.words.length) issue('duplicate word code', ['words']);
+    const used = new Set<string>();
+    const need = (code: string, path: (string | number)[]) => {
+      used.add(code);
+      if (!words.has(code)) issue(`unknown word ${code}`, path);
+    };
+    const codes = g.situations.map((s) => s.code);
+    if (new Set(codes).size !== codes.length) issue('duplicate situation code', ['situations']);
+    for (const [i, s] of g.situations.entries()) {
+      const at = (k: string) => ['situations', i, k];
+      if (!s.code.startsWith(`${g.code}.`))
+        issue(`${s.code} must start with "${g.code}."`, at('code'));
+      need(s.answer, at('answer'));
+      if (s.kind === 'sign') {
+        need(s.other, at('other'));
+        if (s.other === s.answer) issue('other equals answer', at('other'));
+      } else {
+        s.options.forEach((o, j) => need(o, [...at('options'), j]));
+        if (new Set(s.options).size !== s.options.length) issue('duplicate option', at('options'));
+        if (!s.options.includes(s.answer)) issue('answer not in options', at('answer'));
+        if (s.kind === 'menu') {
+          s.rows.forEach((r, j) => need(r.word, [...at('rows'), j, 'word']));
+          const rowWords = new Set(s.rows.map((r) => r.word));
+          if (!s.options.every((o) => rowWords.has(o)))
+            issue('option missing from rows', at('rows'));
+        } else if (s.from) {
+          need(s.from, at('from'));
+        }
+      }
+    }
+    for (const w of g.words)
+      if (!used.has(w.code)) issue(`word ${w.code} is never used`, ['words']);
+  });
+
+export type RealLifeWord = z.infer<typeof wordSchema>;
+export type RealLifeSituation = z.infer<typeof situationSchema>;
+export type RealLifeGroup = z.infer<typeof realLifeGroupSchema>;
+
 export const manifestSchema = z.object({
   schemaVersion: z.literal(1),
   version: z.string().min(1),
@@ -161,5 +291,9 @@ export const manifestSchema = z.object({
     codeSchema,
     z.object({ title: z.string(), path: z.string().startsWith('/content/') }),
   ),
+  /** Absent in manifests saved before real-life content existed. */
+  realLife: z
+    .record(codeSchema, z.object({ title: z.string(), path: z.string().startsWith('/content/') }))
+    .default({}),
 });
 export type Manifest = z.infer<typeof manifestSchema>;

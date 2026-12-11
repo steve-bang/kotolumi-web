@@ -3,6 +3,7 @@ export * from './items.repo';
 export * from './progress.repo';
 export * from './days.repo';
 export * from './sessions.repo';
+export * from './real-life.repo';
 export * from './backup.repo';
 export { syncInBackground } from './write';
 export * from './sync-state';

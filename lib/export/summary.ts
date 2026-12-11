@@ -34,6 +34,7 @@ export function isEmptyData(data: BackupData): boolean {
   return (
     Object.keys(data.progress).length === 0 &&
     Object.keys(data.items).length === 0 &&
-    Object.keys(data.days).length === 0
+    Object.keys(data.days).length === 0 &&
+    Object.keys(data.realLife).length === 0
   );
 }

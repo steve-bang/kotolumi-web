@@ -32,7 +32,8 @@
     "streak.freeze_per_week": { "defaultValue": { "value": "1" } },
     "feature.placement_test": { "defaultValue": { "value": "false" } },
     "feature.backup": { "defaultValue": { "value": "false" } },
-    "feature.real_life": { "defaultValue": { "value": "true" } },
+    "feature.real_life": { "defaultValue": { "value": "false" } },
+    "real_life.unlock_all": { "defaultValue": { "value": "false" } },
     "onboarding.goal_options_minutes": { "defaultValue": { "value": "[10,20,30]" } },
     "onboarding.goal_default_minutes": { "defaultValue": { "value": "20" } },
     "onboarding.estimated_weeks_n5": { "defaultValue": { "value": "26" } }

@@ -78,6 +78,7 @@ function HomeContent({
 
   const remindDefault = useConfig(CONFIG.backupRemindDefaultDays);
   const backupOn = useConfig(CONFIG.featureBackup);
+  const realLifeOn = useConfig(CONFIG.featureRealLife);
   const backupDue =
     isGuest && backupOn
       ? backupReminderDays({
@@ -219,6 +220,23 @@ function HomeContent({
           <strong className="text-ink text-sm">{copy.nothingToReviewTitle}</strong>
           <br />
           {copy.nothingToReviewBody}
+        </section>
+      )}
+      {realLifeOn && (
+        <section
+          aria-label={vi.realLife.entryTitle}
+          className="border-line flex items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5"
+        >
+          <div>
+            <div className="text-[15px] font-semibold">{vi.realLife.entryTitle}</div>
+            <div className="text-ink-muted mt-0.5 text-xs">{vi.realLife.entryBody}</div>
+          </div>
+          <Link
+            href={ROUTES.realLife}
+            className="border-brand text-brand-deep inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+          >
+            {vi.realLife.entryCta}
+          </Link>
         </section>
       )}
     </main>

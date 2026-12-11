@@ -57,9 +57,15 @@ service cloud.firestore {
           && isInt(request.resource.data.minutes) && request.resource.data.minutes >= 0;
       }
 
-      // TODO(phase 5): replace with validated rules when realLife gets a writer.
-      match /realLife/{doc=**} {
-        allow read, write: if isOwner(uid);
+      // One document per finished situation (`sign.1`, `menu.3`, ...).
+      match /realLife/{situation} {
+        allow read, delete: if isOwner(uid);
+        allow create, update: if isOwner(uid)
+          && situation.matches('^[a-z]+\\.[0-9]{1,2}$')
+          && request.resource.data.keys().hasAll(['status', 'lastSeenAt'])
+          && onlyKeys(['status', 'lastSeenAt', 'updatedAt'])
+          && request.resource.data.status == 'done'
+          && isTs(request.resource.data.lastSeenAt);
       }
     }
 

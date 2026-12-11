@@ -1,7 +1,7 @@
 'use client';
 import { useCallback } from 'react';
 import { getCharIndex } from '@/lib/content/loader';
-import type { CharIndex } from '@/lib/content/schema';
+import { REAL_LIFE_INDEX_GROUP, type CharIndex } from '@/lib/content/schema';
 import { useAsync } from '@/lib/hooks/use-async';
 import { listItems } from '@/lib/repo';
 import type { ItemState } from '@/lib/srs/types';
@@ -22,5 +22,8 @@ export function usePracticeData(uid: string) {
 
 /** Codes of the learned characters we know how to show. */
 export function learnedCodes(data: PracticeData): string[] {
-  return data.items.map((i) => i.code).filter((c) => c in data.chars);
+  // Real-life words are reviewed, but practice drills are about kana only.
+  return data.items
+    .map((i) => i.code)
+    .filter((c) => c in data.chars && data.chars[c]!.group !== REAL_LIFE_INDEX_GROUP);
 }

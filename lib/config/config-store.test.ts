@@ -7,7 +7,7 @@ describe('config-store', () => {
 
   it('should return defaults when nothing is fetched', () => {
     expect(getConfig(CONFIG.reviewSessionSize)).toBe(20);
-    expect(getConfig(CONFIG.featureRealLife)).toBe(true);
+    expect(getConfig(CONFIG.featureRealLife)).toBe(false);
   });
   it('should coerce Remote Config strings to the right type', () => {
     setConfigOverrides({

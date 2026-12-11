@@ -219,3 +219,11 @@ export function nextState(state: ItemState, correct: boolean, now: Date, interva
 - Build kiểm tra chéo roadmap và bài học (`lib/content/build.ts`); lỗi làm build thất bại.
 - Trạng thái mở khóa, % tiến độ, "bài tiếp theo" đều tính thuần từ roadmap + tiến độ ở `lib/roadmap/roadmap-view.ts` (có test), không lưu trong Firestore.
 - Remote Config thêm: `onboarding.goal_options_minutes`, `onboarding.goal_default_minutes`, `onboarding.estimated_weeks_n5`.
+
+## Nội dung đời thường (`content/real-life/*.json`)
+
+- Mỗi nhóm một tệp (`sign`, `menu`, `station`), tên tệp = `code`. Gồm `words` (mã `rl.*`, đọc, nghĩa, romaji) và `situations` (`sign.1`, `menu.2`, ...; kiểu `sign` | `menu` | `station`). Schema zod ở `lib/content/schema.ts` kiểm tra chéo: từ không tồn tại, đáp án nằm trong lựa chọn, từ không dùng, trùng mã.
+- `reviewed: true` chỉ đặt sau khi người rành tiếng Nhật rà soát; build cảnh báo khi còn `false`.
+- Từ đời thường được thêm vào chỉ mục chữ (nhóm "Đời thường") nên ôn tập như chữ cái. Hành trình và Luyện tập chỉ dùng kana.
+- Logic thuần (mở khóa, tiến độ hub, tình huống kế tiếp) ở `lib/real-life/model.ts`; tiến độ ở `lib/repo/real-life.repo.ts`; UI ở `features/real-life`.
+- Cờ: `feature.real_life` (tắt mặc định), `real_life.unlock_all`. Địa chỉ tình huống dùng `situationSlug` (`sign-1`).

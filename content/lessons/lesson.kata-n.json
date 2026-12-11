@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-n",
+  "unit": "Katakana · Hàng N",
+  "title": "ナ・ニ・ヌ・ネ・ノ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng N: ナ ニ ヌ ネ ノ",
+      "chars": [
+        {
+          "code": "kata.na",
+          "ch": "ナ",
+          "romaji": "na",
+          "hint": "Phụ âm n ghép với nguyên âm a. Đọc gần như \"na\" trong tiếng Việt.",
+          "example": "ナイフ (con dao)"
+        },
+        {
+          "code": "kata.ni",
+          "ch": "ニ",
+          "romaji": "ni",
+          "hint": "Phụ âm n ghép với nguyên âm i. Đọc gần như \"ni\" trong tiếng Việt.",
+          "example": "ニンジン (cà rốt)"
+        },
+        {
+          "code": "kata.nu",
+          "ch": "ヌ",
+          "romaji": "nu",
+          "hint": "Phụ âm n ghép với nguyên âm u. Đọc gần như \"nu\" trong tiếng Việt. Dễ nhầm với ス và メ.",
+          "example": "ヌードル (mì sợi)"
+        },
+        {
+          "code": "kata.ne",
+          "ch": "ネ",
+          "romaji": "ne",
+          "hint": "Phụ âm n ghép với nguyên âm e. Đọc gần như \"nê\" trong tiếng Việt.",
+          "example": "ネクタイ (cà vạt)"
+        },
+        {
+          "code": "kata.no",
+          "ch": "ノ",
+          "romaji": "no",
+          "hint": "Phụ âm n ghép với nguyên âm o. Đọc gần như \"nô\" trong tiếng Việt.",
+          "example": "ノート (quyển vở)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-n.1",
+          "prompt": "Chữ nào đọc là \"no\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.no",
+          "explain": "ノ đọc là \"no\". Phụ âm n ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-n.2",
+          "prompt": "Chữ nào đọc là \"ne\"?",
+          "options": [
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            }
+          ],
+          "answer": "kata.ne",
+          "explain": "ネ đọc là \"ne\". Phụ âm n ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-n.3",
+          "prompt": "Chữ nào đọc là \"ni\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            }
+          ],
+          "answer": "kata.ni",
+          "explain": "ニ đọc là \"ni\". Phụ âm n ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-n.4",
+          "prompt": "Chữ nào đọc là \"na\"?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.na",
+          "explain": "ナ đọc là \"na\". Phụ âm n ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-n.5",
+          "prompt": "Chữ nào đọc là \"nu\"?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            }
+          ],
+          "answer": "kata.nu",
+          "explain": "ヌ đọc là \"nu\". Phụ âm n ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-n.6",
+          "prompt": "Từ \"ネクタイ\" (cà vạt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            }
+          ],
+          "answer": "kata.ne",
+          "explain": "ネクタイ (cà vạt) có chữ ネ, đọc là \"ne\"."
+        }
+      ]
+    }
+  ]
+}

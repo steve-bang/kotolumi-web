@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-k",
+  "unit": "Katakana · Hàng K",
+  "title": "カ・キ・ク・ケ・コ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng K: カ キ ク ケ コ",
+      "chars": [
+        {
+          "code": "kata.ka",
+          "ch": "カ",
+          "romaji": "ka",
+          "hint": "Phụ âm k ghép với nguyên âm a. Đọc gần như \"ka\" trong tiếng Việt.",
+          "example": "カメラ (máy ảnh)"
+        },
+        {
+          "code": "kata.ki",
+          "ch": "キ",
+          "romaji": "ki",
+          "hint": "Phụ âm k ghép với nguyên âm i. Đọc gần như \"ki\" trong tiếng Việt.",
+          "example": "キロ (ki-lô)"
+        },
+        {
+          "code": "kata.ku",
+          "ch": "ク",
+          "romaji": "ku",
+          "hint": "Phụ âm k ghép với nguyên âm u. Đọc gần như \"ku\" trong tiếng Việt. Dễ nhầm với タ và ワ.",
+          "example": "クラス (lớp học)"
+        },
+        {
+          "code": "kata.ke",
+          "ch": "ケ",
+          "romaji": "ke",
+          "hint": "Phụ âm k ghép với nguyên âm e. Đọc gần như \"kê\" trong tiếng Việt.",
+          "example": "ケーキ (bánh kem)"
+        },
+        {
+          "code": "kata.ko",
+          "ch": "コ",
+          "romaji": "ko",
+          "hint": "Phụ âm k ghép với nguyên âm o. Đọc gần như \"cô\" trong tiếng Việt. Dễ nhầm với ユ.",
+          "example": "コンビニ (cửa hàng tiện lợi)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-k.1",
+          "prompt": "Chữ nào đọc là \"ke\"?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.ke",
+          "explain": "ケ đọc là \"ke\". Phụ âm k ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-k.2",
+          "prompt": "Chữ nào đọc là \"ku\"?",
+          "options": [
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.ku",
+          "explain": "ク đọc là \"ku\". Phụ âm k ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-k.3",
+          "prompt": "Chữ nào đọc là \"ka\"?",
+          "options": [
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            }
+          ],
+          "answer": "kata.ka",
+          "explain": "カ đọc là \"ka\". Phụ âm k ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-k.4",
+          "prompt": "Chữ nào đọc là \"ki\"?",
+          "options": [
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            }
+          ],
+          "answer": "kata.ki",
+          "explain": "キ đọc là \"ki\". Phụ âm k ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-k.5",
+          "prompt": "Chữ nào đọc là \"ko\"?",
+          "options": [
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.ko",
+          "explain": "コ đọc là \"ko\". Phụ âm k ghép với nguyên âm o."
+        }
+      ]
+    }
+  ]
+}

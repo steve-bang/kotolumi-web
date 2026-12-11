@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-gz-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập hàng G và Z",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-gz-review.1",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.zo",
+          "explain": "ゾ đọc là \"zo\". Là ソ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.kata-gz-review.2",
+          "prompt": "Chữ nào đọc là \"ze\"?",
+          "options": [
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            }
+          ],
+          "answer": "kata.ze",
+          "explain": "ゼ đọc là \"ze\". Là セ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\"."
+        },
+        {
+          "code": "q.kata-gz-review.3",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            }
+          ],
+          "answer": "kata.ge",
+          "explain": "ゲ đọc là \"ge\". Là ケ thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.kata-gz-review.4",
+          "prompt": "Chữ nào đọc là \"ji\"?",
+          "options": [
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            }
+          ],
+          "answer": "kata.ji",
+          "explain": "ジ đọc là \"ji\". Là シ thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\"."
+        },
+        {
+          "code": "q.kata-gz-review.5",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            }
+          ],
+          "answer": "kata.ga",
+          "explain": "ガ đọc là \"ga\". Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.kata-gz-review.6",
+          "prompt": "Chữ nào đọc là \"gu\"?",
+          "options": [
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.gu",
+          "explain": "グ đọc là \"gu\". Là ク thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\"."
+        },
+        {
+          "code": "q.kata-gz-review.7",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            }
+          ],
+          "answer": "kata.za",
+          "explain": "ザ đọc là \"za\". Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.kata-gz-review.8",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.go",
+          "explain": "ゴ đọc là \"go\". Là コ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.kata-gz-review.9",
+          "prompt": "Chữ nào đọc là \"zu\"?",
+          "options": [
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            }
+          ],
+          "answer": "kata.zu",
+          "explain": "ズ đọc là \"zu\". Là ス thêm dấu ゛ (tenten), âm \"su\" thành \"zu\"."
+        },
+        {
+          "code": "q.kata-gz-review.10",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            }
+          ],
+          "answer": "kata.gi",
+          "explain": "ギ đọc là \"gi\". Là キ thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.kata-gz-review.11",
+          "prompt": "Từ \"ゼロ\" (số không) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            }
+          ],
+          "answer": "kata.ze",
+          "explain": "ゼロ (số không) có chữ ゼ, đọc là \"ze\"."
+        },
+        {
+          "code": "q.kata-gz-review.12",
+          "prompt": "Từ \"ゴルフ\" (gôn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            }
+          ],
+          "answer": "kata.go",
+          "explain": "ゴルフ (gôn) có chữ ゴ, đọc là \"go\"."
+        },
+        {
+          "code": "q.kata-gz-review.13",
+          "prompt": "Từ \"ガス\" (khí ga) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            }
+          ],
+          "answer": "kata.ga",
+          "explain": "ガス (khí ga) có chữ ガ, đọc là \"ga\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-p",
+  "unit": "Katakana · Âm bán đục hàng P",
+  "title": "パ・ピ・プ・ペ・ポ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng P: パ ピ プ ペ ポ",
+      "chars": [
+        {
+          "code": "kata.pa",
+          "ch": "パ",
+          "romaji": "pa",
+          "hint": "Là ハ thêm dấu ゜ (maru), âm \"ha\" thành \"pa\". Đọc gần như \"pa\" trong tiếng Việt.",
+          "example": "パン (bánh mì)"
+        },
+        {
+          "code": "kata.pi",
+          "ch": "ピ",
+          "romaji": "pi",
+          "hint": "Là ヒ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\". Đọc gần như \"pi\" trong tiếng Việt.",
+          "example": "ピアノ (đàn piano)"
+        },
+        {
+          "code": "kata.pu",
+          "ch": "プ",
+          "romaji": "pu",
+          "hint": "Là フ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\". Đọc gần như \"pu\" trong tiếng Việt.",
+          "example": "プラン (kế hoạch)"
+        },
+        {
+          "code": "kata.pe",
+          "ch": "ペ",
+          "romaji": "pe",
+          "hint": "Là ヘ thêm dấu ゜ (maru), âm \"he\" thành \"pe\". Đọc gần như \"pê\" trong tiếng Việt.",
+          "example": "ペン (cây bút)"
+        },
+        {
+          "code": "kata.po",
+          "ch": "ポ",
+          "romaji": "po",
+          "hint": "Là ホ thêm dấu ゜ (maru), âm \"ho\" thành \"po\". Đọc gần như \"pô\" trong tiếng Việt.",
+          "example": "ポスト (hòm thư)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-p.1",
+          "prompt": "Chữ nào đọc là \"pi\"?",
+          "options": [
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            }
+          ],
+          "answer": "kata.pi",
+          "explain": "ピ đọc là \"pi\". Là ヒ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\"."
+        },
+        {
+          "code": "q.kata-p.2",
+          "prompt": "Chữ nào đọc là \"po\"?",
+          "options": [
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            }
+          ],
+          "answer": "kata.po",
+          "explain": "ポ đọc là \"po\". Là ホ thêm dấu ゜ (maru), âm \"ho\" thành \"po\"."
+        },
+        {
+          "code": "q.kata-p.3",
+          "prompt": "Chữ nào đọc là \"pe\"?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            }
+          ],
+          "answer": "kata.pe",
+          "explain": "ペ đọc là \"pe\". Là ヘ thêm dấu ゜ (maru), âm \"he\" thành \"pe\"."
+        },
+        {
+          "code": "q.kata-p.4",
+          "prompt": "Chữ nào đọc là \"pu\"?",
+          "options": [
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            }
+          ],
+          "answer": "kata.pu",
+          "explain": "プ đọc là \"pu\". Là フ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\"."
+        },
+        {
+          "code": "q.kata-p.5",
+          "prompt": "Chữ nào đọc là \"pa\"?",
+          "options": [
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            }
+          ],
+          "answer": "kata.pa",
+          "explain": "パ đọc là \"pa\". Là ハ thêm dấu ゜ (maru), âm \"ha\" thành \"pa\"."
+        },
+        {
+          "code": "q.kata-p.6",
+          "prompt": "Từ \"ピアノ\" (đàn piano) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.pi",
+          "explain": "ピアノ (đàn piano) có chữ ピ, đọc là \"pi\"."
+        },
+        {
+          "code": "q.kata-p.7",
+          "prompt": "Từ \"プラン\" (kế hoạch) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            }
+          ],
+          "answer": "kata.pu",
+          "explain": "プラン (kế hoạch) có chữ プ, đọc là \"pu\"."
+        },
+        {
+          "code": "q.kata-p.8",
+          "prompt": "Từ \"パン\" (bánh mì) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            }
+          ],
+          "answer": "kata.pa",
+          "explain": "パン (bánh mì) có chữ パ, đọc là \"pa\"."
+        }
+      ]
+    }
+  ]
+}

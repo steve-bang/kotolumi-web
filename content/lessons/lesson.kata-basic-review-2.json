@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-basic-review-2",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập 21 chữ sau",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-basic-review-2.1",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.ya",
+          "explain": "ヤ đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-basic-review-2.2",
+          "prompt": "Chữ nào đọc là \"mo\"?",
+          "options": [
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.mo",
+          "explain": "モ đọc là \"mo\". Phụ âm m ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-basic-review-2.3",
+          "prompt": "Chữ nào đọc là \"ra\"?",
+          "options": [
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            }
+          ],
+          "answer": "kata.ra",
+          "explain": "ラ đọc là \"ra\". Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên."
+        },
+        {
+          "code": "q.kata-basic-review-2.4",
+          "prompt": "Chữ nào đọc là \"n\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            }
+          ],
+          "answer": "kata.n",
+          "explain": "ン đọc là \"n\". Âm mũi, đứng cuối âm tiết."
+        },
+        {
+          "code": "q.kata-basic-review-2.5",
+          "prompt": "Chữ nào đọc là \"wa\"?",
+          "options": [
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            }
+          ],
+          "answer": "kata.wa",
+          "explain": "ワ đọc là \"wa\". Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h."
+        },
+        {
+          "code": "q.kata-basic-review-2.6",
+          "prompt": "Chữ nào đọc là \"ri\"?",
+          "options": [
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            }
+          ],
+          "answer": "kata.ri",
+          "explain": "リ đọc là \"ri\". Phụ âm r ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-basic-review-2.7",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            }
+          ],
+          "answer": "kata.he",
+          "explain": "ヘ đọc là \"he\". Phụ âm h ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-basic-review-2.8",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メ đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-basic-review-2.9",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.yu",
+          "explain": "ユ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-basic-review-2.10",
+          "prompt": "Chữ nào đọc là \"hi\"?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            }
+          ],
+          "answer": "kata.hi",
+          "explain": "ヒ đọc là \"hi\". Phụ âm h ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-basic-review-2.11",
+          "prompt": "Chữ nào đọc là \"wo\" (đọc như \"o\")?",
+          "options": [
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            }
+          ],
+          "answer": "kata.wo",
+          "explain": "ヲ đọc là \"o\" (ghi là \"wo\"), giống オ. Rất ít dùng."
+        },
+        {
+          "code": "q.kata-basic-review-2.12",
+          "prompt": "Chữ nào đọc là \"ru\"?",
+          "options": [
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            }
+          ],
+          "answer": "kata.ru",
+          "explain": "ル đọc là \"ru\". Phụ âm r ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-basic-review-2.13",
+          "prompt": "Chữ nào đọc là \"fu\"?",
+          "options": [
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.fu",
+          "explain": "フ đọc là \"fu\". Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới."
+        },
+        {
+          "code": "q.kata-basic-review-2.14",
+          "prompt": "Chữ nào đọc là \"ma\"?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.ma",
+          "explain": "マ đọc là \"ma\". Phụ âm m ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-2.15",
+          "prompt": "Chữ nào đọc là \"yo\"?",
+          "options": [
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            }
+          ],
+          "answer": "kata.yo",
+          "explain": "ヨ đọc là \"yo\". Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-basic-review-2.16",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            }
+          ],
+          "answer": "kata.ha",
+          "explain": "ハ đọc là \"ha\". Phụ âm h ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-2.17",
+          "prompt": "Từ \"リモコン\" (điều khiển từ xa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.ri",
+          "explain": "リモコン (điều khiển từ xa) có chữ リ, đọc là \"ri\"."
+        },
+        {
+          "code": "q.kata-basic-review-2.18",
+          "prompt": "Từ \"ワニ\" (cá sấu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            }
+          ],
+          "answer": "kata.wa",
+          "explain": "ワニ (cá sấu) có chữ ワ, đọc là \"wa\"."
+        },
+        {
+          "code": "q.kata-basic-review-2.19",
+          "prompt": "Từ \"メモ\" (ghi chú) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メモ (ghi chú) có chữ メ, đọc là \"me\"."
+        },
+        {
+          "code": "q.kata-basic-review-2.20",
+          "prompt": "Từ \"ヒント\" (gợi ý) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            }
+          ],
+          "answer": "kata.hi",
+          "explain": "ヒント (gợi ý) có chữ ヒ, đọc là \"hi\"."
+        }
+      ]
+    }
+  ]
+}

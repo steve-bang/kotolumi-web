@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-tn-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập hàng T và N",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-tn-review.1",
+          "prompt": "Chữ nào đọc là \"chi\"?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            }
+          ],
+          "answer": "kata.chi",
+          "explain": "チ đọc là \"chi\". Đọc là \"chi\", gần như \"chi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-tn-review.2",
+          "prompt": "Chữ nào đọc là \"ni\"?",
+          "options": [
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            }
+          ],
+          "answer": "kata.ni",
+          "explain": "ニ đọc là \"ni\". Phụ âm n ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-tn-review.3",
+          "prompt": "Chữ nào đọc là \"ta\"?",
+          "options": [
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.ta",
+          "explain": "タ đọc là \"ta\". Phụ âm t ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-tn-review.4",
+          "prompt": "Chữ nào đọc là \"na\"?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.na",
+          "explain": "ナ đọc là \"na\". Phụ âm n ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-tn-review.5",
+          "prompt": "Chữ nào đọc là \"ne\"?",
+          "options": [
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            }
+          ],
+          "answer": "kata.ne",
+          "explain": "ネ đọc là \"ne\". Phụ âm n ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-tn-review.6",
+          "prompt": "Chữ nào đọc là \"te\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            }
+          ],
+          "answer": "kata.te",
+          "explain": "テ đọc là \"te\". Phụ âm t ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-tn-review.7",
+          "prompt": "Chữ nào đọc là \"no\"?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.no",
+          "explain": "ノ đọc là \"no\". Phụ âm n ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-tn-review.8",
+          "prompt": "Chữ nào đọc là \"nu\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.nu",
+          "explain": "ヌ đọc là \"nu\". Phụ âm n ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-tn-review.9",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            }
+          ],
+          "answer": "kata.tsu",
+          "explain": "ツ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.kata-tn-review.10",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            }
+          ],
+          "answer": "kata.to",
+          "explain": "ト đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-tn-review.11",
+          "prompt": "Từ \"ツナ\" (cá ngừ) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            }
+          ],
+          "answer": "kata.tsu",
+          "explain": "ツナ (cá ngừ) có chữ ツ, đọc là \"tsu\"."
+        },
+        {
+          "code": "q.kata-tn-review.12",
+          "prompt": "Từ \"ネクタイ\" (cà vạt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.ne",
+          "explain": "ネクタイ (cà vạt) có chữ ネ, đọc là \"ne\"."
+        }
+      ]
+    }
+  ]
+}

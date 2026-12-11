@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-m",
+  "unit": "Katakana · Hàng M",
+  "title": "マ・ミ・ム・メ・モ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng M: マ ミ ム メ モ",
+      "chars": [
+        {
+          "code": "kata.ma",
+          "ch": "マ",
+          "romaji": "ma",
+          "hint": "Phụ âm m ghép với nguyên âm a. Đọc gần như \"ma\" trong tiếng Việt. Dễ nhầm với ム.",
+          "example": "マイク (micro)"
+        },
+        {
+          "code": "kata.mi",
+          "ch": "ミ",
+          "romaji": "mi",
+          "hint": "Phụ âm m ghép với nguyên âm i. Đọc gần như \"mi\" trong tiếng Việt.",
+          "example": "ミルク (sữa)"
+        },
+        {
+          "code": "kata.mu",
+          "ch": "ム",
+          "romaji": "mu",
+          "hint": "Phụ âm m ghép với nguyên âm u. Đọc gần \"mu\" nhưng môi không chu tròn. Dễ nhầm với マ.",
+          "example": "ムード (không khí)"
+        },
+        {
+          "code": "kata.me",
+          "ch": "メ",
+          "romaji": "me",
+          "hint": "Phụ âm m ghép với nguyên âm e. Đọc gần như \"mê\" trong tiếng Việt. Dễ nhầm với ヌ.",
+          "example": "メモ (ghi chú)"
+        },
+        {
+          "code": "kata.mo",
+          "ch": "モ",
+          "romaji": "mo",
+          "hint": "Phụ âm m ghép với nguyên âm o. Đọc gần như \"mô\" trong tiếng Việt.",
+          "example": "モデル (người mẫu)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-m.1",
+          "prompt": "Chữ nào đọc là \"ma\"?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.ma",
+          "explain": "マ đọc là \"ma\". Phụ âm m ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-m.2",
+          "prompt": "Chữ nào đọc là \"mi\"?",
+          "options": [
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            }
+          ],
+          "answer": "kata.mi",
+          "explain": "ミ đọc là \"mi\". Phụ âm m ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-m.3",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メ đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-m.4",
+          "prompt": "Chữ nào đọc là \"mu\"?",
+          "options": [
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.mu",
+          "explain": "ム đọc là \"mu\". Phụ âm m ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-m.5",
+          "prompt": "Chữ nào đọc là \"mo\"?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            }
+          ],
+          "answer": "kata.mo",
+          "explain": "モ đọc là \"mo\". Phụ âm m ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-m.6",
+          "prompt": "Từ \"メモ\" (ghi chú) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メモ (ghi chú) có chữ メ, đọc là \"me\"."
+        },
+        {
+          "code": "q.kata-m.7",
+          "prompt": "Từ \"マイク\" (micro) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            }
+          ],
+          "answer": "kata.ma",
+          "explain": "マイク (micro) có chữ マ, đọc là \"ma\"."
+        }
+      ]
+    }
+  ]
+}

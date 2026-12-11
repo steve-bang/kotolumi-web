@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-y",
+  "unit": "Katakana · Hàng Y",
+  "title": "ヤ・ユ・ヨ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng Y: ヤ ユ ヨ",
+      "chars": [
+        {
+          "code": "kata.ya",
+          "ch": "ヤ",
+          "romaji": "ya",
+          "hint": "Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh.",
+          "example": "タイヤ (lốp xe)"
+        },
+        {
+          "code": "kata.yu",
+          "ch": "ユ",
+          "romaji": "yu",
+          "hint": "Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh. Dễ nhầm với コ.",
+          "example": "ユーモア (hài hước)"
+        },
+        {
+          "code": "kata.yo",
+          "ch": "ヨ",
+          "romaji": "yo",
+          "hint": "Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh.",
+          "example": "ヨガ (yoga)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-y.1",
+          "prompt": "Chữ nào đọc là \"yo\"?",
+          "options": [
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.yo",
+          "explain": "ヨ đọc là \"yo\". Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-y.2",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            }
+          ],
+          "answer": "kata.yu",
+          "explain": "ユ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-y.3",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            }
+          ],
+          "answer": "kata.ya",
+          "explain": "ヤ đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-y.4",
+          "prompt": "Từ \"タイヤ\" (lốp xe) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.ya",
+          "explain": "タイヤ (lốp xe) có chữ ヤ, đọc là \"ya\"."
+        }
+      ]
+    }
+  ]
+}

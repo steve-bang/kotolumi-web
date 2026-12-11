@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-final-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập toàn bộ Katakana",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-final-review.1",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.nyu",
+              "ch": "ニュ"
+            }
+          ],
+          "answer": "kata.ga",
+          "explain": "ガ đọc là \"ga\". Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.kata-final-review.2",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.nya",
+              "ch": "ニャ"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベ đọc là \"be\". Là ヘ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.kata-final-review.3",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.to",
+          "explain": "ト đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-final-review.4",
+          "prompt": "Chữ nào đọc là \"a\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            }
+          ],
+          "answer": "kata.a",
+          "explain": "ア đọc là \"a\". Nguyên âm a."
+        },
+        {
+          "code": "q.kata-final-review.5",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            }
+          ],
+          "answer": "kata.za",
+          "explain": "ザ đọc là \"za\". Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.kata-final-review.6",
+          "prompt": "Chữ nào đọc là \"sho\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.shu",
+              "ch": "シュ"
+            },
+            {
+              "code": "kata.sho",
+              "ch": "ショ"
+            },
+            {
+              "code": "kata.sha",
+              "ch": "シャ"
+            }
+          ],
+          "answer": "kata.sho",
+          "explain": "ショ đọc là \"sho\". シ + ョ nhỏ thành một âm \"sho\", đọc liền một nhịp, gần như \"xiô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-final-review.7",
+          "prompt": "Chữ nào đọc là \"kyu\"?",
+          "options": [
+            {
+              "code": "kata.kyu",
+              "ch": "キュ"
+            },
+            {
+              "code": "kata.kya",
+              "ch": "キャ"
+            },
+            {
+              "code": "kata.kyo",
+              "ch": "キョ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            }
+          ],
+          "answer": "kata.kyu",
+          "explain": "キュ đọc là \"kyu\". キ + ュ nhỏ thành một âm \"kyu\", đọc liền một nhịp, gần như \"kiu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-final-review.8",
+          "prompt": "Chữ nào đọc là \"pi\"?",
+          "options": [
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            },
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            }
+          ],
+          "answer": "kata.pi",
+          "explain": "ピ đọc là \"pi\". Là ヒ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\"."
+        },
+        {
+          "code": "q.kata-final-review.9",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.chu",
+              "ch": "チュ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デ đọc là \"de\". Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.kata-final-review.10",
+          "prompt": "Chữ nào đọc là \"ko\"?",
+          "options": [
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            }
+          ],
+          "answer": "kata.ko",
+          "explain": "コ đọc là \"ko\". Phụ âm k ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-final-review.11",
+          "prompt": "Chữ nào đọc là \"wo\" (đọc như \"o\")?",
+          "options": [
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            }
+          ],
+          "answer": "kata.wo",
+          "explain": "ヲ đọc là \"o\" (ghi là \"wo\"), giống オ. Rất ít dùng."
+        },
+        {
+          "code": "q.kata-final-review.12",
+          "prompt": "Chữ nào đọc là \"mi\"?",
+          "options": [
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            },
+            {
+              "code": "kata.sho",
+              "ch": "ショ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            },
+            {
+              "code": "kata.kyo",
+              "ch": "キョ"
+            }
+          ],
+          "answer": "kata.mi",
+          "explain": "ミ đọc là \"mi\". Phụ âm m ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-final-review.13",
+          "prompt": "Chữ nào đọc là \"shi\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.sho",
+              "ch": "ショ"
+            },
+            {
+              "code": "kata.sha",
+              "ch": "シャ"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            }
+          ],
+          "answer": "kata.shi",
+          "explain": "シ đọc là \"shi\". Đọc là \"shi\", gần như \"xi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-final-review.14",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            }
+          ],
+          "answer": "kata.yu",
+          "explain": "ユ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-final-review.15",
+          "prompt": "Chữ nào đọc là \"ro\"?",
+          "options": [
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.ryo",
+              "ch": "リョ"
+            },
+            {
+              "code": "kata.chu",
+              "ch": "チュ"
+            }
+          ],
+          "answer": "kata.ro",
+          "explain": "ロ đọc là \"ro\". Phụ âm r ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-final-review.16",
+          "prompt": "Chữ nào đọc là \"nu\"?",
+          "options": [
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            }
+          ],
+          "answer": "kata.nu",
+          "explain": "ヌ đọc là \"nu\". Phụ âm n ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-final-review.17",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            }
+          ],
+          "answer": "kata.he",
+          "explain": "ヘ đọc là \"he\". Phụ âm h ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-final-review.18",
+          "prompt": "Từ \"テレビ\" (tivi) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.jo",
+              "ch": "ジョ"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            }
+          ],
+          "answer": "kata.te",
+          "explain": "テレビ (tivi) có chữ テ, đọc là \"te\"."
+        },
+        {
+          "code": "q.kata-final-review.19",
+          "prompt": "Từ \"ウイルス\" (vi-rút) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.pi",
+              "ch": "ピ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            }
+          ],
+          "answer": "kata.u",
+          "explain": "ウイルス (vi-rút) có chữ ウ, đọc là \"u\"."
+        },
+        {
+          "code": "q.kata-final-review.20",
+          "prompt": "Từ \"ヘルス\" (sức khỏe) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            }
+          ],
+          "answer": "kata.he",
+          "explain": "ヘルス (sức khỏe) có chữ ヘ, đọc là \"he\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-h",
+  "unit": "Katakana · Hàng H",
+  "title": "ハ・ヒ・フ・ヘ・ホ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng H: ハ ヒ フ ヘ ホ",
+      "chars": [
+        {
+          "code": "kata.ha",
+          "ch": "ハ",
+          "romaji": "ha",
+          "hint": "Phụ âm h ghép với nguyên âm a. Đọc gần như \"ha\" trong tiếng Việt.",
+          "example": "ハム (giăm bông)"
+        },
+        {
+          "code": "kata.hi",
+          "ch": "ヒ",
+          "romaji": "hi",
+          "hint": "Phụ âm h ghép với nguyên âm i. Đọc gần như \"hi\" trong tiếng Việt.",
+          "example": "ヒント (gợi ý)"
+        },
+        {
+          "code": "kata.fu",
+          "ch": "フ",
+          "romaji": "fu",
+          "hint": "Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới. Dễ nhầm với ラ và ワ.",
+          "example": "フロント (quầy lễ tân)"
+        },
+        {
+          "code": "kata.he",
+          "ch": "ヘ",
+          "romaji": "he",
+          "hint": "Phụ âm h ghép với nguyên âm e. Đọc gần như \"hê\" trong tiếng Việt.",
+          "example": "ヘルス (sức khỏe)"
+        },
+        {
+          "code": "kata.ho",
+          "ch": "ホ",
+          "romaji": "ho",
+          "hint": "Phụ âm h ghép với nguyên âm o. Đọc gần như \"hô\" trong tiếng Việt.",
+          "example": "ホテル (khách sạn)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-h.1",
+          "prompt": "Chữ nào đọc là \"ho\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.ho",
+          "explain": "ホ đọc là \"ho\". Phụ âm h ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-h.2",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.ha",
+          "explain": "ハ đọc là \"ha\". Phụ âm h ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-h.3",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.he",
+          "explain": "ヘ đọc là \"he\". Phụ âm h ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-h.4",
+          "prompt": "Chữ nào đọc là \"fu\"?",
+          "options": [
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.fu",
+          "explain": "フ đọc là \"fu\". Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới."
+        },
+        {
+          "code": "q.kata-h.5",
+          "prompt": "Chữ nào đọc là \"hi\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            }
+          ],
+          "answer": "kata.hi",
+          "explain": "ヒ đọc là \"hi\". Phụ âm h ghép với nguyên âm i."
+        }
+      ]
+    }
+  ]
+}

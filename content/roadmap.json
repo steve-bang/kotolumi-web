@@ -309,8 +309,322 @@
       "number": 2,
       "title": "Katakana & Pronunciation",
       "description": "Đọc Katakana, từ mượn và quy tắc trường âm, âm ngắt.",
-      "plannedLessons": 25,
-      "units": []
+      "plannedLessons": 33,
+      "units": [
+        {
+          "code": "unit.2-01",
+          "number": 1,
+          "title": "Nguyên âm",
+          "lessons": [
+            {
+              "code": "lesson.kata-a",
+              "title": "ア・イ・ウ・エ・オ",
+              "minutes": 6,
+              "summary": "Nhận diện và đọc đúng năm nguyên âm",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-02",
+          "number": 2,
+          "title": "Hàng K và S",
+          "lessons": [
+            {
+              "code": "lesson.kata-k",
+              "title": "カ・キ・ク・ケ・コ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng K",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-s",
+              "title": "サ・シ・ス・セ・ソ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng S",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-ks-read",
+              "title": "Ôn tập hàng A, K và S",
+              "minutes": 8,
+              "summary": "Nhận mặt chữ nguyên âm, hàng K và hàng S",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-03",
+          "number": 3,
+          "title": "Hàng T và N",
+          "lessons": [
+            {
+              "code": "lesson.kata-t",
+              "title": "タ・チ・ツ・テ・ト",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng T",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-n",
+              "title": "ナ・ニ・ヌ・ネ・ノ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng N",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-tn-review",
+              "title": "Ôn tập hàng T và N",
+              "minutes": 7,
+              "summary": "Phân biệt các chữ hàng T và hàng N",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-04",
+          "number": 4,
+          "title": "Hàng H và M",
+          "lessons": [
+            {
+              "code": "lesson.kata-h",
+              "title": "ハ・ヒ・フ・ヘ・ホ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-m",
+              "title": "マ・ミ・ム・メ・モ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng M",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-hm-review",
+              "title": "Ôn tập hàng H và M",
+              "minutes": 7,
+              "summary": "Phân biệt các chữ hàng H và hàng M",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-05",
+          "number": 5,
+          "title": "Hàng Y và R",
+          "lessons": [
+            {
+              "code": "lesson.kata-y",
+              "title": "ヤ・ユ・ヨ",
+              "minutes": 5,
+              "summary": "Nhận diện và đọc đúng hàng Y",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-r",
+              "title": "ラ・リ・ル・レ・ロ",
+              "minutes": 7,
+              "summary": "Nhận diện và đọc đúng hàng R",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yr-review",
+              "title": "Ôn tập hàng Y và R",
+              "minutes": 6,
+              "summary": "Phân biệt các chữ hàng Y và hàng R",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-06",
+          "number": 6,
+          "title": "Hàng W, ン và ôn tập",
+          "lessons": [
+            {
+              "code": "lesson.kata-wn",
+              "title": "ワ・ヲ・ン",
+              "minutes": 6,
+              "summary": "Đọc ワ, ヲ và ン",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-basic-review-1",
+              "title": "Ôn tập 25 chữ đầu",
+              "minutes": 9,
+              "summary": "Ôn hàng A, K, S, T và N",
+              "steps": ["Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-basic-review-2",
+              "title": "Ôn tập 21 chữ sau",
+              "minutes": 9,
+              "summary": "Ôn hàng H, M, Y, R và W, ン",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-07",
+          "number": 7,
+          "title": "Âm đục: hàng G và Z",
+          "lessons": [
+            {
+              "code": "lesson.kata-g",
+              "title": "ガ・ギ・グ・ゲ・ゴ",
+              "minutes": 7,
+              "summary": "Chữ hàng G: thêm dấu ゛ vào hàng K",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-z",
+              "title": "ザ・ジ・ズ・ゼ・ゾ",
+              "minutes": 7,
+              "summary": "Chữ hàng Z: thêm dấu ゛ vào hàng S",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-gz-review",
+              "title": "Ôn tập hàng G và Z",
+              "minutes": 7,
+              "summary": "Phân biệt âm đục với âm thường",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-08",
+          "number": 8,
+          "title": "Âm đục: hàng D và B",
+          "lessons": [
+            {
+              "code": "lesson.kata-d",
+              "title": "ダ・デ・ド",
+              "minutes": 5,
+              "summary": "Chữ hàng D: thêm dấu ゛ vào hàng T",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-b",
+              "title": "バ・ビ・ブ・ベ・ボ",
+              "minutes": 7,
+              "summary": "Chữ hàng B: thêm dấu ゛ vào hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-db-review",
+              "title": "Ôn tập hàng D và B",
+              "minutes": 6,
+              "summary": "Phân biệt âm đục với âm thường",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-09",
+          "number": 9,
+          "title": "Âm bán đục: hàng P",
+          "lessons": [
+            {
+              "code": "lesson.kata-p",
+              "title": "パ・ピ・プ・ペ・ポ",
+              "minutes": 7,
+              "summary": "Chữ hàng P: thêm dấu ゜ vào hàng H",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-dakuten-review",
+              "title": "Ôn tập âm đục và bán đục",
+              "minutes": 9,
+              "summary": "Ôn 23 chữ có dấu ゛ và ゜",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-10",
+          "number": 10,
+          "title": "Âm ghép",
+          "lessons": [
+            {
+              "code": "lesson.kata-yoon-1",
+              "title": "Âm ghép: キャ・シャ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ky và Sh",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yoon-2",
+              "title": "Âm ghép: チャ・ニャ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ch và Ny",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yoon-3",
+              "title": "Âm ghép: ヒャ・ミャ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Hy và My",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yoon-4",
+              "title": "Âm ghép: リャ・ギャ",
+              "minutes": 7,
+              "summary": "Âm ghép: Hàng Ry và Gy",
+              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yoon-5",
+              "title": "Âm ghép: ジャ・ビャ・ピャ",
+              "minutes": 9,
+              "summary": "Âm ghép: Hàng J, By và Py",
+              "steps": ["Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
+            },
+            {
+              "code": "lesson.kata-yoon-review",
+              "title": "Ôn tập âm ghép",
+              "minutes": 9,
+              "summary": "Phân biệt các âm ghép với ゃ, ゅ, ょ",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-11",
+          "number": 11,
+          "title": "Ôn tập Katakana",
+          "lessons": [
+            {
+              "code": "lesson.kata-final-review",
+              "title": "Ôn tập toàn bộ Katakana",
+              "minutes": 10,
+              "summary": "Kiểm tra lại cả bảng Katakana",
+              "steps": ["Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.2-12",
+          "number": 12,
+          "title": "Trường âm và âm ngắt",
+          "lessons": [
+            {
+              "code": "lesson.kata-long-vowel",
+              "title": "Trường âm ー",
+              "minutes": 7,
+              "summary": "Kéo dài nguyên âm trong từ mượn"
+            },
+            {
+              "code": "lesson.kata-sokuon",
+              "title": "Âm ngắt ッ",
+              "minutes": 7,
+              "summary": "Ngắt nhịp trước phụ âm kép"
+            }
+          ]
+        }
+      ]
     },
     {
       "code": "phase.3",

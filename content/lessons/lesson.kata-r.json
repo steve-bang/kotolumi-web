@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-r",
+  "unit": "Katakana · Hàng R",
+  "title": "ラ・リ・ル・レ・ロ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng R: ラ リ ル レ ロ",
+      "chars": [
+        {
+          "code": "kata.ra",
+          "ch": "ラ",
+          "romaji": "ra",
+          "hint": "Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên. Đọc gần \"ra\". Dễ nhầm với フ.",
+          "example": "ラジオ (radio)"
+        },
+        {
+          "code": "kata.ri",
+          "ch": "リ",
+          "romaji": "ri",
+          "hint": "Phụ âm r ghép với nguyên âm i. Đọc gần \"ri\", đầu lưỡi chạm nhẹ lợi trên.",
+          "example": "リモコン (điều khiển từ xa)"
+        },
+        {
+          "code": "kata.ru",
+          "ch": "ル",
+          "romaji": "ru",
+          "hint": "Phụ âm r ghép với nguyên âm u. Đọc gần \"ru\", đầu lưỡi chạm nhẹ lợi trên.",
+          "example": "ルール (quy tắc)"
+        },
+        {
+          "code": "kata.re",
+          "ch": "レ",
+          "romaji": "re",
+          "hint": "Phụ âm r ghép với nguyên âm e. Đọc gần \"rê\", đầu lưỡi chạm nhẹ lợi trên.",
+          "example": "レモン (quả chanh)"
+        },
+        {
+          "code": "kata.ro",
+          "ch": "ロ",
+          "romaji": "ro",
+          "hint": "Phụ âm r ghép với nguyên âm o. Đọc gần \"rô\", đầu lưỡi chạm nhẹ lợi trên.",
+          "example": "ロボット (rô-bốt)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-r.1",
+          "prompt": "Chữ nào đọc là \"re\"?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            }
+          ],
+          "answer": "kata.re",
+          "explain": "レ đọc là \"re\". Phụ âm r ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-r.2",
+          "prompt": "Chữ nào đọc là \"ra\"?",
+          "options": [
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.ra",
+          "explain": "ラ đọc là \"ra\". Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên."
+        },
+        {
+          "code": "q.kata-r.3",
+          "prompt": "Chữ nào đọc là \"ri\"?",
+          "options": [
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            }
+          ],
+          "answer": "kata.ri",
+          "explain": "リ đọc là \"ri\". Phụ âm r ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-r.4",
+          "prompt": "Chữ nào đọc là \"ro\"?",
+          "options": [
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            }
+          ],
+          "answer": "kata.ro",
+          "explain": "ロ đọc là \"ro\". Phụ âm r ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-r.5",
+          "prompt": "Chữ nào đọc là \"ru\"?",
+          "options": [
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            }
+          ],
+          "answer": "kata.ru",
+          "explain": "ル đọc là \"ru\". Phụ âm r ghép với nguyên âm u."
+        }
+      ]
+    }
+  ]
+}

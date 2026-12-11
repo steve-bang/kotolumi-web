@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-hm-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập hàng H và M",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-hm-review.1",
+          "prompt": "Chữ nào đọc là \"ma\"?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            }
+          ],
+          "answer": "kata.ma",
+          "explain": "マ đọc là \"ma\". Phụ âm m ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-hm-review.2",
+          "prompt": "Chữ nào đọc là \"mo\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            }
+          ],
+          "answer": "kata.mo",
+          "explain": "モ đọc là \"mo\". Phụ âm m ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-hm-review.3",
+          "prompt": "Chữ nào đọc là \"fu\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            }
+          ],
+          "answer": "kata.fu",
+          "explain": "フ đọc là \"fu\". Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới."
+        },
+        {
+          "code": "q.kata-hm-review.4",
+          "prompt": "Chữ nào đọc là \"he\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            }
+          ],
+          "answer": "kata.he",
+          "explain": "ヘ đọc là \"he\". Phụ âm h ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-hm-review.5",
+          "prompt": "Chữ nào đọc là \"mi\"?",
+          "options": [
+            {
+              "code": "kata.mi",
+              "ch": "ミ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            }
+          ],
+          "answer": "kata.mi",
+          "explain": "ミ đọc là \"mi\". Phụ âm m ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-hm-review.6",
+          "prompt": "Chữ nào đọc là \"mu\"?",
+          "options": [
+            {
+              "code": "kata.mo",
+              "ch": "モ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            }
+          ],
+          "answer": "kata.mu",
+          "explain": "ム đọc là \"mu\". Phụ âm m ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-hm-review.7",
+          "prompt": "Chữ nào đọc là \"me\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メ đọc là \"me\". Phụ âm m ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-hm-review.8",
+          "prompt": "Chữ nào đọc là \"ho\"?",
+          "options": [
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            }
+          ],
+          "answer": "kata.ho",
+          "explain": "ホ đọc là \"ho\". Phụ âm h ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-hm-review.9",
+          "prompt": "Chữ nào đọc là \"hi\"?",
+          "options": [
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            },
+            {
+              "code": "kata.mu",
+              "ch": "ム"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            }
+          ],
+          "answer": "kata.hi",
+          "explain": "ヒ đọc là \"hi\". Phụ âm h ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-hm-review.10",
+          "prompt": "Chữ nào đọc là \"ha\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.ha",
+          "explain": "ハ đọc là \"ha\". Phụ âm h ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-hm-review.11",
+          "prompt": "Từ \"マイク\" (micro) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.ma",
+          "explain": "マイク (micro) có chữ マ, đọc là \"ma\"."
+        },
+        {
+          "code": "q.kata-hm-review.12",
+          "prompt": "Từ \"メモ\" (ghi chú) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.me",
+              "ch": "メ"
+            }
+          ],
+          "answer": "kata.me",
+          "explain": "メモ (ghi chú) có chữ メ, đọc là \"me\"."
+        },
+        {
+          "code": "q.kata-hm-review.13",
+          "prompt": "Từ \"ハム\" (giăm bông) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ma",
+              "ch": "マ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.ha",
+          "explain": "ハム (giăm bông) có chữ ハ, đọc là \"ha\"."
+        }
+      ]
+    }
+  ]
+}

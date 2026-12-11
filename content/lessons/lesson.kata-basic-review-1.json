@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-basic-review-1",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập 25 chữ đầu",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-basic-review-1.1",
+          "prompt": "Chữ nào đọc là \"ni\"?",
+          "options": [
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.ni",
+          "explain": "ニ đọc là \"ni\". Phụ âm n ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-basic-review-1.2",
+          "prompt": "Chữ nào đọc là \"ku\"?",
+          "options": [
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.ku",
+          "explain": "ク đọc là \"ku\". Phụ âm k ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-basic-review-1.3",
+          "prompt": "Chữ nào đọc là \"sa\"?",
+          "options": [
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.sa",
+          "explain": "サ đọc là \"sa\". Phụ âm s ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-1.4",
+          "prompt": "Chữ nào đọc là \"ki\"?",
+          "options": [
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            }
+          ],
+          "answer": "kata.ki",
+          "explain": "キ đọc là \"ki\". Phụ âm k ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-basic-review-1.5",
+          "prompt": "Chữ nào đọc là \"i\"?",
+          "options": [
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            },
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            }
+          ],
+          "answer": "kata.i",
+          "explain": "イ đọc là \"i\". Nguyên âm i."
+        },
+        {
+          "code": "q.kata-basic-review-1.6",
+          "prompt": "Chữ nào đọc là \"na\"?",
+          "options": [
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            }
+          ],
+          "answer": "kata.na",
+          "explain": "ナ đọc là \"na\". Phụ âm n ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-1.7",
+          "prompt": "Chữ nào đọc là \"o\"?",
+          "options": [
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            }
+          ],
+          "answer": "kata.o",
+          "explain": "オ đọc là \"o\". Nguyên âm o."
+        },
+        {
+          "code": "q.kata-basic-review-1.8",
+          "prompt": "Chữ nào đọc là \"shi\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            }
+          ],
+          "answer": "kata.shi",
+          "explain": "シ đọc là \"shi\". Đọc là \"shi\", gần như \"xi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-basic-review-1.9",
+          "prompt": "Chữ nào đọc là \"ta\"?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            }
+          ],
+          "answer": "kata.ta",
+          "explain": "タ đọc là \"ta\". Phụ âm t ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-1.10",
+          "prompt": "Chữ nào đọc là \"ne\"?",
+          "options": [
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            }
+          ],
+          "answer": "kata.ne",
+          "explain": "ネ đọc là \"ne\". Phụ âm n ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-basic-review-1.11",
+          "prompt": "Chữ nào đọc là \"chi\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            }
+          ],
+          "answer": "kata.chi",
+          "explain": "チ đọc là \"chi\". Đọc là \"chi\", gần như \"chi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-basic-review-1.12",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            }
+          ],
+          "answer": "kata.tsu",
+          "explain": "ツ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.kata-basic-review-1.13",
+          "prompt": "Chữ nào đọc là \"a\"?",
+          "options": [
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            }
+          ],
+          "answer": "kata.a",
+          "explain": "ア đọc là \"a\". Nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-1.14",
+          "prompt": "Chữ nào đọc là \"su\"?",
+          "options": [
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            }
+          ],
+          "answer": "kata.su",
+          "explain": "ス đọc là \"su\". Phụ âm s ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-basic-review-1.15",
+          "prompt": "Chữ nào đọc là \"e\"?",
+          "options": [
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.nu",
+              "ch": "ヌ"
+            }
+          ],
+          "answer": "kata.e",
+          "explain": "エ đọc là \"e\". Nguyên âm e."
+        },
+        {
+          "code": "q.kata-basic-review-1.16",
+          "prompt": "Chữ nào đọc là \"ka\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ni",
+              "ch": "ニ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            }
+          ],
+          "answer": "kata.ka",
+          "explain": "カ đọc là \"ka\". Phụ âm k ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-basic-review-1.17",
+          "prompt": "Từ \"キロ\" (ki-lô) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.ki",
+          "explain": "キロ (ki-lô) có chữ キ, đọc là \"ki\"."
+        },
+        {
+          "code": "q.kata-basic-review-1.18",
+          "prompt": "Từ \"タオル\" (khăn tắm) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.no",
+              "ch": "ノ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.na",
+              "ch": "ナ"
+            }
+          ],
+          "answer": "kata.ta",
+          "explain": "タオル (khăn tắm) có chữ タ, đọc là \"ta\"."
+        },
+        {
+          "code": "q.kata-basic-review-1.19",
+          "prompt": "Từ \"スイカ\" (dưa hấu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            }
+          ],
+          "answer": "kata.su",
+          "explain": "スイカ (dưa hấu) có chữ ス, đọc là \"su\"."
+        },
+        {
+          "code": "q.kata-basic-review-1.20",
+          "prompt": "Từ \"トマト\" (cà chua) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.to",
+          "explain": "トマト (cà chua) có chữ ト, đọc là \"to\"."
+        }
+      ]
+    }
+  ]
+}

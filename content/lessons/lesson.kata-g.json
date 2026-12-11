@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-g",
+  "unit": "Katakana · Âm đục hàng G",
+  "title": "ガ・ギ・グ・ゲ・ゴ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng G: ガ ギ グ ゲ ゴ",
+      "chars": [
+        {
+          "code": "kata.ga",
+          "ch": "ガ",
+          "romaji": "ga",
+          "hint": "Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\". Đọc gần như \"ga\" trong tiếng Việt.",
+          "example": "ガス (khí ga)"
+        },
+        {
+          "code": "kata.gi",
+          "ch": "ギ",
+          "romaji": "gi",
+          "hint": "Là キ thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\". Đọc gần như \"ghi\" trong tiếng Việt.",
+          "example": "ギフト (quà tặng)"
+        },
+        {
+          "code": "kata.gu",
+          "ch": "グ",
+          "romaji": "gu",
+          "hint": "Là ク thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\". Đọc gần như \"gu\" trong tiếng Việt.",
+          "example": "グラス (cái ly)"
+        },
+        {
+          "code": "kata.ge",
+          "ch": "ゲ",
+          "romaji": "ge",
+          "hint": "Là ケ thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\". Đọc gần như \"ghê\" trong tiếng Việt.",
+          "example": "ゲーム (trò chơi)"
+        },
+        {
+          "code": "kata.go",
+          "ch": "ゴ",
+          "romaji": "go",
+          "hint": "Là コ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\". Đọc gần như \"gô\" trong tiếng Việt.",
+          "example": "ゴルフ (gôn)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-g.1",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.ge",
+          "explain": "ゲ đọc là \"ge\". Là ケ thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.kata-g.2",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.gi",
+          "explain": "ギ đọc là \"gi\". Là キ thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.kata-g.3",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            }
+          ],
+          "answer": "kata.ga",
+          "explain": "ガ đọc là \"ga\". Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.kata-g.4",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            }
+          ],
+          "answer": "kata.go",
+          "explain": "ゴ đọc là \"go\". Là コ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.kata-g.5",
+          "prompt": "Chữ nào đọc là \"gu\"?",
+          "options": [
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.gu",
+          "explain": "グ đọc là \"gu\". Là ク thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\"."
+        },
+        {
+          "code": "q.kata-g.6",
+          "prompt": "Từ \"ゴルフ\" (gôn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.go",
+          "explain": "ゴルフ (gôn) có chữ ゴ, đọc là \"go\"."
+        },
+        {
+          "code": "q.kata-g.7",
+          "prompt": "Từ \"ギフト\" (quà tặng) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            }
+          ],
+          "answer": "kata.gi",
+          "explain": "ギフト (quà tặng) có chữ ギ, đọc là \"gi\"."
+        },
+        {
+          "code": "q.kata-g.8",
+          "prompt": "Từ \"グラス\" (cái ly) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            }
+          ],
+          "answer": "kata.gu",
+          "explain": "グラス (cái ly) có chữ グ, đọc là \"gu\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,494 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-dakuten-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập âm đục và bán đục",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-dakuten-review.1",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デ đọc là \"de\". Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.2",
+          "prompt": "Chữ nào đọc là \"pe\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            }
+          ],
+          "answer": "kata.pe",
+          "explain": "ペ đọc là \"pe\". Là ヘ thêm dấu ゜ (maru), âm \"he\" thành \"pe\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.3",
+          "prompt": "Chữ nào đọc là \"ga\"?",
+          "options": [
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            },
+            {
+              "code": "kata.ka",
+              "ch": "カ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            }
+          ],
+          "answer": "kata.ga",
+          "explain": "ガ đọc là \"ga\". Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.4",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            }
+          ],
+          "answer": "kata.zo",
+          "explain": "ゾ đọc là \"zo\". Là ソ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.5",
+          "prompt": "Chữ nào đọc là \"bo\"?",
+          "options": [
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.po",
+              "ch": "ポ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            }
+          ],
+          "answer": "kata.bo",
+          "explain": "ボ đọc là \"bo\". Là ホ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.6",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            }
+          ],
+          "answer": "kata.da",
+          "explain": "ダ đọc là \"da\". Là タ thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.7",
+          "prompt": "Chữ nào đọc là \"pu\"?",
+          "options": [
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            }
+          ],
+          "answer": "kata.pu",
+          "explain": "プ đọc là \"pu\". Là フ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.8",
+          "prompt": "Chữ nào đọc là \"gi\"?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            }
+          ],
+          "answer": "kata.gi",
+          "explain": "ギ đọc là \"gi\". Là キ thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.9",
+          "prompt": "Chữ nào đọc là \"ji\"?",
+          "options": [
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            }
+          ],
+          "answer": "kata.ji",
+          "explain": "ジ đọc là \"ji\". Là シ thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.10",
+          "prompt": "Chữ nào đọc là \"zu\"?",
+          "options": [
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            }
+          ],
+          "answer": "kata.zu",
+          "explain": "ズ đọc là \"zu\". Là ス thêm dấu ゛ (tenten), âm \"su\" thành \"zu\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.11",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            }
+          ],
+          "answer": "kata.do",
+          "explain": "ド đọc là \"do\". Là ト thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.12",
+          "prompt": "Chữ nào đọc là \"pa\"?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.pa",
+          "explain": "パ đọc là \"pa\". Là ハ thêm dấu ゜ (maru), âm \"ha\" thành \"pa\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.13",
+          "prompt": "Chữ nào đọc là \"bu\"?",
+          "options": [
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.gi",
+              "ch": "ギ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            }
+          ],
+          "answer": "kata.bu",
+          "explain": "ブ đọc là \"bu\". Là フ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.14",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.ku",
+              "ch": "ク"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.ba",
+          "explain": "バ đọc là \"ba\". Là ハ thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.15",
+          "prompt": "Chữ nào đọc là \"go\"?",
+          "options": [
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.ko",
+              "ch": "コ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            },
+            {
+              "code": "kata.go",
+              "ch": "ゴ"
+            }
+          ],
+          "answer": "kata.go",
+          "explain": "ゴ đọc là \"go\". Là コ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.16",
+          "prompt": "Chữ nào đọc là \"ge\"?",
+          "options": [
+            {
+              "code": "kata.ke",
+              "ch": "ケ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.ge",
+              "ch": "ゲ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.ge",
+          "explain": "ゲ đọc là \"ge\". Là ケ thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.17",
+          "prompt": "Từ \"バス\" (xe buýt) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.ga",
+              "ch": "ガ"
+            },
+            {
+              "code": "kata.pa",
+              "ch": "パ"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            }
+          ],
+          "answer": "kata.ba",
+          "explain": "バス (xe buýt) có chữ バ, đọc là \"ba\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.18",
+          "prompt": "Từ \"ペン\" (cây bút) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            }
+          ],
+          "answer": "kata.pe",
+          "explain": "ペン (cây bút) có chữ ペ, đọc là \"pe\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.19",
+          "prompt": "Từ \"ベル\" (cái chuông) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.pe",
+              "ch": "ペ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベル (cái chuông) có chữ ベ, đọc là \"be\"."
+        },
+        {
+          "code": "q.kata-dakuten-review.20",
+          "prompt": "Từ \"プラン\" (kế hoạch) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.pu",
+              "ch": "プ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.gu",
+              "ch": "グ"
+            }
+          ],
+          "answer": "kata.pu",
+          "explain": "プラン (kế hoạch) có chữ プ, đọc là \"pu\"."
+        }
+      ]
+    }
+  ]
+}

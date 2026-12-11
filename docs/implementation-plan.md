@@ -31,7 +31,7 @@ Tổng khoảng 10–13 tuần.
 
 Kiểm thử: 219 unit test, 77 e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
 
-**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Phase 2–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
+**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), còn thiếu hai bài trường âm ー và âm ngắt ッ. Phase 3–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
  Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
 
 ## 2. Quy trình làm việc
@@ -74,7 +74,7 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 | Không có lối vào Cài đặt/Tài khoản trên thanh điều hướng mobile | K7: cần quyết định thiết kế | Chờ quyết định |
 | Biến thể Roadmap "Phase hoàn thành" chỉ làm hàng thu gọn | Chưa có bài nào để hoàn thành cả Phase | Khi đủ nội dung Phase 1 |
 | Bài kiểm tra xếp trình độ (`feature.placement_test=false`) | Quyết định: không làm ở MVP. Còn câu hỏi mở: có bỏ liên kết onboarding → kiểm tra trên canvas không | Sau ra mắt nếu dữ liệu cần |
-| Phase 1 đã có 31 bài (11 unit). Còn lại: rà soát tiếng Nhật, và Phase 2–7 chưa có bài nào | Xem mục 4 | Song song, **ưu tiên cao nhất** |
+| Phase 1 đã có 31 bài (11 unit) và Phase 2 có 31 bài Katakana (11 unit). Còn lại: rà soát tiếng Nhật, bài trường âm ー và âm ngắt ッ (đã ghi trên lộ trình là "sắp có"), Phase 3–7 chưa có bài nào | Xem mục 4 | Song song, **ưu tiên cao nhất** |
 | Phát âm dùng giọng đọc ja-JP của trình duyệt, chưa có audio thu sẵn | Cần audio và chốt nguồn | Trước Giai đoạn 6 |
 | Tải lại trang khi đang offline chưa chạy (chưa có service worker) | PWA ngoại tuyến | Giai đoạn 7 |
 | Hai thiết kế còn thiếu: hộp xác nhận lại mật khẩu; gộp/bỏ dữ liệu khách | Code đang dùng lại style dialog (xem Giai đoạn 4) | Cần vẽ trước khi ra mắt |
@@ -159,7 +159,7 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 | Định dạng JSON (schema, `schemaVersion`) và script kiểm tra | Giai đoạn 1 | Fail CI nếu nội dung sai hình dạng |
 | Hiragana: 46 chữ, nhóm hàng, romaji, âm thanh, nét viết | Giai đoạn 2 | **Đã soạn (2026-12-11)**: 102 chữ (46 cơ bản, 23 âm đục và bán đục, 33 âm ghép) với gợi ý đọc và từ ví dụ; chưa có nét viết, chưa có audio thu sẵn; chưa rà soát |
 | Bài học Hiragana và câu hỏi (3 loại) | Giai đoạn 2 | **Đã soạn**: 31 bài, 334 câu. Mới có 2 kiểu câu hỏi: "chữ nào đọc là …" và "từ … có chứa chữ nào". Chưa có "ghép chữ với âm" hay đọc từ ngắn |
-| Katakana tương tự | Giai đoạn 3 | |
+| Katakana tương tự | Giai đoạn 3 | **Đã soạn (2026-12-11)**: 102 chữ, 31 bài, 293 câu, cùng cách làm với Hiragana, kèm mẹo phân biệt chữ dễ nhầm (シ/ツ, ソ/ン…). Chưa có trường âm ー, âm ngắt ッ và âm mở rộng (ファ, ティ…) |
 | Từ vựng khởi đầu cho luyện tập | Giai đoạn 3 | |
 | Nội dung đời thường: biển hiệu, thực đơn, tên ga | Giai đoạn 5 | Mỗi nhóm 5–8 tình huống ở MVP (thiết kế mới có 1) |
 | Rà soát bởi người rành tiếng Nhật | Trước Giai đoạn 6 | Bắt buộc cho nội dung đời thường |
@@ -169,7 +169,8 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 - Bài học nằm ở `content/lessons/*.json`, lộ trình ở `content/roadmap.json`. Sửa trực tiếp các tệp này; `npm run content:build` kiểm tra schema và `lib/content/curriculum.test.ts` kiểm tra tính nhất quán (mỗi chữ có câu hỏi, không có hai lựa chọn đọc giống nhau, từ ví dụ khớp đáp án).
 - Câu hỏi của bài ôn chỉ được dùng chữ đã học ở bài trước hoặc bài hiện tại (kiểm khi build).
 - e2e không đọc `content/` mà đọc `tests/fixtures/content/` (bản đóng băng của 3 bài đầu), nên thêm bài không làm vỡ test. Xem `tests/fixtures/README.md`.
-- `ぢ` và `づ` chưa được dạy thành chữ riêng vì đọc trùng `じ` và `ず` (chỉ nhắc trong gợi ý); Phase 2 xử lý cùng trường âm và âm ngắt.
+- Mỗi chữ có mã `hira.*` hoặc `kata.*`; Hành trình chỉ đếm `hira.*`, nên Katakana chưa có thống kê riêng.
+- `ぢ` và `づ` (cũng như `ヂ`, `ヅ`) chưa được dạy thành chữ riêng vì đọc trùng `じ` và `ず` (chỉ nhắc trong gợi ý); Phase 2 xử lý cùng trường âm và âm ngắt.
 - Tổng số chữ Hiragana cho thành tựu "Hiragana Master" lấy từ Remote Config `journey.hiragana_total` (mặc định 102); nếu thêm hay bớt chữ phải đổi cùng lúc.
 
 ## 5. Danh sách kiểm tra ra mắt

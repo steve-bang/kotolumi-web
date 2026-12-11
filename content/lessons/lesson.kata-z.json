@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-z",
+  "unit": "Katakana · Âm đục hàng Z",
+  "title": "ザ・ジ・ズ・ゼ・ゾ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng Z: ザ ジ ズ ゼ ゾ",
+      "chars": [
+        {
+          "code": "kata.za",
+          "ch": "ザ",
+          "romaji": "za",
+          "hint": "Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Nam.",
+          "example": "ピザ (bánh pizza)"
+        },
+        {
+          "code": "kata.ji",
+          "ch": "ジ",
+          "romaji": "ji",
+          "hint": "Là シ thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\". Đọc gần như \"gi\" trong \"gì\", đọc ngắn. Chữ ヂ cũng đọc là \"ji\" nhưng rất ít dùng nên chưa học.",
+          "example": "ジム (phòng tập gym)"
+        },
+        {
+          "code": "kata.zu",
+          "ch": "ズ",
+          "romaji": "zu",
+          "hint": "Là ス thêm dấu ゛ (tenten), âm \"su\" thành \"zu\". Đọc gần như \"zu\", môi không chu tròn. Chữ ヅ cũng đọc là \"zu\" nhưng rất ít dùng nên chưa học.",
+          "example": "ズボン (quần dài)"
+        },
+        {
+          "code": "kata.ze",
+          "ch": "ゼ",
+          "romaji": "ze",
+          "hint": "Là セ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\". Đọc gần như \"dê\" trong tiếng Việt.",
+          "example": "ゼロ (số không)"
+        },
+        {
+          "code": "kata.zo",
+          "ch": "ゾ",
+          "romaji": "zo",
+          "hint": "Là ソ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\". Đọc gần như \"dô\" trong tiếng Việt.",
+          "example": "オゾン (tầng ô-zôn)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-z.1",
+          "prompt": "Chữ nào đọc là \"zo\"?",
+          "options": [
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            },
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            }
+          ],
+          "answer": "kata.zo",
+          "explain": "ゾ đọc là \"zo\". Là ソ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\"."
+        },
+        {
+          "code": "q.kata-z.2",
+          "prompt": "Chữ nào đọc là \"za\"?",
+          "options": [
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            }
+          ],
+          "answer": "kata.za",
+          "explain": "ザ đọc là \"za\". Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\"."
+        },
+        {
+          "code": "q.kata-z.3",
+          "prompt": "Chữ nào đọc là \"ze\"?",
+          "options": [
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            },
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            }
+          ],
+          "answer": "kata.ze",
+          "explain": "ゼ đọc là \"ze\". Là セ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\"."
+        },
+        {
+          "code": "q.kata-z.4",
+          "prompt": "Chữ nào đọc là \"zu\"?",
+          "options": [
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            }
+          ],
+          "answer": "kata.zu",
+          "explain": "ズ đọc là \"zu\". Là ス thêm dấu ゛ (tenten), âm \"su\" thành \"zu\"."
+        },
+        {
+          "code": "q.kata-z.5",
+          "prompt": "Chữ nào đọc là \"ji\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            }
+          ],
+          "answer": "kata.ji",
+          "explain": "ジ đọc là \"ji\". Là シ thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\"."
+        },
+        {
+          "code": "q.kata-z.6",
+          "prompt": "Từ \"オゾン\" (tầng ô-zôn) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            }
+          ],
+          "answer": "kata.zo",
+          "explain": "オゾン (tầng ô-zôn) có chữ ゾ, đọc là \"zo\"."
+        },
+        {
+          "code": "q.kata-z.7",
+          "prompt": "Từ \"ジム\" (phòng tập gym) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ji",
+              "ch": "ジ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            }
+          ],
+          "answer": "kata.ji",
+          "explain": "ジム (phòng tập gym) có chữ ジ, đọc là \"ji\"."
+        },
+        {
+          "code": "q.kata-z.8",
+          "prompt": "Từ \"ゼロ\" (số không) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.zu",
+              "ch": "ズ"
+            },
+            {
+              "code": "kata.za",
+              "ch": "ザ"
+            },
+            {
+              "code": "kata.zo",
+              "ch": "ゾ"
+            },
+            {
+              "code": "kata.ze",
+              "ch": "ゼ"
+            }
+          ],
+          "answer": "kata.ze",
+          "explain": "ゼロ (số không) có chữ ゼ, đọc là \"ze\"."
+        }
+      ]
+    }
+  ]
+}

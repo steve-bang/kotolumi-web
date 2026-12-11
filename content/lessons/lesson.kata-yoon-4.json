@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-yoon-4",
+  "unit": "Katakana · Âm ghép",
+  "title": "Âm ghép: リャ・ギャ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "リャ リュ リョ",
+      "chars": [
+        {
+          "code": "kata.rya",
+          "ch": "リャ",
+          "romaji": "rya",
+          "hint": "リ + ャ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh. Không tách thành \"ri-ya\"."
+        },
+        {
+          "code": "kata.ryu",
+          "ch": "リュ",
+          "romaji": "ryu",
+          "hint": "リ + ュ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh. Không tách thành \"ri-yu\"."
+        },
+        {
+          "code": "kata.ryo",
+          "ch": "リョ",
+          "romaji": "ryo",
+          "hint": "リ + ョ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh. Không tách thành \"ri-yo\"."
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "ギャ ギュ ギョ",
+      "chars": [
+        {
+          "code": "kata.gya",
+          "ch": "ギャ",
+          "romaji": "gya",
+          "hint": "ギ + ャ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh. Không tách thành \"gi-ya\".",
+          "example": "ギャグ (trò hài)"
+        },
+        {
+          "code": "kata.gyu",
+          "ch": "ギュ",
+          "romaji": "gyu",
+          "hint": "ギ + ュ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh. Không tách thành \"gi-yu\"."
+        },
+        {
+          "code": "kata.gyo",
+          "ch": "ギョ",
+          "romaji": "gyo",
+          "hint": "ギ + ョ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh. Không tách thành \"gi-yo\"."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-yoon-4.1",
+          "prompt": "Chữ nào đọc là \"rya\"?",
+          "options": [
+            {
+              "code": "kata.ryu",
+              "ch": "リュ"
+            },
+            {
+              "code": "kata.rya",
+              "ch": "リャ"
+            },
+            {
+              "code": "kata.ryo",
+              "ch": "リョ"
+            },
+            {
+              "code": "kata.gya",
+              "ch": "ギャ"
+            }
+          ],
+          "answer": "kata.rya",
+          "explain": "リャ đọc là \"rya\". リ + ャ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-4.2",
+          "prompt": "Chữ nào đọc là \"gya\"?",
+          "options": [
+            {
+              "code": "kata.gyu",
+              "ch": "ギュ"
+            },
+            {
+              "code": "kata.ryu",
+              "ch": "リュ"
+            },
+            {
+              "code": "kata.gya",
+              "ch": "ギャ"
+            },
+            {
+              "code": "kata.gyo",
+              "ch": "ギョ"
+            }
+          ],
+          "answer": "kata.gya",
+          "explain": "ギャ đọc là \"gya\". ギ + ャ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-4.3",
+          "prompt": "Chữ nào đọc là \"gyu\"?",
+          "options": [
+            {
+              "code": "kata.ryo",
+              "ch": "リョ"
+            },
+            {
+              "code": "kata.gya",
+              "ch": "ギャ"
+            },
+            {
+              "code": "kata.gyu",
+              "ch": "ギュ"
+            },
+            {
+              "code": "kata.gyo",
+              "ch": "ギョ"
+            }
+          ],
+          "answer": "kata.gyu",
+          "explain": "ギュ đọc là \"gyu\". ギ + ュ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-4.4",
+          "prompt": "Chữ nào đọc là \"gyo\"?",
+          "options": [
+            {
+              "code": "kata.gya",
+              "ch": "ギャ"
+            },
+            {
+              "code": "kata.rya",
+              "ch": "リャ"
+            },
+            {
+              "code": "kata.gyu",
+              "ch": "ギュ"
+            },
+            {
+              "code": "kata.gyo",
+              "ch": "ギョ"
+            }
+          ],
+          "answer": "kata.gyo",
+          "explain": "ギョ đọc là \"gyo\". ギ + ョ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-4.5",
+          "prompt": "Chữ nào đọc là \"ryu\"?",
+          "options": [
+            {
+              "code": "kata.gyu",
+              "ch": "ギュ"
+            },
+            {
+              "code": "kata.rya",
+              "ch": "リャ"
+            },
+            {
+              "code": "kata.ryo",
+              "ch": "リョ"
+            },
+            {
+              "code": "kata.ryu",
+              "ch": "リュ"
+            }
+          ],
+          "answer": "kata.ryu",
+          "explain": "リュ đọc là \"ryu\". リ + ュ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-4.6",
+          "prompt": "Chữ nào đọc là \"ryo\"?",
+          "options": [
+            {
+              "code": "kata.ryo",
+              "ch": "リョ"
+            },
+            {
+              "code": "kata.gyo",
+              "ch": "ギョ"
+            },
+            {
+              "code": "kata.ryu",
+              "ch": "リュ"
+            },
+            {
+              "code": "kata.rya",
+              "ch": "リャ"
+            }
+          ],
+          "answer": "kata.ryo",
+          "explain": "リョ đọc là \"ryo\". リ + ョ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh."
+        }
+      ]
+    }
+  ]
+}

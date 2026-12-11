@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-yoon-2",
+  "unit": "Katakana · Âm ghép",
+  "title": "Âm ghép: チャ・ニャ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "チャ チュ チョ",
+      "chars": [
+        {
+          "code": "kata.cha",
+          "ch": "チャ",
+          "romaji": "cha",
+          "hint": "チ + ャ nhỏ thành một âm \"cha\", đọc liền một nhịp, gần như \"chia\" đọc nhanh. Không tách thành \"chi-ya\".",
+          "example": "チャンス (cơ hội)"
+        },
+        {
+          "code": "kata.chu",
+          "ch": "チュ",
+          "romaji": "chu",
+          "hint": "チ + ュ nhỏ thành một âm \"chu\", đọc liền một nhịp, gần như \"chiu\" đọc nhanh. Không tách thành \"chi-yu\"."
+        },
+        {
+          "code": "kata.cho",
+          "ch": "チョ",
+          "romaji": "cho",
+          "hint": "チ + ョ nhỏ thành một âm \"cho\", đọc liền một nhịp, gần như \"chiô\" đọc nhanh. Không tách thành \"chi-yo\".",
+          "example": "チョコ (sô-cô-la)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "ニャ ニュ ニョ",
+      "chars": [
+        {
+          "code": "kata.nya",
+          "ch": "ニャ",
+          "romaji": "nya",
+          "hint": "ニ + ャ nhỏ thành một âm \"nya\", đọc liền một nhịp, gần như \"nia\" đọc nhanh. Không tách thành \"ni-ya\"."
+        },
+        {
+          "code": "kata.nyu",
+          "ch": "ニュ",
+          "romaji": "nyu",
+          "hint": "ニ + ュ nhỏ thành một âm \"nyu\", đọc liền một nhịp, gần như \"niu\" đọc nhanh. Không tách thành \"ni-yu\".",
+          "example": "ニュース (tin tức)"
+        },
+        {
+          "code": "kata.nyo",
+          "ch": "ニョ",
+          "romaji": "nyo",
+          "hint": "ニ + ョ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh. Không tách thành \"ni-yo\". Âm này ít gặp."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-yoon-2.1",
+          "prompt": "Chữ nào đọc là \"nyu\"?",
+          "options": [
+            {
+              "code": "kata.nyu",
+              "ch": "ニュ"
+            },
+            {
+              "code": "kata.nya",
+              "ch": "ニャ"
+            },
+            {
+              "code": "kata.cha",
+              "ch": "チャ"
+            },
+            {
+              "code": "kata.nyo",
+              "ch": "ニョ"
+            }
+          ],
+          "answer": "kata.nyu",
+          "explain": "ニュ đọc là \"nyu\". ニ + ュ nhỏ thành một âm \"nyu\", đọc liền một nhịp, gần như \"niu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-2.2",
+          "prompt": "Chữ nào đọc là \"chu\"?",
+          "options": [
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.chu",
+              "ch": "チュ"
+            },
+            {
+              "code": "kata.cha",
+              "ch": "チャ"
+            },
+            {
+              "code": "kata.cho",
+              "ch": "チョ"
+            }
+          ],
+          "answer": "kata.chu",
+          "explain": "チュ đọc là \"chu\". チ + ュ nhỏ thành một âm \"chu\", đọc liền một nhịp, gần như \"chiu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-2.3",
+          "prompt": "Chữ nào đọc là \"cho\"?",
+          "options": [
+            {
+              "code": "kata.cha",
+              "ch": "チャ"
+            },
+            {
+              "code": "kata.chu",
+              "ch": "チュ"
+            },
+            {
+              "code": "kata.cho",
+              "ch": "チョ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.cho",
+          "explain": "チョ đọc là \"cho\". チ + ョ nhỏ thành một âm \"cho\", đọc liền một nhịp, gần như \"chiô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-2.4",
+          "prompt": "Chữ nào đọc là \"cha\"?",
+          "options": [
+            {
+              "code": "kata.cho",
+              "ch": "チョ"
+            },
+            {
+              "code": "kata.chu",
+              "ch": "チュ"
+            },
+            {
+              "code": "kata.cha",
+              "ch": "チャ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.cha",
+          "explain": "チャ đọc là \"cha\". チ + ャ nhỏ thành một âm \"cha\", đọc liền một nhịp, gần như \"chia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-2.5",
+          "prompt": "Chữ nào đọc là \"nya\"?",
+          "options": [
+            {
+              "code": "kata.nyo",
+              "ch": "ニョ"
+            },
+            {
+              "code": "kata.nyu",
+              "ch": "ニュ"
+            },
+            {
+              "code": "kata.nya",
+              "ch": "ニャ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.nya",
+          "explain": "ニャ đọc là \"nya\". ニ + ャ nhỏ thành một âm \"nya\", đọc liền một nhịp, gần như \"nia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-2.6",
+          "prompt": "Chữ nào đọc là \"nyo\"?",
+          "options": [
+            {
+              "code": "kata.nyu",
+              "ch": "ニュ"
+            },
+            {
+              "code": "kata.nya",
+              "ch": "ニャ"
+            },
+            {
+              "code": "kata.nyo",
+              "ch": "ニョ"
+            },
+            {
+              "code": "kata.cho",
+              "ch": "チョ"
+            }
+          ],
+          "answer": "kata.nyo",
+          "explain": "ニョ đọc là \"nyo\". ニ + ョ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh."
+        }
+      ]
+    }
+  ]
+}

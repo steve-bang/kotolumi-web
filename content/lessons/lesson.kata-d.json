@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-d",
+  "unit": "Katakana · Âm đục hàng D",
+  "title": "ダ・デ・ド",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng D: ダ デ ド",
+      "chars": [
+        {
+          "code": "kata.da",
+          "ch": "ダ",
+          "romaji": "da",
+          "hint": "Là タ thêm dấu ゛ (tenten), âm \"ta\" thành \"da\". Đọc gần như \"đa\" trong tiếng Việt.",
+          "example": "ダンス (nhảy múa)"
+        },
+        {
+          "code": "kata.de",
+          "ch": "デ",
+          "romaji": "de",
+          "hint": "Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\". Đọc gần như \"đê\" trong tiếng Việt.",
+          "example": "デスク (bàn làm việc)"
+        },
+        {
+          "code": "kata.do",
+          "ch": "ド",
+          "romaji": "do",
+          "hint": "Là ト thêm dấu ゛ (tenten), âm \"to\" thành \"do\". Đọc gần như \"đô\" trong tiếng Việt.",
+          "example": "ドア (cửa ra vào)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-d.1",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            }
+          ],
+          "answer": "kata.do",
+          "explain": "ド đọc là \"do\". Là ト thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.kata-d.2",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デ đọc là \"de\". Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.kata-d.3",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.da",
+          "explain": "ダ đọc là \"da\". Là タ thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.kata-d.4",
+          "prompt": "Từ \"ドア\" (cửa ra vào) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.do",
+          "explain": "ドア (cửa ra vào) có chữ ド, đọc là \"do\"."
+        },
+        {
+          "code": "q.kata-d.5",
+          "prompt": "Từ \"デスク\" (bàn làm việc) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デスク (bàn làm việc) có chữ デ, đọc là \"de\"."
+        },
+        {
+          "code": "q.kata-d.6",
+          "prompt": "Từ \"ダンス\" (nhảy múa) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.da",
+          "explain": "ダンス (nhảy múa) có chữ ダ, đọc là \"da\"."
+        }
+      ]
+    }
+  ]
+}

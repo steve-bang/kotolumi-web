@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-a",
+  "unit": "Katakana · Nguyên âm",
+  "title": "ア・イ・ウ・エ・オ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Nguyên âm: ア イ ウ エ オ",
+      "chars": [
+        {
+          "code": "kata.a",
+          "ch": "ア",
+          "romaji": "a",
+          "hint": "Nguyên âm a. Đọc như \"a\" trong tiếng Việt.",
+          "example": "アメリカ (nước Mỹ)"
+        },
+        {
+          "code": "kata.i",
+          "ch": "イ",
+          "romaji": "i",
+          "hint": "Nguyên âm i. Đọc như \"i\" trong tiếng Việt, môi kéo ngang nhẹ.",
+          "example": "インド (Ấn Độ)"
+        },
+        {
+          "code": "kata.u",
+          "ch": "ウ",
+          "romaji": "u",
+          "hint": "Nguyên âm u. Đọc giống \"u\" nhưng môi không chu tròn, nằm giữa \"u\" và \"ư\". Dễ nhầm với ワ.",
+          "example": "ウイルス (vi-rút)"
+        },
+        {
+          "code": "kata.e",
+          "ch": "エ",
+          "romaji": "e",
+          "hint": "Nguyên âm e. Đọc gần như \"ê\" trong tiếng Việt.",
+          "example": "エアコン (máy điều hòa)"
+        },
+        {
+          "code": "kata.o",
+          "ch": "オ",
+          "romaji": "o",
+          "hint": "Nguyên âm o. Đọc gần như \"ô\" trong tiếng Việt, môi hơi tròn.",
+          "example": "オレンジ (quả cam)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-a.1",
+          "prompt": "Chữ nào đọc là \"o\"?",
+          "options": [
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            },
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            }
+          ],
+          "answer": "kata.o",
+          "explain": "オ đọc là \"o\". Nguyên âm o."
+        },
+        {
+          "code": "q.kata-a.2",
+          "prompt": "Chữ nào đọc là \"e\"?",
+          "options": [
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            }
+          ],
+          "answer": "kata.e",
+          "explain": "エ đọc là \"e\". Nguyên âm e."
+        },
+        {
+          "code": "q.kata-a.3",
+          "prompt": "Chữ nào đọc là \"a\"?",
+          "options": [
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            }
+          ],
+          "answer": "kata.a",
+          "explain": "ア đọc là \"a\". Nguyên âm a."
+        },
+        {
+          "code": "q.kata-a.4",
+          "prompt": "Chữ nào đọc là \"i\"?",
+          "options": [
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            },
+            {
+              "code": "kata.a",
+              "ch": "ア"
+            },
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            }
+          ],
+          "answer": "kata.i",
+          "explain": "イ đọc là \"i\". Nguyên âm i."
+        },
+        {
+          "code": "q.kata-a.5",
+          "prompt": "Chữ nào đọc là \"u\"?",
+          "options": [
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.i",
+              "ch": "イ"
+            },
+            {
+              "code": "kata.e",
+              "ch": "エ"
+            }
+          ],
+          "answer": "kata.u",
+          "explain": "ウ đọc là \"u\". Nguyên âm u."
+        }
+      ]
+    }
+  ]
+}

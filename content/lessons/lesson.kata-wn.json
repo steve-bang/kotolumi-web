@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-wn",
+  "unit": "Katakana · Hàng W và ン",
+  "title": "ワ・ヲ・ン",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "ワ・ヲ・ン",
+      "chars": [
+        {
+          "code": "kata.wa",
+          "ch": "ワ",
+          "romaji": "wa",
+          "hint": "Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h. Dễ nhầm với ク, タ và ウ.",
+          "example": "ワニ (cá sấu)"
+        },
+        {
+          "code": "kata.wo",
+          "ch": "ヲ",
+          "romaji": "wo",
+          "hint": "Đọc là \"o\", giống オ. Rất ít khi gặp trong chữ Katakana. Ghi là \"wo\" nhưng nghe là \"o\"."
+        },
+        {
+          "code": "kata.n",
+          "ch": "ン",
+          "romaji": "n",
+          "hint": "Âm mũi, đứng cuối âm tiết. Đọc gần như âm \"n\" cuối của \"ăn\", \"ôn\". Dễ nhầm với ソ: ン có nét ngắn nằm ngang.",
+          "example": "ワイン (rượu vang)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-wn.1",
+          "prompt": "Chữ nào đọc là \"n\"?",
+          "options": [
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            }
+          ],
+          "answer": "kata.n",
+          "explain": "ン đọc là \"n\". Âm mũi, đứng cuối âm tiết."
+        },
+        {
+          "code": "q.kata-wn.2",
+          "prompt": "Chữ nào đọc là \"wa\"?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            }
+          ],
+          "answer": "kata.wa",
+          "explain": "ワ đọc là \"wa\". Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h."
+        },
+        {
+          "code": "q.kata-wn.3",
+          "prompt": "Chữ nào đọc là \"wo\" (đọc như \"o\")?",
+          "options": [
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            }
+          ],
+          "answer": "kata.wo",
+          "explain": "ヲ đọc là \"o\" (ghi là \"wo\"), giống オ. Rất ít dùng."
+        },
+        {
+          "code": "q.kata-wn.4",
+          "prompt": "Từ \"ワイン\" (rượu vang) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.n",
+              "ch": "ン"
+            }
+          ],
+          "answer": "kata.n",
+          "explain": "ワイン (rượu vang) có chữ ン, đọc là \"n\"."
+        },
+        {
+          "code": "q.kata-wn.5",
+          "prompt": "Từ \"ワニ\" (cá sấu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.wa",
+              "ch": "ワ"
+            },
+            {
+              "code": "kata.ne",
+              "ch": "ネ"
+            },
+            {
+              "code": "kata.wo",
+              "ch": "ヲ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            }
+          ],
+          "answer": "kata.wa",
+          "explain": "ワニ (cá sấu) có chữ ワ, đọc là \"wa\"."
+        }
+      ]
+    }
+  ]
+}

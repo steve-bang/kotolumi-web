@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-t",
+  "unit": "Katakana · Hàng T",
+  "title": "タ・チ・ツ・テ・ト",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng T: タ チ ツ テ ト",
+      "chars": [
+        {
+          "code": "kata.ta",
+          "ch": "タ",
+          "romaji": "ta",
+          "hint": "Phụ âm t ghép với nguyên âm a. Đọc gần như \"ta\" trong tiếng Việt. Dễ nhầm với ク và ワ.",
+          "example": "タオル (khăn tắm)"
+        },
+        {
+          "code": "kata.chi",
+          "ch": "チ",
+          "romaji": "chi",
+          "hint": "Đọc là \"chi\", gần như \"chi\" trong tiếng Việt. Không đọc là \"ti\".",
+          "example": "チキン (thịt gà)"
+        },
+        {
+          "code": "kata.tsu",
+          "ch": "ツ",
+          "romaji": "tsu",
+          "hint": "Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn. Dễ nhầm với シ: ツ có hai chấm dựng đứng.",
+          "example": "ツナ (cá ngừ)"
+        },
+        {
+          "code": "kata.te",
+          "ch": "テ",
+          "romaji": "te",
+          "hint": "Phụ âm t ghép với nguyên âm e. Đọc gần như \"tê\" trong tiếng Việt.",
+          "example": "テレビ (tivi)"
+        },
+        {
+          "code": "kata.to",
+          "ch": "ト",
+          "romaji": "to",
+          "hint": "Phụ âm t ghép với nguyên âm o. Đọc gần như \"tô\" trong tiếng Việt.",
+          "example": "トマト (cà chua)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-t.1",
+          "prompt": "Chữ nào đọc là \"tsu\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            }
+          ],
+          "answer": "kata.tsu",
+          "explain": "ツ đọc là \"tsu\". Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn."
+        },
+        {
+          "code": "q.kata-t.2",
+          "prompt": "Chữ nào đọc là \"to\"?",
+          "options": [
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            }
+          ],
+          "answer": "kata.to",
+          "explain": "ト đọc là \"to\". Phụ âm t ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-t.3",
+          "prompt": "Chữ nào đọc là \"chi\"?",
+          "options": [
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            }
+          ],
+          "answer": "kata.chi",
+          "explain": "チ đọc là \"chi\". Đọc là \"chi\", gần như \"chi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-t.4",
+          "prompt": "Chữ nào đọc là \"ta\"?",
+          "options": [
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            }
+          ],
+          "answer": "kata.ta",
+          "explain": "タ đọc là \"ta\". Phụ âm t ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-t.5",
+          "prompt": "Chữ nào đọc là \"te\"?",
+          "options": [
+            {
+              "code": "kata.tsu",
+              "ch": "ツ"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            },
+            {
+              "code": "kata.u",
+              "ch": "ウ"
+            }
+          ],
+          "answer": "kata.te",
+          "explain": "テ đọc là \"te\". Phụ âm t ghép với nguyên âm e."
+        }
+      ]
+    }
+  ]
+}

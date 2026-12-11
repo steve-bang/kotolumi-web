@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-db-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập hàng D và B",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-db-review.1",
+          "prompt": "Chữ nào đọc là \"bo\"?",
+          "options": [
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            }
+          ],
+          "answer": "kata.bo",
+          "explain": "ボ đọc là \"bo\". Là ホ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\"."
+        },
+        {
+          "code": "q.kata-db-review.2",
+          "prompt": "Chữ nào đọc là \"bi\"?",
+          "options": [
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            }
+          ],
+          "answer": "kata.bi",
+          "explain": "ビ đọc là \"bi\". Là ヒ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\"."
+        },
+        {
+          "code": "q.kata-db-review.3",
+          "prompt": "Chữ nào đọc là \"da\"?",
+          "options": [
+            {
+              "code": "kata.da",
+              "ch": "ダ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            }
+          ],
+          "answer": "kata.da",
+          "explain": "ダ đọc là \"da\". Là タ thêm dấu ゛ (tenten), âm \"ta\" thành \"da\"."
+        },
+        {
+          "code": "q.kata-db-review.4",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            }
+          ],
+          "answer": "kata.ba",
+          "explain": "バ đọc là \"ba\". Là ハ thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.kata-db-review.5",
+          "prompt": "Chữ nào đọc là \"bu\"?",
+          "options": [
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.chi",
+              "ch": "チ"
+            },
+            {
+              "code": "kata.fu",
+              "ch": "フ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.bu",
+          "explain": "ブ đọc là \"bu\". Là フ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\"."
+        },
+        {
+          "code": "q.kata-db-review.6",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベ đọc là \"be\". Là ヘ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.kata-db-review.7",
+          "prompt": "Chữ nào đọc là \"de\"?",
+          "options": [
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デ đọc là \"de\". Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\"."
+        },
+        {
+          "code": "q.kata-db-review.8",
+          "prompt": "Chữ nào đọc là \"do\"?",
+          "options": [
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.do",
+              "ch": "ド"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            }
+          ],
+          "answer": "kata.do",
+          "explain": "ド đọc là \"do\". Là ト thêm dấu ゛ (tenten), âm \"to\" thành \"do\"."
+        },
+        {
+          "code": "q.kata-db-review.9",
+          "prompt": "Từ \"ベル\" (cái chuông) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.ta",
+              "ch": "タ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベル (cái chuông) có chữ ベ, đọc là \"be\"."
+        },
+        {
+          "code": "q.kata-db-review.10",
+          "prompt": "Từ \"デスク\" (bàn làm việc) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.to",
+              "ch": "ト"
+            },
+            {
+              "code": "kata.de",
+              "ch": "デ"
+            },
+            {
+              "code": "kata.te",
+              "ch": "テ"
+            }
+          ],
+          "answer": "kata.de",
+          "explain": "デスク (bàn làm việc) có chữ デ, đọc là \"de\"."
+        },
+        {
+          "code": "q.kata-db-review.11",
+          "prompt": "Từ \"ボタン\" (cái nút) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.ho",
+              "ch": "ホ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            }
+          ],
+          "answer": "kata.bo",
+          "explain": "ボタン (cái nút) có chữ ボ, đọc là \"bo\"."
+        }
+      ]
+    }
+  ]
+}

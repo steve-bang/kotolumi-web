@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-yr-review",
+  "unit": "Katakana · Ôn tập",
+  "title": "Ôn tập hàng Y và R",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-yr-review.1",
+          "prompt": "Chữ nào đọc là \"yo\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.yo",
+          "explain": "ヨ đọc là \"yo\". Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yr-review.2",
+          "prompt": "Chữ nào đọc là \"yu\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            }
+          ],
+          "answer": "kata.yu",
+          "explain": "ユ đọc là \"yu\". Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yr-review.3",
+          "prompt": "Chữ nào đọc là \"re\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            }
+          ],
+          "answer": "kata.re",
+          "explain": "レ đọc là \"re\". Phụ âm r ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-yr-review.4",
+          "prompt": "Chữ nào đọc là \"ra\"?",
+          "options": [
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.yo",
+              "ch": "ヨ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            }
+          ],
+          "answer": "kata.ra",
+          "explain": "ラ đọc là \"ra\". Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên."
+        },
+        {
+          "code": "q.kata-yr-review.5",
+          "prompt": "Chữ nào đọc là \"ri\"?",
+          "options": [
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            }
+          ],
+          "answer": "kata.ri",
+          "explain": "リ đọc là \"ri\". Phụ âm r ghép với nguyên âm i."
+        },
+        {
+          "code": "q.kata-yr-review.6",
+          "prompt": "Chữ nào đọc là \"ya\"?",
+          "options": [
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ra",
+              "ch": "ラ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.ya",
+          "explain": "ヤ đọc là \"ya\". Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yr-review.7",
+          "prompt": "Chữ nào đọc là \"ru\"?",
+          "options": [
+            {
+              "code": "kata.re",
+              "ch": "レ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            }
+          ],
+          "answer": "kata.ru",
+          "explain": "ル đọc là \"ru\". Phụ âm r ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-yr-review.8",
+          "prompt": "Chữ nào đọc là \"ro\"?",
+          "options": [
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            },
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.ru",
+              "ch": "ル"
+            }
+          ],
+          "answer": "kata.ro",
+          "explain": "ロ đọc là \"ro\". Phụ âm r ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-yr-review.9",
+          "prompt": "Từ \"タイヤ\" (lốp xe) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ri",
+              "ch": "リ"
+            },
+            {
+              "code": "kata.yu",
+              "ch": "ユ"
+            },
+            {
+              "code": "kata.ro",
+              "ch": "ロ"
+            },
+            {
+              "code": "kata.ya",
+              "ch": "ヤ"
+            }
+          ],
+          "answer": "kata.ya",
+          "explain": "タイヤ (lốp xe) có chữ ヤ, đọc là \"ya\"."
+        }
+      ]
+    }
+  ]
+}

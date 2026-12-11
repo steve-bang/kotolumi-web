@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-s",
+  "unit": "Katakana · Hàng S",
+  "title": "サ・シ・ス・セ・ソ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng S: サ シ ス セ ソ",
+      "chars": [
+        {
+          "code": "kata.sa",
+          "ch": "サ",
+          "romaji": "sa",
+          "hint": "Phụ âm s ghép với nguyên âm a. Đọc gần như \"sa\" trong tiếng Việt.",
+          "example": "サラダ (món salad)"
+        },
+        {
+          "code": "kata.shi",
+          "ch": "シ",
+          "romaji": "shi",
+          "hint": "Đọc là \"shi\", gần như \"xi\" trong tiếng Việt. Không đọc là \"si\". Dễ nhầm với ツ: シ có hai chấm nằm ngang.",
+          "example": "システム (hệ thống)"
+        },
+        {
+          "code": "kata.su",
+          "ch": "ス",
+          "romaji": "su",
+          "hint": "Phụ âm s ghép với nguyên âm u. Đọc gần \"su\" nhưng môi không chu tròn.",
+          "example": "スイカ (dưa hấu)"
+        },
+        {
+          "code": "kata.se",
+          "ch": "セ",
+          "romaji": "se",
+          "hint": "Phụ âm s ghép với nguyên âm e. Đọc gần như \"xê\" trong tiếng Việt.",
+          "example": "セロリ (cần tây)"
+        },
+        {
+          "code": "kata.so",
+          "ch": "ソ",
+          "romaji": "so",
+          "hint": "Phụ âm s ghép với nguyên âm o. Đọc gần như \"xô\" trong tiếng Việt. Dễ nhầm với ン: ソ có nét ngắn dựng đứng.",
+          "example": "ソース (nước sốt)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-s.1",
+          "prompt": "Chữ nào đọc là \"shi\"?",
+          "options": [
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            }
+          ],
+          "answer": "kata.shi",
+          "explain": "シ đọc là \"shi\". Đọc là \"shi\", gần như \"xi\" trong tiếng Việt."
+        },
+        {
+          "code": "q.kata-s.2",
+          "prompt": "Chữ nào đọc là \"sa\"?",
+          "options": [
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            }
+          ],
+          "answer": "kata.sa",
+          "explain": "サ đọc là \"sa\". Phụ âm s ghép với nguyên âm a."
+        },
+        {
+          "code": "q.kata-s.3",
+          "prompt": "Chữ nào đọc là \"se\"?",
+          "options": [
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            }
+          ],
+          "answer": "kata.se",
+          "explain": "セ đọc là \"se\". Phụ âm s ghép với nguyên âm e."
+        },
+        {
+          "code": "q.kata-s.4",
+          "prompt": "Chữ nào đọc là \"su\"?",
+          "options": [
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            },
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            }
+          ],
+          "answer": "kata.su",
+          "explain": "ス đọc là \"su\". Phụ âm s ghép với nguyên âm u."
+        },
+        {
+          "code": "q.kata-s.5",
+          "prompt": "Chữ nào đọc là \"so\"?",
+          "options": [
+            {
+              "code": "kata.sa",
+              "ch": "サ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.o",
+              "ch": "オ"
+            },
+            {
+              "code": "kata.so",
+              "ch": "ソ"
+            }
+          ],
+          "answer": "kata.so",
+          "explain": "ソ đọc là \"so\". Phụ âm s ghép với nguyên âm o."
+        },
+        {
+          "code": "q.kata-s.6",
+          "prompt": "Từ \"スイカ\" (dưa hấu) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.su",
+              "ch": "ス"
+            },
+            {
+              "code": "kata.shi",
+              "ch": "シ"
+            },
+            {
+              "code": "kata.ki",
+              "ch": "キ"
+            },
+            {
+              "code": "kata.se",
+              "ch": "セ"
+            }
+          ],
+          "answer": "kata.su",
+          "explain": "スイカ (dưa hấu) có chữ ス, đọc là \"su\"."
+        }
+      ]
+    }
+  ]
+}

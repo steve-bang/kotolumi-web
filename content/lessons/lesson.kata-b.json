@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-b",
+  "unit": "Katakana · Âm đục hàng B",
+  "title": "バ・ビ・ブ・ベ・ボ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Hàng B: バ ビ ブ ベ ボ",
+      "chars": [
+        {
+          "code": "kata.ba",
+          "ch": "バ",
+          "romaji": "ba",
+          "hint": "Là ハ thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\". Đọc gần như \"ba\" trong tiếng Việt.",
+          "example": "バス (xe buýt)"
+        },
+        {
+          "code": "kata.bi",
+          "ch": "ビ",
+          "romaji": "bi",
+          "hint": "Là ヒ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\". Đọc gần như \"bi\" trong tiếng Việt.",
+          "example": "ビル (tòa nhà)"
+        },
+        {
+          "code": "kata.bu",
+          "ch": "ブ",
+          "romaji": "bu",
+          "hint": "Là フ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\". Đọc gần như \"bu\" trong tiếng Việt.",
+          "example": "ブラシ (bàn chải)"
+        },
+        {
+          "code": "kata.be",
+          "ch": "ベ",
+          "romaji": "be",
+          "hint": "Là ヘ thêm dấu ゛ (tenten), âm \"he\" thành \"be\". Đọc gần như \"bê\" trong tiếng Việt.",
+          "example": "ベル (cái chuông)"
+        },
+        {
+          "code": "kata.bo",
+          "ch": "ボ",
+          "romaji": "bo",
+          "hint": "Là ホ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\". Đọc gần như \"bô\" trong tiếng Việt.",
+          "example": "ボタン (cái nút)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-b.1",
+          "prompt": "Chữ nào đọc là \"ba\"?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            }
+          ],
+          "answer": "kata.ba",
+          "explain": "バ đọc là \"ba\". Là ハ thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\"."
+        },
+        {
+          "code": "q.kata-b.2",
+          "prompt": "Chữ nào đọc là \"bo\"?",
+          "options": [
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            }
+          ],
+          "answer": "kata.bo",
+          "explain": "ボ đọc là \"bo\". Là ホ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\"."
+        },
+        {
+          "code": "q.kata-b.3",
+          "prompt": "Chữ nào đọc là \"bu\"?",
+          "options": [
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            }
+          ],
+          "answer": "kata.bu",
+          "explain": "ブ đọc là \"bu\". Là フ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\"."
+        },
+        {
+          "code": "q.kata-b.4",
+          "prompt": "Chữ nào đọc là \"bi\"?",
+          "options": [
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            }
+          ],
+          "answer": "kata.bi",
+          "explain": "ビ đọc là \"bi\". Là ヒ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\"."
+        },
+        {
+          "code": "q.kata-b.5",
+          "prompt": "Chữ nào đọc là \"be\"?",
+          "options": [
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.hi",
+              "ch": "ヒ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベ đọc là \"be\". Là ヘ thêm dấu ゛ (tenten), âm \"he\" thành \"be\"."
+        },
+        {
+          "code": "q.kata-b.6",
+          "prompt": "Từ \"ブラシ\" (bàn chải) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.ha",
+              "ch": "ハ"
+            },
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            }
+          ],
+          "answer": "kata.bu",
+          "explain": "ブラシ (bàn chải) có chữ ブ, đọc là \"bu\"."
+        },
+        {
+          "code": "q.kata-b.7",
+          "prompt": "Từ \"ボタン\" (cái nút) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.bu",
+              "ch": "ブ"
+            },
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.bo",
+              "ch": "ボ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            }
+          ],
+          "answer": "kata.bo",
+          "explain": "ボタン (cái nút) có chữ ボ, đọc là \"bo\"."
+        },
+        {
+          "code": "q.kata-b.8",
+          "prompt": "Từ \"ベル\" (cái chuông) có chứa chữ nào?",
+          "options": [
+            {
+              "code": "kata.bi",
+              "ch": "ビ"
+            },
+            {
+              "code": "kata.be",
+              "ch": "ベ"
+            },
+            {
+              "code": "kata.he",
+              "ch": "ヘ"
+            },
+            {
+              "code": "kata.ba",
+              "ch": "バ"
+            }
+          ],
+          "answer": "kata.be",
+          "explain": "ベル (cái chuông) có chữ ベ, đọc là \"be\"."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-yoon-3",
+  "unit": "Katakana · Âm ghép",
+  "title": "Âm ghép: ヒャ・ミャ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "ヒャ ヒュ ヒョ",
+      "chars": [
+        {
+          "code": "kata.hya",
+          "ch": "ヒャ",
+          "romaji": "hya",
+          "hint": "ヒ + ャ nhỏ thành một âm \"hya\", đọc liền một nhịp, gần như \"hia\" đọc nhanh. Không tách thành \"hi-ya\"."
+        },
+        {
+          "code": "kata.hyu",
+          "ch": "ヒュ",
+          "romaji": "hyu",
+          "hint": "ヒ + ュ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh. Không tách thành \"hi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "kata.hyo",
+          "ch": "ヒョ",
+          "romaji": "hyo",
+          "hint": "ヒ + ョ nhỏ thành một âm \"hyo\", đọc liền một nhịp, gần như \"hiô\" đọc nhanh. Không tách thành \"hi-yo\"."
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "ミャ ミュ ミョ",
+      "chars": [
+        {
+          "code": "kata.mya",
+          "ch": "ミャ",
+          "romaji": "mya",
+          "hint": "ミ + ャ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh. Không tách thành \"mi-ya\". Âm này ít gặp."
+        },
+        {
+          "code": "kata.myu",
+          "ch": "ミュ",
+          "romaji": "myu",
+          "hint": "ミ + ュ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh. Không tách thành \"mi-yu\". Âm này ít gặp.",
+          "example": "ミュージック (âm nhạc)"
+        },
+        {
+          "code": "kata.myo",
+          "ch": "ミョ",
+          "romaji": "myo",
+          "hint": "ミ + ョ nhỏ thành một âm \"myo\", đọc liền một nhịp, gần như \"miô\" đọc nhanh. Không tách thành \"mi-yo\"."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-yoon-3.1",
+          "prompt": "Chữ nào đọc là \"mya\"?",
+          "options": [
+            {
+              "code": "kata.myo",
+              "ch": "ミョ"
+            },
+            {
+              "code": "kata.myu",
+              "ch": "ミュ"
+            },
+            {
+              "code": "kata.mya",
+              "ch": "ミャ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            }
+          ],
+          "answer": "kata.mya",
+          "explain": "ミャ đọc là \"mya\". ミ + ャ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-3.2",
+          "prompt": "Chữ nào đọc là \"hya\"?",
+          "options": [
+            {
+              "code": "kata.hyu",
+              "ch": "ヒュ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            },
+            {
+              "code": "kata.hya",
+              "ch": "ヒャ"
+            },
+            {
+              "code": "kata.myo",
+              "ch": "ミョ"
+            }
+          ],
+          "answer": "kata.hya",
+          "explain": "ヒャ đọc là \"hya\". ヒ + ャ nhỏ thành một âm \"hya\", đọc liền một nhịp, gần như \"hia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-3.3",
+          "prompt": "Chữ nào đọc là \"myu\"?",
+          "options": [
+            {
+              "code": "kata.myo",
+              "ch": "ミョ"
+            },
+            {
+              "code": "kata.myu",
+              "ch": "ミュ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            },
+            {
+              "code": "kata.mya",
+              "ch": "ミャ"
+            }
+          ],
+          "answer": "kata.myu",
+          "explain": "ミュ đọc là \"myu\". ミ + ュ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-3.4",
+          "prompt": "Chữ nào đọc là \"hyu\"?",
+          "options": [
+            {
+              "code": "kata.mya",
+              "ch": "ミャ"
+            },
+            {
+              "code": "kata.hyu",
+              "ch": "ヒュ"
+            },
+            {
+              "code": "kata.hya",
+              "ch": "ヒャ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            }
+          ],
+          "answer": "kata.hyu",
+          "explain": "ヒュ đọc là \"hyu\". ヒ + ュ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-3.5",
+          "prompt": "Chữ nào đọc là \"myo\"?",
+          "options": [
+            {
+              "code": "kata.myo",
+              "ch": "ミョ"
+            },
+            {
+              "code": "kata.mya",
+              "ch": "ミャ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            },
+            {
+              "code": "kata.myu",
+              "ch": "ミュ"
+            }
+          ],
+          "answer": "kata.myo",
+          "explain": "ミョ đọc là \"myo\". ミ + ョ nhỏ thành một âm \"myo\", đọc liền một nhịp, gần như \"miô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-3.6",
+          "prompt": "Chữ nào đọc là \"hyo\"?",
+          "options": [
+            {
+              "code": "kata.hyu",
+              "ch": "ヒュ"
+            },
+            {
+              "code": "kata.hya",
+              "ch": "ヒャ"
+            },
+            {
+              "code": "kata.myu",
+              "ch": "ミュ"
+            },
+            {
+              "code": "kata.hyo",
+              "ch": "ヒョ"
+            }
+          ],
+          "answer": "kata.hyo",
+          "explain": "ヒョ đọc là \"hyo\". ヒ + ョ nhỏ thành một âm \"hyo\", đọc liền một nhịp, gần như \"hiô\" đọc nhanh."
+        }
+      ]
+    }
+  ]
+}

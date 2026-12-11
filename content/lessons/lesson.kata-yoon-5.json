@@ -1,0 +1,308 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.kata-yoon-5",
+  "unit": "Katakana · Âm ghép",
+  "title": "Âm ghép: ジャ・ビャ・ピャ",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học (1)",
+      "title": "ジャ ジュ ジョ",
+      "chars": [
+        {
+          "code": "kata.ja",
+          "ch": "ジャ",
+          "romaji": "ja",
+          "hint": "ジ + ャ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh. Không tách thành \"ji-ya\".",
+          "example": "ジャム (mứt)"
+        },
+        {
+          "code": "kata.ju",
+          "ch": "ジュ",
+          "romaji": "ju",
+          "hint": "ジ + ュ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh. Không tách thành \"ji-yu\".",
+          "example": "ジュース (nước ép)"
+        },
+        {
+          "code": "kata.jo",
+          "ch": "ジョ",
+          "romaji": "jo",
+          "hint": "ジ + ョ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh. Không tách thành \"ji-yo\".",
+          "example": "ジョギング (chạy bộ)"
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (2)",
+      "title": "ビャ ビュ ビョ",
+      "chars": [
+        {
+          "code": "kata.bya",
+          "ch": "ビャ",
+          "romaji": "bya",
+          "hint": "ビ + ャ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh. Không tách thành \"bi-ya\"."
+        },
+        {
+          "code": "kata.byu",
+          "ch": "ビュ",
+          "romaji": "byu",
+          "hint": "ビ + ュ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "kata.byo",
+          "ch": "ビョ",
+          "romaji": "byo",
+          "hint": "ビ + ョ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh. Không tách thành \"bi-yo\"."
+        }
+      ]
+    },
+    {
+      "kind": "learn",
+      "label": "Học (3)",
+      "title": "ピャ ピュ ピョ",
+      "chars": [
+        {
+          "code": "kata.pya",
+          "ch": "ピャ",
+          "romaji": "pya",
+          "hint": "ピ + ャ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp."
+        },
+        {
+          "code": "kata.pyu",
+          "ch": "ピュ",
+          "romaji": "pyu",
+          "hint": "ピ + ュ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp."
+        },
+        {
+          "code": "kata.pyo",
+          "ch": "ピョ",
+          "romaji": "pyo",
+          "hint": "ピ + ョ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp."
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.kata-yoon-5.1",
+          "prompt": "Chữ nào đọc là \"ju\"?",
+          "options": [
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            },
+            {
+              "code": "kata.ju",
+              "ch": "ジュ"
+            },
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            },
+            {
+              "code": "kata.jo",
+              "ch": "ジョ"
+            }
+          ],
+          "answer": "kata.ju",
+          "explain": "ジュ đọc là \"ju\". ジ + ュ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.2",
+          "prompt": "Chữ nào đọc là \"pyu\"?",
+          "options": [
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            },
+            {
+              "code": "kata.pyu",
+              "ch": "ピュ"
+            },
+            {
+              "code": "kata.pyo",
+              "ch": "ピョ"
+            },
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            }
+          ],
+          "answer": "kata.pyu",
+          "explain": "ピュ đọc là \"pyu\". ピ + ュ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.3",
+          "prompt": "Chữ nào đọc là \"pya\"?",
+          "options": [
+            {
+              "code": "kata.bya",
+              "ch": "ビャ"
+            },
+            {
+              "code": "kata.pyo",
+              "ch": "ピョ"
+            },
+            {
+              "code": "kata.pyu",
+              "ch": "ピュ"
+            },
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            }
+          ],
+          "answer": "kata.pya",
+          "explain": "ピャ đọc là \"pya\". ピ + ャ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.4",
+          "prompt": "Chữ nào đọc là \"byu\"?",
+          "options": [
+            {
+              "code": "kata.byo",
+              "ch": "ビョ"
+            },
+            {
+              "code": "kata.bya",
+              "ch": "ビャ"
+            },
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            },
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            }
+          ],
+          "answer": "kata.byu",
+          "explain": "ビュ đọc là \"byu\". ビ + ュ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.5",
+          "prompt": "Chữ nào đọc là \"pyo\"?",
+          "options": [
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            },
+            {
+              "code": "kata.pyo",
+              "ch": "ピョ"
+            },
+            {
+              "code": "kata.pyu",
+              "ch": "ピュ"
+            },
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            }
+          ],
+          "answer": "kata.pyo",
+          "explain": "ピョ đọc là \"pyo\". ピ + ョ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.6",
+          "prompt": "Chữ nào đọc là \"ja\"?",
+          "options": [
+            {
+              "code": "kata.jo",
+              "ch": "ジョ"
+            },
+            {
+              "code": "kata.ja",
+              "ch": "ジャ"
+            },
+            {
+              "code": "kata.byo",
+              "ch": "ビョ"
+            },
+            {
+              "code": "kata.ju",
+              "ch": "ジュ"
+            }
+          ],
+          "answer": "kata.ja",
+          "explain": "ジャ đọc là \"ja\". ジ + ャ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.7",
+          "prompt": "Chữ nào đọc là \"bya\"?",
+          "options": [
+            {
+              "code": "kata.bya",
+              "ch": "ビャ"
+            },
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            },
+            {
+              "code": "kata.byo",
+              "ch": "ビョ"
+            },
+            {
+              "code": "kata.jo",
+              "ch": "ジョ"
+            }
+          ],
+          "answer": "kata.bya",
+          "explain": "ビャ đọc là \"bya\". ビ + ャ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.8",
+          "prompt": "Chữ nào đọc là \"byo\"?",
+          "options": [
+            {
+              "code": "kata.byo",
+              "ch": "ビョ"
+            },
+            {
+              "code": "kata.ju",
+              "ch": "ジュ"
+            },
+            {
+              "code": "kata.bya",
+              "ch": "ビャ"
+            },
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            }
+          ],
+          "answer": "kata.byo",
+          "explain": "ビョ đọc là \"byo\". ビ + ョ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh."
+        },
+        {
+          "code": "q.kata-yoon-5.9",
+          "prompt": "Chữ nào đọc là \"jo\"?",
+          "options": [
+            {
+              "code": "kata.jo",
+              "ch": "ジョ"
+            },
+            {
+              "code": "kata.pya",
+              "ch": "ピャ"
+            },
+            {
+              "code": "kata.byu",
+              "ch": "ビュ"
+            },
+            {
+              "code": "kata.ja",
+              "ch": "ジャ"
+            }
+          ],
+          "answer": "kata.jo",
+          "explain": "ジョ đọc là \"jo\". ジ + ョ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh."
+        }
+      ]
+    }
+  ]
+}

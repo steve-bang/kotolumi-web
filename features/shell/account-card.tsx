@@ -1,5 +1,7 @@
 'use client';
 import Link from 'next/link';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
 import { clearSyncError } from '@/lib/repo';
 import { vi } from '@/lib/copy/vi';
 import { useNow } from '@/lib/hooks/use-now';
@@ -46,6 +48,7 @@ function Card({
 export function AccountCard() {
   const session = useSessionStore();
   const sync = useSyncStatus();
+  const backupOn = useConfig(CONFIG.featureBackup);
   const now = useNow();
   if (session.status !== 'ready') return null;
 
@@ -70,18 +73,22 @@ export function AccountCard() {
   if (sync.state === 'offline') {
     return (
       <Card tone="warn" title={copy.offline} body={copy.offlineBody}>
-        <Link href={ROUTES.backup} className={link}>
-          {copy.details}
-        </Link>
+        {backupOn && (
+          <Link href={ROUTES.backup} className={link}>
+            {copy.details}
+          </Link>
+        )}
       </Card>
     );
   }
   if (sync.state === 'syncing') {
     return (
       <Card tone="ok" title={copy.syncing} body={copy.syncingBody}>
-        <Link href={ROUTES.backup} className={link}>
-          {copy.details}
-        </Link>
+        {backupOn && (
+          <Link href={ROUTES.backup} className={link}>
+            {copy.details}
+          </Link>
+        )}
       </Card>
     );
   }

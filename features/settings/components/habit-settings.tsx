@@ -73,6 +73,7 @@ function HabitForm({
   uid: string;
   profile: Extract<ReturnType<typeof useSessionStore.getState>, { status: 'ready' }>['profile'];
 }) {
+  const backupOn = useConfig(CONFIG.featureBackup);
   const goals = useConfig(CONFIG.onboardingGoalOptionsMinutes);
   const freezePerWeek = useConfig(CONFIG.streakFreezePerWeek);
   const defaultWeekdays = useConfig(CONFIG.habitDefaultWeekdays);
@@ -248,10 +249,14 @@ function HabitForm({
         </Row>
       </section>
       <Link
-        href={isGuest ? ROUTES.backup : ROUTES.account}
+        href={isGuest ? (backupOn ? ROUTES.backup : ROUTES.register) : ROUTES.account}
         className="border-line focus-visible:outline-brand flex min-h-14 items-center justify-between rounded-2xl border bg-white px-4 text-[15px] font-medium focus-visible:outline-2"
       >
-        {isGuest ? vi.account.settingsLinkGuest : vi.account.settingsLink}
+        {isGuest
+          ? backupOn
+            ? vi.account.settingsLinkGuest
+            : vi.account.settingsLinkGuestNoBackup
+          : vi.account.settingsLink}
         <span aria-hidden="true">›</span>
       </Link>
     </main>

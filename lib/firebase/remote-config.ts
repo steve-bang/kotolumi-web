@@ -5,6 +5,13 @@ import { DEFAULTS } from '@/lib/config/defaults';
 
 /** Best effort: if it fails, the app keeps running on DEFAULTS. */
 export async function loadRemoteConfig(): Promise<void> {
+  // E2E builds (emulator only) pin flags through the environment instead of calling Remote Config.
+  const pinned =
+    process.env.NEXT_PUBLIC_USE_EMULATOR === 'true' && process.env.NEXT_PUBLIC_CONFIG_OVERRIDES;
+  if (pinned) {
+    setConfigOverrides(JSON.parse(pinned) as Record<string, unknown>);
+    return;
+  }
   try {
     const rc = getRemoteConfig(getFirebaseApp());
     rc.settings.minimumFetchIntervalMillis = 3_600_000;

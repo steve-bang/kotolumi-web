@@ -1,7 +1,8 @@
 'use client';
 import Link from 'next/link';
 import { Timestamp } from 'firebase/firestore';
-import { useCallback, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useCallback, useEffect, useRef, useState } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { Button } from '@/components/ui/button';
@@ -39,7 +40,12 @@ type View =
 
 export function BackupScreen() {
   const session = useSessionStore();
-  if (session.status !== 'ready') return null;
+  const enabled = useConfig(CONFIG.featureBackup);
+  const router = useRouter();
+  useEffect(() => {
+    if (!enabled) router.replace(ROUTES.home);
+  }, [enabled, router]);
+  if (session.status !== 'ready' || !enabled) return null;
   return <BackupLoader session={session} />;
 }
 

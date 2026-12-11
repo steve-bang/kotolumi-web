@@ -35,6 +35,7 @@ export function DeleteScreen() {
 function DeleteContent({ session }: { session: Ready }) {
   const router = useRouter();
   const recentMinutes = useConfig(CONFIG.authRecentLoginMinutes);
+  const backupOn = useConfig(CONFIG.featureBackup);
   const load = useCallback(() => readBackupData(session.uid), [session.uid]);
   const { state } = useAsync(load);
   const summary = useBackupSummary(state.status === 'ready' ? state.data : null);
@@ -92,16 +93,18 @@ function DeleteContent({ session }: { session: Ready }) {
             <li>{copy.profile}</li>
           </ul>
         </div>
-        <Button
-          type="button"
-          variant="secondary"
-          size="lg"
-          disabled={state.status !== 'ready'}
-          onClick={() => void downloadFirst()}
-        >
-          <Icon name="download" size={18} className="mr-2" />
-          {copy.downloadFirst}
-        </Button>
+        {backupOn && (
+          <Button
+            type="button"
+            variant="secondary"
+            size="lg"
+            disabled={state.status !== 'ready'}
+            onClick={() => void downloadFirst()}
+          >
+            <Icon name="download" size={18} className="mr-2" />
+            {copy.downloadFirst}
+          </Button>
+        )}
         <TextField
           label={`${copy.confirm} ${copy.word}`}
           value={word}

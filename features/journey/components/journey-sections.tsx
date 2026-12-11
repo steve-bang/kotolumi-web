@@ -1,5 +1,7 @@
 import Link from 'next/link';
 import { ButtonLink } from '@/components/ui/button';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import type { AchievementStatus } from '@/lib/journey/achievements';
@@ -168,15 +170,20 @@ export function StudyCalendar({
 
 /** Guest reminder: the two ways to keep progress safe (an account, or a file). */
 export function KeepProgress() {
+  const backupOn = useConfig(CONFIG.featureBackup);
   return (
     <section aria-label={copy.keepAria} className={cn(card, 'flex flex-col gap-3')}>
       <h2 className="m-0 text-lg font-semibold">{copy.keepTitle}</h2>
-      <p className="text-ink-muted m-0 text-[13px] leading-relaxed">{copy.keepBody}</p>
+      <p className="text-ink-muted m-0 text-[13px] leading-relaxed">
+        {backupOn ? copy.keepBody : copy.keepBodyNoBackup}
+      </p>
       <div className="flex flex-wrap gap-2">
         <ButtonLink href={ROUTES.register}>{copy.createAccount}</ButtonLink>
-        <ButtonLink href={ROUTES.backup} variant="secondary">
-          {copy.backup}
-        </ButtonLink>
+        {backupOn && (
+          <ButtonLink href={ROUTES.backup} variant="secondary">
+            {copy.backup}
+          </ButtonLink>
+        )}
       </div>
       <Link
         href={ROUTES.settings}

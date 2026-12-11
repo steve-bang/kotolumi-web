@@ -104,6 +104,7 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 | Tên tệp sao lưu `kotolumi-YYYY-MM-DD.json` (thiết kế ghi `nihongo-journey-`) | |
 | Khóa đăng nhập chỉ ở phía client (làm chậm, không phải bảo mật); Firebase vẫn tự giới hạn | |
 | Tài khoản khách bỏ không dùng sẽ tích lũy, cần dọn bằng job (xem tài liệu Firebase) | |
+| Sao lưu/khôi phục tệp và nhắc sao lưu đang **ẩn** bằng cờ `feature.backup` (mặc định tắt, code vẫn còn). Bật cờ trong Remote Config là hiện lại: màn `/account/backup/`, banner Home, nút ở Hành trình/Cài đặt/Tài khoản, nút "Tải dữ liệu trước" khi xóa tài khoản | Bật khi cần |
 | Cấu hình console (Email Enumeration Protection, mẫu email, action URL, App Check) chưa đặt, không phải code | Việc của bạn trên console |
 
 **Nghiệm thu (M4):** đăng ký giữ nguyên tiến độ (e2e), quên mật khẩu và xác minh email chạy qua giao diện (e2e), xóa tài khoản xóa sạch dữ liệu (e2e). Đăng nhập máy khác xem đúng dữ liệu: kiểm tra tay trên bản thật.

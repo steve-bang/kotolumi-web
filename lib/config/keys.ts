@@ -31,6 +31,8 @@ export const CONFIG = {
   accountDeletionGraceDays: 'account.deletion_grace_days',
   streakFreezePerWeek: 'streak.freeze_per_week',
   featurePlacementTest: 'feature.placement_test',
+  /** Backup/restore to a file, the Home backup reminder and the links to them. Hidden for now. */
+  featureBackup: 'feature.backup',
   featureRealLife: 'feature.real_life',
   onboardingGoalOptionsMinutes: 'onboarding.goal_options_minutes',
   onboardingGoalDefaultMinutes: 'onboarding.goal_default_minutes',

@@ -422,6 +422,8 @@ export const vi = {
     keepAria: 'Giữ tiến độ',
     keepBody:
       'Bạn đang học với tư cách khách. Tiến độ chỉ nằm trên trình duyệt này. Tạo tài khoản để học trên nhiều thiết bị, hoặc sao lưu ra tệp.',
+    keepBodyNoBackup:
+      'Bạn đang học với tư cách khách. Tiến độ chỉ nằm trên trình duyệt này. Tạo tài khoản để học trên nhiều thiết bị.',
     createAccount: 'Tạo tài khoản',
     backup: 'Sao lưu ra tệp',
     openSettings: 'Mở cài đặt',
@@ -598,6 +600,7 @@ export const vi = {
     title: 'Tài khoản',
     settingsLink: 'Tài khoản và dữ liệu',
     settingsLinkGuest: 'Tạo tài khoản và sao lưu',
+    settingsLinkGuestNoBackup: 'Tạo tài khoản',
     verified: 'Đã xác minh',
     unverified: 'Chưa xác minh',
     guestName: 'Khách',

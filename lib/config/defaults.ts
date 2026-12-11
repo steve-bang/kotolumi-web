@@ -33,6 +33,7 @@ export const DEFAULTS = {
   [CONFIG.accountDeletionGraceDays]: 7,
   [CONFIG.streakFreezePerWeek]: 1,
   [CONFIG.featurePlacementTest]: false,
+  [CONFIG.featureBackup]: false,
   [CONFIG.featureRealLife]: true,
   [CONFIG.onboardingGoalOptionsMinutes]: [10, 20, 30],
   [CONFIG.onboardingGoalDefaultMinutes]: 20,

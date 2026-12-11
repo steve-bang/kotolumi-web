@@ -15,6 +15,8 @@ import { formatAgo } from '@/lib/time/format';
 import { logout, refreshAccount } from '@/stores/session-actions';
 import { useSessionStore } from '@/stores/session.store';
 import { useSyncStatus } from '@/stores/sync-status';
+import { CONFIG } from '@/lib/config/keys';
+import { useConfig } from '@/lib/config/use-config';
 import { ActionRow, LinkRow, Section, StaticRow } from './account-parts';
 import { LogoutDialog } from './logout-dialog';
 import { NameDialog } from './name-dialog';
@@ -31,10 +33,11 @@ export function AccountScreen() {
   const [asking, setAsking] = useState(false);
   const [failure, setFailure] = useState<string | null>(null);
 
+  const backupOn = useConfig(CONFIG.featureBackup);
   const guest = session.status === 'ready' && session.account.isGuest;
   useEffect(() => {
-    if (guest) router.replace(ROUTES.backup);
-  }, [guest, router]);
+    if (guest) router.replace(backupOn ? ROUTES.backup : ROUTES.settings);
+  }, [guest, backupOn, router]);
 
   const signOut = useCallback(async () => {
     setFailure(null);
@@ -152,8 +155,14 @@ export function AccountScreen() {
         </div>
         <div className="flex flex-col gap-4">
           <Section title={copy.data}>
-            <LinkRow label={copy.sync} value={syncValue} href={ROUTES.backup} />
-            <LinkRow label={copy.export} value={copy.exportHint} href={ROUTES.backup} />
+            {backupOn ? (
+              <>
+                <LinkRow label={copy.sync} value={syncValue} href={ROUTES.backup} />
+                <LinkRow label={copy.export} value={copy.exportHint} href={ROUTES.backup} />
+              </>
+            ) : (
+              <StaticRow label={copy.sync} value={syncValue} />
+            )}
           </Section>
           <Section className="md:hidden">
             <ActionRow

@@ -31,6 +31,7 @@
     "account.deletion_grace_days": { "defaultValue": { "value": "7" } },
     "streak.freeze_per_week": { "defaultValue": { "value": "1" } },
     "feature.placement_test": { "defaultValue": { "value": "false" } },
+    "feature.backup": { "defaultValue": { "value": "false" } },
     "feature.real_life": { "defaultValue": { "value": "true" } },
     "onboarding.goal_options_minutes": { "defaultValue": { "value": "[10,20,30]" } },
     "onboarding.goal_default_minutes": { "defaultValue": { "value": "20" } },

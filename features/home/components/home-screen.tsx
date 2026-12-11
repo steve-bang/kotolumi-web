@@ -77,15 +77,17 @@ function HomeContent({
   }, [comeback, router]);
 
   const remindDefault = useConfig(CONFIG.backupRemindDefaultDays);
-  const backupDue = isGuest
-    ? backupReminderDays({
-        everyDays: backupEvery ?? remindDefault,
-        lastBackupDay: lastBackupAt ? toLocalDate(lastBackupAt, timeZone) : null,
-        sinceDay: ready?.activeDays[0] ?? null,
-        today,
-        hasProgress: (ready?.activeDays.length ?? 0) > 0,
-      })
-    : null;
+  const backupOn = useConfig(CONFIG.featureBackup);
+  const backupDue =
+    isGuest && backupOn
+      ? backupReminderDays({
+          everyDays: backupEvery ?? remindDefault,
+          lastBackupDay: lastBackupAt ? toLocalDate(lastBackupAt, timeZone) : null,
+          sinceDay: ready?.activeDays[0] ?? null,
+          today,
+          hasProgress: (ready?.activeDays.length ?? 0) > 0,
+        })
+      : null;
 
   if (state.status === 'loading' || comeback) return <HomeSkeleton />;
   if (state.status === 'error')

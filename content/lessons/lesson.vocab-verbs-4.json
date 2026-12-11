@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-verbs-4",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động từ nâng cao",
+  "title": "Động từ cơ bản 4",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động từ cơ bản 4",
+      "note": "あります dùng cho đồ vật, います dùng cho người và động vật. しります và すみます thường gặp ở dạng 〜て います: しって います (biết), すんで います (đang sống ở).",
+      "chars": [
+        {
+          "code": "vocab.machimasu",
+          "ch": "まちます",
+          "romaji": "machimasu",
+          "hint": "Đợi",
+          "example": "えきで ともだちを まちます。 (Tôi đợi bạn ở nhà ga.)"
+        },
+        {
+          "code": "vocab.mochimasu",
+          "ch": "もちます",
+          "romaji": "mochimasu",
+          "hint": "Cầm, mang",
+          "example": "かばんを もちます。 (Tôi cầm cặp.)"
+        },
+        {
+          "code": "vocab.arimasu",
+          "ch": "あります",
+          "romaji": "arimasu",
+          "hint": "Có (đồ vật)",
+          "example": "いえに テレビが あります。 (Nhà tôi có TV.)"
+        },
+        {
+          "code": "vocab.imasu",
+          "ch": "います",
+          "romaji": "imasu",
+          "hint": "Có; ở (người, động vật)",
+          "example": "いもうとが います。 (Tôi có em gái.)"
+        },
+        {
+          "code": "vocab.wakarimasu",
+          "ch": "わかります",
+          "romaji": "wakarimasu",
+          "hint": "Hiểu",
+          "example": "にほんごが わかります。 (Tôi hiểu tiếng Nhật.)"
+        },
+        {
+          "code": "vocab.shirimasu",
+          "ch": "しります",
+          "romaji": "shirimasu",
+          "hint": "Biết (quen biết)",
+          "example": "その ひとを しって います。 (Tôi biết người đó.)"
+        },
+        {
+          "code": "vocab.sumimasu",
+          "ch": "すみます",
+          "romaji": "sumimasu",
+          "hint": "Sống, cư trú",
+          "example": "ベトナムに すんで います。 (Tôi đang sống ở Việt Nam.)"
+        },
+        {
+          "code": "vocab.hairimasu",
+          "ch": "はいります",
+          "romaji": "hairimasu",
+          "hint": "Vào",
+          "example": "へやに はいります。 (Tôi vào phòng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-verbs-4.1",
+          "prompt": "Từ nào nghĩa là \"Sống, cư trú\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "わかります"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "はいります"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "すみます"
+            }
+          ],
+          "answer": "vocab.sumimasu",
+          "explain": "\"Sống, cư trú\" là 「すみます」 (sumimasu). Ví dụ: ベトナムに すんで います。 (Tôi đang sống ở Việt Nam.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.2",
+          "prompt": "Từ nào nghĩa là \"Có; ở (người, động vật)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shirimasu",
+              "ch": "しります"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "もちます"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "います"
+            }
+          ],
+          "answer": "vocab.imasu",
+          "explain": "\"Có; ở (người, động vật)\" là 「います」 (imasu). Ví dụ: いもうとが います。 (Tôi có em gái.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.3",
+          "prompt": "Từ 「わかります」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hairimasu",
+              "ch": "Vào"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "Cầm, mang"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "Hiểu"
+            }
+          ],
+          "answer": "vocab.wakarimasu",
+          "explain": "「わかります」 (wakarimasu) nghĩa là \"Hiểu\". Ví dụ: にほんごが わかります。 (Tôi hiểu tiếng Nhật.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.4",
+          "prompt": "Từ 「もちます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.arimasu",
+              "ch": "arimasu"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "machimasu"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "imasu"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "mochimasu"
+            }
+          ],
+          "answer": "vocab.mochimasu",
+          "explain": "「もちます」 đọc là \"mochimasu\", nghĩa là cầm, mang."
+        },
+        {
+          "code": "q.vocab-verbs-4.5",
+          "prompt": "Từ 「あります」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mochimasu",
+              "ch": "mochimasu"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "hairimasu"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "machimasu"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "arimasu"
+            }
+          ],
+          "answer": "vocab.arimasu",
+          "explain": "「あります」 đọc là \"arimasu\", nghĩa là có (đồ vật)."
+        },
+        {
+          "code": "q.vocab-verbs-4.6",
+          "prompt": "Từ 「まちます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "Hiểu"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "Cầm, mang"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "Đợi"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            }
+          ],
+          "answer": "vocab.machimasu",
+          "explain": "「まちます」 (machimasu) nghĩa là \"Đợi\". Ví dụ: えきで ともだちを まちます。 (Tôi đợi bạn ở nhà ga.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.7",
+          "prompt": "Từ 「しります」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.imasu",
+              "ch": "imasu"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "hairimasu"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "wakarimasu"
+            },
+            {
+              "code": "vocab.shirimasu",
+              "ch": "shirimasu"
+            }
+          ],
+          "answer": "vocab.shirimasu",
+          "explain": "「しります」 đọc là \"shirimasu\", nghĩa là biết (quen biết)."
+        },
+        {
+          "code": "q.vocab-verbs-4.8",
+          "prompt": "Từ 「はいります」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.machimasu",
+              "ch": "Đợi"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "Hiểu"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "Sống, cư trú"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "Vào"
+            }
+          ],
+          "answer": "vocab.hairimasu",
+          "explain": "「はいります」 (hairimasu) nghĩa là \"Vào\". Ví dụ: へやに はいります。 (Tôi vào phòng.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.9",
+          "prompt": "Từ nào nghĩa là \"Có (đồ vật)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mochimasu",
+              "ch": "もちます"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "まちます"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "すみます"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            }
+          ],
+          "answer": "vocab.arimasu",
+          "explain": "\"Có (đồ vật)\" là 「あります」 (arimasu). Ví dụ: いえに テレビが あります。 (Nhà tôi có TV.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.10",
+          "prompt": "Từ nào nghĩa là \"Đợi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.machimasu",
+              "ch": "まちます"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "すみます"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            },
+            {
+              "code": "vocab.shirimasu",
+              "ch": "しります"
+            }
+          ],
+          "answer": "vocab.machimasu",
+          "explain": "\"Đợi\" là 「まちます」 (machimasu). Ví dụ: えきで ともだちを まちます。 (Tôi đợi bạn ở nhà ga.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.11",
+          "prompt": "Từ 「います」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hairimasu",
+              "ch": "Vào"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "Cầm, mang"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "Có; ở (người, động vật)"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "Sống, cư trú"
+            }
+          ],
+          "answer": "vocab.imasu",
+          "explain": "「います」 (imasu) nghĩa là \"Có; ở (người, động vật)\". Ví dụ: いもうとが います。 (Tôi có em gái.)"
+        },
+        {
+          "code": "q.vocab-verbs-4.12",
+          "prompt": "Từ 「もちます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mochimasu",
+              "ch": "Cầm, mang"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "Hiểu"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "Vào"
+            }
+          ],
+          "answer": "vocab.mochimasu",
+          "explain": "「もちます」 (mochimasu) nghĩa là \"Cầm, mang\". Ví dụ: かばんを もちます。 (Tôi cầm cặp.)"
+        }
+      ]
+    }
+  ]
+}

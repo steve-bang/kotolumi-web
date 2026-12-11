@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-animals",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động vật, con người, tính từ な",
+  "title": "Động vật",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động vật",
+      "note": "Con vật dùng います (có, ở), đồ vật dùng あります: いえに ねこが います.",
+      "chars": [
+        {
+          "code": "vocab.inu",
+          "ch": "いぬ",
+          "romaji": "inu",
+          "hint": "Chó",
+          "example": "いえに いぬが います。 (Nhà tôi có chó.)"
+        },
+        {
+          "code": "vocab.neko",
+          "ch": "ねこ",
+          "romaji": "neko",
+          "hint": "Mèo",
+          "example": "ねこは さかなが すきです。 (Mèo thích cá.)"
+        },
+        {
+          "code": "vocab.tori",
+          "ch": "とり",
+          "romaji": "tori",
+          "hint": "Chim",
+          "example": "にわに とりが います。 (Trong vườn có chim.)"
+        },
+        {
+          "code": "vocab.uma",
+          "ch": "うま",
+          "romaji": "uma",
+          "hint": "Ngựa",
+          "example": "うまに のります。 (Tôi cưỡi ngựa.)"
+        },
+        {
+          "code": "vocab.usagi",
+          "ch": "うさぎ",
+          "romaji": "usagi",
+          "hint": "Thỏ",
+          "example": "うさぎは かわいいです。 (Thỏ dễ thương.)"
+        },
+        {
+          "code": "vocab.saru",
+          "ch": "さる",
+          "romaji": "saru",
+          "hint": "Khỉ",
+          "example": "やまに さるが います。 (Trên núi có khỉ.)"
+        },
+        {
+          "code": "vocab.buta",
+          "ch": "ぶた",
+          "romaji": "buta",
+          "hint": "Lợn",
+          "example": "ぶたの にくを たべます。 (Tôi ăn thịt lợn.)"
+        },
+        {
+          "code": "vocab.zou",
+          "ch": "ぞう",
+          "romaji": "zou",
+          "hint": "Voi",
+          "example": "ぞうは おおきいです。 (Voi to.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-animals.1",
+          "prompt": "Từ 「ぞう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.zou",
+              "ch": "Voi"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "Chim"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "Mèo"
+            }
+          ],
+          "answer": "vocab.zou",
+          "explain": "「ぞう」 (zou) nghĩa là \"Voi\". Ví dụ: ぞうは おおきいです。 (Voi to.)"
+        },
+        {
+          "code": "q.vocab-animals.2",
+          "prompt": "Từ 「うま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tori",
+              "ch": "Chim"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "Ngựa"
+            }
+          ],
+          "answer": "vocab.uma",
+          "explain": "「うま」 (uma) nghĩa là \"Ngựa\". Ví dụ: うまに のります。 (Tôi cưỡi ngựa.)"
+        },
+        {
+          "code": "q.vocab-animals.3",
+          "prompt": "Từ 「さる」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.saru",
+              "ch": "saru"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "inu"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "uma"
+            },
+            {
+              "code": "vocab.zou",
+              "ch": "zou"
+            }
+          ],
+          "answer": "vocab.saru",
+          "explain": "「さる」 đọc là \"saru\", nghĩa là khỉ."
+        },
+        {
+          "code": "q.vocab-animals.4",
+          "prompt": "Từ 「いぬ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.neko",
+              "ch": "Mèo"
+            },
+            {
+              "code": "vocab.buta",
+              "ch": "Lợn"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            }
+          ],
+          "answer": "vocab.inu",
+          "explain": "「いぬ」 (inu) nghĩa là \"Chó\". Ví dụ: いえに いぬが います。 (Nhà tôi có chó.)"
+        },
+        {
+          "code": "q.vocab-animals.5",
+          "prompt": "Từ 「ねこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.buta",
+              "ch": "Lợn"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "Chim"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "Mèo"
+            }
+          ],
+          "answer": "vocab.neko",
+          "explain": "「ねこ」 (neko) nghĩa là \"Mèo\". Ví dụ: ねこは さかなが すきです。 (Mèo thích cá.)"
+        },
+        {
+          "code": "q.vocab-animals.6",
+          "prompt": "Từ nào nghĩa là \"Chó\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.saru",
+              "ch": "さる"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "とり"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "ねこ"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "いぬ"
+            }
+          ],
+          "answer": "vocab.inu",
+          "explain": "\"Chó\" là 「いぬ」 (inu). Ví dụ: いえに いぬが います。 (Nhà tôi có chó.)"
+        },
+        {
+          "code": "q.vocab-animals.7",
+          "prompt": "Từ 「とり」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.uma",
+              "ch": "uma"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "tori"
+            },
+            {
+              "code": "vocab.zou",
+              "ch": "zou"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "neko"
+            }
+          ],
+          "answer": "vocab.tori",
+          "explain": "「とり」 đọc là \"tori\", nghĩa là chim."
+        },
+        {
+          "code": "q.vocab-animals.8",
+          "prompt": "Từ nào nghĩa là \"Ngựa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.saru",
+              "ch": "さる"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "ねこ"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "うま"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "とり"
+            }
+          ],
+          "answer": "vocab.uma",
+          "explain": "\"Ngựa\" là 「うま」 (uma). Ví dụ: うまに のります。 (Tôi cưỡi ngựa.)"
+        },
+        {
+          "code": "q.vocab-animals.9",
+          "prompt": "Từ nào nghĩa là \"Chim\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.inu",
+              "ch": "いぬ"
+            },
+            {
+              "code": "vocab.buta",
+              "ch": "ぶた"
+            },
+            {
+              "code": "vocab.saru",
+              "ch": "さる"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "とり"
+            }
+          ],
+          "answer": "vocab.tori",
+          "explain": "\"Chim\" là 「とり」 (tori). Ví dụ: にわに とりが います。 (Trong vườn có chim.)"
+        },
+        {
+          "code": "q.vocab-animals.10",
+          "prompt": "Từ 「ねこ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.uma",
+              "ch": "uma"
+            },
+            {
+              "code": "vocab.zou",
+              "ch": "zou"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "tori"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "neko"
+            }
+          ],
+          "answer": "vocab.neko",
+          "explain": "「ねこ」 đọc là \"neko\", nghĩa là mèo."
+        },
+        {
+          "code": "q.vocab-animals.11",
+          "prompt": "Từ 「うさぎ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.zou",
+              "ch": "Voi"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "Ngựa"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            },
+            {
+              "code": "vocab.saru",
+              "ch": "Khỉ"
+            }
+          ],
+          "answer": "vocab.usagi",
+          "explain": "「うさぎ」 (usagi) nghĩa là \"Thỏ\". Ví dụ: うさぎは かわいいです。 (Thỏ dễ thương.)"
+        },
+        {
+          "code": "q.vocab-animals.12",
+          "prompt": "Từ nào nghĩa là \"Lợn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.inu",
+              "ch": "いぬ"
+            },
+            {
+              "code": "vocab.saru",
+              "ch": "さる"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "うま"
+            },
+            {
+              "code": "vocab.buta",
+              "ch": "ぶた"
+            }
+          ],
+          "answer": "vocab.buta",
+          "explain": "\"Lợn\" là 「ぶた」 (buta). Ví dụ: ぶたの にくを たべます。 (Tôi ăn thịt lợn.)"
+        }
+      ]
+    }
+  ]
+}

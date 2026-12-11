@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-11",
+  "itemKind": "word",
+  "unit": "Từ vựng · Món ăn và bữa ăn",
+  "title": "Ôn tập: món ăn và nhà hàng",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-11.1",
+          "prompt": "Từ nào nghĩa là \"Cà ri\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "カレー"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "きっさてん"
+            }
+          ],
+          "answer": "vocab.karee",
+          "explain": "\"Cà ri\" là 「カレー」 (karee). Ví dụ: カレーが すきです。 (Tôi thích cà ri.)"
+        },
+        {
+          "code": "q.vocab-review-11.2",
+          "prompt": "Từ 「ランチ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "shouyu"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "ranchi"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "fooku"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "soba"
+            }
+          ],
+          "answer": "vocab.ranchi",
+          "explain": "「ランチ」 đọc là \"ranchi\", nghĩa là bữa trưa (suất ăn)."
+        },
+        {
+          "code": "q.vocab-review-11.3",
+          "prompt": "Từ 「おにぎり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "Cái nĩa"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "Tempura (đồ chiên giòn)"
+            }
+          ],
+          "answer": "vocab.onigiri",
+          "explain": "「おにぎり」 (onigiri) nghĩa là \"Cơm nắm\". Ví dụ: おにぎりを つくります。 (Tôi làm cơm nắm.)"
+        },
+        {
+          "code": "q.vocab-review-11.4",
+          "prompt": "Từ nào nghĩa là \"Đồ uống\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.naifu",
+              "ch": "ナイフ"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "さとう"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "のみもの"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            }
+          ],
+          "answer": "vocab.nomimono",
+          "explain": "\"Đồ uống\" là 「のみもの」 (nomimono). Ví dụ: のみものは おちゃです。 (Đồ uống là trà.)"
+        },
+        {
+          "code": "q.vocab-review-11.5",
+          "prompt": "Từ 「レストラン」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ranchi",
+              "ch": "ranchi"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "resutoran"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "hashi"
+            },
+            {
+              "code": "vocab.menyuu",
+              "ch": "menyuu"
+            }
+          ],
+          "answer": "vocab.resutoran",
+          "explain": "「レストラン」 đọc là \"resutoran\", nghĩa là nhà hàng."
+        },
+        {
+          "code": "q.vocab-review-11.6",
+          "prompt": "Từ nào nghĩa là \"Mì udon\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.resutoran",
+              "ch": "レストラン"
+            },
+            {
+              "code": "vocab.udon",
+              "ch": "うどん"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "きっさてん"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "みそしる"
+            }
+          ],
+          "answer": "vocab.udon",
+          "explain": "\"Mì udon\" là 「うどん」 (udon). Ví dụ: きょうは うどんです。 (Hôm nay là món udon.)"
+        },
+        {
+          "code": "q.vocab-review-11.7",
+          "prompt": "Từ nào nghĩa là \"Đường\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sara",
+              "ch": "さら"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "さとう"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "そば"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            }
+          ],
+          "answer": "vocab.satou",
+          "explain": "\"Đường\" là 「さとう」 (satou). Ví dụ: さとうを いれます。 (Tôi cho đường vào.)"
+        },
+        {
+          "code": "q.vocab-review-11.8",
+          "prompt": "Từ nào nghĩa là \"Cái đĩa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.karee",
+              "ch": "カレー"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "しょうゆ"
+            },
+            {
+              "code": "vocab.sara",
+              "ch": "さら"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            }
+          ],
+          "answer": "vocab.sara",
+          "explain": "\"Cái đĩa\" là 「さら」 (sara). Ví dụ: さらを あらいます。 (Tôi rửa đĩa.)"
+        },
+        {
+          "code": "q.vocab-review-11.9",
+          "prompt": "Từ 「フォーク」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.misoshiru",
+              "ch": "misoshiru"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "satou"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "resutoran"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "fooku"
+            }
+          ],
+          "answer": "vocab.fooku",
+          "explain": "「フォーク」 đọc là \"fooku\", nghĩa là cái nĩa."
+        },
+        {
+          "code": "q.vocab-review-11.10",
+          "prompt": "Từ 「おべんとう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.resutoran",
+              "ch": "Nhà hàng"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "Quán cà phê (kiểu Nhật)"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "Cơm hộp"
+            }
+          ],
+          "answer": "vocab.obentou",
+          "explain": "「おべんとう」 (obentou) nghĩa là \"Cơm hộp\". Ví dụ: おべんとうを つくります。 (Tôi làm cơm hộp.)"
+        },
+        {
+          "code": "q.vocab-review-11.11",
+          "prompt": "Từ 「メニュー」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            },
+            {
+              "code": "vocab.menyuu",
+              "ch": "Thực đơn"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "Nhà hàng"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "Cái thìa"
+            }
+          ],
+          "answer": "vocab.menyuu",
+          "explain": "「メニュー」 (menyuu) nghĩa là \"Thực đơn\". Ví dụ: メニューを ください。 (Cho tôi thực đơn.)"
+        },
+        {
+          "code": "q.vocab-review-11.12",
+          "prompt": "Từ 「はし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "Đũa"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "Súp miso"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "Bữa trưa (suất ăn)"
+            }
+          ],
+          "answer": "vocab.hashi",
+          "explain": "「はし」 (hashi) nghĩa là \"Đũa\". Ví dụ: はしで たべます。 (Tôi ăn bằng đũa.)"
+        },
+        {
+          "code": "q.vocab-review-11.13",
+          "prompt": "Từ nào nghĩa là \"Tempura (đồ chiên giòn)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.karee",
+              "ch": "カレー"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "てんぷら"
+            },
+            {
+              "code": "vocab.chuumon",
+              "ch": "ちゅうもん"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            }
+          ],
+          "answer": "vocab.tenpura",
+          "explain": "\"Tempura (đồ chiên giòn)\" là 「てんぷら」 (tenpura). Ví dụ: てんぷらは おいしいです。 (Tempura ngon.)"
+        },
+        {
+          "code": "q.vocab-review-11.14",
+          "prompt": "Từ 「さしみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.soba",
+              "ch": "Mì soba"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "Cà ri"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "Sashimi (cá sống thái lát)"
+            }
+          ],
+          "answer": "vocab.sashimi",
+          "explain": "「さしみ」 (sashimi) nghĩa là \"Sashimi (cá sống thái lát)\". Ví dụ: さしみは さかなです。 (Sashimi là cá.)"
+        },
+        {
+          "code": "q.vocab-review-11.15",
+          "prompt": "Từ nào nghĩa là \"Đồ ăn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.fooku",
+              "ch": "フォーク"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "スプーン"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "カレー"
+            }
+          ],
+          "answer": "vocab.tabemono",
+          "explain": "\"Đồ ăn\" là 「たべもの」 (tabemono). Ví dụ: たべものは なにが すきですか。 (Bạn thích đồ ăn gì?)"
+        },
+        {
+          "code": "q.vocab-review-11.16",
+          "prompt": "Từ 「しょうゆ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "Quán cà phê (kiểu Nhật)"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "Sushi"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "Nhà hàng"
+            }
+          ],
+          "answer": "vocab.shouyu",
+          "explain": "「しょうゆ」 (shouyu) nghĩa là \"Nước tương\". Ví dụ: しょうゆを かけます。 (Tôi rưới nước tương.)"
+        },
+        {
+          "code": "q.vocab-review-11.17",
+          "prompt": "Từ nào nghĩa là \"Muối\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            },
+            {
+              "code": "vocab.menyuu",
+              "ch": "メニュー"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "すし"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            }
+          ],
+          "answer": "vocab.shio",
+          "explain": "\"Muối\" là 「しお」 (shio). Ví dụ: しおを ください。 (Cho tôi muối.)"
+        },
+        {
+          "code": "q.vocab-review-11.18",
+          "prompt": "Từ 「そば」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.naifu",
+              "ch": "Con dao ăn"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "Đường"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "Mì soba"
+            }
+          ],
+          "answer": "vocab.soba",
+          "explain": "「そば」 (soba) nghĩa là \"Mì soba\". Ví dụ: ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.)"
+        },
+        {
+          "code": "q.vocab-review-11.19",
+          "prompt": "Từ 「すし」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ranchi",
+              "ch": "ranchi"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "sushi"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "resutoran"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "shio"
+            }
+          ],
+          "answer": "vocab.sushi",
+          "explain": "「すし」 đọc là \"sushi\", nghĩa là sushi."
+        },
+        {
+          "code": "q.vocab-review-11.20",
+          "prompt": "Từ 「ナイフ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.udon",
+              "ch": "Mì udon"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "Bữa trưa (suất ăn)"
+            },
+            {
+              "code": "vocab.naifu",
+              "ch": "Con dao ăn"
+            },
+            {
+              "code": "vocab.sara",
+              "ch": "Cái đĩa"
+            }
+          ],
+          "answer": "vocab.naifu",
+          "explain": "「ナイフ」 (naifu) nghĩa là \"Con dao ăn\". Ví dụ: ナイフで きります。 (Tôi cắt bằng dao.)"
+        }
+      ]
+    }
+  ]
+}

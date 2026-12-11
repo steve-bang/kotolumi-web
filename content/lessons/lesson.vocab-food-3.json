@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-food-3",
+  "itemKind": "word",
+  "unit": "Từ vựng · Món ăn và bữa ăn",
+  "title": "Gia vị và bát đũa",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Gia vị và bát đũa",
+      "note": "Người Nhật ăn bằng はし (đũa). Thìa, nĩa và dao dùng cho một số món như cà ri hay món Tây.",
+      "chars": [
+        {
+          "code": "vocab.shio",
+          "ch": "しお",
+          "romaji": "shio",
+          "hint": "Muối",
+          "example": "しおを ください。 (Cho tôi muối.)"
+        },
+        {
+          "code": "vocab.satou",
+          "ch": "さとう",
+          "romaji": "satou",
+          "hint": "Đường",
+          "example": "さとうを いれます。 (Tôi cho đường vào.)"
+        },
+        {
+          "code": "vocab.shouyu",
+          "ch": "しょうゆ",
+          "romaji": "shouyu",
+          "hint": "Nước tương",
+          "example": "しょうゆを かけます。 (Tôi rưới nước tương.)"
+        },
+        {
+          "code": "vocab.hashi",
+          "ch": "はし",
+          "romaji": "hashi",
+          "hint": "Đũa",
+          "example": "はしで たべます。 (Tôi ăn bằng đũa.)"
+        },
+        {
+          "code": "vocab.sara",
+          "ch": "さら",
+          "romaji": "sara",
+          "hint": "Cái đĩa",
+          "example": "さらを あらいます。 (Tôi rửa đĩa.)"
+        },
+        {
+          "code": "vocab.supuun",
+          "ch": "スプーン",
+          "romaji": "supuun",
+          "hint": "Cái thìa",
+          "example": "スプーンで たべます。 (Tôi ăn bằng thìa.)"
+        },
+        {
+          "code": "vocab.fooku",
+          "ch": "フォーク",
+          "romaji": "fooku",
+          "hint": "Cái nĩa",
+          "example": "フォークを ください。 (Cho tôi cái nĩa.)"
+        },
+        {
+          "code": "vocab.naifu",
+          "ch": "ナイフ",
+          "romaji": "naifu",
+          "hint": "Con dao ăn",
+          "example": "ナイフで きります。 (Tôi cắt bằng dao.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-food-3.1",
+          "prompt": "Từ nào nghĩa là \"Đũa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "はし"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "さとう"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "スプーン"
+            }
+          ],
+          "answer": "vocab.hashi",
+          "explain": "\"Đũa\" là 「はし」 (hashi). Ví dụ: はしで たべます。 (Tôi ăn bằng đũa.)"
+        },
+        {
+          "code": "q.vocab-food-3.2",
+          "prompt": "Từ nào nghĩa là \"Nước tương\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hashi",
+              "ch": "はし"
+            },
+            {
+              "code": "vocab.naifu",
+              "ch": "ナイフ"
+            },
+            {
+              "code": "vocab.sara",
+              "ch": "さら"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "しょうゆ"
+            }
+          ],
+          "answer": "vocab.shouyu",
+          "explain": "\"Nước tương\" là 「しょうゆ」 (shouyu). Ví dụ: しょうゆを かけます。 (Tôi rưới nước tương.)"
+        },
+        {
+          "code": "q.vocab-food-3.3",
+          "prompt": "Từ 「はし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shio",
+              "ch": "Muối"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "Cái thìa"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "Đũa"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            }
+          ],
+          "answer": "vocab.hashi",
+          "explain": "「はし」 (hashi) nghĩa là \"Đũa\". Ví dụ: はしで たべます。 (Tôi ăn bằng đũa.)"
+        },
+        {
+          "code": "q.vocab-food-3.4",
+          "prompt": "Từ 「スプーン」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "shouyu"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "fooku"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "supuun"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "hashi"
+            }
+          ],
+          "answer": "vocab.supuun",
+          "explain": "「スプーン」 đọc là \"supuun\", nghĩa là cái thìa."
+        },
+        {
+          "code": "q.vocab-food-3.5",
+          "prompt": "Từ nào nghĩa là \"Muối\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shouyu",
+              "ch": "しょうゆ"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "はし"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "スプーン"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            }
+          ],
+          "answer": "vocab.shio",
+          "explain": "\"Muối\" là 「しお」 (shio). Ví dụ: しおを ください。 (Cho tôi muối.)"
+        },
+        {
+          "code": "q.vocab-food-3.6",
+          "prompt": "Từ 「さとう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.supuun",
+              "ch": "Cái thìa"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "Đường"
+            },
+            {
+              "code": "vocab.sara",
+              "ch": "Cái đĩa"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "Muối"
+            }
+          ],
+          "answer": "vocab.satou",
+          "explain": "「さとう」 (satou) nghĩa là \"Đường\". Ví dụ: さとうを いれます。 (Tôi cho đường vào.)"
+        },
+        {
+          "code": "q.vocab-food-3.7",
+          "prompt": "Từ 「さら」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sara",
+              "ch": "Cái đĩa"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "Muối"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "Cái thìa"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "Đường"
+            }
+          ],
+          "answer": "vocab.sara",
+          "explain": "「さら」 (sara) nghĩa là \"Cái đĩa\". Ví dụ: さらを あらいます。 (Tôi rửa đĩa.)"
+        },
+        {
+          "code": "q.vocab-food-3.8",
+          "prompt": "Từ 「ナイフ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sara",
+              "ch": "Cái đĩa"
+            },
+            {
+              "code": "vocab.hashi",
+              "ch": "Đũa"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "Cái nĩa"
+            },
+            {
+              "code": "vocab.naifu",
+              "ch": "Con dao ăn"
+            }
+          ],
+          "answer": "vocab.naifu",
+          "explain": "「ナイフ」 (naifu) nghĩa là \"Con dao ăn\". Ví dụ: ナイフで きります。 (Tôi cắt bằng dao.)"
+        },
+        {
+          "code": "q.vocab-food-3.9",
+          "prompt": "Từ 「しお」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.satou",
+              "ch": "Đường"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "Muối"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "Nước tương"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "Cái nĩa"
+            }
+          ],
+          "answer": "vocab.shio",
+          "explain": "「しお」 (shio) nghĩa là \"Muối\". Ví dụ: しおを ください。 (Cho tôi muối.)"
+        },
+        {
+          "code": "q.vocab-food-3.10",
+          "prompt": "Từ nào nghĩa là \"Cái nĩa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hashi",
+              "ch": "はし"
+            },
+            {
+              "code": "vocab.naifu",
+              "ch": "ナイフ"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "スプーン"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "フォーク"
+            }
+          ],
+          "answer": "vocab.fooku",
+          "explain": "\"Cái nĩa\" là 「フォーク」 (fooku). Ví dụ: フォークを ください。 (Cho tôi cái nĩa.)"
+        },
+        {
+          "code": "q.vocab-food-3.11",
+          "prompt": "Từ 「しょうゆ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.satou",
+              "ch": "satou"
+            },
+            {
+              "code": "vocab.supuun",
+              "ch": "supuun"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "fooku"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "shouyu"
+            }
+          ],
+          "answer": "vocab.shouyu",
+          "explain": "「しょうゆ」 đọc là \"shouyu\", nghĩa là nước tương."
+        },
+        {
+          "code": "q.vocab-food-3.12",
+          "prompt": "Từ 「さとう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.supuun",
+              "ch": "supuun"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "satou"
+            },
+            {
+              "code": "vocab.shouyu",
+              "ch": "shouyu"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "shio"
+            }
+          ],
+          "answer": "vocab.satou",
+          "explain": "「さとう」 đọc là \"satou\", nghĩa là đường."
+        }
+      ]
+    }
+  ]
+}

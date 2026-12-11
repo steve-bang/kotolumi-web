@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-date-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tháng và ngày",
+  "title": "Ngày trong tháng",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Ngày trong tháng",
+      "note": "Ngày từ mùng 1 đến mùng 10 đọc theo cách riêng, cần học thuộc. Từ ngày 11 phần lớn đọc số + にち (じゅういちにち), trừ vài ngày đặc biệt như じゅうよっか (14) và はつか (20).",
+      "chars": [
+        {
+          "code": "vocab.tsuitachi",
+          "ch": "ついたち",
+          "romaji": "tsuitachi",
+          "hint": "Ngày mùng 1",
+          "example": "ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.)"
+        },
+        {
+          "code": "vocab.futsuka",
+          "ch": "ふつか",
+          "romaji": "futsuka",
+          "hint": "Ngày mùng 2",
+          "example": "ふつかは やすみです。 (Ngày mùng 2 là ngày nghỉ.)"
+        },
+        {
+          "code": "vocab.mikka",
+          "ch": "みっか",
+          "romaji": "mikka",
+          "hint": "Ngày mùng 3",
+          "example": "みっかに しけんが あります。 (Ngày mùng 3 có kỳ thi.)"
+        },
+        {
+          "code": "vocab.yokka",
+          "ch": "よっか",
+          "romaji": "yokka",
+          "hint": "Ngày mùng 4",
+          "example": "よっかに ともだちに あいます。 (Ngày mùng 4 tôi gặp bạn.)"
+        },
+        {
+          "code": "vocab.itsuka",
+          "ch": "いつか",
+          "romaji": "itsuka",
+          "hint": "Ngày mùng 5",
+          "example": "いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.)"
+        },
+        {
+          "code": "vocab.muika",
+          "ch": "むいか",
+          "romaji": "muika",
+          "hint": "Ngày mùng 6",
+          "example": "むいかに がっこうへ いきます。 (Ngày mùng 6 tôi đến trường.)"
+        },
+        {
+          "code": "vocab.nanoka",
+          "ch": "なのか",
+          "romaji": "nanoka",
+          "hint": "Ngày mùng 7",
+          "example": "なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.)"
+        },
+        {
+          "code": "vocab.youka",
+          "ch": "ようか",
+          "romaji": "youka",
+          "hint": "Ngày mùng 8",
+          "example": "ようかに かえります。 (Ngày mùng 8 tôi về.)"
+        },
+        {
+          "code": "vocab.kokonoka",
+          "ch": "ここのか",
+          "romaji": "kokonoka",
+          "hint": "Ngày mùng 9",
+          "example": "ここのかは あめです。 (Ngày mùng 9 trời mưa.)"
+        },
+        {
+          "code": "vocab.tooka",
+          "ch": "とおか",
+          "romaji": "tooka",
+          "hint": "Ngày mùng 10",
+          "example": "とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-date-1.1",
+          "prompt": "Từ 「みっか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.muika",
+              "ch": "muika"
+            },
+            {
+              "code": "vocab.itsuka",
+              "ch": "itsuka"
+            },
+            {
+              "code": "vocab.mikka",
+              "ch": "mikka"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "tooka"
+            }
+          ],
+          "answer": "vocab.mikka",
+          "explain": "「みっか」 đọc là \"mikka\", nghĩa là ngày mùng 3."
+        },
+        {
+          "code": "q.vocab-date-1.2",
+          "prompt": "Từ 「ふつか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.futsuka",
+              "ch": "Ngày mùng 2"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "Ngày mùng 4"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "Ngày mùng 8"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "Ngày mùng 10"
+            }
+          ],
+          "answer": "vocab.futsuka",
+          "explain": "「ふつか」 (futsuka) nghĩa là \"Ngày mùng 2\". Ví dụ: ふつかは やすみです。 (Ngày mùng 2 là ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-date-1.3",
+          "prompt": "Từ 「いつか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.itsuka",
+              "ch": "Ngày mùng 5"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "Ngày mùng 8"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "Ngày mùng 7"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "Ngày mùng 4"
+            }
+          ],
+          "answer": "vocab.itsuka",
+          "explain": "「いつか」 (itsuka) nghĩa là \"Ngày mùng 5\". Ví dụ: いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.)"
+        },
+        {
+          "code": "q.vocab-date-1.4",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 10\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.futsuka",
+              "ch": "ふつか"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "とおか"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "よっか"
+            },
+            {
+              "code": "vocab.mikka",
+              "ch": "みっか"
+            }
+          ],
+          "answer": "vocab.tooka",
+          "explain": "\"Ngày mùng 10\" là 「とおか」 (tooka). Ví dụ: とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.)"
+        },
+        {
+          "code": "q.vocab-date-1.5",
+          "prompt": "Từ 「ここのか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.itsuka",
+              "ch": "itsuka"
+            },
+            {
+              "code": "vocab.kokonoka",
+              "ch": "kokonoka"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "tooka"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "youka"
+            }
+          ],
+          "answer": "vocab.kokonoka",
+          "explain": "「ここのか」 đọc là \"kokonoka\", nghĩa là ngày mùng 9."
+        },
+        {
+          "code": "q.vocab-date-1.6",
+          "prompt": "Từ 「ようか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tooka",
+              "ch": "Ngày mùng 10"
+            },
+            {
+              "code": "vocab.mikka",
+              "ch": "Ngày mùng 3"
+            },
+            {
+              "code": "vocab.futsuka",
+              "ch": "Ngày mùng 2"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "Ngày mùng 8"
+            }
+          ],
+          "answer": "vocab.youka",
+          "explain": "「ようか」 (youka) nghĩa là \"Ngày mùng 8\". Ví dụ: ようかに かえります。 (Ngày mùng 8 tôi về.)"
+        },
+        {
+          "code": "q.vocab-date-1.7",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 1\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mikka",
+              "ch": "みっか"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "ついたち"
+            },
+            {
+              "code": "vocab.futsuka",
+              "ch": "ふつか"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "とおか"
+            }
+          ],
+          "answer": "vocab.tsuitachi",
+          "explain": "\"Ngày mùng 1\" là 「ついたち」 (tsuitachi). Ví dụ: ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.)"
+        },
+        {
+          "code": "q.vocab-date-1.8",
+          "prompt": "Từ 「ついたち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.futsuka",
+              "ch": "Ngày mùng 2"
+            },
+            {
+              "code": "vocab.mikka",
+              "ch": "Ngày mùng 3"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "Ngày mùng 1"
+            },
+            {
+              "code": "vocab.itsuka",
+              "ch": "Ngày mùng 5"
+            }
+          ],
+          "answer": "vocab.tsuitachi",
+          "explain": "「ついたち」 (tsuitachi) nghĩa là \"Ngày mùng 1\". Ví dụ: ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.)"
+        },
+        {
+          "code": "q.vocab-date-1.9",
+          "prompt": "Từ 「むいか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.tooka",
+              "ch": "tooka"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "youka"
+            },
+            {
+              "code": "vocab.itsuka",
+              "ch": "itsuka"
+            },
+            {
+              "code": "vocab.muika",
+              "ch": "muika"
+            }
+          ],
+          "answer": "vocab.muika",
+          "explain": "「むいか」 đọc là \"muika\", nghĩa là ngày mùng 6."
+        },
+        {
+          "code": "q.vocab-date-1.10",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 4\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "ついたち"
+            },
+            {
+              "code": "vocab.muika",
+              "ch": "むいか"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "なのか"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "よっか"
+            }
+          ],
+          "answer": "vocab.yokka",
+          "explain": "\"Ngày mùng 4\" là 「よっか」 (yokka). Ví dụ: よっかに ともだちに あいます。 (Ngày mùng 4 tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-date-1.11",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 7\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tooka",
+              "ch": "とおか"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "ようか"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "なのか"
+            },
+            {
+              "code": "vocab.futsuka",
+              "ch": "ふつか"
+            }
+          ],
+          "answer": "vocab.nanoka",
+          "explain": "\"Ngày mùng 7\" là 「なのか」 (nanoka). Ví dụ: なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.)"
+        },
+        {
+          "code": "q.vocab-date-1.12",
+          "prompt": "Từ 「ふつか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.itsuka",
+              "ch": "itsuka"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "youka"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "yokka"
+            },
+            {
+              "code": "vocab.futsuka",
+              "ch": "futsuka"
+            }
+          ],
+          "answer": "vocab.futsuka",
+          "explain": "「ふつか」 đọc là \"futsuka\", nghĩa là ngày mùng 2."
+        }
+      ]
+    }
+  ]
+}

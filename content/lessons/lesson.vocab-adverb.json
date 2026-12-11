@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-adverb",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hỏi đáp và từ thông dụng",
+  "title": "Từ chỉ mức độ và tần suất",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Từ chỉ mức độ và tần suất",
+      "note": "ぜんぜん thường đi với dạng phủ định: ぜんぜん わかりません (hoàn toàn không hiểu). Dạng phủ định và quá khứ (たべました, わかりません) sẽ học kỹ ở phần ngữ pháp.",
+      "chars": [
+        {
+          "code": "vocab.totemo",
+          "ch": "とても",
+          "romaji": "totemo",
+          "hint": "Rất",
+          "example": "とても おいしいです。 (Rất ngon.)"
+        },
+        {
+          "code": "vocab.sukoshi",
+          "ch": "すこし",
+          "romaji": "sukoshi",
+          "hint": "Một chút, ít",
+          "example": "すこし たべます。 (Tôi ăn một ít.)"
+        },
+        {
+          "code": "vocab.takusan",
+          "ch": "たくさん",
+          "romaji": "takusan",
+          "hint": "Nhiều",
+          "example": "ほんを たくさん よみます。 (Tôi đọc nhiều sách.)"
+        },
+        {
+          "code": "vocab.itsumo",
+          "ch": "いつも",
+          "romaji": "itsumo",
+          "hint": "Luôn luôn",
+          "example": "いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)"
+        },
+        {
+          "code": "vocab.tokidoki",
+          "ch": "ときどき",
+          "romaji": "tokidoki",
+          "hint": "Thỉnh thoảng",
+          "example": "ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.)"
+        },
+        {
+          "code": "vocab.mou",
+          "ch": "もう",
+          "romaji": "mou",
+          "hint": "Đã (rồi)",
+          "example": "もう たべました。 (Tôi ăn rồi.)"
+        },
+        {
+          "code": "vocab.mada",
+          "ch": "まだ",
+          "romaji": "mada",
+          "hint": "Vẫn chưa; vẫn còn",
+          "example": "まだ たべて いません。 (Tôi vẫn chưa ăn.)"
+        },
+        {
+          "code": "vocab.zenzen",
+          "ch": "ぜんぜん",
+          "romaji": "zenzen",
+          "hint": "Hoàn toàn (không)",
+          "example": "ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-adverb.1",
+          "prompt": "Từ 「いつも」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "Thỉnh thoảng"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "Một chút, ít"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "Luôn luôn"
+            }
+          ],
+          "answer": "vocab.itsumo",
+          "explain": "「いつも」 (itsumo) nghĩa là \"Luôn luôn\". Ví dụ: いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)"
+        },
+        {
+          "code": "q.vocab-adverb.2",
+          "prompt": "Từ nào nghĩa là \"Nhiều\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.takusan",
+              "ch": "たくさん"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "いつも"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "ぜんぜん"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "すこし"
+            }
+          ],
+          "answer": "vocab.takusan",
+          "explain": "\"Nhiều\" là 「たくさん」 (takusan). Ví dụ: ほんを たくさん よみます。 (Tôi đọc nhiều sách.)"
+        },
+        {
+          "code": "q.vocab-adverb.3",
+          "prompt": "Từ 「ぜんぜん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.zenzen",
+              "ch": "Hoàn toàn (không)"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "Nhiều"
+            },
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "Luôn luôn"
+            }
+          ],
+          "answer": "vocab.zenzen",
+          "explain": "「ぜんぜん」 (zenzen) nghĩa là \"Hoàn toàn (không)\". Ví dụ: ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.)"
+        },
+        {
+          "code": "q.vocab-adverb.4",
+          "prompt": "Từ nào nghĩa là \"Luôn luôn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.zenzen",
+              "ch": "ぜんぜん"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "いつも"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "まだ"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "たくさん"
+            }
+          ],
+          "answer": "vocab.itsumo",
+          "explain": "\"Luôn luôn\" là 「いつも」 (itsumo). Ví dụ: いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)"
+        },
+        {
+          "code": "q.vocab-adverb.5",
+          "prompt": "Từ 「たくさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.takusan",
+              "ch": "takusan"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "mada"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "totemo"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "tokidoki"
+            }
+          ],
+          "answer": "vocab.takusan",
+          "explain": "「たくさん」 đọc là \"takusan\", nghĩa là nhiều."
+        },
+        {
+          "code": "q.vocab-adverb.6",
+          "prompt": "Từ 「すこし」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mada",
+              "ch": "mada"
+            },
+            {
+              "code": "vocab.mou",
+              "ch": "mou"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "sukoshi"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "takusan"
+            }
+          ],
+          "answer": "vocab.sukoshi",
+          "explain": "「すこし」 đọc là \"sukoshi\", nghĩa là một chút, ít."
+        },
+        {
+          "code": "q.vocab-adverb.7",
+          "prompt": "Từ nào nghĩa là \"Vẫn chưa; vẫn còn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.totemo",
+              "ch": "とても"
+            },
+            {
+              "code": "vocab.mou",
+              "ch": "もう"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "まだ"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "いつも"
+            }
+          ],
+          "answer": "vocab.mada",
+          "explain": "\"Vẫn chưa; vẫn còn\" là 「まだ」 (mada). Ví dụ: まだ たべて いません。 (Tôi vẫn chưa ăn.)"
+        },
+        {
+          "code": "q.vocab-adverb.8",
+          "prompt": "Từ 「すこし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mada",
+              "ch": "Vẫn chưa; vẫn còn"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "Một chút, ít"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "Thỉnh thoảng"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            }
+          ],
+          "answer": "vocab.sukoshi",
+          "explain": "「すこし」 (sukoshi) nghĩa là \"Một chút, ít\". Ví dụ: すこし たべます。 (Tôi ăn một ít.)"
+        },
+        {
+          "code": "q.vocab-adverb.9",
+          "prompt": "Từ 「とても」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sukoshi",
+              "ch": "Một chút, ít"
+            },
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "Nhiều"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            }
+          ],
+          "answer": "vocab.totemo",
+          "explain": "「とても」 (totemo) nghĩa là \"Rất\". Ví dụ: とても おいしいです。 (Rất ngon.)"
+        },
+        {
+          "code": "q.vocab-adverb.10",
+          "prompt": "Từ nào nghĩa là \"Rất\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.takusan",
+              "ch": "たくさん"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "ときどき"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "とても"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "ぜんぜん"
+            }
+          ],
+          "answer": "vocab.totemo",
+          "explain": "\"Rất\" là 「とても」 (totemo). Ví dụ: とても おいしいです。 (Rất ngon.)"
+        },
+        {
+          "code": "q.vocab-adverb.11",
+          "prompt": "Từ 「もう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "mou"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "tokidoki"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "mada"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "takusan"
+            }
+          ],
+          "answer": "vocab.mou",
+          "explain": "「もう」 đọc là \"mou\", nghĩa là đã (rồi)."
+        },
+        {
+          "code": "q.vocab-adverb.12",
+          "prompt": "Từ 「ときどき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "Hoàn toàn (không)"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "Thỉnh thoảng"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "Luôn luôn"
+            }
+          ],
+          "answer": "vocab.tokidoki",
+          "explain": "「ときどき」 (tokidoki) nghĩa là \"Thỉnh thoảng\". Ví dụ: ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.)"
+        }
+      ]
+    }
+  ]
+}

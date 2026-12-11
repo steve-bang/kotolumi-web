@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-10",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đếm số lượng",
+  "title": "Ôn tập: đếm số lượng và tuổi",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-10.1",
+          "prompt": "Từ nào nghĩa là \"Mấy người?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            },
+            {
+              "code": "vocab.gosai",
+              "ch": "ごさい"
+            },
+            {
+              "code": "vocab.nannin",
+              "ch": "なんにん"
+            }
+          ],
+          "answer": "vocab.nannin",
+          "explain": "\"Mấy người?\" là 「なんにん」 (nannin). Ví dụ: なんにんですか。 (Mấy người vậy?)"
+        },
+        {
+          "code": "q.vocab-review-10.2",
+          "prompt": "Từ 「みんな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "4 người"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            }
+          ],
+          "answer": "vocab.minna",
+          "explain": "「みんな」 (minna) nghĩa là \"Mọi người\". Ví dụ: みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-review-10.3",
+          "prompt": "Từ nào nghĩa là \"9 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nansai",
+              "ch": "なんさい"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "ここのつ"
+            },
+            {
+              "code": "vocab.gonin",
+              "ch": "ごにん"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            }
+          ],
+          "answer": "vocab.kokonotsu",
+          "explain": "\"9 cái\" là 「ここのつ」 (kokonotsu). Ví dụ: ここのつ かいます。 (Tôi mua chín cái.)"
+        },
+        {
+          "code": "q.vocab-review-10.4",
+          "prompt": "Từ 「ななつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "9 cái"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "5 cái"
+            }
+          ],
+          "answer": "vocab.nanatsu",
+          "explain": "「ななつ」 (nanatsu) nghĩa là \"7 cái\". Ví dụ: ななつ あります。 (Có bảy cái.)"
+        },
+        {
+          "code": "q.vocab-review-10.5",
+          "prompt": "Từ nào nghĩa là \"3 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "みっつ"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "いくつ"
+            },
+            {
+              "code": "vocab.gonin",
+              "ch": "ごにん"
+            }
+          ],
+          "answer": "vocab.mittsu",
+          "explain": "\"3 cái\" là 「みっつ」 (mittsu). Ví dụ: ケーキを みっつ ください。 (Cho tôi ba cái bánh.)"
+        },
+        {
+          "code": "q.vocab-review-10.6",
+          "prompt": "Từ 「ふたつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.futari",
+              "ch": "futari"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "minna"
+            }
+          ],
+          "answer": "vocab.futatsu",
+          "explain": "「ふたつ」 đọc là \"futatsu\", nghĩa là 2 cái."
+        },
+        {
+          "code": "q.vocab-review-10.7",
+          "prompt": "Từ 「ひとつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            },
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            }
+          ],
+          "answer": "vocab.hitotsu",
+          "explain": "「ひとつ」 (hitotsu) nghĩa là \"1 cái\". Ví dụ: りんごを ひとつ ください。 (Cho tôi một quả táo.)"
+        },
+        {
+          "code": "q.vocab-review-10.8",
+          "prompt": "Từ 「とお」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "1 tuổi"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "Mấy tuổi?"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "10 cái"
+            }
+          ],
+          "answer": "vocab.too",
+          "explain": "「とお」 (too) nghĩa là \"10 cái\". Ví dụ: とお あります。 (Có mười cái.)"
+        },
+        {
+          "code": "q.vocab-review-10.9",
+          "prompt": "Từ nào nghĩa là \"6 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.too",
+              "ch": "とお"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "むっつ"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "なんさい"
+            },
+            {
+              "code": "vocab.gosai",
+              "ch": "ごさい"
+            }
+          ],
+          "answer": "vocab.muttsu",
+          "explain": "\"6 cái\" là 「むっつ」 (muttsu). Ví dụ: たまごを むっつ ください。 (Cho tôi sáu quả trứng.)"
+        },
+        {
+          "code": "q.vocab-review-10.10",
+          "prompt": "Từ 「なんさい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "issai"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "nansai"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "yonin"
+            }
+          ],
+          "answer": "vocab.nansai",
+          "explain": "「なんさい」 đọc là \"nansai\", nghĩa là mấy tuổi?."
+        },
+        {
+          "code": "q.vocab-review-10.11",
+          "prompt": "Từ 「いっさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "1 tuổi"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "9 cái"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "2 cái"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "Mấy tuổi?"
+            }
+          ],
+          "answer": "vocab.issai",
+          "explain": "「いっさい」 (issai) nghĩa là \"1 tuổi\". Ví dụ: いもうとは いっさいです。 (Em gái tôi 1 tuổi.)"
+        },
+        {
+          "code": "q.vocab-review-10.12",
+          "prompt": "Từ nào nghĩa là \"20 tuổi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "ななつ"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "はたち"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "とお"
+            }
+          ],
+          "answer": "vocab.hatachi",
+          "explain": "\"20 tuổi\" là 「はたち」 (hatachi). Ví dụ: あねは はたちです。 (Chị tôi 20 tuổi.)"
+        },
+        {
+          "code": "q.vocab-review-10.13",
+          "prompt": "Từ nào nghĩa là \"10 tuổi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "ここのつ"
+            },
+            {
+              "code": "vocab.gonin",
+              "ch": "ごにん"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "じゅっさい"
+            }
+          ],
+          "answer": "vocab.jussai",
+          "explain": "\"10 tuổi\" là 「じゅっさい」 (jussai). Ví dụ: いぬは じゅっさいです。 (Con chó 10 tuổi.)"
+        },
+        {
+          "code": "q.vocab-review-10.14",
+          "prompt": "Từ nào nghĩa là \"5 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.jussai",
+              "ch": "じゅっさい"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "ふたつ"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "よにん"
+            }
+          ],
+          "answer": "vocab.itsutsu",
+          "explain": "\"5 cái\" là 「いつつ」 (itsutsu). Ví dụ: いつつ かいます。 (Tôi mua năm cái.)"
+        },
+        {
+          "code": "q.vocab-review-10.15",
+          "prompt": "Từ nào nghĩa là \"2 người\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.futari",
+              "ch": "ふたり"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "むっつ"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "よっつ"
+            }
+          ],
+          "answer": "vocab.futari",
+          "explain": "\"2 người\" là 「ふたり」 (futari). Ví dụ: ふたりで たべます。 (Hai người cùng ăn.)"
+        },
+        {
+          "code": "q.vocab-review-10.16",
+          "prompt": "Từ 「ろくにん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yottsu",
+              "ch": "4 cái"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "9 cái"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "2 người"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "6 người"
+            }
+          ],
+          "answer": "vocab.rokunin",
+          "explain": "「ろくにん」 (rokunin) nghĩa là \"6 người\". Ví dụ: ろくにん います。 (Có sáu người.)"
+        },
+        {
+          "code": "q.vocab-review-10.17",
+          "prompt": "Từ 「さんさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sansai",
+              "ch": "3 tuổi"
+            },
+            {
+              "code": "vocab.hassai",
+              "ch": "8 tuổi"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "Mấy tuổi?"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "2 người"
+            }
+          ],
+          "answer": "vocab.sansai",
+          "explain": "「さんさい」 (sansai) nghĩa là \"3 tuổi\". Ví dụ: さんさいの こどもです。 (Một đứa trẻ ba tuổi.)"
+        },
+        {
+          "code": "q.vocab-review-10.18",
+          "prompt": "Từ 「やっつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "ikutsu"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "hatachi"
+            }
+          ],
+          "answer": "vocab.yattsu",
+          "explain": "「やっつ」 đọc là \"yattsu\", nghĩa là 8 cái."
+        },
+        {
+          "code": "q.vocab-review-10.19",
+          "prompt": "Từ 「よっつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "4 cái"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "Bao nhiêu tuổi (lịch sự)"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "20 tuổi"
+            }
+          ],
+          "answer": "vocab.yottsu",
+          "explain": "「よっつ」 (yottsu) nghĩa là \"4 cái\". Ví dụ: パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)"
+        },
+        {
+          "code": "q.vocab-review-10.20",
+          "prompt": "Từ 「さんにん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sannin",
+              "ch": "sannin"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "kokonotsu"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "ikutsu"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "minna"
+            }
+          ],
+          "answer": "vocab.sannin",
+          "explain": "「さんにん」 đọc là \"sannin\", nghĩa là 3 người."
+        }
+      ]
+    }
+  ]
+}

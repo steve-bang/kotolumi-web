@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-hobby-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Sở thích",
+  "title": "Sở thích (1)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Sở thích (1)",
+      "note": "Giới thiệu sở thích: しゅみは [danh từ] です, ví dụ しゅみは おんがくです (sở thích của tôi là âm nhạc).",
+      "chars": [
+        {
+          "code": "vocab.shumi",
+          "ch": "しゅみ",
+          "romaji": "shumi",
+          "hint": "Sở thích",
+          "example": "しゅみは おんがくです。 (Sở thích của tôi là âm nhạc.)"
+        },
+        {
+          "code": "vocab.ongaku",
+          "ch": "おんがく",
+          "romaji": "ongaku",
+          "hint": "Âm nhạc",
+          "example": "おんがくを ききます。 (Tôi nghe nhạc.)"
+        },
+        {
+          "code": "vocab.uta",
+          "ch": "うた",
+          "romaji": "uta",
+          "hint": "Bài hát",
+          "example": "うたが すきです。 (Tôi thích bài hát.)"
+        },
+        {
+          "code": "vocab.geemu",
+          "ch": "ゲーム",
+          "romaji": "geemu",
+          "hint": "Trò chơi, game",
+          "example": "ゲームを します。 (Tôi chơi game.)"
+        },
+        {
+          "code": "vocab.terebi",
+          "ch": "テレビ",
+          "romaji": "terebi",
+          "hint": "Ti vi",
+          "example": "テレビを みます。 (Tôi xem ti vi.)"
+        },
+        {
+          "code": "vocab.shashin",
+          "ch": "しゃしん",
+          "romaji": "shashin",
+          "hint": "Ảnh, bức ảnh",
+          "example": "しゃしんを とります。 (Tôi chụp ảnh.)"
+        },
+        {
+          "code": "vocab.ryouri",
+          "ch": "りょうり",
+          "romaji": "ryouri",
+          "hint": "Món ăn; việc nấu ăn",
+          "example": "りょうりが すきです。 (Tôi thích nấu ăn.)"
+        },
+        {
+          "code": "vocab.ryokou",
+          "ch": "りょこう",
+          "romaji": "ryokou",
+          "hint": "Du lịch",
+          "example": "りょこうに いきます。 (Tôi đi du lịch.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-hobby-1.1",
+          "prompt": "Từ 「うた」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shashin",
+              "ch": "shashin"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "uta"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "ongaku"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "terebi"
+            }
+          ],
+          "answer": "vocab.uta",
+          "explain": "「うた」 đọc là \"uta\", nghĩa là bài hát."
+        },
+        {
+          "code": "q.vocab-hobby-1.2",
+          "prompt": "Từ 「りょこう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "Du lịch"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            }
+          ],
+          "answer": "vocab.ryokou",
+          "explain": "「りょこう」 (ryokou) nghĩa là \"Du lịch\". Ví dụ: りょこうに いきます。 (Tôi đi du lịch.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.3",
+          "prompt": "Từ nào nghĩa là \"Sở thích\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ryouri",
+              "ch": "りょうり"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "テレビ"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "しゅみ"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "りょこう"
+            }
+          ],
+          "answer": "vocab.shumi",
+          "explain": "\"Sở thích\" là 「しゅみ」 (shumi). Ví dụ: しゅみは おんがくです。 (Sở thích của tôi là âm nhạc.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.4",
+          "prompt": "Từ 「しゅみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            }
+          ],
+          "answer": "vocab.shumi",
+          "explain": "「しゅみ」 (shumi) nghĩa là \"Sở thích\". Ví dụ: しゅみは おんがくです。 (Sở thích của tôi là âm nhạc.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.5",
+          "prompt": "Từ 「おんがく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shashin",
+              "ch": "shashin"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "ongaku"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "shumi"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "geemu"
+            }
+          ],
+          "answer": "vocab.ongaku",
+          "explain": "「おんがく」 đọc là \"ongaku\", nghĩa là âm nhạc."
+        },
+        {
+          "code": "q.vocab-hobby-1.6",
+          "prompt": "Từ 「テレビ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "Ảnh, bức ảnh"
+            }
+          ],
+          "answer": "vocab.terebi",
+          "explain": "「テレビ」 (terebi) nghĩa là \"Ti vi\". Ví dụ: テレビを みます。 (Tôi xem ti vi.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.7",
+          "prompt": "Từ nào nghĩa là \"Trò chơi, game\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.geemu",
+              "ch": "ゲーム"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "しゅみ"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "りょこう"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "うた"
+            }
+          ],
+          "answer": "vocab.geemu",
+          "explain": "\"Trò chơi, game\" là 「ゲーム」 (geemu). Ví dụ: ゲームを します。 (Tôi chơi game.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.8",
+          "prompt": "Từ 「しゃしん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.terebi",
+              "ch": "terebi"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "uta"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "ryouri"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "shashin"
+            }
+          ],
+          "answer": "vocab.shashin",
+          "explain": "「しゃしん」 đọc là \"shashin\", nghĩa là ảnh, bức ảnh."
+        },
+        {
+          "code": "q.vocab-hobby-1.9",
+          "prompt": "Từ 「おんがく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "Bài hát"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            }
+          ],
+          "answer": "vocab.ongaku",
+          "explain": "「おんがく」 (ongaku) nghĩa là \"Âm nhạc\". Ví dụ: おんがくを ききます。 (Tôi nghe nhạc.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.10",
+          "prompt": "Từ nào nghĩa là \"Bài hát\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shashin",
+              "ch": "しゃしん"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "テレビ"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "うた"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "おんがく"
+            }
+          ],
+          "answer": "vocab.uta",
+          "explain": "\"Bài hát\" là 「うた」 (uta). Ví dụ: うたが すきです。 (Tôi thích bài hát.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.11",
+          "prompt": "Từ 「ゲーム」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "Du lịch"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            }
+          ],
+          "answer": "vocab.geemu",
+          "explain": "「ゲーム」 (geemu) nghĩa là \"Trò chơi, game\". Ví dụ: ゲームを します。 (Tôi chơi game.)"
+        },
+        {
+          "code": "q.vocab-hobby-1.12",
+          "prompt": "Từ nào nghĩa là \"Món ăn; việc nấu ăn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.geemu",
+              "ch": "ゲーム"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "りょうり"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "テレビ"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "しゃしん"
+            }
+          ],
+          "answer": "vocab.ryouri",
+          "explain": "\"Món ăn; việc nấu ăn\" là 「りょうり」 (ryouri). Ví dụ: りょうりが すきです。 (Tôi thích nấu ăn.)"
+        }
+      ]
+    }
+  ]
+}

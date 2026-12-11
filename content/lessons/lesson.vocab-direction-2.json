@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-direction-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thành phố và đất nước",
+  "title": "Vị trí và khoảng cách",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Vị trí và khoảng cách",
+      "note": "Mẫu nói vị trí: [A] の [vị trí] に [B] が あります (ở [vị trí] của A có B). となり là bên cạnh của thứ cùng loại sát nhau, よこ là bên cạnh theo chiều ngang.",
+      "chars": [
+        {
+          "code": "vocab.tonari",
+          "ch": "となり",
+          "romaji": "tonari",
+          "hint": "Bên cạnh (sát nhau)",
+          "example": "ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "vocab.yoko",
+          "ch": "よこ",
+          "romaji": "yoko",
+          "hint": "Bên cạnh; chiều ngang",
+          "example": "つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)"
+        },
+        {
+          "code": "vocab.aida",
+          "ch": "あいだ",
+          "romaji": "aida",
+          "hint": "Giữa",
+          "example": "ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)"
+        },
+        {
+          "code": "vocab.chikaku",
+          "ch": "ちかく",
+          "romaji": "chikaku",
+          "hint": "Gần đây",
+          "example": "ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "vocab.tooi",
+          "ch": "とおい",
+          "romaji": "tooi",
+          "hint": "Xa",
+          "example": "えきは とおいです。 (Nhà ga xa.)"
+        },
+        {
+          "code": "vocab.chikai",
+          "ch": "ちかい",
+          "romaji": "chikai",
+          "hint": "Gần",
+          "example": "がっこうは ちかいです。 (Trường học gần.)"
+        },
+        {
+          "code": "vocab.massugu",
+          "ch": "まっすぐ",
+          "romaji": "massugu",
+          "hint": "Thẳng",
+          "example": "まっすぐ いきます。 (Tôi đi thẳng.)"
+        },
+        {
+          "code": "vocab.kado",
+          "ch": "かど",
+          "romaji": "kado",
+          "hint": "Góc (đường)",
+          "example": "かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-direction-2.1",
+          "prompt": "Từ nào nghĩa là \"Gần đây\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chikaku",
+              "ch": "ちかく"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "あいだ"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "とおい"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            }
+          ],
+          "answer": "vocab.chikaku",
+          "explain": "\"Gần đây\" là 「ちかく」 (chikaku). Ví dụ: ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-direction-2.2",
+          "prompt": "Từ 「よこ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kado",
+              "ch": "kado"
+            },
+            {
+              "code": "vocab.yoko",
+              "ch": "yoko"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "tooi"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "tonari"
+            }
+          ],
+          "answer": "vocab.yoko",
+          "explain": "「よこ」 đọc là \"yoko\", nghĩa là bên cạnh; chiều ngang."
+        },
+        {
+          "code": "q.vocab-direction-2.3",
+          "prompt": "Từ 「よこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yoko",
+              "ch": "Bên cạnh; chiều ngang"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "Thẳng"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "Gần đây"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            }
+          ],
+          "answer": "vocab.yoko",
+          "explain": "「よこ」 (yoko) nghĩa là \"Bên cạnh; chiều ngang\". Ví dụ: つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)"
+        },
+        {
+          "code": "q.vocab-direction-2.4",
+          "prompt": "Từ 「となり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chikai",
+              "ch": "Gần"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "Góc (đường)"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "Bên cạnh (sát nhau)"
+            }
+          ],
+          "answer": "vocab.tonari",
+          "explain": "「となり」 (tonari) nghĩa là \"Bên cạnh (sát nhau)\". Ví dụ: ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-direction-2.5",
+          "prompt": "Từ 「ちかい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kado",
+              "ch": "kado"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "aida"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "tooi"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "chikai"
+            }
+          ],
+          "answer": "vocab.chikai",
+          "explain": "「ちかい」 đọc là \"chikai\", nghĩa là gần."
+        },
+        {
+          "code": "q.vocab-direction-2.6",
+          "prompt": "Từ 「あいだ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.chikai",
+              "ch": "chikai"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "aida"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "chikaku"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "tooi"
+            }
+          ],
+          "answer": "vocab.aida",
+          "explain": "「あいだ」 đọc là \"aida\", nghĩa là giữa."
+        },
+        {
+          "code": "q.vocab-direction-2.7",
+          "prompt": "Từ nào nghĩa là \"Bên cạnh (sát nhau)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yoko",
+              "ch": "よこ"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "となり"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "ちかい"
+            }
+          ],
+          "answer": "vocab.tonari",
+          "explain": "\"Bên cạnh (sát nhau)\" là 「となり」 (tonari). Ví dụ: ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-direction-2.8",
+          "prompt": "Từ nào nghĩa là \"Giữa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.aida",
+              "ch": "あいだ"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "ちかく"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "ちかい"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            }
+          ],
+          "answer": "vocab.aida",
+          "explain": "\"Giữa\" là 「あいだ」 (aida). Ví dụ: ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)"
+        },
+        {
+          "code": "q.vocab-direction-2.9",
+          "prompt": "Từ 「とおい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.aida",
+              "ch": "Giữa"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "Góc (đường)"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "Bên cạnh (sát nhau)"
+            }
+          ],
+          "answer": "vocab.tooi",
+          "explain": "「とおい」 (tooi) nghĩa là \"Xa\". Ví dụ: えきは とおいです。 (Nhà ga xa.)"
+        },
+        {
+          "code": "q.vocab-direction-2.10",
+          "prompt": "Từ 「ちかく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tonari",
+              "ch": "Bên cạnh (sát nhau)"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "Thẳng"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "Giữa"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "Gần đây"
+            }
+          ],
+          "answer": "vocab.chikaku",
+          "explain": "「ちかく」 (chikaku) nghĩa là \"Gần đây\". Ví dụ: ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-direction-2.11",
+          "prompt": "Từ 「かど」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yoko",
+              "ch": "Bên cạnh; chiều ngang"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "Gần"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "Giữa"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "Góc (đường)"
+            }
+          ],
+          "answer": "vocab.kado",
+          "explain": "「かど」 (kado) nghĩa là \"Góc (đường)\". Ví dụ: かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.)"
+        },
+        {
+          "code": "q.vocab-direction-2.12",
+          "prompt": "Từ nào nghĩa là \"Thẳng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "ちかい"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "となり"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "ちかく"
+            }
+          ],
+          "answer": "vocab.massugu",
+          "explain": "\"Thẳng\" là 「まっすぐ」 (massugu). Ví dụ: まっすぐ いきます。 (Tôi đi thẳng.)"
+        }
+      ]
+    }
+  ]
+}

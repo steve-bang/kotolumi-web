@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-12",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thành phố và đất nước",
+  "title": "Ôn tập: thành phố và các nước",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-12.1",
+          "prompt": "Từ 「かんこく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.honya",
+              "ch": "Hiệu sách"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "Bên cạnh (sát nhau)"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "Hàn Quốc"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "Trung tâm bách hóa"
+            }
+          ],
+          "answer": "vocab.kankoku",
+          "explain": "「かんこく」 (kankoku) nghĩa là \"Hàn Quốc\". Ví dụ: かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.)"
+        },
+        {
+          "code": "q.vocab-review-12.2",
+          "prompt": "Từ nào nghĩa là \"Mỹ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tonari",
+              "ch": "となり"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "アメリカ"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "デパート"
+            }
+          ],
+          "answer": "vocab.amerika",
+          "explain": "\"Mỹ\" là 「アメリカ」 (amerika). Ví dụ: アメリカは おおきい くにです。 (Mỹ là một nước lớn.)"
+        },
+        {
+          "code": "q.vocab-review-12.3",
+          "prompt": "Từ nào nghĩa là \"Bên cạnh (sát nhau)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.honya",
+              "ch": "ほんや"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "にほん"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "となり"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "あいだ"
+            }
+          ],
+          "answer": "vocab.tonari",
+          "explain": "\"Bên cạnh (sát nhau)\" là 「となり」 (tonari). Ví dụ: ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-review-12.4",
+          "prompt": "Từ nào nghĩa là \"Trung tâm bách hóa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "デパート"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "ゆうびんきょく"
+            },
+            {
+              "code": "vocab.honya",
+              "ch": "ほんや"
+            }
+          ],
+          "answer": "vocab.depaato",
+          "explain": "\"Trung tâm bách hóa\" là 「デパート」 (depaato). Ví dụ: デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)"
+        },
+        {
+          "code": "q.vocab-review-12.5",
+          "prompt": "Từ 「ちゅうごく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.depaato",
+              "ch": "Trung tâm bách hóa"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "Việt Nam"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "Trung Quốc"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "Tiệm hoa"
+            }
+          ],
+          "answer": "vocab.chuugoku",
+          "explain": "「ちゅうごく」 (chuugoku) nghĩa là \"Trung Quốc\". Ví dụ: ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+        },
+        {
+          "code": "q.vocab-review-12.6",
+          "prompt": "Từ nào nghĩa là \"Thẳng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.massugu",
+              "ch": "まっすぐ"
+            },
+            {
+              "code": "vocab.kouban",
+              "ch": "こうばん"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "デパート"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "あいだ"
+            }
+          ],
+          "answer": "vocab.massugu",
+          "explain": "\"Thẳng\" là 「まっすぐ」 (massugu). Ví dụ: まっすぐ いきます。 (Tôi đi thẳng.)"
+        },
+        {
+          "code": "q.vocab-review-12.7",
+          "prompt": "Từ 「かど」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "Góc (đường)"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "Đất nước; quê hương"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "Anh"
+            }
+          ],
+          "answer": "vocab.kado",
+          "explain": "「かど」 (kado) nghĩa là \"Góc (đường)\". Ví dụ: かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.)"
+        },
+        {
+          "code": "q.vocab-review-12.8",
+          "prompt": "Từ 「こうばん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kouban",
+              "ch": "kouban"
+            },
+            {
+              "code": "vocab.massugu",
+              "ch": "massugu"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "eigakan"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "aida"
+            }
+          ],
+          "answer": "vocab.kouban",
+          "explain": "「こうばん」 đọc là \"kouban\", nghĩa là đồn cảnh sát nhỏ."
+        },
+        {
+          "code": "q.vocab-review-12.9",
+          "prompt": "Từ 「フランス」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.honya",
+              "ch": "honya"
+            },
+            {
+              "code": "vocab.furansu",
+              "ch": "furansu"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "chuugoku"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "yuubinkyoku"
+            }
+          ],
+          "answer": "vocab.furansu",
+          "explain": "「フランス」 đọc là \"furansu\", nghĩa là pháp."
+        },
+        {
+          "code": "q.vocab-review-12.10",
+          "prompt": "Từ 「ちかく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.chikaku",
+              "ch": "chikaku"
+            },
+            {
+              "code": "vocab.aida",
+              "ch": "aida"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "kuni"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "kado"
+            }
+          ],
+          "answer": "vocab.chikaku",
+          "explain": "「ちかく」 đọc là \"chikaku\", nghĩa là gần đây."
+        },
+        {
+          "code": "q.vocab-review-12.11",
+          "prompt": "Từ 「としょかん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chikaku",
+              "ch": "Gần đây"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            }
+          ],
+          "answer": "vocab.toshokan",
+          "explain": "「としょかん」 (toshokan) nghĩa là \"Thư viện\". Ví dụ: としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)"
+        },
+        {
+          "code": "q.vocab-review-12.12",
+          "prompt": "Từ 「ゆうびんきょく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "yuubinkyoku"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "chuugoku"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "depaato"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "amerika"
+            }
+          ],
+          "answer": "vocab.yuubinkyoku",
+          "explain": "「ゆうびんきょく」 đọc là \"yuubinkyoku\", nghĩa là bưu điện."
+        },
+        {
+          "code": "q.vocab-review-12.13",
+          "prompt": "Từ nào nghĩa là \"Đất nước; quê hương\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kado",
+              "ch": "かど"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "えいがかん"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "くに"
+            }
+          ],
+          "answer": "vocab.kuni",
+          "explain": "\"Đất nước; quê hương\" là 「くに」 (kuni). Ví dụ: くにへ かえります。 (Tôi về nước.)"
+        },
+        {
+          "code": "q.vocab-review-12.14",
+          "prompt": "Từ nào nghĩa là \"Xa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hanaya",
+              "ch": "はなや"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "かんこく"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "とおい"
+            },
+            {
+              "code": "vocab.kado",
+              "ch": "かど"
+            }
+          ],
+          "answer": "vocab.tooi",
+          "explain": "\"Xa\" là 「とおい」 (tooi). Ví dụ: えきは とおいです。 (Nhà ga xa.)"
+        },
+        {
+          "code": "q.vocab-review-12.15",
+          "prompt": "Từ nào nghĩa là \"Việt Nam\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.aida",
+              "ch": "あいだ"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "えいがかん"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "ゆうびんきょく"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "ベトナム"
+            }
+          ],
+          "answer": "vocab.betonamu",
+          "explain": "\"Việt Nam\" là 「ベトナム」 (betonamu). Ví dụ: わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.)"
+        },
+        {
+          "code": "q.vocab-review-12.16",
+          "prompt": "Từ 「ちかい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.massugu",
+              "ch": "Thẳng"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.chikai",
+              "ch": "Gần"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            }
+          ],
+          "answer": "vocab.chikai",
+          "explain": "「ちかい」 (chikai) nghĩa là \"Gần\". Ví dụ: がっこうは ちかいです。 (Trường học gần.)"
+        },
+        {
+          "code": "q.vocab-review-12.17",
+          "prompt": "Từ 「イギリス」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.kouban",
+              "ch": "Đồn cảnh sát nhỏ"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "Anh"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            }
+          ],
+          "answer": "vocab.igirisu",
+          "explain": "「イギリス」 (igirisu) nghĩa là \"Anh\". Ví dụ: イギリスへ いきます。 (Tôi đi Anh.)"
+        },
+        {
+          "code": "q.vocab-review-12.18",
+          "prompt": "Từ 「コンビニ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chikai",
+              "ch": "Gần"
+            },
+            {
+              "code": "vocab.tonari",
+              "ch": "Bên cạnh (sát nhau)"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            },
+            {
+              "code": "vocab.tooi",
+              "ch": "Xa"
+            }
+          ],
+          "answer": "vocab.konbini",
+          "explain": "「コンビニ」 (konbini) nghĩa là \"Cửa hàng tiện lợi\". Ví dụ: コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-review-12.19",
+          "prompt": "Từ 「よこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            },
+            {
+              "code": "vocab.honya",
+              "ch": "Hiệu sách"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "Rạp chiếu phim"
+            },
+            {
+              "code": "vocab.yoko",
+              "ch": "Bên cạnh; chiều ngang"
+            }
+          ],
+          "answer": "vocab.yoko",
+          "explain": "「よこ」 (yoko) nghĩa là \"Bên cạnh; chiều ngang\". Ví dụ: つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)"
+        },
+        {
+          "code": "q.vocab-review-12.20",
+          "prompt": "Từ nào nghĩa là \"Tiệm hoa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tonari",
+              "ch": "となり"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "かんこく"
+            },
+            {
+              "code": "vocab.honya",
+              "ch": "ほんや"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "はなや"
+            }
+          ],
+          "answer": "vocab.hanaya",
+          "explain": "\"Tiệm hoa\" là 「はなや」 (hanaya). Ví dụ: はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.)"
+        }
+      ]
+    }
+  ]
+}

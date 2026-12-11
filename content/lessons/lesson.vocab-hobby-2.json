@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-hobby-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Sở thích",
+  "title": "Sở thích (2)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Sở thích (2)",
+      "note": "Nhiều môn thể thao và nhạc cụ mượn từ tiếng Anh nên viết bằng katakana: テニス, ピアノ, ギター.",
+      "chars": [
+        {
+          "code": "vocab.supootsu",
+          "ch": "スポーツ",
+          "romaji": "supootsu",
+          "hint": "Thể thao",
+          "example": "スポーツが すきです。 (Tôi thích thể thao.)"
+        },
+        {
+          "code": "vocab.tenisu",
+          "ch": "テニス",
+          "romaji": "tenisu",
+          "hint": "Quần vợt (tennis)",
+          "example": "テニスを します。 (Tôi chơi tennis.)"
+        },
+        {
+          "code": "vocab.yakyuu",
+          "ch": "やきゅう",
+          "romaji": "yakyuu",
+          "hint": "Bóng chày",
+          "example": "やきゅうを みます。 (Tôi xem bóng chày.)"
+        },
+        {
+          "code": "vocab.undou",
+          "ch": "うんどう",
+          "romaji": "undou",
+          "hint": "Vận động, tập thể dục",
+          "example": "まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)"
+        },
+        {
+          "code": "vocab.piano",
+          "ch": "ピアノ",
+          "romaji": "piano",
+          "hint": "Đàn piano",
+          "example": "ピアノが じょうずです。 (Tôi chơi piano giỏi.)"
+        },
+        {
+          "code": "vocab.gitaa",
+          "ch": "ギター",
+          "romaji": "gitaa",
+          "hint": "Đàn guitar",
+          "example": "ギターを ひきます。 (Tôi chơi guitar.)"
+        },
+        {
+          "code": "vocab.dokusho",
+          "ch": "どくしょ",
+          "romaji": "dokusho",
+          "hint": "Đọc sách",
+          "example": "どくしょは たのしいです。 (Đọc sách vui.)"
+        },
+        {
+          "code": "vocab.sanpo",
+          "ch": "さんぽ",
+          "romaji": "sanpo",
+          "hint": "Đi dạo",
+          "example": "こうえんを さんぽします。 (Tôi đi dạo trong công viên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-hobby-2.1",
+          "prompt": "Từ 「テニス」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.dokusho",
+              "ch": "dokusho"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "tenisu"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "piano"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "gitaa"
+            }
+          ],
+          "answer": "vocab.tenisu",
+          "explain": "「テニス」 đọc là \"tenisu\", nghĩa là quần vợt (tennis)."
+        },
+        {
+          "code": "q.vocab-hobby-2.2",
+          "prompt": "Từ 「さんぽ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.supootsu",
+              "ch": "Thể thao"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "Đi dạo"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "Bóng chày"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "Đọc sách"
+            }
+          ],
+          "answer": "vocab.sanpo",
+          "explain": "「さんぽ」 (sanpo) nghĩa là \"Đi dạo\". Ví dụ: こうえんを さんぽします。 (Tôi đi dạo trong công viên.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.3",
+          "prompt": "Từ nào nghĩa là \"Bóng chày\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "やきゅう"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "どくしょ"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            }
+          ],
+          "answer": "vocab.yakyuu",
+          "explain": "\"Bóng chày\" là 「やきゅう」 (yakyuu). Ví dụ: やきゅうを みます。 (Tôi xem bóng chày.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.4",
+          "prompt": "Từ nào nghĩa là \"Thể thao\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "ピアノ"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "テニス"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            }
+          ],
+          "answer": "vocab.supootsu",
+          "explain": "\"Thể thao\" là 「スポーツ」 (supootsu). Ví dụ: スポーツが すきです。 (Tôi thích thể thao.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.5",
+          "prompt": "Từ 「スポーツ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.piano",
+              "ch": "Đàn piano"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "Đọc sách"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "Thể thao"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "Đi dạo"
+            }
+          ],
+          "answer": "vocab.supootsu",
+          "explain": "「スポーツ」 (supootsu) nghĩa là \"Thể thao\". Ví dụ: スポーツが すきです。 (Tôi thích thể thao.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.6",
+          "prompt": "Từ 「やきゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.piano",
+              "ch": "piano"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "gitaa"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "undou"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "yakyuu"
+            }
+          ],
+          "answer": "vocab.yakyuu",
+          "explain": "「やきゅう」 đọc là \"yakyuu\", nghĩa là bóng chày."
+        },
+        {
+          "code": "q.vocab-hobby-2.7",
+          "prompt": "Từ nào nghĩa là \"Đọc sách\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.undou",
+              "ch": "うんどう"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "やきゅう"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "テニス"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "どくしょ"
+            }
+          ],
+          "answer": "vocab.dokusho",
+          "explain": "\"Đọc sách\" là 「どくしょ」 (dokusho). Ví dụ: どくしょは たのしいです。 (Đọc sách vui.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.8",
+          "prompt": "Từ 「ピアノ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gitaa",
+              "ch": "Đàn guitar"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "Thể thao"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "Đàn piano"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "Đi dạo"
+            }
+          ],
+          "answer": "vocab.piano",
+          "explain": "「ピアノ」 (piano) nghĩa là \"Đàn piano\". Ví dụ: ピアノが じょうずです。 (Tôi chơi piano giỏi.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.9",
+          "prompt": "Từ 「テニス」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sanpo",
+              "ch": "Đi dạo"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "Quần vợt (tennis)"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "Bóng chày"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "Đàn guitar"
+            }
+          ],
+          "answer": "vocab.tenisu",
+          "explain": "「テニス」 (tenisu) nghĩa là \"Quần vợt (tennis)\". Ví dụ: テニスを します。 (Tôi chơi tennis.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.10",
+          "prompt": "Từ 「うんどう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.dokusho",
+              "ch": "Đọc sách"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "Vận động, tập thể dục"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "Đàn piano"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "Thể thao"
+            }
+          ],
+          "answer": "vocab.undou",
+          "explain": "「うんどう」 (undou) nghĩa là \"Vận động, tập thể dục\". Ví dụ: まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)"
+        },
+        {
+          "code": "q.vocab-hobby-2.11",
+          "prompt": "Từ 「ギター」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.piano",
+              "ch": "piano"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "tenisu"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "supootsu"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "gitaa"
+            }
+          ],
+          "answer": "vocab.gitaa",
+          "explain": "「ギター」 đọc là \"gitaa\", nghĩa là đàn guitar."
+        },
+        {
+          "code": "q.vocab-hobby-2.12",
+          "prompt": "Từ nào nghĩa là \"Vận động, tập thể dục\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "ピアノ"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "うんどう"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "テニス"
+            }
+          ],
+          "answer": "vocab.undou",
+          "explain": "\"Vận động, tập thể dục\" là 「うんどう」 (undou). Ví dụ: まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)"
+        }
+      ]
+    }
+  ]
+}

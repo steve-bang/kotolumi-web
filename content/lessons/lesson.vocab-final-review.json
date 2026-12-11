@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-final-review",
+  "itemKind": "word",
+  "unit": "Từ vựng · Ôn tập cuối Phase 3",
+  "title": "Ôn tập cuối Phase 3",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-final-review.1",
+          "prompt": "Từ 「まだ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "Giỏi"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "Vẫn chưa; vẫn còn"
+            }
+          ],
+          "answer": "vocab.mada",
+          "explain": "「まだ」 (mada) nghĩa là \"Vẫn chưa; vẫn còn\". Ví dụ: まだ たべて いません。 (Tôi vẫn chưa ăn.)"
+        },
+        {
+          "code": "q.vocab-final-review.2",
+          "prompt": "Từ 「ふたつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "taihen"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "hairimasu"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "onnanoko"
+            }
+          ],
+          "answer": "vocab.futatsu",
+          "explain": "「ふたつ」 đọc là \"futatsu\", nghĩa là 2 cái."
+        },
+        {
+          "code": "q.vocab-final-review.3",
+          "prompt": "Từ 「それ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sashimi",
+              "ch": "sashimi"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "juuichigatsu"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "undou"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "sore"
+            }
+          ],
+          "answer": "vocab.sore",
+          "explain": "「それ」 đọc là \"sore\", nghĩa là cái đó."
+        },
+        {
+          "code": "q.vocab-final-review.4",
+          "prompt": "Từ nào nghĩa là \"Trung Quốc\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.machimasu",
+              "ch": "まちます"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "あらいます"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "とても"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            }
+          ],
+          "answer": "vocab.chuugoku",
+          "explain": "\"Trung Quốc\" là 「ちゅうごく」 (chuugoku). Ví dụ: ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+        },
+        {
+          "code": "q.vocab-final-review.5",
+          "prompt": "Từ 「とり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tori",
+              "ch": "Chim"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            }
+          ],
+          "answer": "vocab.tori",
+          "explain": "「とり」 (tori) nghĩa là \"Chim\". Ví dụ: にわに とりが います。 (Trong vườn có chim.)"
+        },
+        {
+          "code": "q.vocab-final-review.6",
+          "prompt": "Từ nào nghĩa là \"8 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yattsu",
+              "ch": "やっつ"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "よっか"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "しめます"
+            },
+            {
+              "code": "vocab.fooku",
+              "ch": "フォーク"
+            }
+          ],
+          "answer": "vocab.yattsu",
+          "explain": "\"8 cái\" là 「やっつ」 (yattsu). Ví dụ: やっつ ください。 (Cho tôi tám cái.)"
+        },
+        {
+          "code": "q.vocab-final-review.7",
+          "prompt": "Từ 「います」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yattsu",
+              "ch": "8 cái"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "Việt Nam"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "Có; ở (người, động vật)"
+            }
+          ],
+          "answer": "vocab.imasu",
+          "explain": "「います」 (imasu) nghĩa là \"Có; ở (người, động vật)\". Ví dụ: いもうとが います。 (Tôi có em gái.)"
+        },
+        {
+          "code": "q.vocab-final-review.8",
+          "prompt": "Từ 「だいじょうぶ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "Cà ri"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "Ổn, không sao"
+            }
+          ],
+          "answer": "vocab.daijoubu",
+          "explain": "「だいじょうぶ」 (daijoubu) nghĩa là \"Ổn, không sao\". Ví dụ: だいじょうぶです。 (Không sao ạ.)"
+        },
+        {
+          "code": "q.vocab-final-review.9",
+          "prompt": "Từ 「きょねん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.amerika",
+              "ch": "amerika"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "shizuka"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "oshiemasu"
+            },
+            {
+              "code": "vocab.kyonen",
+              "ch": "kyonen"
+            }
+          ],
+          "answer": "vocab.kyonen",
+          "explain": "「きょねん」 đọc là \"kyonen\", nghĩa là năm ngoái."
+        },
+        {
+          "code": "q.vocab-final-review.10",
+          "prompt": "Từ 「みんな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "Ngày mùng 1"
+            },
+            {
+              "code": "vocab.tsukurimasu",
+              "ch": "Làm, nấu"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            }
+          ],
+          "answer": "vocab.minna",
+          "explain": "「みんな」 (minna) nghĩa là \"Mọi người\". Ví dụ: みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-final-review.11",
+          "prompt": "Từ 「つかいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yuumei",
+              "ch": "Nổi tiếng"
+            },
+            {
+              "code": "vocab.satou",
+              "ch": "Đường"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            },
+            {
+              "code": "vocab.doko",
+              "ch": "Ở đâu"
+            }
+          ],
+          "answer": "vocab.tsukaimasu",
+          "explain": "「つかいます」 (tsukaimasu) nghĩa là \"Dùng, sử dụng\". Ví dụ: じしょを つかいます。 (Tôi dùng từ điển.)"
+        },
+        {
+          "code": "q.vocab-final-review.12",
+          "prompt": "Từ nào nghĩa là \"Nổi tiếng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "ろくにん"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "さんがつ"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "へた"
+            }
+          ],
+          "answer": "vocab.yuumei",
+          "explain": "\"Nổi tiếng\" là 「ゆうめい」 (yuumei). Ví dụ: ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+        },
+        {
+          "code": "q.vocab-final-review.13",
+          "prompt": "Từ 「ちかく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            },
+            {
+              "code": "vocab.zannen",
+              "ch": "Đáng tiếc"
+            },
+            {
+              "code": "vocab.chikaku",
+              "ch": "Gần đây"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            }
+          ],
+          "answer": "vocab.chikaku",
+          "explain": "「ちかく」 (chikaku) nghĩa là \"Gần đây\". Ví dụ: ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-final-review.14",
+          "prompt": "Từ nào nghĩa là \"Đi bộ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mada",
+              "ch": "まだ"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            }
+          ],
+          "answer": "vocab.arukimasu",
+          "explain": "\"Đi bộ\" là 「あるきます」 (arukimasu). Ví dụ: えきまで あるきます。 (Tôi đi bộ đến nhà ga.)"
+        },
+        {
+          "code": "q.vocab-final-review.15",
+          "prompt": "Từ 「おにぎり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "Bài hát"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "Ở đó"
+            }
+          ],
+          "answer": "vocab.onigiri",
+          "explain": "「おにぎり」 (onigiri) nghĩa là \"Cơm nắm\". Ví dụ: おにぎりを つくります。 (Tôi làm cơm nắm.)"
+        },
+        {
+          "code": "q.vocab-final-review.16",
+          "prompt": "Từ nào nghĩa là \"Đàn guitar\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nihon",
+              "ch": "にほん"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "うさぎ"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "およぎます"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "ギター"
+            }
+          ],
+          "answer": "vocab.gitaa",
+          "explain": "\"Đàn guitar\" là 「ギター」 (gitaa). Ví dụ: ギターを ひきます。 (Tôi chơi guitar.)"
+        },
+        {
+          "code": "q.vocab-final-review.17",
+          "prompt": "Từ nào nghĩa là \"Bé gái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.futsuka",
+              "ch": "ふつか"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            },
+            {
+              "code": "vocab.shio",
+              "ch": "しお"
+            }
+          ],
+          "answer": "vocab.onnanoko",
+          "explain": "\"Bé gái\" là 「おんなのこ」 (onnanoko). Ví dụ: おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)"
+        },
+        {
+          "code": "q.vocab-final-review.18",
+          "prompt": "Từ 「しゃしん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.supuun",
+              "ch": "supuun"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "shashin"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "senshuu"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "obentou"
+            }
+          ],
+          "answer": "vocab.shashin",
+          "explain": "「しゃしん」 đọc là \"shashin\", nghĩa là ảnh, bức ảnh."
+        },
+        {
+          "code": "q.vocab-final-review.19",
+          "prompt": "Từ nào nghĩa là \"Tháng 8\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "おんがく"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "あけます"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "ひとつ"
+            },
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "はちがつ"
+            }
+          ],
+          "answer": "vocab.hachigatsu",
+          "explain": "\"Tháng 8\" là 「はちがつ」 (hachigatsu). Ví dụ: はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.)"
+        },
+        {
+          "code": "q.vocab-final-review.20",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 8\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.machimasu",
+              "ch": "まちます"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "ようか"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "りょうり"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "どちら"
+            }
+          ],
+          "answer": "vocab.youka",
+          "explain": "\"Ngày mùng 8\" là 「ようか」 (youka). Ví dụ: ようかに かえります。 (Ngày mùng 8 tôi về.)"
+        }
+      ]
+    }
+  ]
+}

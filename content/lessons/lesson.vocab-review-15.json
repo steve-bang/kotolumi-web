@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-15",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hỏi đáp và từ thông dụng",
+  "title": "Ôn tập: hỏi đáp và từ thông dụng",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-15.1",
+          "prompt": "Từ 「どう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "koko"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "asoko"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "sukoshi"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "dou"
+            }
+          ],
+          "answer": "vocab.dou",
+          "explain": "「どう」 đọc là \"dou\", nghĩa là thế nào."
+        },
+        {
+          "code": "q.vocab-review-15.2",
+          "prompt": "Từ 「すこし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "Cái nào (trong nhiều cái)"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "Một chút, ít"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "Ở kia"
+            }
+          ],
+          "answer": "vocab.sukoshi",
+          "explain": "「すこし」 (sukoshi) nghĩa là \"Một chút, ít\". Ví dụ: すこし たべます。 (Tôi ăn một ít.)"
+        },
+        {
+          "code": "q.vocab-review-15.3",
+          "prompt": "Từ 「そこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nani",
+              "ch": "Cái gì"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "Ở đó"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "Ở đây"
+            }
+          ],
+          "answer": "vocab.soko",
+          "explain": "「そこ」 (soko) nghĩa là \"Ở đó\". Ví dụ: そこに かばんが あります。 (Ở đó có cái cặp.)"
+        },
+        {
+          "code": "q.vocab-review-15.4",
+          "prompt": "Từ nào nghĩa là \"Cái nào (trong nhiều cái)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.doko",
+              "ch": "どこ"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "どれ"
+            },
+            {
+              "code": "vocab.kono",
+              "ch": "この"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "あの"
+            }
+          ],
+          "answer": "vocab.dore",
+          "explain": "\"Cái nào (trong nhiều cái)\" là 「どれ」 (dore). Ví dụ: あなたの かばんは どれですか。 (Cái nào là cặp của bạn?)"
+        },
+        {
+          "code": "q.vocab-review-15.5",
+          "prompt": "Từ nào nghĩa là \"Tại sao\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nani",
+              "ch": "なに"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "どちら"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "まだ"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            }
+          ],
+          "answer": "vocab.doushite",
+          "explain": "\"Tại sao\" là 「どうして」 (doushite). Ví dụ: どうして べんきょうしますか。 (Tại sao bạn học?)"
+        },
+        {
+          "code": "q.vocab-review-15.6",
+          "prompt": "Từ nào nghĩa là \"Cái đó\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "ここ"
+            },
+            {
+              "code": "vocab.takusan",
+              "ch": "たくさん"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "それ"
+            }
+          ],
+          "answer": "vocab.sore",
+          "explain": "\"Cái đó\" là 「それ」 (sore). Ví dụ: それは なんですか。 (Cái đó là gì?)"
+        },
+        {
+          "code": "q.vocab-review-15.7",
+          "prompt": "Từ 「もう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "Luôn luôn"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "Hoàn toàn (không)"
+            }
+          ],
+          "answer": "vocab.mou",
+          "explain": "「もう」 (mou) nghĩa là \"Đã (rồi)\". Ví dụ: もう たべました。 (Tôi ăn rồi.)"
+        },
+        {
+          "code": "q.vocab-review-15.8",
+          "prompt": "Từ 「その」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sono",
+              "ch": "... đó (trước danh từ)"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "Ở đây"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "Cái này"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "Cái gì"
+            }
+          ],
+          "answer": "vocab.sono",
+          "explain": "「その」 (sono) nghĩa là \"... đó (trước danh từ)\". Ví dụ: その かさは わたしのです。 (Cái ô đó là của tôi.)"
+        },
+        {
+          "code": "q.vocab-review-15.9",
+          "prompt": "Từ 「ときどき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kono",
+              "ch": "... này (trước danh từ)"
+            },
+            {
+              "code": "vocab.sukoshi",
+              "ch": "Một chút, ít"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "Khi nào"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "Thỉnh thoảng"
+            }
+          ],
+          "answer": "vocab.tokidoki",
+          "explain": "「ときどき」 (tokidoki) nghĩa là \"Thỉnh thoảng\". Ví dụ: ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.)"
+        },
+        {
+          "code": "q.vocab-review-15.10",
+          "prompt": "Từ nào nghĩa là \"Luôn luôn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "もう"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "それ"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "どれ"
+            },
+            {
+              "code": "vocab.itsumo",
+              "ch": "いつも"
+            }
+          ],
+          "answer": "vocab.itsumo",
+          "explain": "\"Luôn luôn\" là 「いつも」 (itsumo). Ví dụ: いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)"
+        },
+        {
+          "code": "q.vocab-review-15.11",
+          "prompt": "Từ 「どちら」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kore",
+              "ch": "kore"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "dochira"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "dou"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "dare"
+            }
+          ],
+          "answer": "vocab.dochira",
+          "explain": "「どちら」 đọc là \"dochira\", nghĩa là cái nào (trong hai); hướng nào."
+        },
+        {
+          "code": "q.vocab-review-15.12",
+          "prompt": "Từ nào nghĩa là \"Rất\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sono",
+              "ch": "その"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "どれ"
+            },
+            {
+              "code": "vocab.totemo",
+              "ch": "とても"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "どう"
+            }
+          ],
+          "answer": "vocab.totemo",
+          "explain": "\"Rất\" là 「とても」 (totemo). Ví dụ: とても おいしいです。 (Rất ngon.)"
+        },
+        {
+          "code": "q.vocab-review-15.13",
+          "prompt": "Từ 「いつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.totemo",
+              "ch": "Rất"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "Khi nào"
+            },
+            {
+              "code": "vocab.mou",
+              "ch": "Đã (rồi)"
+            },
+            {
+              "code": "vocab.kono",
+              "ch": "... này (trước danh từ)"
+            }
+          ],
+          "answer": "vocab.itsu",
+          "explain": "「いつ」 (itsu) nghĩa là \"Khi nào\". Ví dụ: いつ かえりますか。 (Khi nào bạn về?)"
+        },
+        {
+          "code": "q.vocab-review-15.14",
+          "prompt": "Từ 「だれ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "Ở đây"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "... kia (trước danh từ)"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "Ai"
+            },
+            {
+              "code": "vocab.tokidoki",
+              "ch": "Thỉnh thoảng"
+            }
+          ],
+          "answer": "vocab.dare",
+          "explain": "「だれ」 (dare) nghĩa là \"Ai\". Ví dụ: あの ひとは だれですか。 (Người kia là ai?)"
+        },
+        {
+          "code": "q.vocab-review-15.15",
+          "prompt": "Từ nào nghĩa là \"... này (trước danh từ)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kore",
+              "ch": "これ"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "なに"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "ここ"
+            },
+            {
+              "code": "vocab.kono",
+              "ch": "この"
+            }
+          ],
+          "answer": "vocab.kono",
+          "explain": "\"... này (trước danh từ)\" là 「この」 (kono). Ví dụ: この ほんは おもしろいです。 (Quyển sách này thú vị.)"
+        },
+        {
+          "code": "q.vocab-review-15.16",
+          "prompt": "Từ nào nghĩa là \"Vẫn chưa; vẫn còn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "もう"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "あそこ"
+            },
+            {
+              "code": "vocab.mada",
+              "ch": "まだ"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "あの"
+            }
+          ],
+          "answer": "vocab.mada",
+          "explain": "\"Vẫn chưa; vẫn còn\" là 「まだ」 (mada). Ví dụ: まだ たべて いません。 (Tôi vẫn chưa ăn.)"
+        },
+        {
+          "code": "q.vocab-review-15.17",
+          "prompt": "Từ 「ぜんぜん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.tokidoki",
+              "ch": "tokidoki"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "doushite"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "zenzen"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "asoko"
+            }
+          ],
+          "answer": "vocab.zenzen",
+          "explain": "「ぜんぜん」 đọc là \"zenzen\", nghĩa là hoàn toàn (không)."
+        },
+        {
+          "code": "q.vocab-review-15.18",
+          "prompt": "Từ 「あの」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mou",
+              "ch": "mou"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "ano"
+            },
+            {
+              "code": "vocab.zenzen",
+              "ch": "zenzen"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "itsu"
+            }
+          ],
+          "answer": "vocab.ano",
+          "explain": "「あの」 đọc là \"ano\", nghĩa là ... kia (trước danh từ)."
+        },
+        {
+          "code": "q.vocab-review-15.19",
+          "prompt": "Từ nào nghĩa là \"Ở kia\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "ここ"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "それ"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "どう"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "あそこ"
+            }
+          ],
+          "answer": "vocab.asoko",
+          "explain": "\"Ở kia\" là 「あそこ」 (asoko). Ví dụ: あそこに トイレが あります。 (Ở kia có nhà vệ sinh.)"
+        },
+        {
+          "code": "q.vocab-review-15.20",
+          "prompt": "Từ 「これ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "Ở đây"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "Ai"
+            },
+            {
+              "code": "vocab.kono",
+              "ch": "... này (trước danh từ)"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "Cái này"
+            }
+          ],
+          "answer": "vocab.kore",
+          "explain": "「これ」 (kore) nghĩa là \"Cái này\". Ví dụ: これは ほんです。 (Đây là quyển sách.)"
+        }
+      ]
+    }
+  ]
+}

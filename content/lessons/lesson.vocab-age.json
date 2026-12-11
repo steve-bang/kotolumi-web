@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-age",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đếm số lượng",
+  "title": "Tuổi",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tuổi",
+      "note": "Tuổi = số + さい. Có biến âm ở 1 tuổi (いっさい), 8 tuổi (はっさい), 10 tuổi (じゅっさい). 20 tuổi là はたち (đặc biệt). おいくつ là cách hỏi tuổi lịch sự.",
+      "chars": [
+        {
+          "code": "vocab.issai",
+          "ch": "いっさい",
+          "romaji": "issai",
+          "hint": "1 tuổi",
+          "example": "いもうとは いっさいです。 (Em gái tôi 1 tuổi.)"
+        },
+        {
+          "code": "vocab.sansai",
+          "ch": "さんさい",
+          "romaji": "sansai",
+          "hint": "3 tuổi",
+          "example": "さんさいの こどもです。 (Một đứa trẻ ba tuổi.)"
+        },
+        {
+          "code": "vocab.gosai",
+          "ch": "ごさい",
+          "romaji": "gosai",
+          "hint": "5 tuổi",
+          "example": "おとうとは ごさいです。 (Em trai tôi 5 tuổi.)"
+        },
+        {
+          "code": "vocab.hassai",
+          "ch": "はっさい",
+          "romaji": "hassai",
+          "hint": "8 tuổi",
+          "example": "いとこは はっさいです。 (Em họ tôi 8 tuổi.)"
+        },
+        {
+          "code": "vocab.jussai",
+          "ch": "じゅっさい",
+          "romaji": "jussai",
+          "hint": "10 tuổi",
+          "example": "いぬは じゅっさいです。 (Con chó 10 tuổi.)"
+        },
+        {
+          "code": "vocab.hatachi",
+          "ch": "はたち",
+          "romaji": "hatachi",
+          "hint": "20 tuổi",
+          "example": "あねは はたちです。 (Chị tôi 20 tuổi.)"
+        },
+        {
+          "code": "vocab.nansai",
+          "ch": "なんさい",
+          "romaji": "nansai",
+          "hint": "Mấy tuổi?",
+          "example": "なんさいですか。 (Bạn bao nhiêu tuổi?)"
+        },
+        {
+          "code": "vocab.oikutsu",
+          "ch": "おいくつ",
+          "romaji": "oikutsu",
+          "hint": "Bao nhiêu tuổi (lịch sự)",
+          "example": "おいくつですか。 (Bạn bao nhiêu tuổi ạ?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-age.1",
+          "prompt": "Từ 「はっさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hassai",
+              "ch": "8 tuổi"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "3 tuổi"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "20 tuổi"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "Bao nhiêu tuổi (lịch sự)"
+            }
+          ],
+          "answer": "vocab.hassai",
+          "explain": "「はっさい」 (hassai) nghĩa là \"8 tuổi\". Ví dụ: いとこは はっさいです。 (Em họ tôi 8 tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.2",
+          "prompt": "Từ nào nghĩa là \"5 tuổi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gosai",
+              "ch": "ごさい"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "さんさい"
+            },
+            {
+              "code": "vocab.hassai",
+              "ch": "はっさい"
+            }
+          ],
+          "answer": "vocab.gosai",
+          "explain": "\"5 tuổi\" là 「ごさい」 (gosai). Ví dụ: おとうとは ごさいです。 (Em trai tôi 5 tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.3",
+          "prompt": "Từ nào nghĩa là \"Mấy tuổi?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.jussai",
+              "ch": "じゅっさい"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "なんさい"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "おいくつ"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "はたち"
+            }
+          ],
+          "answer": "vocab.nansai",
+          "explain": "\"Mấy tuổi?\" là 「なんさい」 (nansai). Ví dụ: なんさいですか。 (Bạn bao nhiêu tuổi?)"
+        },
+        {
+          "code": "q.vocab-age.4",
+          "prompt": "Từ 「はたち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hatachi",
+              "ch": "hatachi"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "oikutsu"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "nansai"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "sansai"
+            }
+          ],
+          "answer": "vocab.hatachi",
+          "explain": "「はたち」 đọc là \"hatachi\", nghĩa là 20 tuổi."
+        },
+        {
+          "code": "q.vocab-age.5",
+          "prompt": "Từ 「おいくつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sansai",
+              "ch": "3 tuổi"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "Bao nhiêu tuổi (lịch sự)"
+            },
+            {
+              "code": "vocab.hassai",
+              "ch": "8 tuổi"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "10 tuổi"
+            }
+          ],
+          "answer": "vocab.oikutsu",
+          "explain": "「おいくつ」 (oikutsu) nghĩa là \"Bao nhiêu tuổi (lịch sự)\". Ví dụ: おいくつですか。 (Bạn bao nhiêu tuổi ạ?)"
+        },
+        {
+          "code": "q.vocab-age.6",
+          "prompt": "Từ 「さんさい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nansai",
+              "ch": "nansai"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "sansai"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "hatachi"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "oikutsu"
+            }
+          ],
+          "answer": "vocab.sansai",
+          "explain": "「さんさい」 đọc là \"sansai\", nghĩa là 3 tuổi."
+        },
+        {
+          "code": "q.vocab-age.7",
+          "prompt": "Từ 「ごさい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nansai",
+              "ch": "nansai"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "issai"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "sansai"
+            },
+            {
+              "code": "vocab.gosai",
+              "ch": "gosai"
+            }
+          ],
+          "answer": "vocab.gosai",
+          "explain": "「ごさい」 đọc là \"gosai\", nghĩa là 5 tuổi."
+        },
+        {
+          "code": "q.vocab-age.8",
+          "prompt": "Từ 「いっさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.issai",
+              "ch": "1 tuổi"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "Mấy tuổi?"
+            },
+            {
+              "code": "vocab.gosai",
+              "ch": "5 tuổi"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "10 tuổi"
+            }
+          ],
+          "answer": "vocab.issai",
+          "explain": "「いっさい」 (issai) nghĩa là \"1 tuổi\". Ví dụ: いもうとは いっさいです。 (Em gái tôi 1 tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.9",
+          "prompt": "Từ 「じゅっさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gosai",
+              "ch": "5 tuổi"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "1 tuổi"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "10 tuổi"
+            },
+            {
+              "code": "vocab.hatachi",
+              "ch": "20 tuổi"
+            }
+          ],
+          "answer": "vocab.jussai",
+          "explain": "「じゅっさい」 (jussai) nghĩa là \"10 tuổi\". Ví dụ: いぬは じゅっさいです。 (Con chó 10 tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.10",
+          "prompt": "Từ nào nghĩa là \"1 tuổi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nansai",
+              "ch": "なんさい"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "おいくつ"
+            },
+            {
+              "code": "vocab.issai",
+              "ch": "いっさい"
+            },
+            {
+              "code": "vocab.gosai",
+              "ch": "ごさい"
+            }
+          ],
+          "answer": "vocab.issai",
+          "explain": "\"1 tuổi\" là 「いっさい」 (issai). Ví dụ: いもうとは いっさいです。 (Em gái tôi 1 tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.11",
+          "prompt": "Từ 「さんさい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gosai",
+              "ch": "5 tuổi"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "10 tuổi"
+            },
+            {
+              "code": "vocab.nansai",
+              "ch": "Mấy tuổi?"
+            },
+            {
+              "code": "vocab.sansai",
+              "ch": "3 tuổi"
+            }
+          ],
+          "answer": "vocab.sansai",
+          "explain": "「さんさい」 (sansai) nghĩa là \"3 tuổi\". Ví dụ: さんさいの こどもです。 (Một đứa trẻ ba tuổi.)"
+        },
+        {
+          "code": "q.vocab-age.12",
+          "prompt": "Từ nào nghĩa là \"8 tuổi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hatachi",
+              "ch": "はたち"
+            },
+            {
+              "code": "vocab.jussai",
+              "ch": "じゅっさい"
+            },
+            {
+              "code": "vocab.oikutsu",
+              "ch": "おいくつ"
+            },
+            {
+              "code": "vocab.hassai",
+              "ch": "はっさい"
+            }
+          ],
+          "answer": "vocab.hassai",
+          "explain": "\"8 tuổi\" là 「はっさい」 (hassai). Ví dụ: いとこは はっさいです。 (Em họ tôi 8 tuổi.)"
+        }
+      ]
+    }
+  ]
+}

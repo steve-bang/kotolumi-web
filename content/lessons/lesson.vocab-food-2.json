@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-food-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Món ăn và bữa ăn",
+  "title": "Món ăn Nhật",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Món ăn Nhật",
+      "note": "うどん và そば đều là mì: udon làm từ bột mì, soba làm từ kiều mạch. Hầu hết món Nhật thêm を ... たべます để nói \"ăn\".",
+      "chars": [
+        {
+          "code": "vocab.sushi",
+          "ch": "すし",
+          "romaji": "sushi",
+          "hint": "Sushi",
+          "example": "すしを たべます。 (Tôi ăn sushi.)"
+        },
+        {
+          "code": "vocab.misoshiru",
+          "ch": "みそしる",
+          "romaji": "misoshiru",
+          "hint": "Súp miso",
+          "example": "みそしるを のみます。 (Tôi uống súp miso.)"
+        },
+        {
+          "code": "vocab.onigiri",
+          "ch": "おにぎり",
+          "romaji": "onigiri",
+          "hint": "Cơm nắm",
+          "example": "おにぎりを つくります。 (Tôi làm cơm nắm.)"
+        },
+        {
+          "code": "vocab.sashimi",
+          "ch": "さしみ",
+          "romaji": "sashimi",
+          "hint": "Sashimi (cá sống thái lát)",
+          "example": "さしみは さかなです。 (Sashimi là cá.)"
+        },
+        {
+          "code": "vocab.tenpura",
+          "ch": "てんぷら",
+          "romaji": "tenpura",
+          "hint": "Tempura (đồ chiên giòn)",
+          "example": "てんぷらは おいしいです。 (Tempura ngon.)"
+        },
+        {
+          "code": "vocab.udon",
+          "ch": "うどん",
+          "romaji": "udon",
+          "hint": "Mì udon",
+          "example": "きょうは うどんです。 (Hôm nay là món udon.)"
+        },
+        {
+          "code": "vocab.soba",
+          "ch": "そば",
+          "romaji": "soba",
+          "hint": "Mì soba",
+          "example": "ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.)"
+        },
+        {
+          "code": "vocab.karee",
+          "ch": "カレー",
+          "romaji": "karee",
+          "hint": "Cà ri",
+          "example": "カレーが すきです。 (Tôi thích cà ri.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-food-2.1",
+          "prompt": "Từ nào nghĩa là \"Sashimi (cá sống thái lát)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tenpura",
+              "ch": "てんぷら"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "おにぎり"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "みそしる"
+            }
+          ],
+          "answer": "vocab.sashimi",
+          "explain": "\"Sashimi (cá sống thái lát)\" là 「さしみ」 (sashimi). Ví dụ: さしみは さかなです。 (Sashimi là cá.)"
+        },
+        {
+          "code": "q.vocab-food-2.2",
+          "prompt": "Từ 「さしみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sashimi",
+              "ch": "Sashimi (cá sống thái lát)"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "Mì soba"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "Sushi"
+            }
+          ],
+          "answer": "vocab.sashimi",
+          "explain": "「さしみ」 (sashimi) nghĩa là \"Sashimi (cá sống thái lát)\". Ví dụ: さしみは さかなです。 (Sashimi là cá.)"
+        },
+        {
+          "code": "q.vocab-food-2.3",
+          "prompt": "Từ 「みそしる」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sashimi",
+              "ch": "Sashimi (cá sống thái lát)"
+            },
+            {
+              "code": "vocab.udon",
+              "ch": "Mì udon"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "Súp miso"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "Sushi"
+            }
+          ],
+          "answer": "vocab.misoshiru",
+          "explain": "「みそしる」 (misoshiru) nghĩa là \"Súp miso\". Ví dụ: みそしるを のみます。 (Tôi uống súp miso.)"
+        },
+        {
+          "code": "q.vocab-food-2.4",
+          "prompt": "Từ nào nghĩa là \"Sushi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sushi",
+              "ch": "すし"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "そば"
+            },
+            {
+              "code": "vocab.udon",
+              "ch": "うどん"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "カレー"
+            }
+          ],
+          "answer": "vocab.sushi",
+          "explain": "\"Sushi\" là 「すし」 (sushi). Ví dụ: すしを たべます。 (Tôi ăn sushi.)"
+        },
+        {
+          "code": "q.vocab-food-2.5",
+          "prompt": "Từ 「カレー」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sushi",
+              "ch": "Sushi"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "Mì soba"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "Cà ri"
+            }
+          ],
+          "answer": "vocab.karee",
+          "explain": "「カレー」 (karee) nghĩa là \"Cà ri\". Ví dụ: カレーが すきです。 (Tôi thích cà ri.)"
+        },
+        {
+          "code": "q.vocab-food-2.6",
+          "prompt": "Từ 「てんぷら」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.soba",
+              "ch": "Mì soba"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "Súp miso"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "Cà ri"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "Tempura (đồ chiên giòn)"
+            }
+          ],
+          "answer": "vocab.tenpura",
+          "explain": "「てんぷら」 (tenpura) nghĩa là \"Tempura (đồ chiên giòn)\". Ví dụ: てんぷらは おいしいです。 (Tempura ngon.)"
+        },
+        {
+          "code": "q.vocab-food-2.7",
+          "prompt": "Từ 「すし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.onigiri",
+              "ch": "Cơm nắm"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "Sushi"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "Súp miso"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "Tempura (đồ chiên giòn)"
+            }
+          ],
+          "answer": "vocab.sushi",
+          "explain": "「すし」 (sushi) nghĩa là \"Sushi\". Ví dụ: すしを たべます。 (Tôi ăn sushi.)"
+        },
+        {
+          "code": "q.vocab-food-2.8",
+          "prompt": "Từ 「うどん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.misoshiru",
+              "ch": "misoshiru"
+            },
+            {
+              "code": "vocab.udon",
+              "ch": "udon"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "tenpura"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "soba"
+            }
+          ],
+          "answer": "vocab.udon",
+          "explain": "「うどん」 đọc là \"udon\", nghĩa là mì udon."
+        },
+        {
+          "code": "q.vocab-food-2.9",
+          "prompt": "Từ 「おにぎり」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.soba",
+              "ch": "soba"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "onigiri"
+            },
+            {
+              "code": "vocab.karee",
+              "ch": "karee"
+            },
+            {
+              "code": "vocab.tenpura",
+              "ch": "tenpura"
+            }
+          ],
+          "answer": "vocab.onigiri",
+          "explain": "「おにぎり」 đọc là \"onigiri\", nghĩa là cơm nắm."
+        },
+        {
+          "code": "q.vocab-food-2.10",
+          "prompt": "Từ 「みそしる」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.tenpura",
+              "ch": "tenpura"
+            },
+            {
+              "code": "vocab.udon",
+              "ch": "udon"
+            },
+            {
+              "code": "vocab.sushi",
+              "ch": "sushi"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "misoshiru"
+            }
+          ],
+          "answer": "vocab.misoshiru",
+          "explain": "「みそしる」 đọc là \"misoshiru\", nghĩa là súp miso."
+        },
+        {
+          "code": "q.vocab-food-2.11",
+          "prompt": "Từ nào nghĩa là \"Cơm nắm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tenpura",
+              "ch": "てんぷら"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "おにぎり"
+            },
+            {
+              "code": "vocab.soba",
+              "ch": "そば"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            }
+          ],
+          "answer": "vocab.onigiri",
+          "explain": "\"Cơm nắm\" là 「おにぎり」 (onigiri). Ví dụ: おにぎりを つくります。 (Tôi làm cơm nắm.)"
+        },
+        {
+          "code": "q.vocab-food-2.12",
+          "prompt": "Từ nào nghĩa là \"Mì soba\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.soba",
+              "ch": "そば"
+            },
+            {
+              "code": "vocab.onigiri",
+              "ch": "おにぎり"
+            },
+            {
+              "code": "vocab.misoshiru",
+              "ch": "みそしる"
+            },
+            {
+              "code": "vocab.sashimi",
+              "ch": "さしみ"
+            }
+          ],
+          "answer": "vocab.soba",
+          "explain": "\"Mì soba\" là 「そば」 (soba). Ví dụ: ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.)"
+        }
+      ]
+    }
+  ]
+}

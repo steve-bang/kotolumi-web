@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-14",
+  "itemKind": "word",
+  "unit": "Từ vựng · Sở thích",
+  "title": "Ôn tập: sở thích",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-14.1",
+          "prompt": "Từ 「さんぽ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shumi",
+              "ch": "shumi"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "terebi"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "sanpo"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "supootsu"
+            }
+          ],
+          "answer": "vocab.sanpo",
+          "explain": "「さんぽ」 đọc là \"sanpo\", nghĩa là đi dạo."
+        },
+        {
+          "code": "q.vocab-review-14.2",
+          "prompt": "Từ 「テニス」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.dokusho",
+              "ch": "dokusho"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "gitaa"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "terebi"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "tenisu"
+            }
+          ],
+          "answer": "vocab.tenisu",
+          "explain": "「テニス」 đọc là \"tenisu\", nghĩa là quần vợt (tennis)."
+        },
+        {
+          "code": "q.vocab-review-14.3",
+          "prompt": "Từ nào nghĩa là \"Đàn guitar\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.undou",
+              "ch": "うんどう"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "ギター"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "おんがく"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "テニス"
+            }
+          ],
+          "answer": "vocab.gitaa",
+          "explain": "\"Đàn guitar\" là 「ギター」 (gitaa). Ví dụ: ギターを ひきます。 (Tôi chơi guitar.)"
+        },
+        {
+          "code": "q.vocab-review-14.4",
+          "prompt": "Từ nào nghĩa là \"Thể thao\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "うんどう"
+            },
+            {
+              "code": "vocab.gitaa",
+              "ch": "ギター"
+            }
+          ],
+          "answer": "vocab.supootsu",
+          "explain": "\"Thể thao\" là 「スポーツ」 (supootsu). Ví dụ: スポーツが すきです。 (Tôi thích thể thao.)"
+        },
+        {
+          "code": "q.vocab-review-14.5",
+          "prompt": "Từ 「うんどう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "Du lịch"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "Quần vợt (tennis)"
+            },
+            {
+              "code": "vocab.undou",
+              "ch": "Vận động, tập thể dục"
+            }
+          ],
+          "answer": "vocab.undou",
+          "explain": "「うんどう」 (undou) nghĩa là \"Vận động, tập thể dục\". Ví dụ: まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)"
+        },
+        {
+          "code": "q.vocab-review-14.6",
+          "prompt": "Từ 「しゃしん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yakyuu",
+              "ch": "yakyuu"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "shashin"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "ryokou"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "piano"
+            }
+          ],
+          "answer": "vocab.shashin",
+          "explain": "「しゃしん」 đọc là \"shashin\", nghĩa là ảnh, bức ảnh."
+        },
+        {
+          "code": "q.vocab-review-14.7",
+          "prompt": "Từ nào nghĩa là \"Đàn piano\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "おんがく"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            },
+            {
+              "code": "vocab.piano",
+              "ch": "ピアノ"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            }
+          ],
+          "answer": "vocab.piano",
+          "explain": "\"Đàn piano\" là 「ピアノ」 (piano). Ví dụ: ピアノが じょうずです。 (Tôi chơi piano giỏi.)"
+        },
+        {
+          "code": "q.vocab-review-14.8",
+          "prompt": "Từ 「おんがく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.tenisu",
+              "ch": "Quần vợt (tennis)"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            },
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            }
+          ],
+          "answer": "vocab.ongaku",
+          "explain": "「おんがく」 (ongaku) nghĩa là \"Âm nhạc\". Ví dụ: おんがくを ききます。 (Tôi nghe nhạc.)"
+        },
+        {
+          "code": "q.vocab-review-14.9",
+          "prompt": "Từ nào nghĩa là \"Trò chơi, game\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.terebi",
+              "ch": "テレビ"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "ゲーム"
+            },
+            {
+              "code": "vocab.uta",
+              "ch": "うた"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            }
+          ],
+          "answer": "vocab.geemu",
+          "explain": "\"Trò chơi, game\" là 「ゲーム」 (geemu). Ví dụ: ゲームを します。 (Tôi chơi game.)"
+        },
+        {
+          "code": "q.vocab-review-14.10",
+          "prompt": "Từ 「りょうり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "Thể thao"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "Đọc sách"
+            }
+          ],
+          "answer": "vocab.ryouri",
+          "explain": "「りょうり」 (ryouri) nghĩa là \"Món ăn; việc nấu ăn\". Ví dụ: りょうりが すきです。 (Tôi thích nấu ăn.)"
+        },
+        {
+          "code": "q.vocab-review-14.11",
+          "prompt": "Từ nào nghĩa là \"Bóng chày\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.geemu",
+              "ch": "ゲーム"
+            },
+            {
+              "code": "vocab.yakyuu",
+              "ch": "やきゅう"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "しゅみ"
+            },
+            {
+              "code": "vocab.sanpo",
+              "ch": "さんぽ"
+            }
+          ],
+          "answer": "vocab.yakyuu",
+          "explain": "\"Bóng chày\" là 「やきゅう」 (yakyuu). Ví dụ: やきゅうを みます。 (Tôi xem bóng chày.)"
+        },
+        {
+          "code": "q.vocab-review-14.12",
+          "prompt": "Từ 「うた」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.uta",
+              "ch": "Bài hát"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "Ti vi"
+            }
+          ],
+          "answer": "vocab.uta",
+          "explain": "「うた」 (uta) nghĩa là \"Bài hát\". Ví dụ: うたが すきです。 (Tôi thích bài hát.)"
+        },
+        {
+          "code": "q.vocab-review-14.13",
+          "prompt": "Từ nào nghĩa là \"Ti vi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "おんがく"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "どくしょ"
+            },
+            {
+              "code": "vocab.terebi",
+              "ch": "テレビ"
+            }
+          ],
+          "answer": "vocab.terebi",
+          "explain": "\"Ti vi\" là 「テレビ」 (terebi). Ví dụ: テレビを みます。 (Tôi xem ti vi.)"
+        },
+        {
+          "code": "q.vocab-review-14.14",
+          "prompt": "Từ 「どくしょ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ongaku",
+              "ch": "Âm nhạc"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.dokusho",
+              "ch": "Đọc sách"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "Ảnh, bức ảnh"
+            }
+          ],
+          "answer": "vocab.dokusho",
+          "explain": "「どくしょ」 (dokusho) nghĩa là \"Đọc sách\". Ví dụ: どくしょは たのしいです。 (Đọc sách vui.)"
+        },
+        {
+          "code": "q.vocab-review-14.15",
+          "prompt": "Từ nào nghĩa là \"Du lịch\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.uta",
+              "ch": "うた"
+            },
+            {
+              "code": "vocab.ryokou",
+              "ch": "りょこう"
+            },
+            {
+              "code": "vocab.ryouri",
+              "ch": "りょうり"
+            },
+            {
+              "code": "vocab.supootsu",
+              "ch": "スポーツ"
+            }
+          ],
+          "answer": "vocab.ryokou",
+          "explain": "\"Du lịch\" là 「りょこう」 (ryokou). Ví dụ: りょこうに いきます。 (Tôi đi du lịch.)"
+        },
+        {
+          "code": "q.vocab-review-14.16",
+          "prompt": "Từ 「しゅみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ryouri",
+              "ch": "Món ăn; việc nấu ăn"
+            },
+            {
+              "code": "vocab.geemu",
+              "ch": "Trò chơi, game"
+            },
+            {
+              "code": "vocab.shumi",
+              "ch": "Sở thích"
+            },
+            {
+              "code": "vocab.shashin",
+              "ch": "Ảnh, bức ảnh"
+            }
+          ],
+          "answer": "vocab.shumi",
+          "explain": "「しゅみ」 (shumi) nghĩa là \"Sở thích\". Ví dụ: しゅみは おんがくです。 (Sở thích của tôi là âm nhạc.)"
+        }
+      ]
+    }
+  ]
+}

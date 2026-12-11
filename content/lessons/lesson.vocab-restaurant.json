@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-restaurant",
+  "itemKind": "word",
+  "unit": "Từ vựng · Món ăn và bữa ăn",
+  "title": "Ở nhà hàng",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Ở nhà hàng",
+      "note": "Hai câu hữu ích ở quán: メニューを ください (cho tôi thực đơn) và ちゅうもんを おねがいします (cho tôi gọi món).",
+      "chars": [
+        {
+          "code": "vocab.resutoran",
+          "ch": "レストラン",
+          "romaji": "resutoran",
+          "hint": "Nhà hàng",
+          "example": "レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.)"
+        },
+        {
+          "code": "vocab.kissaten",
+          "ch": "きっさてん",
+          "romaji": "kissaten",
+          "hint": "Quán cà phê (kiểu Nhật)",
+          "example": "きっさてんで コーヒーを のみます。 (Tôi uống cà phê ở quán.)"
+        },
+        {
+          "code": "vocab.menyuu",
+          "ch": "メニュー",
+          "romaji": "menyuu",
+          "hint": "Thực đơn",
+          "example": "メニューを ください。 (Cho tôi thực đơn.)"
+        },
+        {
+          "code": "vocab.chuumon",
+          "ch": "ちゅうもん",
+          "romaji": "chuumon",
+          "hint": "Gọi món; đặt hàng",
+          "example": "ちゅうもんを おねがいします。 (Cho tôi gọi món.)"
+        },
+        {
+          "code": "vocab.tabemono",
+          "ch": "たべもの",
+          "romaji": "tabemono",
+          "hint": "Đồ ăn",
+          "example": "たべものは なにが すきですか。 (Bạn thích đồ ăn gì?)"
+        },
+        {
+          "code": "vocab.nomimono",
+          "ch": "のみもの",
+          "romaji": "nomimono",
+          "hint": "Đồ uống",
+          "example": "のみものは おちゃです。 (Đồ uống là trà.)"
+        },
+        {
+          "code": "vocab.obentou",
+          "ch": "おべんとう",
+          "romaji": "obentou",
+          "hint": "Cơm hộp",
+          "example": "おべんとうを つくります。 (Tôi làm cơm hộp.)"
+        },
+        {
+          "code": "vocab.ranchi",
+          "ch": "ランチ",
+          "romaji": "ranchi",
+          "hint": "Bữa trưa (suất ăn)",
+          "example": "ランチは せんえんです。 (Suất trưa giá 1000 yên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-restaurant.1",
+          "prompt": "Từ 「レストラン」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nomimono",
+              "ch": "Đồ uống"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "Nhà hàng"
+            },
+            {
+              "code": "vocab.chuumon",
+              "ch": "Gọi món; đặt hàng"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "Quán cà phê (kiểu Nhật)"
+            }
+          ],
+          "answer": "vocab.resutoran",
+          "explain": "「レストラン」 (resutoran) nghĩa là \"Nhà hàng\". Ví dụ: レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.)"
+        },
+        {
+          "code": "q.vocab-restaurant.2",
+          "prompt": "Từ nào nghĩa là \"Gọi món; đặt hàng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.chuumon",
+              "ch": "ちゅうもん"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "おべんとう"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "ランチ"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "のみもの"
+            }
+          ],
+          "answer": "vocab.chuumon",
+          "explain": "\"Gọi món; đặt hàng\" là 「ちゅうもん」 (chuumon). Ví dụ: ちゅうもんを おねがいします。 (Cho tôi gọi món.)"
+        },
+        {
+          "code": "q.vocab-restaurant.3",
+          "prompt": "Từ 「ちゅうもん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chuumon",
+              "ch": "Gọi món; đặt hàng"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "Quán cà phê (kiểu Nhật)"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "Cơm hộp"
+            }
+          ],
+          "answer": "vocab.chuumon",
+          "explain": "「ちゅうもん」 (chuumon) nghĩa là \"Gọi món; đặt hàng\". Ví dụ: ちゅうもんを おねがいします。 (Cho tôi gọi món.)"
+        },
+        {
+          "code": "q.vocab-restaurant.4",
+          "prompt": "Từ 「たべもの」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.menyuu",
+              "ch": "Thực đơn"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "Bữa trưa (suất ăn)"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.chuumon",
+              "ch": "Gọi món; đặt hàng"
+            }
+          ],
+          "answer": "vocab.tabemono",
+          "explain": "「たべもの」 (tabemono) nghĩa là \"Đồ ăn\". Ví dụ: たべものは なにが すきですか。 (Bạn thích đồ ăn gì?)"
+        },
+        {
+          "code": "q.vocab-restaurant.5",
+          "prompt": "Từ nào nghĩa là \"Thực đơn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kissaten",
+              "ch": "きっさてん"
+            },
+            {
+              "code": "vocab.menyuu",
+              "ch": "メニュー"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "のみもの"
+            },
+            {
+              "code": "vocab.chuumon",
+              "ch": "ちゅうもん"
+            }
+          ],
+          "answer": "vocab.menyuu",
+          "explain": "\"Thực đơn\" là 「メニュー」 (menyuu). Ví dụ: メニューを ください。 (Cho tôi thực đơn.)"
+        },
+        {
+          "code": "q.vocab-restaurant.6",
+          "prompt": "Từ nào nghĩa là \"Cơm hộp\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "おべんとう"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "のみもの"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "ランチ"
+            }
+          ],
+          "answer": "vocab.obentou",
+          "explain": "\"Cơm hộp\" là 「おべんとう」 (obentou). Ví dụ: おべんとうを つくります。 (Tôi làm cơm hộp.)"
+        },
+        {
+          "code": "q.vocab-restaurant.7",
+          "prompt": "Từ 「きっさてん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nomimono",
+              "ch": "nomimono"
+            },
+            {
+              "code": "vocab.menyuu",
+              "ch": "menyuu"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "kissaten"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "tabemono"
+            }
+          ],
+          "answer": "vocab.kissaten",
+          "explain": "「きっさてん」 đọc là \"kissaten\", nghĩa là quán cà phê (kiểu Nhật)."
+        },
+        {
+          "code": "q.vocab-restaurant.8",
+          "prompt": "Từ 「きっさてん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.menyuu",
+              "ch": "Thực đơn"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "Đồ ăn"
+            },
+            {
+              "code": "vocab.kissaten",
+              "ch": "Quán cà phê (kiểu Nhật)"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "Đồ uống"
+            }
+          ],
+          "answer": "vocab.kissaten",
+          "explain": "「きっさてん」 (kissaten) nghĩa là \"Quán cà phê (kiểu Nhật)\". Ví dụ: きっさてんで コーヒーを のみます。 (Tôi uống cà phê ở quán.)"
+        },
+        {
+          "code": "q.vocab-restaurant.9",
+          "prompt": "Từ nào nghĩa là \"Nhà hàng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tabemono",
+              "ch": "たべもの"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "のみもの"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "レストラン"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "ランチ"
+            }
+          ],
+          "answer": "vocab.resutoran",
+          "explain": "\"Nhà hàng\" là 「レストラン」 (resutoran). Ví dụ: レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.)"
+        },
+        {
+          "code": "q.vocab-restaurant.10",
+          "prompt": "Từ 「のみもの」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.menyuu",
+              "ch": "menyuu"
+            },
+            {
+              "code": "vocab.tabemono",
+              "ch": "tabemono"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "obentou"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "nomimono"
+            }
+          ],
+          "answer": "vocab.nomimono",
+          "explain": "「のみもの」 đọc là \"nomimono\", nghĩa là đồ uống."
+        },
+        {
+          "code": "q.vocab-restaurant.11",
+          "prompt": "Từ 「ランチ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.resutoran",
+              "ch": "Nhà hàng"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "Cơm hộp"
+            },
+            {
+              "code": "vocab.ranchi",
+              "ch": "Bữa trưa (suất ăn)"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "Đồ uống"
+            }
+          ],
+          "answer": "vocab.ranchi",
+          "explain": "「ランチ」 (ranchi) nghĩa là \"Bữa trưa (suất ăn)\". Ví dụ: ランチは せんえんです。 (Suất trưa giá 1000 yên.)"
+        },
+        {
+          "code": "q.vocab-restaurant.12",
+          "prompt": "Từ 「メニュー」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.menyuu",
+              "ch": "menyuu"
+            },
+            {
+              "code": "vocab.obentou",
+              "ch": "obentou"
+            },
+            {
+              "code": "vocab.resutoran",
+              "ch": "resutoran"
+            },
+            {
+              "code": "vocab.nomimono",
+              "ch": "nomimono"
+            }
+          ],
+          "answer": "vocab.menyuu",
+          "explain": "「メニュー」 đọc là \"menyuu\", nghĩa là thực đơn."
+        }
+      ]
+    }
+  ]
+}

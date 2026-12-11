@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-country",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thành phố và đất nước",
+  "title": "Các nước",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Các nước",
+      "note": "Tên nhiều nước viết bằng katakana. にほん (Nhật Bản) cũng có thể đọc là にっぽん.",
+      "chars": [
+        {
+          "code": "vocab.nihon",
+          "ch": "にほん",
+          "romaji": "nihon",
+          "hint": "Nhật Bản",
+          "example": "にほんへ いきます。 (Tôi đi Nhật Bản.)"
+        },
+        {
+          "code": "vocab.betonamu",
+          "ch": "ベトナム",
+          "romaji": "betonamu",
+          "hint": "Việt Nam",
+          "example": "わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.)"
+        },
+        {
+          "code": "vocab.amerika",
+          "ch": "アメリカ",
+          "romaji": "amerika",
+          "hint": "Mỹ",
+          "example": "アメリカは おおきい くにです。 (Mỹ là một nước lớn.)"
+        },
+        {
+          "code": "vocab.chuugoku",
+          "ch": "ちゅうごく",
+          "romaji": "chuugoku",
+          "hint": "Trung Quốc",
+          "example": "ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+        },
+        {
+          "code": "vocab.kankoku",
+          "ch": "かんこく",
+          "romaji": "kankoku",
+          "hint": "Hàn Quốc",
+          "example": "かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.)"
+        },
+        {
+          "code": "vocab.furansu",
+          "ch": "フランス",
+          "romaji": "furansu",
+          "hint": "Pháp",
+          "example": "フランスの パンは おいしいです。 (Bánh mì Pháp ngon.)"
+        },
+        {
+          "code": "vocab.igirisu",
+          "ch": "イギリス",
+          "romaji": "igirisu",
+          "hint": "Anh",
+          "example": "イギリスへ いきます。 (Tôi đi Anh.)"
+        },
+        {
+          "code": "vocab.kuni",
+          "ch": "くに",
+          "romaji": "kuni",
+          "hint": "Đất nước; quê hương",
+          "example": "くにへ かえります。 (Tôi về nước.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-country.1",
+          "prompt": "Từ 「ベトナム」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "Đất nước; quê hương"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "Việt Nam"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "Mỹ"
+            }
+          ],
+          "answer": "vocab.betonamu",
+          "explain": "「ベトナム」 (betonamu) nghĩa là \"Việt Nam\". Ví dụ: わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.)"
+        },
+        {
+          "code": "q.vocab-country.2",
+          "prompt": "Từ 「かんこく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.chuugoku",
+              "ch": "Trung Quốc"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "Mỹ"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "Hàn Quốc"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "Đất nước; quê hương"
+            }
+          ],
+          "answer": "vocab.kankoku",
+          "explain": "「かんこく」 (kankoku) nghĩa là \"Hàn Quốc\". Ví dụ: かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.)"
+        },
+        {
+          "code": "q.vocab-country.3",
+          "prompt": "Từ nào nghĩa là \"Anh\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.igirisu",
+              "ch": "イギリス"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "くに"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "にほん"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "かんこく"
+            }
+          ],
+          "answer": "vocab.igirisu",
+          "explain": "\"Anh\" là 「イギリス」 (igirisu). Ví dụ: イギリスへ いきます。 (Tôi đi Anh.)"
+        },
+        {
+          "code": "q.vocab-country.4",
+          "prompt": "Từ 「アメリカ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kankoku",
+              "ch": "kankoku"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "amerika"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "igirisu"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "nihon"
+            }
+          ],
+          "answer": "vocab.amerika",
+          "explain": "「アメリカ」 đọc là \"amerika\", nghĩa là mỹ."
+        },
+        {
+          "code": "q.vocab-country.5",
+          "prompt": "Từ 「くに」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.betonamu",
+              "ch": "Việt Nam"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "Trung Quốc"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "Anh"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "Đất nước; quê hương"
+            }
+          ],
+          "answer": "vocab.kuni",
+          "explain": "「くに」 (kuni) nghĩa là \"Đất nước; quê hương\". Ví dụ: くにへ かえります。 (Tôi về nước.)"
+        },
+        {
+          "code": "q.vocab-country.6",
+          "prompt": "Từ 「ベトナム」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kuni",
+              "ch": "kuni"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "chuugoku"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "betonamu"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "amerika"
+            }
+          ],
+          "answer": "vocab.betonamu",
+          "explain": "「ベトナム」 đọc là \"betonamu\", nghĩa là việt Nam."
+        },
+        {
+          "code": "q.vocab-country.7",
+          "prompt": "Từ 「ちゅうごく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.igirisu",
+              "ch": "Anh"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "Trung Quốc"
+            },
+            {
+              "code": "vocab.furansu",
+              "ch": "Pháp"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            }
+          ],
+          "answer": "vocab.chuugoku",
+          "explain": "「ちゅうごく」 (chuugoku) nghĩa là \"Trung Quốc\". Ví dụ: ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+        },
+        {
+          "code": "q.vocab-country.8",
+          "prompt": "Từ 「フランス」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.amerika",
+              "ch": "amerika"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "igirisu"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "nihon"
+            },
+            {
+              "code": "vocab.furansu",
+              "ch": "furansu"
+            }
+          ],
+          "answer": "vocab.furansu",
+          "explain": "「フランス」 đọc là \"furansu\", nghĩa là pháp."
+        },
+        {
+          "code": "q.vocab-country.9",
+          "prompt": "Từ nào nghĩa là \"Nhật Bản\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.amerika",
+              "ch": "アメリカ"
+            },
+            {
+              "code": "vocab.furansu",
+              "ch": "フランス"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            },
+            {
+              "code": "vocab.nihon",
+              "ch": "にほん"
+            }
+          ],
+          "answer": "vocab.nihon",
+          "explain": "\"Nhật Bản\" là 「にほん」 (nihon). Ví dụ: にほんへ いきます。 (Tôi đi Nhật Bản.)"
+        },
+        {
+          "code": "q.vocab-country.10",
+          "prompt": "Từ nào nghĩa là \"Trung Quốc\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nihon",
+              "ch": "にほん"
+            },
+            {
+              "code": "vocab.furansu",
+              "ch": "フランス"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            },
+            {
+              "code": "vocab.betonamu",
+              "ch": "ベトナム"
+            }
+          ],
+          "answer": "vocab.chuugoku",
+          "explain": "\"Trung Quốc\" là 「ちゅうごく」 (chuugoku). Ví dụ: ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+        },
+        {
+          "code": "q.vocab-country.11",
+          "prompt": "Từ nào nghĩa là \"Mỹ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kuni",
+              "ch": "くに"
+            },
+            {
+              "code": "vocab.amerika",
+              "ch": "アメリカ"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "イギリス"
+            },
+            {
+              "code": "vocab.chuugoku",
+              "ch": "ちゅうごく"
+            }
+          ],
+          "answer": "vocab.amerika",
+          "explain": "\"Mỹ\" là 「アメリカ」 (amerika). Ví dụ: アメリカは おおきい くにです。 (Mỹ là một nước lớn.)"
+        },
+        {
+          "code": "q.vocab-country.12",
+          "prompt": "Từ 「にほん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nihon",
+              "ch": "Nhật Bản"
+            },
+            {
+              "code": "vocab.igirisu",
+              "ch": "Anh"
+            },
+            {
+              "code": "vocab.kuni",
+              "ch": "Đất nước; quê hương"
+            },
+            {
+              "code": "vocab.kankoku",
+              "ch": "Hàn Quốc"
+            }
+          ],
+          "answer": "vocab.nihon",
+          "explain": "「にほん」 (nihon) nghĩa là \"Nhật Bản\". Ví dụ: にほんへ いきます。 (Tôi đi Nhật Bản.)"
+        }
+      ]
+    }
+  ]
+}

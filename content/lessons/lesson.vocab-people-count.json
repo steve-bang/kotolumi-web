@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-people-count",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đếm số lượng",
+  "title": "Đếm người",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Đếm người",
+      "note": "Một người là ひとり và hai người là ふたり (đặc biệt). Từ ba người trở đi: số + にん. Bốn người là よにん (không đọc よんにん).",
+      "chars": [
+        {
+          "code": "vocab.hitori",
+          "ch": "ひとり",
+          "romaji": "hitori",
+          "hint": "1 người",
+          "example": "ひとりで いきます。 (Tôi đi một mình.)"
+        },
+        {
+          "code": "vocab.futari",
+          "ch": "ふたり",
+          "romaji": "futari",
+          "hint": "2 người",
+          "example": "ふたりで たべます。 (Hai người cùng ăn.)"
+        },
+        {
+          "code": "vocab.sannin",
+          "ch": "さんにん",
+          "romaji": "sannin",
+          "hint": "3 người",
+          "example": "さんにんで あそびます。 (Ba người cùng chơi.)"
+        },
+        {
+          "code": "vocab.yonin",
+          "ch": "よにん",
+          "romaji": "yonin",
+          "hint": "4 người",
+          "example": "かぞくは よにんです。 (Gia đình tôi có bốn người.)"
+        },
+        {
+          "code": "vocab.gonin",
+          "ch": "ごにん",
+          "romaji": "gonin",
+          "hint": "5 người",
+          "example": "クラスに ごにん います。 (Trong lớp có năm người.)"
+        },
+        {
+          "code": "vocab.rokunin",
+          "ch": "ろくにん",
+          "romaji": "rokunin",
+          "hint": "6 người",
+          "example": "ろくにん います。 (Có sáu người.)"
+        },
+        {
+          "code": "vocab.nannin",
+          "ch": "なんにん",
+          "romaji": "nannin",
+          "hint": "Mấy người?",
+          "example": "なんにんですか。 (Mấy người vậy?)"
+        },
+        {
+          "code": "vocab.minna",
+          "ch": "みんな",
+          "romaji": "minna",
+          "hint": "Mọi người",
+          "example": "みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-people-count.1",
+          "prompt": "Từ nào nghĩa là \"3 người\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.minna",
+              "ch": "みんな"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "ふたり"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "さんにん"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "よにん"
+            }
+          ],
+          "answer": "vocab.sannin",
+          "explain": "\"3 người\" là 「さんにん」 (sannin). Ví dụ: さんにんで あそびます。 (Ba người cùng chơi.)"
+        },
+        {
+          "code": "q.vocab-people-count.2",
+          "prompt": "Từ nào nghĩa là \"4 người\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yonin",
+              "ch": "よにん"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "ろくにん"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "さんにん"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "みんな"
+            }
+          ],
+          "answer": "vocab.yonin",
+          "explain": "\"4 người\" là 「よにん」 (yonin). Ví dụ: かぞくは よにんです。 (Gia đình tôi có bốn người.)"
+        },
+        {
+          "code": "q.vocab-people-count.3",
+          "prompt": "Từ nào nghĩa là \"1 người\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "なんにん"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "よにん"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "ふたり"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "ひとり"
+            }
+          ],
+          "answer": "vocab.hitori",
+          "explain": "\"1 người\" là 「ひとり」 (hitori). Ví dụ: ひとりで いきます。 (Tôi đi một mình.)"
+        },
+        {
+          "code": "q.vocab-people-count.4",
+          "prompt": "Từ 「ふたり」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.minna",
+              "ch": "minna"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "yonin"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "futari"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "hitori"
+            }
+          ],
+          "answer": "vocab.futari",
+          "explain": "「ふたり」 đọc là \"futari\", nghĩa là 2 người."
+        },
+        {
+          "code": "q.vocab-people-count.5",
+          "prompt": "Từ 「ひとり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hitori",
+              "ch": "1 người"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "4 người"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "6 người"
+            },
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            }
+          ],
+          "answer": "vocab.hitori",
+          "explain": "「ひとり」 (hitori) nghĩa là \"1 người\". Ví dụ: ひとりで いきます。 (Tôi đi một mình.)"
+        },
+        {
+          "code": "q.vocab-people-count.6",
+          "prompt": "Từ 「よにん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.rokunin",
+              "ch": "6 người"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "4 người"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "1 người"
+            }
+          ],
+          "answer": "vocab.yonin",
+          "explain": "「よにん」 (yonin) nghĩa là \"4 người\". Ví dụ: かぞくは よにんです。 (Gia đình tôi có bốn người.)"
+        },
+        {
+          "code": "q.vocab-people-count.7",
+          "prompt": "Từ 「ふたり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "2 người"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "1 người"
+            }
+          ],
+          "answer": "vocab.futari",
+          "explain": "「ふたり」 (futari) nghĩa là \"2 người\". Ví dụ: ふたりで たべます。 (Hai người cùng ăn.)"
+        },
+        {
+          "code": "q.vocab-people-count.8",
+          "prompt": "Từ 「ごにん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            },
+            {
+              "code": "vocab.yonin",
+              "ch": "4 người"
+            },
+            {
+              "code": "vocab.futari",
+              "ch": "2 người"
+            },
+            {
+              "code": "vocab.gonin",
+              "ch": "5 người"
+            }
+          ],
+          "answer": "vocab.gonin",
+          "explain": "「ごにん」 (gonin) nghĩa là \"5 người\". Ví dụ: クラスに ごにん います。 (Trong lớp có năm người.)"
+        },
+        {
+          "code": "q.vocab-people-count.9",
+          "prompt": "Từ 「さんにん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "nannin"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "sannin"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "hitori"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "rokunin"
+            }
+          ],
+          "answer": "vocab.sannin",
+          "explain": "「さんにん」 đọc là \"sannin\", nghĩa là 3 người."
+        },
+        {
+          "code": "q.vocab-people-count.10",
+          "prompt": "Từ 「みんな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.rokunin",
+              "ch": "6 người"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "Mọi người"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "3 người"
+            },
+            {
+              "code": "vocab.nannin",
+              "ch": "Mấy người?"
+            }
+          ],
+          "answer": "vocab.minna",
+          "explain": "「みんな」 (minna) nghĩa là \"Mọi người\". Ví dụ: みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)"
+        },
+        {
+          "code": "q.vocab-people-count.11",
+          "prompt": "Từ nào nghĩa là \"Mấy người?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nannin",
+              "ch": "なんにん"
+            },
+            {
+              "code": "vocab.minna",
+              "ch": "みんな"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "さんにん"
+            },
+            {
+              "code": "vocab.hitori",
+              "ch": "ひとり"
+            }
+          ],
+          "answer": "vocab.nannin",
+          "explain": "\"Mấy người?\" là 「なんにん」 (nannin). Ví dụ: なんにんですか。 (Mấy người vậy?)"
+        },
+        {
+          "code": "q.vocab-people-count.12",
+          "prompt": "Từ 「ろくにん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hitori",
+              "ch": "hitori"
+            },
+            {
+              "code": "vocab.gonin",
+              "ch": "gonin"
+            },
+            {
+              "code": "vocab.rokunin",
+              "ch": "rokunin"
+            },
+            {
+              "code": "vocab.sannin",
+              "ch": "sannin"
+            }
+          ],
+          "answer": "vocab.rokunin",
+          "explain": "「ろくにん」 đọc là \"rokunin\", nghĩa là 6 người."
+        }
+      ]
+    }
+  ]
+}

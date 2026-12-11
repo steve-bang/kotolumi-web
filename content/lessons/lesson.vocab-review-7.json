@@ -11,12 +11,12 @@
       "questions": [
         {
           "code": "q.vocab-review-7.1",
-          "prompt": "Từ nào nghĩa là \"Áo khoác\"?",
+          "prompt": "Từ nào nghĩa là \"Tiền\"?",
           "optionShows": "ch",
           "options": [
             {
-              "code": "vocab.en",
-              "ch": "えん"
+              "code": "vocab.nedan",
+              "ch": "ねだん"
             },
             {
               "code": "vocab.fuyu",
@@ -27,16 +27,16 @@
               "ch": "にわ"
             },
             {
-              "code": "vocab.kooto",
-              "ch": "コート"
+              "code": "vocab.okane",
+              "ch": "おかね"
             }
           ],
-          "answer": "vocab.kooto",
-          "explain": "\"Áo khoác\" là 「コート」 (kooto). Ví dụ: ながい コートです。 (Chiếc áo khoác dài.)"
+          "answer": "vocab.okane",
+          "explain": "\"Tiền\" là 「おかね」 (okane). Ví dụ: おかねが ありません。 (Tôi không có tiền.)"
         },
         {
           "code": "q.vocab-review-7.2",
-          "prompt": "Từ nào nghĩa là \"Găng tay\"?",
+          "prompt": "Từ nào nghĩa là \"Cái túi (đựng đồ)\"?",
           "optionShows": "ch",
           "options": [
             {
@@ -44,8 +44,8 @@
               "ch": "あつい"
             },
             {
-              "code": "vocab.tebukuro",
-              "ch": "てぶくろ"
+              "code": "vocab.fukuro",
+              "ch": "ふくろ"
             },
             {
               "code": "vocab.reji",
@@ -56,12 +56,12 @@
               "ch": "なつ"
             }
           ],
-          "answer": "vocab.tebukuro",
-          "explain": "\"Găng tay\" là 「てぶくろ」 (tebukuro). Ví dụ: てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)"
+          "answer": "vocab.fukuro",
+          "explain": "\"Cái túi (đựng đồ)\" là 「ふくろ」 (fukuro). Ví dụ: ふくろを ください。 (Cho tôi một cái túi.)"
         },
         {
           "code": "q.vocab-review-7.3",
-          "prompt": "Từ 「なつ」 nghĩa là gì?",
+          "prompt": "Từ 「へや」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
@@ -69,49 +69,49 @@
               "ch": "Áo sơ mi"
             },
             {
-              "code": "vocab.niwa",
-              "ch": "Vườn, sân vườn"
+              "code": "vocab.daidokoro",
+              "ch": "Bếp"
             },
             {
-              "code": "vocab.natsu",
-              "ch": "Mùa hè"
+              "code": "vocab.heya",
+              "ch": "Phòng"
             },
             {
               "code": "vocab.okane",
               "ch": "Tiền"
             }
           ],
-          "answer": "vocab.natsu",
-          "explain": "「なつ」 (natsu) nghĩa là \"Mùa hè\". Ví dụ: なつは あついです。 (Mùa hè nóng.)"
+          "answer": "vocab.heya",
+          "explain": "「へや」 (heya) nghĩa là \"Phòng\". Ví dụ: わたしの へやです。 (Đây là phòng của tôi.)"
         },
         {
           "code": "q.vocab-review-7.4",
-          "prompt": "Từ nào nghĩa là \"Phòng\"?",
+          "prompt": "Từ nào nghĩa là \"Lạnh (thời tiết)\"?",
           "optionShows": "ch",
           "options": [
             {
-              "code": "vocab.doa",
-              "ch": "ドア"
+              "code": "vocab.mado",
+              "ch": "まど"
             },
             {
               "code": "vocab.atatakai",
               "ch": "あたたかい"
             },
             {
-              "code": "vocab.heya",
-              "ch": "へや"
+              "code": "vocab.samui",
+              "ch": "さむい"
             },
             {
               "code": "vocab.kooto",
               "ch": "コート"
             }
           ],
-          "answer": "vocab.heya",
-          "explain": "\"Phòng\" là 「へや」 (heya). Ví dụ: わたしの へやです。 (Đây là phòng của tôi.)"
+          "answer": "vocab.samui",
+          "explain": "\"Lạnh (thời tiết)\" là 「さむい」 (samui). Ví dụ: あさは さむいです。 (Buổi sáng lạnh.)"
         },
         {
           "code": "q.vocab-review-7.5",
-          "prompt": "Từ 「かいもの」 đọc là gì?",
+          "prompt": "Từ 「シャツ」 đọc là gì?",
           "optionShows": "romaji",
           "options": [
             {
@@ -123,20 +123,20 @@
               "ch": "haru"
             },
             {
-              "code": "vocab.kaimono",
-              "ch": "kaimono"
+              "code": "vocab.shatsu",
+              "ch": "shatsu"
             },
             {
               "code": "vocab.natsu",
               "ch": "natsu"
             }
           ],
-          "answer": "vocab.kaimono",
-          "explain": "「かいもの」 đọc là \"kaimono\", nghĩa là việc mua sắm."
+          "answer": "vocab.shatsu",
+          "explain": "「シャツ」 đọc là \"shatsu\", nghĩa là áo sơ mi."
         },
         {
           "code": "q.vocab-review-7.6",
-          "prompt": "Từ 「ふゆ」 đọc là gì?",
+          "prompt": "Từ 「かいだん」 đọc là gì?",
           "optionShows": "romaji",
           "options": [
             {
@@ -152,46 +152,46 @@
               "ch": "niwa"
             },
             {
-              "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "code": "vocab.kaidan",
+              "ch": "kaidan"
             }
           ],
-          "answer": "vocab.fuyu",
-          "explain": "「ふゆ」 đọc là \"fuyu\", nghĩa là mùa đông."
+          "answer": "vocab.kaidan",
+          "explain": "「かいだん」 đọc là \"kaidan\", nghĩa là cầu thang."
         },
         {
           "code": "q.vocab-review-7.7",
-          "prompt": "Từ 「まど」 đọc là gì?",
+          "prompt": "Từ 「あき」 đọc là gì?",
           "optionShows": "romaji",
           "options": [
             {
+              "code": "vocab.aki",
+              "ch": "aki"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "niwa"
+            },
+            {
+              "code": "vocab.otsuri",
+              "ch": "otsuri"
+            },
+            {
               "code": "vocab.ofuro",
               "ch": "ofuro"
-            },
-            {
-              "code": "vocab.mado",
-              "ch": "mado"
-            },
-            {
-              "code": "vocab.tebukuro",
-              "ch": "tebukuro"
-            },
-            {
-              "code": "vocab.atsui",
-              "ch": "atsui"
             }
           ],
-          "answer": "vocab.mado",
-          "explain": "「まど」 đọc là \"mado\", nghĩa là cửa sổ."
+          "answer": "vocab.aki",
+          "explain": "「あき」 đọc là \"aki\", nghĩa là mùa thu."
         },
         {
           "code": "q.vocab-review-7.8",
-          "prompt": "Từ 「げんかん」 nghĩa là gì?",
+          "prompt": "Từ 「ふゆ」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
-              "code": "vocab.genkan",
-              "ch": "Lối vào nhà"
+              "code": "vocab.fuyu",
+              "ch": "Mùa đông"
             },
             {
               "code": "vocab.ofuro",
@@ -206,92 +206,92 @@
               "ch": "Lạnh (thời tiết)"
             }
           ],
-          "answer": "vocab.genkan",
-          "explain": "「げんかん」 (genkan) nghĩa là \"Lối vào nhà\". Ví dụ: げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.)"
+          "answer": "vocab.fuyu",
+          "explain": "「ふゆ」 (fuyu) nghĩa là \"Mùa đông\". Ví dụ: ふゆは さむいです。 (Mùa đông lạnh.)"
         },
         {
           "code": "q.vocab-review-7.9",
-          "prompt": "Từ 「すずしい」 nghĩa là gì?",
+          "prompt": "Từ 「ドア」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
-              "code": "vocab.suzushii",
-              "ch": "Mát mẻ"
+              "code": "vocab.doa",
+              "ch": "Cửa ra vào"
+            },
+            {
+              "code": "vocab.tebukuro",
+              "ch": "Găng tay"
+            },
+            {
+              "code": "vocab.sukaato",
+              "ch": "Váy"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "Bồn tắm; việc tắm"
+            }
+          ],
+          "answer": "vocab.doa",
+          "explain": "「ドア」 (doa) nghĩa là \"Cửa ra vào\". Ví dụ: ドアを しめます。 (Tôi đóng cửa.)"
+        },
+        {
+          "code": "q.vocab-review-7.10",
+          "prompt": "Từ 「おつり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.otsuri",
+              "ch": "Tiền thối"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "Mũ, nón"
             },
             {
               "code": "vocab.fuyu",
               "ch": "Mùa đông"
             },
             {
-              "code": "vocab.kutsushita",
-              "ch": "Tất, vớ"
-            },
-            {
-              "code": "vocab.heya",
-              "ch": "Phòng"
-            }
-          ],
-          "answer": "vocab.suzushii",
-          "explain": "「すずしい」 (suzushii) nghĩa là \"Mát mẻ\". Ví dụ: ここは すずしいです。 (Ở đây mát.)"
-        },
-        {
-          "code": "q.vocab-review-7.10",
-          "prompt": "Từ 「ズボン」 nghĩa là gì?",
-          "optionShows": "hint",
-          "options": [
-            {
-              "code": "vocab.sukaato",
-              "ch": "Váy"
-            },
-            {
-              "code": "vocab.zubon",
-              "ch": "Quần dài"
-            },
-            {
-              "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
-            },
-            {
-              "code": "vocab.niwa",
-              "ch": "Vườn, sân vườn"
-            }
-          ],
-          "answer": "vocab.zubon",
-          "explain": "「ズボン」 (zubon) nghĩa là \"Quần dài\". Ví dụ: くろい ズボンです。 (Chiếc quần dài màu đen.)"
-        },
-        {
-          "code": "q.vocab-review-7.11",
-          "prompt": "Từ nào nghĩa là \"Tiền thối\"?",
-          "optionShows": "ch",
-          "options": [
-            {
-              "code": "vocab.reji",
-              "ch": "レジ"
-            },
-            {
-              "code": "vocab.otsuri",
-              "ch": "おつり"
-            },
-            {
-              "code": "vocab.haru",
-              "ch": "はる"
-            },
-            {
-              "code": "vocab.kooto",
-              "ch": "コート"
+              "code": "vocab.fuku",
+              "ch": "Quần áo"
             }
           ],
           "answer": "vocab.otsuri",
-          "explain": "\"Tiền thối\" là 「おつり」 (otsuri). Ví dụ: おつりを ください。 (Làm ơn cho tôi tiền thối.)"
+          "explain": "「おつり」 (otsuri) nghĩa là \"Tiền thối\". Ví dụ: おつりを ください。 (Làm ơn cho tôi tiền thối.)"
         },
         {
-          "code": "q.vocab-review-7.12",
-          "prompt": "Từ nào nghĩa là \"Cầu thang\"?",
+          "code": "q.vocab-review-7.11",
+          "prompt": "Từ nào nghĩa là \"Mũ, nón\"?",
           "optionShows": "ch",
           "options": [
             {
-              "code": "vocab.kaidan",
-              "ch": "かいだん"
+              "code": "vocab.tebukuro",
+              "ch": "てぶくろ"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "ぼうし"
+            },
+            {
+              "code": "vocab.suzushii",
+              "ch": "すずしい"
+            },
+            {
+              "code": "vocab.aki",
+              "ch": "あき"
+            }
+          ],
+          "answer": "vocab.boushi",
+          "explain": "\"Mũ, nón\" là 「ぼうし」 (boushi). Ví dụ: ぼうしを かぶります。 (Tôi đội mũ.)"
+        },
+        {
+          "code": "q.vocab-review-7.12",
+          "prompt": "Từ nào nghĩa là \"Ấm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.atatakai",
+              "ch": "あたたかい"
             },
             {
               "code": "vocab.genkan",
@@ -302,21 +302,21 @@
               "ch": "シャツ"
             },
             {
-              "code": "vocab.natsu",
-              "ch": "なつ"
+              "code": "vocab.haru",
+              "ch": "はる"
             }
           ],
-          "answer": "vocab.kaidan",
-          "explain": "\"Cầu thang\" là 「かいだん」 (kaidan). Ví dụ: かいだんは せまいです。 (Cầu thang hẹp.)"
+          "answer": "vocab.atatakai",
+          "explain": "\"Ấm\" là 「あたたかい」 (atatakai). Ví dụ: あたたかい おちゃを のみます。 (Tôi uống trà ấm.)"
         },
         {
           "code": "q.vocab-review-7.13",
-          "prompt": "Từ 「えん」 nghĩa là gì?",
+          "prompt": "Từ 「コート」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
-              "code": "vocab.en",
-              "ch": "Yên (tiền Nhật)"
+              "code": "vocab.kooto",
+              "ch": "Áo khoác"
             },
             {
               "code": "vocab.daidokoro",
@@ -327,16 +327,16 @@
               "ch": "Mùa xuân"
             },
             {
-              "code": "vocab.kaimono",
-              "ch": "Việc mua sắm"
+              "code": "vocab.reji",
+              "ch": "Quầy thanh toán"
             }
           ],
-          "answer": "vocab.en",
-          "explain": "「えん」 (en) nghĩa là \"Yên (tiền Nhật)\". Ví dụ: ひゃくえんです。 (100 yên.)"
+          "answer": "vocab.kooto",
+          "explain": "「コート」 (kooto) nghĩa là \"Áo khoác\". Ví dụ: ながい コートです。 (Chiếc áo khoác dài.)"
         },
         {
           "code": "q.vocab-review-7.14",
-          "prompt": "Từ 「ぼうし」 đọc là gì?",
+          "prompt": "Từ 「いくら」 đọc là gì?",
           "optionShows": "romaji",
           "options": [
             {
@@ -348,29 +348,29 @@
               "ch": "fuyu"
             },
             {
-              "code": "vocab.boushi",
-              "ch": "boushi"
+              "code": "vocab.ikura",
+              "ch": "ikura"
             },
             {
               "code": "vocab.samui",
               "ch": "samui"
             }
           ],
-          "answer": "vocab.boushi",
-          "explain": "「ぼうし」 đọc là \"boushi\", nghĩa là mũ, nón."
+          "answer": "vocab.ikura",
+          "explain": "「いくら」 đọc là \"ikura\", nghĩa là bao nhiêu tiền?."
         },
         {
           "code": "q.vocab-review-7.15",
-          "prompt": "Từ 「おかね」 nghĩa là gì?",
+          "prompt": "Từ 「ふく」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
-              "code": "vocab.okane",
-              "ch": "Tiền"
-            },
-            {
               "code": "vocab.fuku",
               "ch": "Quần áo"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "Cái túi (đựng đồ)"
             },
             {
               "code": "vocab.shatsu",
@@ -381,12 +381,12 @@
               "ch": "Mùa đông"
             }
           ],
-          "answer": "vocab.okane",
-          "explain": "「おかね」 (okane) nghĩa là \"Tiền\". Ví dụ: おかねが ありません。 (Tôi không có tiền.)"
+          "answer": "vocab.fuku",
+          "explain": "「ふく」 (fuku) nghĩa là \"Quần áo\". Ví dụ: ふくを かいます。 (Tôi mua quần áo.)"
         },
         {
           "code": "q.vocab-review-7.16",
-          "prompt": "Từ 「シャツ」 nghĩa là gì?",
+          "prompt": "Từ 「えん」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
@@ -394,24 +394,24 @@
               "ch": "Tiền"
             },
             {
-              "code": "vocab.reji",
-              "ch": "Quầy thanh toán"
+              "code": "vocab.kaimono",
+              "ch": "Việc mua sắm"
             },
             {
               "code": "vocab.tebukuro",
               "ch": "Găng tay"
             },
             {
-              "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "code": "vocab.en",
+              "ch": "Yên (tiền Nhật)"
             }
           ],
-          "answer": "vocab.shatsu",
-          "explain": "「シャツ」 (shatsu) nghĩa là \"Áo sơ mi\". Ví dụ: しろい シャツです。 (Một chiếc áo sơ mi trắng.)"
+          "answer": "vocab.en",
+          "explain": "「えん」 (en) nghĩa là \"Yên (tiền Nhật)\". Ví dụ: ひゃくえんです。 (100 yên.)"
         },
         {
           "code": "q.vocab-review-7.17",
-          "prompt": "Từ nào nghĩa là \"Mùa thu\"?",
+          "prompt": "Từ nào nghĩa là \"Bồn tắm; việc tắm\"?",
           "optionShows": "ch",
           "options": [
             {
@@ -423,20 +423,20 @@
               "ch": "あたたかい"
             },
             {
-              "code": "vocab.natsu",
-              "ch": "なつ"
-            },
-            {
               "code": "vocab.aki",
               "ch": "あき"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "おふろ"
             }
           ],
-          "answer": "vocab.aki",
-          "explain": "\"Mùa thu\" là 「あき」 (aki). Ví dụ: あきは すずしいです。 (Mùa thu mát mẻ.)"
+          "answer": "vocab.ofuro",
+          "explain": "\"Bồn tắm; việc tắm\" là 「おふろ」 (ofuro). Ví dụ: おふろに はいります。 (Tôi vào tắm.)"
         },
         {
           "code": "q.vocab-review-7.18",
-          "prompt": "Từ nào nghĩa là \"Lạnh (thời tiết)\"?",
+          "prompt": "Từ nào nghĩa là \"Vườn, sân vườn\"?",
           "optionShows": "ch",
           "options": [
             {
@@ -444,8 +444,8 @@
               "ch": "すずしい"
             },
             {
-              "code": "vocab.samui",
-              "ch": "さむい"
+              "code": "vocab.niwa",
+              "ch": "にわ"
             },
             {
               "code": "vocab.kutsushita",
@@ -456,37 +456,37 @@
               "ch": "てぶくろ"
             }
           ],
-          "answer": "vocab.samui",
-          "explain": "\"Lạnh (thời tiết)\" là 「さむい」 (samui). Ví dụ: あさは さむいです。 (Buổi sáng lạnh.)"
+          "answer": "vocab.niwa",
+          "explain": "\"Vườn, sân vườn\" là 「にわ」 (niwa). Ví dụ: にわに はなが あります。 (Trong vườn có hoa.)"
         },
         {
           "code": "q.vocab-review-7.19",
-          "prompt": "Từ nào nghĩa là \"Quầy thanh toán\"?",
+          "prompt": "Từ nào nghĩa là \"Găng tay\"?",
           "optionShows": "ch",
           "options": [
             {
-              "code": "vocab.otsuri",
-              "ch": "おつり"
+              "code": "vocab.doa",
+              "ch": "ドア"
             },
             {
-              "code": "vocab.reji",
-              "ch": "レジ"
+              "code": "vocab.tebukuro",
+              "ch": "てぶくろ"
             },
             {
               "code": "vocab.ikura",
               "ch": "いくら"
             },
             {
-              "code": "vocab.heya",
-              "ch": "へや"
+              "code": "vocab.mado",
+              "ch": "まど"
             }
           ],
-          "answer": "vocab.reji",
-          "explain": "\"Quầy thanh toán\" là 「レジ」 (reji). Ví dụ: レジは あちらです。 (Quầy thanh toán ở đằng kia.)"
+          "answer": "vocab.tebukuro",
+          "explain": "\"Găng tay\" là 「てぶくろ」 (tebukuro). Ví dụ: てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)"
         },
         {
           "code": "q.vocab-review-7.20",
-          "prompt": "Từ 「だいどころ」 nghĩa là gì?",
+          "prompt": "Từ 「なつ」 nghĩa là gì?",
           "optionShows": "hint",
           "options": [
             {
@@ -502,12 +502,12 @@
               "ch": "Mát mẻ"
             },
             {
-              "code": "vocab.daidokoro",
-              "ch": "Bếp"
+              "code": "vocab.natsu",
+              "ch": "Mùa hè"
             }
           ],
-          "answer": "vocab.daidokoro",
-          "explain": "「だいどころ」 (daidokoro) nghĩa là \"Bếp\". Ví dụ: だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.)"
+          "answer": "vocab.natsu",
+          "explain": "「なつ」 (natsu) nghĩa là \"Mùa hè\". Ví dụ: なつは あついです。 (Mùa hè nóng.)"
         }
       ]
     }

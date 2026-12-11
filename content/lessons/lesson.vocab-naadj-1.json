@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-naadj-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động vật, con người, tính từ な",
+  "title": "Tính từ な (1)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tính từ な (1)",
+      "note": "Tính từ な thêm な khi đứng trước danh từ (きれいな はな) và thêm です để kết câu (はなは きれいです). Khác tính từ い ở chỗ không kết thúc bằng い (きれい là ngoại lệ trông giống い nhưng vẫn là tính từ な).",
+      "chars": [
+        {
+          "code": "vocab.kirei",
+          "ch": "きれい",
+          "romaji": "kirei",
+          "hint": "Đẹp; sạch",
+          "example": "きれいな はなです。 (Một bông hoa đẹp.)"
+        },
+        {
+          "code": "vocab.shizuka",
+          "ch": "しずか",
+          "romaji": "shizuka",
+          "hint": "Yên tĩnh",
+          "example": "ここは しずかです。 (Ở đây yên tĩnh.)"
+        },
+        {
+          "code": "vocab.nigiyaka",
+          "ch": "にぎやか",
+          "romaji": "nigiyaka",
+          "hint": "Nhộn nhịp",
+          "example": "えきの まえは にぎやかです。 (Trước nhà ga nhộn nhịp.)"
+        },
+        {
+          "code": "vocab.yuumei",
+          "ch": "ゆうめい",
+          "romaji": "yuumei",
+          "hint": "Nổi tiếng",
+          "example": "ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+        },
+        {
+          "code": "vocab.genki",
+          "ch": "げんき",
+          "romaji": "genki",
+          "hint": "Khỏe, khỏe mạnh",
+          "example": "ちちは げんきです。 (Bố tôi khỏe.)"
+        },
+        {
+          "code": "vocab.hima",
+          "ch": "ひま",
+          "romaji": "hima",
+          "hint": "Rảnh, rỗi",
+          "example": "きょうは ひまです。 (Hôm nay tôi rảnh.)"
+        },
+        {
+          "code": "vocab.benri",
+          "ch": "べんり",
+          "romaji": "benri",
+          "hint": "Tiện lợi",
+          "example": "コンビニは べんりです。 (Cửa hàng tiện lợi rất tiện.)"
+        },
+        {
+          "code": "vocab.shinsetsu",
+          "ch": "しんせつ",
+          "romaji": "shinsetsu",
+          "hint": "Tốt bụng, thân thiện",
+          "example": "せんせいは しんせつです。 (Cô giáo tốt bụng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-naadj-1.1",
+          "prompt": "Từ nào nghĩa là \"Tiện lợi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kirei",
+              "ch": "きれい"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "べんり"
+            },
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "にぎやか"
+            }
+          ],
+          "answer": "vocab.benri",
+          "explain": "\"Tiện lợi\" là 「べんり」 (benri). Ví dụ: コンビニは べんりです。 (Cửa hàng tiện lợi rất tiện.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.2",
+          "prompt": "Từ nào nghĩa là \"Đẹp; sạch\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "べんり"
+            },
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "にぎやか"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "きれい"
+            }
+          ],
+          "answer": "vocab.kirei",
+          "explain": "\"Đẹp; sạch\" là 「きれい」 (kirei). Ví dụ: きれいな はなです。 (Một bông hoa đẹp.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.3",
+          "prompt": "Từ nào nghĩa là \"Nổi tiếng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.genki",
+              "ch": "げんき"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "きれい"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "しずか"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            }
+          ],
+          "answer": "vocab.yuumei",
+          "explain": "\"Nổi tiếng\" là 「ゆうめい」 (yuumei). Ví dụ: ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.4",
+          "prompt": "Từ 「にぎやか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "shinsetsu"
+            },
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "nigiyaka"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "benri"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "shizuka"
+            }
+          ],
+          "answer": "vocab.nigiyaka",
+          "explain": "「にぎやか」 đọc là \"nigiyaka\", nghĩa là nhộn nhịp."
+        },
+        {
+          "code": "q.vocab-naadj-1.5",
+          "prompt": "Từ 「しずか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "Nhộn nhịp"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "Khỏe, khỏe mạnh"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "Tiện lợi"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "Yên tĩnh"
+            }
+          ],
+          "answer": "vocab.shizuka",
+          "explain": "「しずか」 (shizuka) nghĩa là \"Yên tĩnh\". Ví dụ: ここは しずかです。 (Ở đây yên tĩnh.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.6",
+          "prompt": "Từ 「しずか」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shizuka",
+              "ch": "shizuka"
+            },
+            {
+              "code": "vocab.hima",
+              "ch": "hima"
+            },
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "shinsetsu"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "genki"
+            }
+          ],
+          "answer": "vocab.shizuka",
+          "explain": "「しずか」 đọc là \"shizuka\", nghĩa là yên tĩnh."
+        },
+        {
+          "code": "q.vocab-naadj-1.7",
+          "prompt": "Từ 「げんき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "Nhộn nhịp"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "Yên tĩnh"
+            },
+            {
+              "code": "vocab.hima",
+              "ch": "Rảnh, rỗi"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "Khỏe, khỏe mạnh"
+            }
+          ],
+          "answer": "vocab.genki",
+          "explain": "「げんき」 (genki) nghĩa là \"Khỏe, khỏe mạnh\". Ví dụ: ちちは げんきです。 (Bố tôi khỏe.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.8",
+          "prompt": "Từ 「しんせつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yuumei",
+              "ch": "Nổi tiếng"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "Yên tĩnh"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "Đẹp; sạch"
+            },
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "Tốt bụng, thân thiện"
+            }
+          ],
+          "answer": "vocab.shinsetsu",
+          "explain": "「しんせつ」 (shinsetsu) nghĩa là \"Tốt bụng, thân thiện\". Ví dụ: せんせいは しんせつです。 (Cô giáo tốt bụng.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.9",
+          "prompt": "Từ nào nghĩa là \"Nhộn nhịp\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "にぎやか"
+            },
+            {
+              "code": "vocab.hima",
+              "ch": "ひま"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "しずか"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            }
+          ],
+          "answer": "vocab.nigiyaka",
+          "explain": "\"Nhộn nhịp\" là 「にぎやか」 (nigiyaka). Ví dụ: えきの まえは にぎやかです。 (Trước nhà ga nhộn nhịp.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.10",
+          "prompt": "Từ 「ひま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hima",
+              "ch": "hima"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "benri"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "genki"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "yuumei"
+            }
+          ],
+          "answer": "vocab.hima",
+          "explain": "「ひま」 đọc là \"hima\", nghĩa là rảnh, rỗi."
+        },
+        {
+          "code": "q.vocab-naadj-1.11",
+          "prompt": "Từ 「きれい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hima",
+              "ch": "Rảnh, rỗi"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "Khỏe, khỏe mạnh"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "Tiện lợi"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "Đẹp; sạch"
+            }
+          ],
+          "answer": "vocab.kirei",
+          "explain": "「きれい」 (kirei) nghĩa là \"Đẹp; sạch\". Ví dụ: きれいな はなです。 (Một bông hoa đẹp.)"
+        },
+        {
+          "code": "q.vocab-naadj-1.12",
+          "prompt": "Từ 「ゆうめい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nigiyaka",
+              "ch": "Nhộn nhịp"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "Yên tĩnh"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "Nổi tiếng"
+            },
+            {
+              "code": "vocab.hima",
+              "ch": "Rảnh, rỗi"
+            }
+          ],
+          "answer": "vocab.yuumei",
+          "explain": "「ゆうめい」 (yuumei) nghĩa là \"Nổi tiếng\". Ví dụ: ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+        }
+      ]
+    }
+  ]
+}

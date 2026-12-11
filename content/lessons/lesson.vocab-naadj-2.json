@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-naadj-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động vật, con người, tính từ な",
+  "title": "Tính từ な (2)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tính từ な (2)",
+      "note": "Với すき, きらい, じょうず, へた, đối tượng đi với が: ねこが すきです (tôi thích mèo), うたが へたです (tôi hát kém).",
+      "chars": [
+        {
+          "code": "vocab.suki",
+          "ch": "すき",
+          "romaji": "suki",
+          "hint": "Thích",
+          "example": "ねこが すきです。 (Tôi thích mèo.)"
+        },
+        {
+          "code": "vocab.kirai",
+          "ch": "きらい",
+          "romaji": "kirai",
+          "hint": "Ghét; không thích",
+          "example": "やさいが きらいです。 (Tôi không thích rau.)"
+        },
+        {
+          "code": "vocab.jouzu",
+          "ch": "じょうず",
+          "romaji": "jouzu",
+          "hint": "Giỏi",
+          "example": "ちちは りょうりが じょうずです。 (Bố tôi nấu ăn giỏi.)"
+        },
+        {
+          "code": "vocab.heta",
+          "ch": "へた",
+          "romaji": "heta",
+          "hint": "Kém, dở",
+          "example": "わたしは うたが へたです。 (Tôi hát dở.)"
+        },
+        {
+          "code": "vocab.daijoubu",
+          "ch": "だいじょうぶ",
+          "romaji": "daijoubu",
+          "hint": "Ổn, không sao",
+          "example": "だいじょうぶです。 (Không sao ạ.)"
+        },
+        {
+          "code": "vocab.taihen",
+          "ch": "たいへん",
+          "romaji": "taihen",
+          "hint": "Vất vả, khó khăn",
+          "example": "しごとは たいへんです。 (Công việc vất vả.)"
+        },
+        {
+          "code": "vocab.iroiro",
+          "ch": "いろいろ",
+          "romaji": "iroiro",
+          "hint": "Nhiều loại",
+          "example": "いろいろな くだものが あります。 (Có nhiều loại trái cây.)"
+        },
+        {
+          "code": "vocab.zannen",
+          "ch": "ざんねん",
+          "romaji": "zannen",
+          "hint": "Đáng tiếc",
+          "example": "ざんねんです。 (Tiếc quá.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-naadj-2.1",
+          "prompt": "Từ nào nghĩa là \"Nhiều loại\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.suki",
+              "ch": "すき"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "じょうず"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "たいへん"
+            },
+            {
+              "code": "vocab.iroiro",
+              "ch": "いろいろ"
+            }
+          ],
+          "answer": "vocab.iroiro",
+          "explain": "\"Nhiều loại\" là 「いろいろ」 (iroiro). Ví dụ: いろいろな くだものが あります。 (Có nhiều loại trái cây.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.2",
+          "prompt": "Từ 「きらい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.iroiro",
+              "ch": "iroiro"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "jouzu"
+            },
+            {
+              "code": "vocab.kirai",
+              "ch": "kirai"
+            },
+            {
+              "code": "vocab.suki",
+              "ch": "suki"
+            }
+          ],
+          "answer": "vocab.kirai",
+          "explain": "「きらい」 đọc là \"kirai\", nghĩa là ghét; không thích."
+        },
+        {
+          "code": "q.vocab-naadj-2.3",
+          "prompt": "Từ nào nghĩa là \"Giỏi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "きらい"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "だいじょうぶ"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "じょうず"
+            },
+            {
+              "code": "vocab.iroiro",
+              "ch": "いろいろ"
+            }
+          ],
+          "answer": "vocab.jouzu",
+          "explain": "\"Giỏi\" là 「じょうず」 (jouzu). Ví dụ: ちちは りょうりが じょうずです。 (Bố tôi nấu ăn giỏi.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.4",
+          "prompt": "Từ 「きらい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "Ghét; không thích"
+            },
+            {
+              "code": "vocab.suki",
+              "ch": "Thích"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            },
+            {
+              "code": "vocab.iroiro",
+              "ch": "Nhiều loại"
+            }
+          ],
+          "answer": "vocab.kirai",
+          "explain": "「きらい」 (kirai) nghĩa là \"Ghét; không thích\". Ví dụ: やさいが きらいです。 (Tôi không thích rau.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.5",
+          "prompt": "Từ 「たいへん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.taihen",
+              "ch": "taihen"
+            },
+            {
+              "code": "vocab.zannen",
+              "ch": "zannen"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "daijoubu"
+            },
+            {
+              "code": "vocab.kirai",
+              "ch": "kirai"
+            }
+          ],
+          "answer": "vocab.taihen",
+          "explain": "「たいへん」 đọc là \"taihen\", nghĩa là vất vả, khó khăn."
+        },
+        {
+          "code": "q.vocab-naadj-2.6",
+          "prompt": "Từ 「じょうず」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "kirai"
+            },
+            {
+              "code": "vocab.zannen",
+              "ch": "zannen"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "daijoubu"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "jouzu"
+            }
+          ],
+          "answer": "vocab.jouzu",
+          "explain": "「じょうず」 đọc là \"jouzu\", nghĩa là giỏi."
+        },
+        {
+          "code": "q.vocab-naadj-2.7",
+          "prompt": "Từ 「だいじょうぶ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.jouzu",
+              "ch": "Giỏi"
+            },
+            {
+              "code": "vocab.suki",
+              "ch": "Thích"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "Vất vả, khó khăn"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "Ổn, không sao"
+            }
+          ],
+          "answer": "vocab.daijoubu",
+          "explain": "「だいじょうぶ」 (daijoubu) nghĩa là \"Ổn, không sao\". Ví dụ: だいじょうぶです。 (Không sao ạ.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.8",
+          "prompt": "Từ 「すき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.jouzu",
+              "ch": "Giỏi"
+            },
+            {
+              "code": "vocab.suki",
+              "ch": "Thích"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "Ổn, không sao"
+            }
+          ],
+          "answer": "vocab.suki",
+          "explain": "「すき」 (suki) nghĩa là \"Thích\". Ví dụ: ねこが すきです。 (Tôi thích mèo.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.9",
+          "prompt": "Từ 「ざんねん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "Ghét; không thích"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "Ổn, không sao"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            },
+            {
+              "code": "vocab.zannen",
+              "ch": "Đáng tiếc"
+            }
+          ],
+          "answer": "vocab.zannen",
+          "explain": "「ざんねん」 (zannen) nghĩa là \"Đáng tiếc\". Ví dụ: ざんねんです。 (Tiếc quá.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.10",
+          "prompt": "Từ nào nghĩa là \"Thích\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.suki",
+              "ch": "すき"
+            },
+            {
+              "code": "vocab.kirai",
+              "ch": "きらい"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "じょうず"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "たいへん"
+            }
+          ],
+          "answer": "vocab.suki",
+          "explain": "\"Thích\" là 「すき」 (suki). Ví dụ: ねこが すきです。 (Tôi thích mèo.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.11",
+          "prompt": "Từ 「へた」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "Giỏi"
+            },
+            {
+              "code": "vocab.iroiro",
+              "ch": "Nhiều loại"
+            },
+            {
+              "code": "vocab.kirai",
+              "ch": "Ghét; không thích"
+            }
+          ],
+          "answer": "vocab.heta",
+          "explain": "「へた」 (heta) nghĩa là \"Kém, dở\". Ví dụ: わたしは うたが へたです。 (Tôi hát dở.)"
+        },
+        {
+          "code": "q.vocab-naadj-2.12",
+          "prompt": "Từ nào nghĩa là \"Kém, dở\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.taihen",
+              "ch": "たいへん"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "へた"
+            },
+            {
+              "code": "vocab.zannen",
+              "ch": "ざんねん"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "じょうず"
+            }
+          ],
+          "answer": "vocab.heta",
+          "explain": "\"Kém, dở\" là 「へた」 (heta). Ví dụ: わたしは うたが へたです。 (Tôi hát dở.)"
+        }
+      ]
+    }
+  ]
+}

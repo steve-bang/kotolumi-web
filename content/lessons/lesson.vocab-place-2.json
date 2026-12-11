@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-place-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Thành phố và đất nước",
+  "title": "Nơi chốn trong thành phố",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Nơi chốn trong thành phố",
+      "note": "こうばん là đồn cảnh sát nhỏ ở góc phố, nơi có thể hỏi đường. Nhiều nơi bán hàng thêm や (cửa hàng): ほんや, はなや.",
+      "chars": [
+        {
+          "code": "vocab.toshokan",
+          "ch": "としょかん",
+          "romaji": "toshokan",
+          "hint": "Thư viện",
+          "example": "としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)"
+        },
+        {
+          "code": "vocab.yuubinkyoku",
+          "ch": "ゆうびんきょく",
+          "romaji": "yuubinkyoku",
+          "hint": "Bưu điện",
+          "example": "ゆうびんきょくで きってを かいます。 (Tôi mua tem ở bưu điện.)"
+        },
+        {
+          "code": "vocab.kouban",
+          "ch": "こうばん",
+          "romaji": "kouban",
+          "hint": "Đồn cảnh sát nhỏ",
+          "example": "こうばんは えきの まえに あります。 (Đồn cảnh sát ở trước nhà ga.)"
+        },
+        {
+          "code": "vocab.depaato",
+          "ch": "デパート",
+          "romaji": "depaato",
+          "hint": "Trung tâm bách hóa",
+          "example": "デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)"
+        },
+        {
+          "code": "vocab.konbini",
+          "ch": "コンビニ",
+          "romaji": "konbini",
+          "hint": "Cửa hàng tiện lợi",
+          "example": "コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "vocab.honya",
+          "ch": "ほんや",
+          "romaji": "honya",
+          "hint": "Hiệu sách",
+          "example": "ほんやで じしょを かいます。 (Tôi mua từ điển ở hiệu sách.)"
+        },
+        {
+          "code": "vocab.hanaya",
+          "ch": "はなや",
+          "romaji": "hanaya",
+          "hint": "Tiệm hoa",
+          "example": "はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.)"
+        },
+        {
+          "code": "vocab.eigakan",
+          "ch": "えいがかん",
+          "romaji": "eigakan",
+          "hint": "Rạp chiếu phim",
+          "example": "えいがかんで えいがを みます。 (Tôi xem phim ở rạp.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-place-2.1",
+          "prompt": "Từ 「コンビニ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "Rạp chiếu phim"
+            },
+            {
+              "code": "vocab.kouban",
+              "ch": "Đồn cảnh sát nhỏ"
+            }
+          ],
+          "answer": "vocab.konbini",
+          "explain": "「コンビニ」 (konbini) nghĩa là \"Cửa hàng tiện lợi\". Ví dụ: コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.)"
+        },
+        {
+          "code": "q.vocab-place-2.2",
+          "prompt": "Từ 「ゆうびんきょく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kouban",
+              "ch": "kouban"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "yuubinkyoku"
+            },
+            {
+              "code": "vocab.honya",
+              "ch": "honya"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "depaato"
+            }
+          ],
+          "answer": "vocab.yuubinkyoku",
+          "explain": "「ゆうびんきょく」 đọc là \"yuubinkyoku\", nghĩa là bưu điện."
+        },
+        {
+          "code": "q.vocab-place-2.3",
+          "prompt": "Từ 「こうばん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kouban",
+              "ch": "kouban"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "depaato"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "yuubinkyoku"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "hanaya"
+            }
+          ],
+          "answer": "vocab.kouban",
+          "explain": "「こうばん」 đọc là \"kouban\", nghĩa là đồn cảnh sát nhỏ."
+        },
+        {
+          "code": "q.vocab-place-2.4",
+          "prompt": "Từ nào nghĩa là \"Đồn cảnh sát nhỏ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kouban",
+              "ch": "こうばん"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "としょかん"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "えいがかん"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "ゆうびんきょく"
+            }
+          ],
+          "answer": "vocab.kouban",
+          "explain": "\"Đồn cảnh sát nhỏ\" là 「こうばん」 (kouban). Ví dụ: こうばんは えきの まえに あります。 (Đồn cảnh sát ở trước nhà ga.)"
+        },
+        {
+          "code": "q.vocab-place-2.5",
+          "prompt": "Từ 「デパート」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.honya",
+              "ch": "Hiệu sách"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "Trung tâm bách hóa"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            }
+          ],
+          "answer": "vocab.depaato",
+          "explain": "「デパート」 (depaato) nghĩa là \"Trung tâm bách hóa\". Ví dụ: デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)"
+        },
+        {
+          "code": "q.vocab-place-2.6",
+          "prompt": "Từ 「としょかん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "Thư viện"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "Trung tâm bách hóa"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "Tiệm hoa"
+            }
+          ],
+          "answer": "vocab.toshokan",
+          "explain": "「としょかん」 (toshokan) nghĩa là \"Thư viện\". Ví dụ: としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)"
+        },
+        {
+          "code": "q.vocab-place-2.7",
+          "prompt": "Từ 「ほんや」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.honya",
+              "ch": "honya"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "konbini"
+            },
+            {
+              "code": "vocab.kouban",
+              "ch": "kouban"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "hanaya"
+            }
+          ],
+          "answer": "vocab.honya",
+          "explain": "「ほんや」 đọc là \"honya\", nghĩa là hiệu sách."
+        },
+        {
+          "code": "q.vocab-place-2.8",
+          "prompt": "Từ nào nghĩa là \"Thư viện\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "ゆうびんきょく"
+            },
+            {
+              "code": "vocab.kouban",
+              "ch": "こうばん"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "コンビニ"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "としょかん"
+            }
+          ],
+          "answer": "vocab.toshokan",
+          "explain": "\"Thư viện\" là 「としょかん」 (toshokan). Ví dụ: としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)"
+        },
+        {
+          "code": "q.vocab-place-2.9",
+          "prompt": "Từ 「ゆうびんきょく」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.eigakan",
+              "ch": "Rạp chiếu phim"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "Bưu điện"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "Trung tâm bách hóa"
+            }
+          ],
+          "answer": "vocab.yuubinkyoku",
+          "explain": "「ゆうびんきょく」 (yuubinkyoku) nghĩa là \"Bưu điện\". Ví dụ: ゆうびんきょくで きってを かいます。 (Tôi mua tem ở bưu điện.)"
+        },
+        {
+          "code": "q.vocab-place-2.10",
+          "prompt": "Từ 「えいがかん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.honya",
+              "ch": "Hiệu sách"
+            },
+            {
+              "code": "vocab.hanaya",
+              "ch": "Tiệm hoa"
+            },
+            {
+              "code": "vocab.eigakan",
+              "ch": "Rạp chiếu phim"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "Cửa hàng tiện lợi"
+            }
+          ],
+          "answer": "vocab.eigakan",
+          "explain": "「えいがかん」 (eigakan) nghĩa là \"Rạp chiếu phim\". Ví dụ: えいがかんで えいがを みます。 (Tôi xem phim ở rạp.)"
+        },
+        {
+          "code": "q.vocab-place-2.11",
+          "prompt": "Từ nào nghĩa là \"Trung tâm bách hóa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.konbini",
+              "ch": "コンビニ"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "デパート"
+            },
+            {
+              "code": "vocab.yuubinkyoku",
+              "ch": "ゆうびんきょく"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "としょかん"
+            }
+          ],
+          "answer": "vocab.depaato",
+          "explain": "\"Trung tâm bách hóa\" là 「デパート」 (depaato). Ví dụ: デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)"
+        },
+        {
+          "code": "q.vocab-place-2.12",
+          "prompt": "Từ nào nghĩa là \"Tiệm hoa\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hanaya",
+              "ch": "はなや"
+            },
+            {
+              "code": "vocab.konbini",
+              "ch": "コンビニ"
+            },
+            {
+              "code": "vocab.depaato",
+              "ch": "デパート"
+            },
+            {
+              "code": "vocab.toshokan",
+              "ch": "としょかん"
+            }
+          ],
+          "answer": "vocab.hanaya",
+          "explain": "\"Tiệm hoa\" là 「はなや」 (hanaya). Ví dụ: はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.)"
+        }
+      ]
+    }
+  ]
+}

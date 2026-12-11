@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-8",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động từ nâng cao",
+  "title": "Ôn tập: động từ 3 đến 5",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-8.1",
+          "prompt": "Từ nào nghĩa là \"Có; ở (người, động vật)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "わすれます"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "います"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "かります"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "もちます"
+            }
+          ],
+          "answer": "vocab.imasu",
+          "explain": "\"Có; ở (người, động vật)\" là 「います」 (imasu). Ví dụ: いもうとが います。 (Tôi có em gái.)"
+        },
+        {
+          "code": "q.vocab-review-8.2",
+          "prompt": "Từ 「あらいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.karimasu",
+              "ch": "Mượn"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "Nói chuyện"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            }
+          ],
+          "answer": "vocab.araimasu",
+          "explain": "「あらいます」 (araimasu) nghĩa là \"Rửa\". Ví dụ: くるまを あらいます。 (Tôi rửa xe.)"
+        },
+        {
+          "code": "q.vocab-review-8.3",
+          "prompt": "Từ 「まちます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.machimasu",
+              "ch": "Đợi"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "Mở"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "Có; ở (người, động vật)"
+            }
+          ],
+          "answer": "vocab.machimasu",
+          "explain": "「まちます」 (machimasu) nghĩa là \"Đợi\". Ví dụ: えきで ともだちを まちます。 (Tôi đợi bạn ở nhà ga.)"
+        },
+        {
+          "code": "q.vocab-review-8.4",
+          "prompt": "Từ 「およぎます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "oyogimasu"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "arimasu"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "wasuremasu"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "wakarimasu"
+            }
+          ],
+          "answer": "vocab.oyogimasu",
+          "explain": "「およぎます」 đọc là \"oyogimasu\", nghĩa là bơi."
+        },
+        {
+          "code": "q.vocab-review-8.5",
+          "prompt": "Từ nào nghĩa là \"Hiểu\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "わかります"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "あけます"
+            }
+          ],
+          "answer": "vocab.wakarimasu",
+          "explain": "\"Hiểu\" là 「わかります」 (wakarimasu). Ví dụ: にほんごが わかります。 (Tôi hiểu tiếng Nhật.)"
+        },
+        {
+          "code": "q.vocab-review-8.6",
+          "prompt": "Từ nào nghĩa là \"Ra, đi ra\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "わかります"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "でます"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "います"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "かります"
+            }
+          ],
+          "answer": "vocab.demasu",
+          "explain": "\"Ra, đi ra\" là 「でます」 (demasu). Ví dụ: いえを でます。 (Tôi ra khỏi nhà.)"
+        },
+        {
+          "code": "q.vocab-review-8.7",
+          "prompt": "Từ 「つかいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.shirimasu",
+              "ch": "Biết (quen biết)"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "Sống, cư trú"
+            }
+          ],
+          "answer": "vocab.tsukaimasu",
+          "explain": "「つかいます」 (tsukaimasu) nghĩa là \"Dùng, sử dụng\". Ví dụ: じしょを つかいます。 (Tôi dùng từ điển.)"
+        },
+        {
+          "code": "q.vocab-review-8.8",
+          "prompt": "Từ 「あるきます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "Bơi"
+            },
+            {
+              "code": "vocab.imasu",
+              "ch": "Có; ở (người, động vật)"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "Đi bộ"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            }
+          ],
+          "answer": "vocab.arukimasu",
+          "explain": "「あるきます」 (arukimasu) nghĩa là \"Đi bộ\". Ví dụ: えきまで あるきます。 (Tôi đi bộ đến nhà ga.)"
+        },
+        {
+          "code": "q.vocab-review-8.9",
+          "prompt": "Từ 「おしえます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "oshiemasu"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "wakarimasu"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "arimasu"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "akemasu"
+            }
+          ],
+          "answer": "vocab.oshiemasu",
+          "explain": "「おしえます」 đọc là \"oshiemasu\", nghĩa là dạy."
+        },
+        {
+          "code": "q.vocab-review-8.10",
+          "prompt": "Từ 「わすれます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "Mượn"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            }
+          ],
+          "answer": "vocab.wasuremasu",
+          "explain": "「わすれます」 (wasuremasu) nghĩa là \"Quên\". Ví dụ: かさを わすれます。 (Tôi quên ô.)"
+        },
+        {
+          "code": "q.vocab-review-8.11",
+          "prompt": "Từ nào nghĩa là \"Mượn\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.karimasu",
+              "ch": "かります"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "わすれます"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "あります"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "ならいます"
+            }
+          ],
+          "answer": "vocab.karimasu",
+          "explain": "\"Mượn\" là 「かります」 (karimasu). Ví dụ: ほんを かります。 (Tôi mượn sách.)"
+        },
+        {
+          "code": "q.vocab-review-8.12",
+          "prompt": "Từ nào nghĩa là \"Vào\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "ならいます"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "まちます"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "はいります"
+            }
+          ],
+          "answer": "vocab.hairimasu",
+          "explain": "\"Vào\" là 「はいります」 (hairimasu). Ví dụ: へやに はいります。 (Tôi vào phòng.)"
+        },
+        {
+          "code": "q.vocab-review-8.13",
+          "prompt": "Từ 「あります」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "Hát"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "Ra, đi ra"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            }
+          ],
+          "answer": "vocab.arimasu",
+          "explain": "「あります」 (arimasu) nghĩa là \"Có (đồ vật)\". Ví dụ: いえに テレビが あります。 (Nhà tôi có TV.)"
+        },
+        {
+          "code": "q.vocab-review-8.14",
+          "prompt": "Từ 「すみます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sumimasu",
+              "ch": "Sống, cư trú"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "Hiểu"
+            },
+            {
+              "code": "vocab.arimasu",
+              "ch": "Có (đồ vật)"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            }
+          ],
+          "answer": "vocab.sumimasu",
+          "explain": "「すみます」 (sumimasu) nghĩa là \"Sống, cư trú\". Ví dụ: ベトナムに すんで います。 (Tôi đang sống ở Việt Nam.)"
+        },
+        {
+          "code": "q.vocab-review-8.15",
+          "prompt": "Từ 「おぼえます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oboemasu",
+              "ch": "oboemasu"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "oyogimasu"
+            },
+            {
+              "code": "vocab.machimasu",
+              "ch": "machimasu"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "karimasu"
+            }
+          ],
+          "answer": "vocab.oboemasu",
+          "explain": "「おぼえます」 đọc là \"oboemasu\", nghĩa là nhớ, ghi nhớ."
+        },
+        {
+          "code": "q.vocab-review-8.16",
+          "prompt": "Từ nào nghĩa là \"Nói chuyện\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.naraimasu",
+              "ch": "ならいます"
+            },
+            {
+              "code": "vocab.wakarimasu",
+              "ch": "わかります"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "はなします"
+            }
+          ],
+          "answer": "vocab.hanashimasu",
+          "explain": "\"Nói chuyện\" là 「はなします」 (hanashimasu). Ví dụ: ともだちと はなします。 (Tôi nói chuyện với bạn.)"
+        },
+        {
+          "code": "q.vocab-review-8.17",
+          "prompt": "Từ nào nghĩa là \"Mở\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.akemasu",
+              "ch": "あけます"
+            },
+            {
+              "code": "vocab.hairimasu",
+              "ch": "はいります"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            }
+          ],
+          "answer": "vocab.akemasu",
+          "explain": "\"Mở\" là 「あけます」 (akemasu). Ví dụ: ほんを あけます。 (Tôi mở sách ra.)"
+        },
+        {
+          "code": "q.vocab-review-8.18",
+          "prompt": "Từ nào nghĩa là \"Chơi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "おしえます"
+            },
+            {
+              "code": "vocab.sumimasu",
+              "ch": "すみます"
+            },
+            {
+              "code": "vocab.asobimasu",
+              "ch": "あそびます"
+            }
+          ],
+          "answer": "vocab.asobimasu",
+          "explain": "\"Chơi\" là 「あそびます」 (asobimasu). Ví dụ: こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-review-8.19",
+          "prompt": "Từ 「しります」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.utaimasu",
+              "ch": "utaimasu"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "oboemasu"
+            },
+            {
+              "code": "vocab.mochimasu",
+              "ch": "mochimasu"
+            },
+            {
+              "code": "vocab.shirimasu",
+              "ch": "shirimasu"
+            }
+          ],
+          "answer": "vocab.shirimasu",
+          "explain": "「しります」 đọc là \"shirimasu\", nghĩa là biết (quen biết)."
+        },
+        {
+          "code": "q.vocab-review-8.20",
+          "prompt": "Từ 「しめます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mochimasu",
+              "ch": "Cầm, mang"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "Hát"
+            }
+          ],
+          "answer": "vocab.shimemasu",
+          "explain": "「しめます」 (shimemasu) nghĩa là \"Đóng\". Ví dụ: みせを しめます。 (Tôi đóng cửa tiệm.)"
+        }
+      ]
+    }
+  ]
+}

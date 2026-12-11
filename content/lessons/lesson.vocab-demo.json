@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-demo",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hỏi đáp và từ thông dụng",
+  "title": "Cái này, cái đó, cái kia",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Cái này, cái đó, cái kia",
+      "note": "こ = gần người nói, そ = gần người nghe, あ = xa cả hai. Chữ cái đầu thay đổi, phần sau giữ nguyên: これ・それ・あれ (cái), ここ・そこ・あそこ (nơi), この・その・あの (trước danh từ).",
+      "chars": [
+        {
+          "code": "vocab.kore",
+          "ch": "これ",
+          "romaji": "kore",
+          "hint": "Cái này",
+          "example": "これは ほんです。 (Đây là quyển sách.)"
+        },
+        {
+          "code": "vocab.sore",
+          "ch": "それ",
+          "romaji": "sore",
+          "hint": "Cái đó",
+          "example": "それは なんですか。 (Cái đó là gì?)"
+        },
+        {
+          "code": "vocab.are",
+          "ch": "あれ",
+          "romaji": "are",
+          "hint": "Cái kia",
+          "example": "あれは えきです。 (Kia là nhà ga.)"
+        },
+        {
+          "code": "vocab.koko",
+          "ch": "ここ",
+          "romaji": "koko",
+          "hint": "Ở đây",
+          "example": "ここは がっこうです。 (Đây là trường học.)"
+        },
+        {
+          "code": "vocab.soko",
+          "ch": "そこ",
+          "romaji": "soko",
+          "hint": "Ở đó",
+          "example": "そこに かばんが あります。 (Ở đó có cái cặp.)"
+        },
+        {
+          "code": "vocab.asoko",
+          "ch": "あそこ",
+          "romaji": "asoko",
+          "hint": "Ở kia",
+          "example": "あそこに トイレが あります。 (Ở kia có nhà vệ sinh.)"
+        },
+        {
+          "code": "vocab.kono",
+          "ch": "この",
+          "romaji": "kono",
+          "hint": "... này (trước danh từ)",
+          "example": "この ほんは おもしろいです。 (Quyển sách này thú vị.)"
+        },
+        {
+          "code": "vocab.sono",
+          "ch": "その",
+          "romaji": "sono",
+          "hint": "... đó (trước danh từ)",
+          "example": "その かさは わたしのです。 (Cái ô đó là của tôi.)"
+        },
+        {
+          "code": "vocab.ano",
+          "ch": "あの",
+          "romaji": "ano",
+          "hint": "... kia (trước danh từ)",
+          "example": "あの ひとは せんせいです。 (Người kia là giáo viên.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-demo.1",
+          "prompt": "Từ nào nghĩa là \"... này (trước danh từ)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kono",
+              "ch": "この"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "それ"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "ここ"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "あの"
+            }
+          ],
+          "answer": "vocab.kono",
+          "explain": "\"... này (trước danh từ)\" là 「この」 (kono). Ví dụ: この ほんは おもしろいです。 (Quyển sách này thú vị.)"
+        },
+        {
+          "code": "q.vocab-demo.2",
+          "prompt": "Từ nào nghĩa là \"Cái này\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ano",
+              "ch": "あの"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "あそこ"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "これ"
+            },
+            {
+              "code": "vocab.are",
+              "ch": "あれ"
+            }
+          ],
+          "answer": "vocab.kore",
+          "explain": "\"Cái này\" là 「これ」 (kore). Ví dụ: これは ほんです。 (Đây là quyển sách.)"
+        },
+        {
+          "code": "q.vocab-demo.3",
+          "prompt": "Từ 「あれ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kore",
+              "ch": "kore"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "koko"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "sore"
+            },
+            {
+              "code": "vocab.are",
+              "ch": "are"
+            }
+          ],
+          "answer": "vocab.are",
+          "explain": "「あれ」 đọc là \"are\", nghĩa là cái kia."
+        },
+        {
+          "code": "q.vocab-demo.4",
+          "prompt": "Từ 「あそこ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.asoko",
+              "ch": "asoko"
+            },
+            {
+              "code": "vocab.sono",
+              "ch": "sono"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "kore"
+            },
+            {
+              "code": "vocab.kono",
+              "ch": "kono"
+            }
+          ],
+          "answer": "vocab.asoko",
+          "explain": "「あそこ」 đọc là \"asoko\", nghĩa là ở kia."
+        },
+        {
+          "code": "q.vocab-demo.5",
+          "prompt": "Từ 「そこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ano",
+              "ch": "... kia (trước danh từ)"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "Ở đó"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "Cái này"
+            },
+            {
+              "code": "vocab.sono",
+              "ch": "... đó (trước danh từ)"
+            }
+          ],
+          "answer": "vocab.soko",
+          "explain": "「そこ」 (soko) nghĩa là \"Ở đó\". Ví dụ: そこに かばんが あります。 (Ở đó có cái cặp.)"
+        },
+        {
+          "code": "q.vocab-demo.6",
+          "prompt": "Từ nào nghĩa là \"Ở đây\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.soko",
+              "ch": "そこ"
+            },
+            {
+              "code": "vocab.koko",
+              "ch": "ここ"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "あそこ"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "それ"
+            }
+          ],
+          "answer": "vocab.koko",
+          "explain": "\"Ở đây\" là 「ここ」 (koko). Ví dụ: ここは がっこうです。 (Đây là trường học.)"
+        },
+        {
+          "code": "q.vocab-demo.7",
+          "prompt": "Từ 「それ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sore",
+              "ch": "sore"
+            },
+            {
+              "code": "vocab.are",
+              "ch": "are"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "asoko"
+            },
+            {
+              "code": "vocab.sono",
+              "ch": "sono"
+            }
+          ],
+          "answer": "vocab.sore",
+          "explain": "「それ」 đọc là \"sore\", nghĩa là cái đó."
+        },
+        {
+          "code": "q.vocab-demo.8",
+          "prompt": "Từ 「それ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sore",
+              "ch": "Cái đó"
+            },
+            {
+              "code": "vocab.asoko",
+              "ch": "Ở kia"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "Ở đó"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "... kia (trước danh từ)"
+            }
+          ],
+          "answer": "vocab.sore",
+          "explain": "「それ」 (sore) nghĩa là \"Cái đó\". Ví dụ: それは なんですか。 (Cái đó là gì?)"
+        },
+        {
+          "code": "q.vocab-demo.9",
+          "prompt": "Từ 「その」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.sono",
+              "ch": "... đó (trước danh từ)"
+            },
+            {
+              "code": "vocab.sore",
+              "ch": "Cái đó"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "Ở đó"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "... kia (trước danh từ)"
+            }
+          ],
+          "answer": "vocab.sono",
+          "explain": "「その」 (sono) nghĩa là \"... đó (trước danh từ)\". Ví dụ: その かさは わたしのです。 (Cái ô đó là của tôi.)"
+        },
+        {
+          "code": "q.vocab-demo.10",
+          "prompt": "Từ 「これ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kore",
+              "ch": "Cái này"
+            },
+            {
+              "code": "vocab.sono",
+              "ch": "... đó (trước danh từ)"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "... kia (trước danh từ)"
+            },
+            {
+              "code": "vocab.are",
+              "ch": "Cái kia"
+            }
+          ],
+          "answer": "vocab.kore",
+          "explain": "「これ」 (kore) nghĩa là \"Cái này\". Ví dụ: これは ほんです。 (Đây là quyển sách.)"
+        },
+        {
+          "code": "q.vocab-demo.11",
+          "prompt": "Từ nào nghĩa là \"Cái kia\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.asoko",
+              "ch": "あそこ"
+            },
+            {
+              "code": "vocab.are",
+              "ch": "あれ"
+            },
+            {
+              "code": "vocab.kore",
+              "ch": "これ"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "あの"
+            }
+          ],
+          "answer": "vocab.are",
+          "explain": "\"Cái kia\" là 「あれ」 (are). Ví dụ: あれは えきです。 (Kia là nhà ga.)"
+        },
+        {
+          "code": "q.vocab-demo.12",
+          "prompt": "Từ 「あの」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.koko",
+              "ch": "koko"
+            },
+            {
+              "code": "vocab.sono",
+              "ch": "sono"
+            },
+            {
+              "code": "vocab.ano",
+              "ch": "ano"
+            },
+            {
+              "code": "vocab.soko",
+              "ch": "soko"
+            }
+          ],
+          "answer": "vocab.ano",
+          "explain": "「あの」 đọc là \"ano\", nghĩa là ... kia (trước danh từ)."
+        }
+      ]
+    }
+  ]
+}

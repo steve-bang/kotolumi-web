@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-13",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động vật, con người, tính từ な",
+  "title": "Ôn tập: động vật, người, tính từ な",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-13.1",
+          "prompt": "Từ 「きれい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.onnanoko",
+              "ch": "Bé gái"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "Đẹp; sạch"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "Giỏi"
+            },
+            {
+              "code": "vocab.zou",
+              "ch": "Voi"
+            }
+          ],
+          "answer": "vocab.kirei",
+          "explain": "「きれい」 (kirei) nghĩa là \"Đẹp; sạch\". Ví dụ: きれいな はなです。 (Một bông hoa đẹp.)"
+        },
+        {
+          "code": "q.vocab-review-13.2",
+          "prompt": "Từ nào nghĩa là \"Tiền bối, đàn anh đàn chị\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.benri",
+              "ch": "べんり"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "せんぱい"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "たいへん"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "あかちゃん"
+            }
+          ],
+          "answer": "vocab.senpai",
+          "explain": "\"Tiền bối, đàn anh đàn chị\" là 「せんぱい」 (senpai). Ví dụ: せんぱいに あいます。 (Tôi gặp tiền bối.)"
+        },
+        {
+          "code": "q.vocab-review-13.3",
+          "prompt": "Từ nào nghĩa là \"Tốt bụng, thân thiện\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.neko",
+              "ch": "ねこ"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "あかちゃん"
+            },
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "しんせつ"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "だいじょうぶ"
+            }
+          ],
+          "answer": "vocab.shinsetsu",
+          "explain": "\"Tốt bụng, thân thiện\" là 「しんせつ」 (shinsetsu). Ví dụ: せんせいは しんせつです。 (Cô giáo tốt bụng.)"
+        },
+        {
+          "code": "q.vocab-review-13.4",
+          "prompt": "Từ 「ひま」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "Ghét; không thích"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.hima",
+              "ch": "Rảnh, rỗi"
+            },
+            {
+              "code": "vocab.taihen",
+              "ch": "Vất vả, khó khăn"
+            }
+          ],
+          "answer": "vocab.hima",
+          "explain": "「ひま」 (hima) nghĩa là \"Rảnh, rỗi\". Ví dụ: きょうは ひまです。 (Hôm nay tôi rảnh.)"
+        },
+        {
+          "code": "q.vocab-review-13.5",
+          "prompt": "Từ 「すき」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.suki",
+              "ch": "Thích"
+            },
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "Tốt bụng, thân thiện"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            }
+          ],
+          "answer": "vocab.suki",
+          "explain": "「すき」 (suki) nghĩa là \"Thích\". Ví dụ: ねこが すきです。 (Tôi thích mèo.)"
+        },
+        {
+          "code": "q.vocab-review-13.6",
+          "prompt": "Từ 「ぶた」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.onna",
+              "ch": "onna"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "usagi"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "senpai"
+            },
+            {
+              "code": "vocab.buta",
+              "ch": "buta"
+            }
+          ],
+          "answer": "vocab.buta",
+          "explain": "「ぶた」 đọc là \"buta\", nghĩa là lợn."
+        },
+        {
+          "code": "q.vocab-review-13.7",
+          "prompt": "Từ 「おきゃくさん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.genki",
+              "ch": "Khỏe, khỏe mạnh"
+            },
+            {
+              "code": "vocab.okyakusan",
+              "ch": "Khách (của cửa hàng)"
+            },
+            {
+              "code": "vocab.zou",
+              "ch": "Voi"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            }
+          ],
+          "answer": "vocab.okyakusan",
+          "explain": "「おきゃくさん」 (okyakusan) nghĩa là \"Khách (của cửa hàng)\". Ví dụ: おきゃくさんが きます。 (Khách đến.)"
+        },
+        {
+          "code": "q.vocab-review-13.8",
+          "prompt": "Từ 「しゃちょう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shachou",
+              "ch": "Giám đốc, chủ tịch công ty"
+            },
+            {
+              "code": "vocab.onna",
+              "ch": "Phụ nữ, nữ"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "Yên tĩnh"
+            }
+          ],
+          "answer": "vocab.shachou",
+          "explain": "「しゃちょう」 (shachou) nghĩa là \"Giám đốc, chủ tịch công ty\". Ví dụ: しゃちょうは いそがしいです。 (Giám đốc bận.)"
+        },
+        {
+          "code": "q.vocab-review-13.9",
+          "prompt": "Từ nào nghĩa là \"Kém, dở\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otoko",
+              "ch": "おとこ"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "しずか"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "へた"
+            },
+            {
+              "code": "vocab.tori",
+              "ch": "とり"
+            }
+          ],
+          "answer": "vocab.heta",
+          "explain": "\"Kém, dở\" là 「へた」 (heta). Ví dụ: わたしは うたが へたです。 (Tôi hát dở.)"
+        },
+        {
+          "code": "q.vocab-review-13.10",
+          "prompt": "Từ 「きらい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kirai",
+              "ch": "Ghét; không thích"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "Kém, dở"
+            },
+            {
+              "code": "vocab.kirei",
+              "ch": "Đẹp; sạch"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "Bé gái"
+            }
+          ],
+          "answer": "vocab.kirai",
+          "explain": "「きらい」 (kirai) nghĩa là \"Ghét; không thích\". Ví dụ: やさいが きらいです。 (Tôi không thích rau.)"
+        },
+        {
+          "code": "q.vocab-review-13.11",
+          "prompt": "Từ 「いぬ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.daijoubu",
+              "ch": "Ổn, không sao"
+            },
+            {
+              "code": "vocab.inu",
+              "ch": "Chó"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "Nổi tiếng"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "Tiện lợi"
+            }
+          ],
+          "answer": "vocab.inu",
+          "explain": "「いぬ」 (inu) nghĩa là \"Chó\". Ví dụ: いえに いぬが います。 (Nhà tôi có chó.)"
+        },
+        {
+          "code": "q.vocab-review-13.12",
+          "prompt": "Từ nào nghĩa là \"Thỏ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            },
+            {
+              "code": "vocab.shizuka",
+              "ch": "しずか"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "うさぎ"
+            },
+            {
+              "code": "vocab.benri",
+              "ch": "べんり"
+            }
+          ],
+          "answer": "vocab.usagi",
+          "explain": "\"Thỏ\" là 「うさぎ」 (usagi). Ví dụ: うさぎは かわいいです。 (Thỏ dễ thương.)"
+        },
+        {
+          "code": "q.vocab-review-13.13",
+          "prompt": "Từ 「じょうず」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.neko",
+              "ch": "neko"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "uma"
+            },
+            {
+              "code": "vocab.daijoubu",
+              "ch": "daijoubu"
+            },
+            {
+              "code": "vocab.jouzu",
+              "ch": "jouzu"
+            }
+          ],
+          "answer": "vocab.jouzu",
+          "explain": "「じょうず」 đọc là \"jouzu\", nghĩa là giỏi."
+        },
+        {
+          "code": "q.vocab-review-13.14",
+          "prompt": "Từ nào nghĩa là \"Chim\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tori",
+              "ch": "とり"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            },
+            {
+              "code": "vocab.kirai",
+              "ch": "きらい"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "うさぎ"
+            }
+          ],
+          "answer": "vocab.tori",
+          "explain": "\"Chim\" là 「とり」 (tori). Ví dụ: にわに とりが います。 (Trong vườn có chim.)"
+        },
+        {
+          "code": "q.vocab-review-13.15",
+          "prompt": "Từ nào nghĩa là \"Nổi tiếng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.jouzu",
+              "ch": "じょうず"
+            },
+            {
+              "code": "vocab.onna",
+              "ch": "おんな"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            }
+          ],
+          "answer": "vocab.yuumei",
+          "explain": "\"Nổi tiếng\" là 「ゆうめい」 (yuumei). Ví dụ: ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+        },
+        {
+          "code": "q.vocab-review-13.16",
+          "prompt": "Từ 「ねこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shinsetsu",
+              "ch": "Tốt bụng, thân thiện"
+            },
+            {
+              "code": "vocab.usagi",
+              "ch": "Thỏ"
+            },
+            {
+              "code": "vocab.neko",
+              "ch": "Mèo"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "Bé trai"
+            }
+          ],
+          "answer": "vocab.neko",
+          "explain": "「ねこ」 (neko) nghĩa là \"Mèo\". Ví dụ: ねこは さかなが すきです。 (Mèo thích cá.)"
+        },
+        {
+          "code": "q.vocab-review-13.17",
+          "prompt": "Từ 「おとこ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.buta",
+              "ch": "buta"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "genki"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "otoko"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "yuumei"
+            }
+          ],
+          "answer": "vocab.otoko",
+          "explain": "「おとこ」 đọc là \"otoko\", nghĩa là đàn ông, nam."
+        },
+        {
+          "code": "q.vocab-review-13.18",
+          "prompt": "Từ nào nghĩa là \"Bé trai\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.senpai",
+              "ch": "せんぱい"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "おとこ"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "おとこのこ"
+            },
+            {
+              "code": "vocab.heta",
+              "ch": "へた"
+            }
+          ],
+          "answer": "vocab.otokonoko",
+          "explain": "\"Bé trai\" là 「おとこのこ」 (otokonoko). Ví dụ: おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.)"
+        },
+        {
+          "code": "q.vocab-review-13.19",
+          "prompt": "Từ 「げんき」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.heta",
+              "ch": "heta"
+            },
+            {
+              "code": "vocab.genki",
+              "ch": "genki"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "onnanoko"
+            },
+            {
+              "code": "vocab.uma",
+              "ch": "uma"
+            }
+          ],
+          "answer": "vocab.genki",
+          "explain": "「げんき」 đọc là \"genki\", nghĩa là khỏe, khỏe mạnh."
+        },
+        {
+          "code": "q.vocab-review-13.20",
+          "prompt": "Từ nào nghĩa là \"Ổn, không sao\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.daijoubu",
+              "ch": "だいじょうぶ"
+            },
+            {
+              "code": "vocab.iroiro",
+              "ch": "いろいろ"
+            },
+            {
+              "code": "vocab.yuumei",
+              "ch": "ゆうめい"
+            },
+            {
+              "code": "vocab.saru",
+              "ch": "さる"
+            }
+          ],
+          "answer": "vocab.daijoubu",
+          "explain": "\"Ổn, không sao\" là 「だいじょうぶ」 (daijoubu). Ví dụ: だいじょうぶです。 (Không sao ạ.)"
+        }
+      ]
+    }
+  ]
+}

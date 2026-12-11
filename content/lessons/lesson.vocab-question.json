@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-question",
+  "itemKind": "word",
+  "unit": "Từ vựng · Hỏi đáp và từ thông dụng",
+  "title": "Từ để hỏi",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Từ để hỏi",
+      "note": "Câu hỏi tiếng Nhật chỉ cần thêm か ở cuối câu: なにを たべますか (bạn ăn gì?). Dạng đứng trước です thường là なん (これは なんですか).",
+      "chars": [
+        {
+          "code": "vocab.nani",
+          "ch": "なに",
+          "romaji": "nani",
+          "hint": "Cái gì",
+          "example": "なにを たべますか。 (Bạn ăn gì?)"
+        },
+        {
+          "code": "vocab.dare",
+          "ch": "だれ",
+          "romaji": "dare",
+          "hint": "Ai",
+          "example": "あの ひとは だれですか。 (Người kia là ai?)"
+        },
+        {
+          "code": "vocab.itsu",
+          "ch": "いつ",
+          "romaji": "itsu",
+          "hint": "Khi nào",
+          "example": "いつ かえりますか。 (Khi nào bạn về?)"
+        },
+        {
+          "code": "vocab.doko",
+          "ch": "どこ",
+          "romaji": "doko",
+          "hint": "Ở đâu",
+          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+        },
+        {
+          "code": "vocab.dore",
+          "ch": "どれ",
+          "romaji": "dore",
+          "hint": "Cái nào (trong nhiều cái)",
+          "example": "あなたの かばんは どれですか。 (Cái nào là cặp của bạn?)"
+        },
+        {
+          "code": "vocab.dou",
+          "ch": "どう",
+          "romaji": "dou",
+          "hint": "Thế nào",
+          "example": "てんきは どうですか。 (Thời tiết thế nào?)"
+        },
+        {
+          "code": "vocab.doushite",
+          "ch": "どうして",
+          "romaji": "doushite",
+          "hint": "Tại sao",
+          "example": "どうして べんきょうしますか。 (Tại sao bạn học?)"
+        },
+        {
+          "code": "vocab.dochira",
+          "ch": "どちら",
+          "romaji": "dochira",
+          "hint": "Cái nào (trong hai); hướng nào",
+          "example": "どちらが すきですか。 (Bạn thích cái nào hơn?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-question.1",
+          "prompt": "Từ 「どこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            },
+            {
+              "code": "vocab.doko",
+              "ch": "Ở đâu"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "Tại sao"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "Cái nào (trong nhiều cái)"
+            }
+          ],
+          "answer": "vocab.doko",
+          "explain": "「どこ」 (doko) nghĩa là \"Ở đâu\". Ví dụ: トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+        },
+        {
+          "code": "q.vocab-question.2",
+          "prompt": "Từ nào nghĩa là \"Cái gì\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.itsu",
+              "ch": "いつ"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "なに"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "どう"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            }
+          ],
+          "answer": "vocab.nani",
+          "explain": "\"Cái gì\" là 「なに」 (nani). Ví dụ: なにを たべますか。 (Bạn ăn gì?)"
+        },
+        {
+          "code": "q.vocab-question.3",
+          "prompt": "Từ 「だれ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.dare",
+              "ch": "dare"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "dou"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "nani"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "itsu"
+            }
+          ],
+          "answer": "vocab.dare",
+          "explain": "「だれ」 đọc là \"dare\", nghĩa là ai."
+        },
+        {
+          "code": "q.vocab-question.4",
+          "prompt": "Từ 「どれ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.dare",
+              "ch": "Ai"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "Tại sao"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "Cái nào (trong nhiều cái)"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "Khi nào"
+            }
+          ],
+          "answer": "vocab.dore",
+          "explain": "「どれ」 (dore) nghĩa là \"Cái nào (trong nhiều cái)\". Ví dụ: あなたの かばんは どれですか。 (Cái nào là cặp của bạn?)"
+        },
+        {
+          "code": "q.vocab-question.5",
+          "prompt": "Từ nào nghĩa là \"Ở đâu\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "どれ"
+            },
+            {
+              "code": "vocab.doko",
+              "ch": "どこ"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "なに"
+            }
+          ],
+          "answer": "vocab.doko",
+          "explain": "\"Ở đâu\" là 「どこ」 (doko). Ví dụ: トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+        },
+        {
+          "code": "q.vocab-question.6",
+          "prompt": "Từ 「どちら」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.doko",
+              "ch": "Ở đâu"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "Cái nào (trong nhiều cái)"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "Cái nào (trong hai); hướng nào"
+            }
+          ],
+          "answer": "vocab.dochira",
+          "explain": "「どちら」 (dochira) nghĩa là \"Cái nào (trong hai); hướng nào\". Ví dụ: どちらが すきですか。 (Bạn thích cái nào hơn?)"
+        },
+        {
+          "code": "q.vocab-question.7",
+          "prompt": "Từ nào nghĩa là \"Khi nào\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "どう"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "いつ"
+            },
+            {
+              "code": "vocab.doko",
+              "ch": "どこ"
+            }
+          ],
+          "answer": "vocab.itsu",
+          "explain": "\"Khi nào\" là 「いつ」 (itsu). Ví dụ: いつ かえりますか。 (Khi nào bạn về?)"
+        },
+        {
+          "code": "q.vocab-question.8",
+          "prompt": "Từ 「いつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.dou",
+              "ch": "dou"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "dochira"
+            },
+            {
+              "code": "vocab.itsu",
+              "ch": "itsu"
+            },
+            {
+              "code": "vocab.doko",
+              "ch": "doko"
+            }
+          ],
+          "answer": "vocab.itsu",
+          "explain": "「いつ」 đọc là \"itsu\", nghĩa là khi nào."
+        },
+        {
+          "code": "q.vocab-question.9",
+          "prompt": "Từ nào nghĩa là \"Tại sao\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.dore",
+              "ch": "どれ"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "だれ"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "どちら"
+            },
+            {
+              "code": "vocab.doushite",
+              "ch": "どうして"
+            }
+          ],
+          "answer": "vocab.doushite",
+          "explain": "\"Tại sao\" là 「どうして」 (doushite). Ví dụ: どうして べんきょうしますか。 (Tại sao bạn học?)"
+        },
+        {
+          "code": "q.vocab-question.10",
+          "prompt": "Từ 「どう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.dou",
+              "ch": "dou"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "dare"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "nani"
+            },
+            {
+              "code": "vocab.dochira",
+              "ch": "dochira"
+            }
+          ],
+          "answer": "vocab.dou",
+          "explain": "「どう」 đọc là \"dou\", nghĩa là thế nào."
+        },
+        {
+          "code": "q.vocab-question.11",
+          "prompt": "Từ 「なに」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.itsu",
+              "ch": "Khi nào"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "Ai"
+            },
+            {
+              "code": "vocab.nani",
+              "ch": "Cái gì"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            }
+          ],
+          "answer": "vocab.nani",
+          "explain": "「なに」 (nani) nghĩa là \"Cái gì\". Ví dụ: なにを たべますか。 (Bạn ăn gì?)"
+        },
+        {
+          "code": "q.vocab-question.12",
+          "prompt": "Từ 「だれ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.doko",
+              "ch": "Ở đâu"
+            },
+            {
+              "code": "vocab.dore",
+              "ch": "Cái nào (trong nhiều cái)"
+            },
+            {
+              "code": "vocab.dou",
+              "ch": "Thế nào"
+            },
+            {
+              "code": "vocab.dare",
+              "ch": "Ai"
+            }
+          ],
+          "answer": "vocab.dare",
+          "explain": "「だれ」 (dare) nghĩa là \"Ai\". Ví dụ: あの ひとは だれですか。 (Người kia là ai?)"
+        }
+      ]
+    }
+  ]
+}

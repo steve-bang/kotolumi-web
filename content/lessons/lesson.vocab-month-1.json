@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-month-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tháng và ngày",
+  "title": "Tháng 1 đến tháng 6",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tháng 1 đến tháng 6",
+      "note": "Tháng = số + がつ. Tháng 4 là しがつ (không đọc よんがつ).",
+      "chars": [
+        {
+          "code": "vocab.ichigatsu",
+          "ch": "いちがつ",
+          "romaji": "ichigatsu",
+          "hint": "Tháng 1",
+          "example": "いちがつは さむいです。 (Tháng 1 lạnh.)"
+        },
+        {
+          "code": "vocab.nigatsu",
+          "ch": "にがつ",
+          "romaji": "nigatsu",
+          "hint": "Tháng 2",
+          "example": "にがつに しけんが あります。 (Tháng 2 có kỳ thi.)"
+        },
+        {
+          "code": "vocab.sangatsu",
+          "ch": "さんがつ",
+          "romaji": "sangatsu",
+          "hint": "Tháng 3",
+          "example": "さんがつは あたたかいです。 (Tháng 3 ấm áp.)"
+        },
+        {
+          "code": "vocab.shigatsu",
+          "ch": "しがつ",
+          "romaji": "shigatsu",
+          "hint": "Tháng 4",
+          "example": "しがつは はるです。 (Tháng 4 là mùa xuân.)"
+        },
+        {
+          "code": "vocab.gogatsu",
+          "ch": "ごがつ",
+          "romaji": "gogatsu",
+          "hint": "Tháng 5",
+          "example": "ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.)"
+        },
+        {
+          "code": "vocab.rokugatsu",
+          "ch": "ろくがつ",
+          "romaji": "rokugatsu",
+          "hint": "Tháng 6",
+          "example": "ろくがつは あめが おおいです。 (Tháng 6 mưa nhiều.)"
+        },
+        {
+          "code": "vocab.nangatsu",
+          "ch": "なんがつ",
+          "romaji": "nangatsu",
+          "hint": "Tháng mấy?",
+          "example": "なんがつですか。 (Tháng mấy vậy?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-month-1.1",
+          "prompt": "Từ 「しがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "Tháng 6"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "Tháng 4"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "Tháng 2"
+            }
+          ],
+          "answer": "vocab.shigatsu",
+          "explain": "「しがつ」 (shigatsu) nghĩa là \"Tháng 4\". Ví dụ: しがつは はるです。 (Tháng 4 là mùa xuân.)"
+        },
+        {
+          "code": "q.vocab-month-1.2",
+          "prompt": "Từ 「ごがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "ichigatsu"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "nangatsu"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "gogatsu"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "shigatsu"
+            }
+          ],
+          "answer": "vocab.gogatsu",
+          "explain": "「ごがつ」 đọc là \"gogatsu\", nghĩa là tháng 5."
+        },
+        {
+          "code": "q.vocab-month-1.3",
+          "prompt": "Từ nào nghĩa là \"Tháng mấy?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sangatsu",
+              "ch": "さんがつ"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "なんがつ"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "いちがつ"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            }
+          ],
+          "answer": "vocab.nangatsu",
+          "explain": "\"Tháng mấy?\" là 「なんがつ」 (nangatsu). Ví dụ: なんがつですか。 (Tháng mấy vậy?)"
+        },
+        {
+          "code": "q.vocab-month-1.4",
+          "prompt": "Từ nào nghĩa là \"Tháng 4\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "いちがつ"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "しがつ"
+            },
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "ろくがつ"
+            }
+          ],
+          "answer": "vocab.shigatsu",
+          "explain": "\"Tháng 4\" là 「しがつ」 (shigatsu). Ví dụ: しがつは はるです。 (Tháng 4 là mùa xuân.)"
+        },
+        {
+          "code": "q.vocab-month-1.5",
+          "prompt": "Từ 「ろくがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "rokugatsu"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "nigatsu"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "gogatsu"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "sangatsu"
+            }
+          ],
+          "answer": "vocab.rokugatsu",
+          "explain": "「ろくがつ」 đọc là \"rokugatsu\", nghĩa là tháng 6."
+        },
+        {
+          "code": "q.vocab-month-1.6",
+          "prompt": "Từ 「いちがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nangatsu",
+              "ch": "Tháng mấy?"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            },
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "Tháng 6"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "Tháng 1"
+            }
+          ],
+          "answer": "vocab.ichigatsu",
+          "explain": "「いちがつ」 (ichigatsu) nghĩa là \"Tháng 1\". Ví dụ: いちがつは さむいです。 (Tháng 1 lạnh.)"
+        },
+        {
+          "code": "q.vocab-month-1.7",
+          "prompt": "Từ 「にがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shigatsu",
+              "ch": "shigatsu"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "ichigatsu"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "nangatsu"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "nigatsu"
+            }
+          ],
+          "answer": "vocab.nigatsu",
+          "explain": "「にがつ」 đọc là \"nigatsu\", nghĩa là tháng 2."
+        },
+        {
+          "code": "q.vocab-month-1.8",
+          "prompt": "Từ nào nghĩa là \"Tháng 1\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "いちがつ"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "さんがつ"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "しがつ"
+            }
+          ],
+          "answer": "vocab.ichigatsu",
+          "explain": "\"Tháng 1\" là 「いちがつ」 (ichigatsu). Ví dụ: いちがつは さむいです。 (Tháng 1 lạnh.)"
+        },
+        {
+          "code": "q.vocab-month-1.9",
+          "prompt": "Từ nào nghĩa là \"Tháng 3\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nangatsu",
+              "ch": "なんがつ"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "しがつ"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "さんがつ"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            }
+          ],
+          "answer": "vocab.sangatsu",
+          "explain": "\"Tháng 3\" là 「さんがつ」 (sangatsu). Ví dụ: さんがつは あたたかいです。 (Tháng 3 ấm áp.)"
+        },
+        {
+          "code": "q.vocab-month-1.10",
+          "prompt": "Từ 「にがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nangatsu",
+              "ch": "Tháng mấy?"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "Tháng 1"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "Tháng 4"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "Tháng 2"
+            }
+          ],
+          "answer": "vocab.nigatsu",
+          "explain": "「にがつ」 (nigatsu) nghĩa là \"Tháng 2\". Ví dụ: にがつに しけんが あります。 (Tháng 2 có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-month-1.11",
+          "prompt": "Từ 「さんがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nigatsu",
+              "ch": "nigatsu"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "nangatsu"
+            },
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "ichigatsu"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "sangatsu"
+            }
+          ],
+          "answer": "vocab.sangatsu",
+          "explain": "「さんがつ」 đọc là \"sangatsu\", nghĩa là tháng 3."
+        },
+        {
+          "code": "q.vocab-month-1.12",
+          "prompt": "Từ 「ごがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nigatsu",
+              "ch": "Tháng 2"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "Tháng 4"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "Tháng 3"
+            }
+          ],
+          "answer": "vocab.gogatsu",
+          "explain": "「ごがつ」 (gogatsu) nghĩa là \"Tháng 5\". Ví dụ: ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.)"
+        }
+      ]
+    }
+  ]
+}

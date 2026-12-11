@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-month-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tháng và ngày",
+  "title": "Tháng 7 đến tháng 12",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tháng 7 đến tháng 12",
+      "note": "Tháng 7 là しちがつ và tháng 9 là くがつ (không đọc なながつ hay きゅうがつ).",
+      "chars": [
+        {
+          "code": "vocab.shichigatsu",
+          "ch": "しちがつ",
+          "romaji": "shichigatsu",
+          "hint": "Tháng 7",
+          "example": "しちがつは あついです。 (Tháng 7 nóng.)"
+        },
+        {
+          "code": "vocab.hachigatsu",
+          "ch": "はちがつ",
+          "romaji": "hachigatsu",
+          "hint": "Tháng 8",
+          "example": "はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.)"
+        },
+        {
+          "code": "vocab.kugatsu",
+          "ch": "くがつ",
+          "romaji": "kugatsu",
+          "hint": "Tháng 9",
+          "example": "くがつは あきです。 (Tháng 9 là mùa thu.)"
+        },
+        {
+          "code": "vocab.juugatsu",
+          "ch": "じゅうがつ",
+          "romaji": "juugatsu",
+          "hint": "Tháng 10",
+          "example": "じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)"
+        },
+        {
+          "code": "vocab.juuichigatsu",
+          "ch": "じゅういちがつ",
+          "romaji": "juuichigatsu",
+          "hint": "Tháng 11",
+          "example": "じゅういちがつは すずしいです。 (Tháng 11 mát mẻ.)"
+        },
+        {
+          "code": "vocab.juunigatsu",
+          "ch": "じゅうにがつ",
+          "romaji": "juunigatsu",
+          "hint": "Tháng 12",
+          "example": "じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-month-2.1",
+          "prompt": "Từ 「はちがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "Tháng 8"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "Tháng 7"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "Tháng 11"
+            }
+          ],
+          "answer": "vocab.hachigatsu",
+          "explain": "「はちがつ」 (hachigatsu) nghĩa là \"Tháng 8\". Ví dụ: はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.)"
+        },
+        {
+          "code": "q.vocab-month-2.2",
+          "prompt": "Từ 「しちがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "Tháng 7"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "Tháng 9"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "Tháng 10"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            }
+          ],
+          "answer": "vocab.shichigatsu",
+          "explain": "「しちがつ」 (shichigatsu) nghĩa là \"Tháng 7\". Ví dụ: しちがつは あついです。 (Tháng 7 nóng.)"
+        },
+        {
+          "code": "q.vocab-month-2.3",
+          "prompt": "Từ nào nghĩa là \"Tháng 10\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            },
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "はちがつ"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "じゅういちがつ"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "じゅうがつ"
+            }
+          ],
+          "answer": "vocab.juugatsu",
+          "explain": "\"Tháng 10\" là 「じゅうがつ」 (juugatsu). Ví dụ: じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-month-2.4",
+          "prompt": "Từ 「じゅうがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kugatsu",
+              "ch": "Tháng 9"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "Tháng 10"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            },
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "Tháng 8"
+            }
+          ],
+          "answer": "vocab.juugatsu",
+          "explain": "「じゅうがつ」 (juugatsu) nghĩa là \"Tháng 10\". Ví dụ: じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-month-2.5",
+          "prompt": "Từ 「じゅうにがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "hachigatsu"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "juunigatsu"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "shichigatsu"
+            }
+          ],
+          "answer": "vocab.juunigatsu",
+          "explain": "「じゅうにがつ」 đọc là \"juunigatsu\", nghĩa là tháng 12."
+        },
+        {
+          "code": "q.vocab-month-2.6",
+          "prompt": "Từ nào nghĩa là \"Tháng 9\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "はちがつ"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "じゅうがつ"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "くがつ"
+            }
+          ],
+          "answer": "vocab.kugatsu",
+          "explain": "\"Tháng 9\" là 「くがつ」 (kugatsu). Ví dụ: くがつは あきです。 (Tháng 9 là mùa thu.)"
+        },
+        {
+          "code": "q.vocab-month-2.7",
+          "prompt": "Từ 「くがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kugatsu",
+              "ch": "kugatsu"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "juunigatsu"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "juuichigatsu"
+            }
+          ],
+          "answer": "vocab.kugatsu",
+          "explain": "「くがつ」 đọc là \"kugatsu\", nghĩa là tháng 9."
+        },
+        {
+          "code": "q.vocab-month-2.8",
+          "prompt": "Từ nào nghĩa là \"Tháng 7\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kugatsu",
+              "ch": "くがつ"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "しちがつ"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "じゅうがつ"
+            }
+          ],
+          "answer": "vocab.shichigatsu",
+          "explain": "\"Tháng 7\" là 「しちがつ」 (shichigatsu). Ví dụ: しちがつは あついです。 (Tháng 7 nóng.)"
+        },
+        {
+          "code": "q.vocab-month-2.9",
+          "prompt": "Từ nào nghĩa là \"Tháng 12\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.juugatsu",
+              "ch": "じゅうがつ"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "じゅういちがつ"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "くがつ"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            }
+          ],
+          "answer": "vocab.juunigatsu",
+          "explain": "\"Tháng 12\" là 「じゅうにがつ」 (juunigatsu). Ví dụ: じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.)"
+        },
+        {
+          "code": "q.vocab-month-2.10",
+          "prompt": "Từ 「じゅういちがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "shichigatsu"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "juuichigatsu"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "juunigatsu"
+            }
+          ],
+          "answer": "vocab.juuichigatsu",
+          "explain": "「じゅういちがつ」 đọc là \"juuichigatsu\", nghĩa là tháng 11."
+        },
+        {
+          "code": "q.vocab-month-2.11",
+          "prompt": "Từ 「はちがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "shichigatsu"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "juuichigatsu"
+            },
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "hachigatsu"
+            }
+          ],
+          "answer": "vocab.hachigatsu",
+          "explain": "「はちがつ」 đọc là \"hachigatsu\", nghĩa là tháng 8."
+        },
+        {
+          "code": "q.vocab-month-2.12",
+          "prompt": "Từ 「じゅういちがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.juugatsu",
+              "ch": "Tháng 10"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "Tháng 7"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "Tháng 11"
+            }
+          ],
+          "answer": "vocab.juuichigatsu",
+          "explain": "「じゅういちがつ」 (juuichigatsu) nghĩa là \"Tháng 11\". Ví dụ: じゅういちがつは すずしいです。 (Tháng 11 mát mẻ.)"
+        }
+      ]
+    }
+  ]
+}

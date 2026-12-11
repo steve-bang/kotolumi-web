@@ -510,3 +510,388 @@ _Ghi chú:_ Nhật Bản có bốn mùa rõ rệt. あつい dùng cho thời ti
 | ☐ | さむい | samui | Lạnh (thời tiết) | あさは さむいです。 (Buổi sáng lạnh.) |
 | ☐ | すずしい | suzushii | Mát mẻ | ここは すずしいです。 (Ở đây mát.) |
 | ☐ | あたたかい | atatakai | Ấm | あたたかい おちゃを のみます。 (Tôi uống trà ấm.) |
+
+## Động từ cơ bản 3 (`lesson.vocab-verbs-3`)
+
+_Ghi chú:_ Mọi động từ trong bài đều ở dạng lịch sự (ます), dùng được với người lạ và trong lớp học.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | あそびます | asobimasu | Chơi | こうえんで あそびます。 (Tôi chơi ở công viên.) |
+| ☐ | およぎます | oyogimasu | Bơi | うみで およぎます。 (Tôi bơi ở biển.) |
+| ☐ | うたいます | utaimasu | Hát | うたを うたいます。 (Tôi hát một bài hát.) |
+| ☐ | はなします | hanashimasu | Nói chuyện | ともだちと はなします。 (Tôi nói chuyện với bạn.) |
+| ☐ | あらいます | araimasu | Rửa | くるまを あらいます。 (Tôi rửa xe.) |
+| ☐ | あけます | akemasu | Mở | ほんを あけます。 (Tôi mở sách ra.) |
+| ☐ | しめます | shimemasu | Đóng | みせを しめます。 (Tôi đóng cửa tiệm.) |
+| ☐ | つかいます | tsukaimasu | Dùng, sử dụng | じしょを つかいます。 (Tôi dùng từ điển.) |
+
+## Động từ cơ bản 4 (`lesson.vocab-verbs-4`)
+
+_Ghi chú:_ あります dùng cho đồ vật, います dùng cho người và động vật. しります và すみます thường gặp ở dạng 〜て います: しって います (biết), すんで います (đang sống ở).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | まちます | machimasu | Đợi | えきで ともだちを まちます。 (Tôi đợi bạn ở nhà ga.) |
+| ☐ | もちます | mochimasu | Cầm, mang | かばんを もちます。 (Tôi cầm cặp.) |
+| ☐ | あります | arimasu | Có (đồ vật) | いえに テレビが あります。 (Nhà tôi có TV.) |
+| ☐ | います | imasu | Có; ở (người, động vật) | いもうとが います。 (Tôi có em gái.) |
+| ☐ | わかります | wakarimasu | Hiểu | にほんごが わかります。 (Tôi hiểu tiếng Nhật.) |
+| ☐ | しります | shirimasu | Biết (quen biết) | その ひとを しって います。 (Tôi biết người đó.) |
+| ☐ | すみます | sumimasu | Sống, cư trú | ベトナムに すんで います。 (Tôi đang sống ở Việt Nam.) |
+| ☐ | はいります | hairimasu | Vào | へやに はいります。 (Tôi vào phòng.) |
+
+## Động từ cơ bản 5 (`lesson.vocab-verbs-5`)
+
+_Ghi chú:_ べんきょうします là học, tự học; ならいます là học từ một người thầy, như học đàn hay học nấu ăn.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | でます | demasu | Ra, đi ra | いえを でます。 (Tôi ra khỏi nhà.) |
+| ☐ | おしえます | oshiemasu | Dạy | にほんごを おしえます。 (Tôi dạy tiếng Nhật.) |
+| ☐ | ならいます | naraimasu | Học (từ thầy cô) | ピアノを ならいます。 (Tôi học đàn piano.) |
+| ☐ | おぼえます | oboemasu | Nhớ, ghi nhớ | ことばを おぼえます。 (Tôi ghi nhớ từ vựng.) |
+| ☐ | わすれます | wasuremasu | Quên | かさを わすれます。 (Tôi quên ô.) |
+| ☐ | つくります | tsukurimasu | Làm, nấu | ごはんを つくります。 (Tôi nấu cơm.) |
+| ☐ | あるきます | arukimasu | Đi bộ | えきまで あるきます。 (Tôi đi bộ đến nhà ga.) |
+| ☐ | かります | karimasu | Mượn | ほんを かります。 (Tôi mượn sách.) |
+
+## Tháng 1 đến tháng 6 (`lesson.vocab-month-1`)
+
+_Ghi chú:_ Tháng = số + がつ. Tháng 4 là しがつ (không đọc よんがつ).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いちがつ | ichigatsu | Tháng 1 | いちがつは さむいです。 (Tháng 1 lạnh.) |
+| ☐ | にがつ | nigatsu | Tháng 2 | にがつに しけんが あります。 (Tháng 2 có kỳ thi.) |
+| ☐ | さんがつ | sangatsu | Tháng 3 | さんがつは あたたかいです。 (Tháng 3 ấm áp.) |
+| ☐ | しがつ | shigatsu | Tháng 4 | しがつは はるです。 (Tháng 4 là mùa xuân.) |
+| ☐ | ごがつ | gogatsu | Tháng 5 | ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.) |
+| ☐ | ろくがつ | rokugatsu | Tháng 6 | ろくがつは あめが おおいです。 (Tháng 6 mưa nhiều.) |
+| ☐ | なんがつ | nangatsu | Tháng mấy? | なんがつですか。 (Tháng mấy vậy?) |
+
+## Tháng 7 đến tháng 12 (`lesson.vocab-month-2`)
+
+_Ghi chú:_ Tháng 7 là しちがつ và tháng 9 là くがつ (không đọc なながつ hay きゅうがつ).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | しちがつ | shichigatsu | Tháng 7 | しちがつは あついです。 (Tháng 7 nóng.) |
+| ☐ | はちがつ | hachigatsu | Tháng 8 | はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.) |
+| ☐ | くがつ | kugatsu | Tháng 9 | くがつは あきです。 (Tháng 9 là mùa thu.) |
+| ☐ | じゅうがつ | juugatsu | Tháng 10 | じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.) |
+| ☐ | じゅういちがつ | juuichigatsu | Tháng 11 | じゅういちがつは すずしいです。 (Tháng 11 mát mẻ.) |
+| ☐ | じゅうにがつ | juunigatsu | Tháng 12 | じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.) |
+
+## Tuần và năm (`lesson.vocab-week`)
+
+_Ghi chú:_ せん = trước, こん = này, らい = sau, まい = mỗi: ghép với しゅう (tuần) thành せんしゅう, こんしゅう, らいしゅう, まいしゅう. Với năm, きょねん (năm ngoái) là từ riêng. Câu quá khứ (いきました) sẽ học kỹ ở phần ngữ pháp.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | せんしゅう | senshuu | Tuần trước | せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.) |
+| ☐ | こんしゅう | konshuu | Tuần này | こんしゅうは いそがしいです。 (Tuần này tôi bận.) |
+| ☐ | らいしゅう | raishuu | Tuần sau | らいしゅう しけんが あります。 (Tuần sau có kỳ thi.) |
+| ☐ | まいしゅう | maishuu | Mỗi tuần | まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.) |
+| ☐ | しゅうまつ | shuumatsu | Cuối tuần | しゅうまつは やすみです。 (Cuối tuần là ngày nghỉ.) |
+| ☐ | ことし | kotoshi | Năm nay | ことし にほんへ いきます。 (Năm nay tôi sẽ đi Nhật.) |
+| ☐ | きょねん | kyonen | Năm ngoái | きょねん にほんへ いきました。 (Năm ngoái tôi đã đi Nhật.) |
+| ☐ | らいねん | rainen | Năm sau | らいねん にほんごを べんきょうします。 (Năm sau tôi sẽ học tiếng Nhật.) |
+
+## Ngày trong tháng (`lesson.vocab-date-1`)
+
+_Ghi chú:_ Ngày từ mùng 1 đến mùng 10 đọc theo cách riêng, cần học thuộc. Từ ngày 11 phần lớn đọc số + にち (じゅういちにち), trừ vài ngày đặc biệt như じゅうよっか (14) và はつか (20).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ついたち | tsuitachi | Ngày mùng 1 | ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.) |
+| ☐ | ふつか | futsuka | Ngày mùng 2 | ふつかは やすみです。 (Ngày mùng 2 là ngày nghỉ.) |
+| ☐ | みっか | mikka | Ngày mùng 3 | みっかに しけんが あります。 (Ngày mùng 3 có kỳ thi.) |
+| ☐ | よっか | yokka | Ngày mùng 4 | よっかに ともだちに あいます。 (Ngày mùng 4 tôi gặp bạn.) |
+| ☐ | いつか | itsuka | Ngày mùng 5 | いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.) |
+| ☐ | むいか | muika | Ngày mùng 6 | むいかに がっこうへ いきます。 (Ngày mùng 6 tôi đến trường.) |
+| ☐ | なのか | nanoka | Ngày mùng 7 | なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.) |
+| ☐ | ようか | youka | Ngày mùng 8 | ようかに かえります。 (Ngày mùng 8 tôi về.) |
+| ☐ | ここのか | kokonoka | Ngày mùng 9 | ここのかは あめです。 (Ngày mùng 9 trời mưa.) |
+| ☐ | とおか | tooka | Ngày mùng 10 | とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.) |
+
+## Đếm đồ vật 1 đến 5 (`lesson.vocab-tsu-1`)
+
+_Ghi chú:_ Cách đếm đồ vật chung từ 1 đến 10 kết thúc bằng つ, dùng cho phần lớn đồ vật nhỏ. Mẫu gọi đồ: [đồ vật] を [số lượng] ください.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ひとつ | hitotsu | 1 cái | りんごを ひとつ ください。 (Cho tôi một quả táo.) |
+| ☐ | ふたつ | futatsu | 2 cái | コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.) |
+| ☐ | みっつ | mittsu | 3 cái | ケーキを みっつ ください。 (Cho tôi ba cái bánh.) |
+| ☐ | よっつ | yottsu | 4 cái | パンを よっつ ください。 (Cho tôi bốn cái bánh mì.) |
+| ☐ | いつつ | itsutsu | 5 cái | いつつ かいます。 (Tôi mua năm cái.) |
+
+## Đếm đồ vật 6 đến 10 (`lesson.vocab-tsu-2`)
+
+_Ghi chú:_ とお (10 cái) là trường hợp đặc biệt: không có つ ở cuối. いくつ dùng để hỏi số lượng.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | むっつ | muttsu | 6 cái | たまごを むっつ ください。 (Cho tôi sáu quả trứng.) |
+| ☐ | ななつ | nanatsu | 7 cái | ななつ あります。 (Có bảy cái.) |
+| ☐ | やっつ | yattsu | 8 cái | やっつ ください。 (Cho tôi tám cái.) |
+| ☐ | ここのつ | kokonotsu | 9 cái | ここのつ かいます。 (Tôi mua chín cái.) |
+| ☐ | とお | too | 10 cái | とお あります。 (Có mười cái.) |
+| ☐ | いくつ | ikutsu | Mấy cái?; bao nhiêu tuổi (trẻ nhỏ) | りんごは いくつ ありますか。 (Có mấy quả táo?) |
+
+## Đếm người (`lesson.vocab-people-count`)
+
+_Ghi chú:_ Một người là ひとり và hai người là ふたり (đặc biệt). Từ ba người trở đi: số + にん. Bốn người là よにん (không đọc よんにん).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ひとり | hitori | 1 người | ひとりで いきます。 (Tôi đi một mình.) |
+| ☐ | ふたり | futari | 2 người | ふたりで たべます。 (Hai người cùng ăn.) |
+| ☐ | さんにん | sannin | 3 người | さんにんで あそびます。 (Ba người cùng chơi.) |
+| ☐ | よにん | yonin | 4 người | かぞくは よにんです。 (Gia đình tôi có bốn người.) |
+| ☐ | ごにん | gonin | 5 người | クラスに ごにん います。 (Trong lớp có năm người.) |
+| ☐ | ろくにん | rokunin | 6 người | ろくにん います。 (Có sáu người.) |
+| ☐ | なんにん | nannin | Mấy người? | なんにんですか。 (Mấy người vậy?) |
+| ☐ | みんな | minna | Mọi người | みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.) |
+
+## Tuổi (`lesson.vocab-age`)
+
+_Ghi chú:_ Tuổi = số + さい. Có biến âm ở 1 tuổi (いっさい), 8 tuổi (はっさい), 10 tuổi (じゅっさい). 20 tuổi là はたち (đặc biệt). おいくつ là cách hỏi tuổi lịch sự.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いっさい | issai | 1 tuổi | いもうとは いっさいです。 (Em gái tôi 1 tuổi.) |
+| ☐ | さんさい | sansai | 3 tuổi | さんさいの こどもです。 (Một đứa trẻ ba tuổi.) |
+| ☐ | ごさい | gosai | 5 tuổi | おとうとは ごさいです。 (Em trai tôi 5 tuổi.) |
+| ☐ | はっさい | hassai | 8 tuổi | いとこは はっさいです。 (Em họ tôi 8 tuổi.) |
+| ☐ | じゅっさい | jussai | 10 tuổi | いぬは じゅっさいです。 (Con chó 10 tuổi.) |
+| ☐ | はたち | hatachi | 20 tuổi | あねは はたちです。 (Chị tôi 20 tuổi.) |
+| ☐ | なんさい | nansai | Mấy tuổi? | なんさいですか。 (Bạn bao nhiêu tuổi?) |
+| ☐ | おいくつ | oikutsu | Bao nhiêu tuổi (lịch sự) | おいくつですか。 (Bạn bao nhiêu tuổi ạ?) |
+
+## Món ăn Nhật (`lesson.vocab-food-2`)
+
+_Ghi chú:_ うどん và そば đều là mì: udon làm từ bột mì, soba làm từ kiều mạch. Hầu hết món Nhật thêm を ... たべます để nói "ăn".
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | すし | sushi | Sushi | すしを たべます。 (Tôi ăn sushi.) |
+| ☐ | みそしる | misoshiru | Súp miso | みそしるを のみます。 (Tôi uống súp miso.) |
+| ☐ | おにぎり | onigiri | Cơm nắm | おにぎりを つくります。 (Tôi làm cơm nắm.) |
+| ☐ | さしみ | sashimi | Sashimi (cá sống thái lát) | さしみは さかなです。 (Sashimi là cá.) |
+| ☐ | てんぷら | tenpura | Tempura (đồ chiên giòn) | てんぷらは おいしいです。 (Tempura ngon.) |
+| ☐ | うどん | udon | Mì udon | きょうは うどんです。 (Hôm nay là món udon.) |
+| ☐ | そば | soba | Mì soba | ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.) |
+| ☐ | カレー | karee | Cà ri | カレーが すきです。 (Tôi thích cà ri.) |
+
+## Gia vị và bát đũa (`lesson.vocab-food-3`)
+
+_Ghi chú:_ Người Nhật ăn bằng はし (đũa). Thìa, nĩa và dao dùng cho một số món như cà ri hay món Tây.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | しお | shio | Muối | しおを ください。 (Cho tôi muối.) |
+| ☐ | さとう | satou | Đường | さとうを いれます。 (Tôi cho đường vào.) |
+| ☐ | しょうゆ | shouyu | Nước tương | しょうゆを かけます。 (Tôi rưới nước tương.) |
+| ☐ | はし | hashi | Đũa | はしで たべます。 (Tôi ăn bằng đũa.) |
+| ☐ | さら | sara | Cái đĩa | さらを あらいます。 (Tôi rửa đĩa.) |
+| ☐ | スプーン | supuun | Cái thìa | スプーンで たべます。 (Tôi ăn bằng thìa.) |
+| ☐ | フォーク | fooku | Cái nĩa | フォークを ください。 (Cho tôi cái nĩa.) |
+| ☐ | ナイフ | naifu | Con dao ăn | ナイフで きります。 (Tôi cắt bằng dao.) |
+
+## Ở nhà hàng (`lesson.vocab-restaurant`)
+
+_Ghi chú:_ Hai câu hữu ích ở quán: メニューを ください (cho tôi thực đơn) và ちゅうもんを おねがいします (cho tôi gọi món).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | レストラン | resutoran | Nhà hàng | レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.) |
+| ☐ | きっさてん | kissaten | Quán cà phê (kiểu Nhật) | きっさてんで コーヒーを のみます。 (Tôi uống cà phê ở quán.) |
+| ☐ | メニュー | menyuu | Thực đơn | メニューを ください。 (Cho tôi thực đơn.) |
+| ☐ | ちゅうもん | chuumon | Gọi món; đặt hàng | ちゅうもんを おねがいします。 (Cho tôi gọi món.) |
+| ☐ | たべもの | tabemono | Đồ ăn | たべものは なにが すきですか。 (Bạn thích đồ ăn gì?) |
+| ☐ | のみもの | nomimono | Đồ uống | のみものは おちゃです。 (Đồ uống là trà.) |
+| ☐ | おべんとう | obentou | Cơm hộp | おべんとうを つくります。 (Tôi làm cơm hộp.) |
+| ☐ | ランチ | ranchi | Bữa trưa (suất ăn) | ランチは せんえんです。 (Suất trưa giá 1000 yên.) |
+
+## Nơi chốn trong thành phố (`lesson.vocab-place-2`)
+
+_Ghi chú:_ こうばん là đồn cảnh sát nhỏ ở góc phố, nơi có thể hỏi đường. Nhiều nơi bán hàng thêm や (cửa hàng): ほんや, はなや.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | としょかん | toshokan | Thư viện | としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.) |
+| ☐ | ゆうびんきょく | yuubinkyoku | Bưu điện | ゆうびんきょくで きってを かいます。 (Tôi mua tem ở bưu điện.) |
+| ☐ | こうばん | kouban | Đồn cảnh sát nhỏ | こうばんは えきの まえに あります。 (Đồn cảnh sát ở trước nhà ga.) |
+| ☐ | デパート | depaato | Trung tâm bách hóa | デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.) |
+| ☐ | コンビニ | konbini | Cửa hàng tiện lợi | コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.) |
+| ☐ | ほんや | honya | Hiệu sách | ほんやで じしょを かいます。 (Tôi mua từ điển ở hiệu sách.) |
+| ☐ | はなや | hanaya | Tiệm hoa | はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.) |
+| ☐ | えいがかん | eigakan | Rạp chiếu phim | えいがかんで えいがを みます。 (Tôi xem phim ở rạp.) |
+
+## Vị trí và khoảng cách (`lesson.vocab-direction-2`)
+
+_Ghi chú:_ Mẫu nói vị trí: [A] の [vị trí] に [B] が あります (ở [vị trí] của A có B). となり là bên cạnh của thứ cùng loại sát nhau, よこ là bên cạnh theo chiều ngang.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | となり | tonari | Bên cạnh (sát nhau) | ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.) |
+| ☐ | よこ | yoko | Bên cạnh; chiều ngang | つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.) |
+| ☐ | あいだ | aida | Giữa | ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.) |
+| ☐ | ちかく | chikaku | Gần đây | ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.) |
+| ☐ | とおい | tooi | Xa | えきは とおいです。 (Nhà ga xa.) |
+| ☐ | ちかい | chikai | Gần | がっこうは ちかいです。 (Trường học gần.) |
+| ☐ | まっすぐ | massugu | Thẳng | まっすぐ いきます。 (Tôi đi thẳng.) |
+| ☐ | かど | kado | Góc (đường) | かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.) |
+
+## Các nước (`lesson.vocab-country`)
+
+_Ghi chú:_ Tên nhiều nước viết bằng katakana. にほん (Nhật Bản) cũng có thể đọc là にっぽん.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | にほん | nihon | Nhật Bản | にほんへ いきます。 (Tôi đi Nhật Bản.) |
+| ☐ | ベトナム | betonamu | Việt Nam | わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.) |
+| ☐ | アメリカ | amerika | Mỹ | アメリカは おおきい くにです。 (Mỹ là một nước lớn.) |
+| ☐ | ちゅうごく | chuugoku | Trung Quốc | ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.) |
+| ☐ | かんこく | kankoku | Hàn Quốc | かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.) |
+| ☐ | フランス | furansu | Pháp | フランスの パンは おいしいです。 (Bánh mì Pháp ngon.) |
+| ☐ | イギリス | igirisu | Anh | イギリスへ いきます。 (Tôi đi Anh.) |
+| ☐ | くに | kuni | Đất nước; quê hương | くにへ かえります。 (Tôi về nước.) |
+
+## Động vật (`lesson.vocab-animals`)
+
+_Ghi chú:_ Con vật dùng います (có, ở), đồ vật dùng あります: いえに ねこが います.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いぬ | inu | Chó | いえに いぬが います。 (Nhà tôi có chó.) |
+| ☐ | ねこ | neko | Mèo | ねこは さかなが すきです。 (Mèo thích cá.) |
+| ☐ | とり | tori | Chim | にわに とりが います。 (Trong vườn có chim.) |
+| ☐ | うま | uma | Ngựa | うまに のります。 (Tôi cưỡi ngựa.) |
+| ☐ | うさぎ | usagi | Thỏ | うさぎは かわいいです。 (Thỏ dễ thương.) |
+| ☐ | さる | saru | Khỉ | やまに さるが います。 (Trên núi có khỉ.) |
+| ☐ | ぶた | buta | Lợn | ぶたの にくを たべます。 (Tôi ăn thịt lợn.) |
+| ☐ | ぞう | zou | Voi | ぞうは おおきいです。 (Voi to.) |
+
+## Con người (2) (`lesson.vocab-people-2`)
+
+_Ghi chú:_ おきゃくさん dùng cho khách của cửa hàng, nhà hàng. せんぱい là người vào trường hoặc công ty trước bạn.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | おとこ | otoko | Đàn ông, nam | おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.) |
+| ☐ | おんな | onna | Phụ nữ, nữ | おんなの ひとは いしゃです。 (Người phụ nữ đó là bác sĩ.) |
+| ☐ | おとこのこ | otokonoko | Bé trai | おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.) |
+| ☐ | おんなのこ | onnanoko | Bé gái | おんなのこが うたを うたいます。 (Cô bé hát một bài hát.) |
+| ☐ | あかちゃん | akachan | Em bé | あかちゃんが ねます。 (Em bé ngủ.) |
+| ☐ | おきゃくさん | okyakusan | Khách (của cửa hàng) | おきゃくさんが きます。 (Khách đến.) |
+| ☐ | せんぱい | senpai | Tiền bối, đàn anh đàn chị | せんぱいに あいます。 (Tôi gặp tiền bối.) |
+| ☐ | しゃちょう | shachou | Giám đốc, chủ tịch công ty | しゃちょうは いそがしいです。 (Giám đốc bận.) |
+
+## Tính từ な (1) (`lesson.vocab-naadj-1`)
+
+_Ghi chú:_ Tính từ な thêm な khi đứng trước danh từ (きれいな はな) và thêm です để kết câu (はなは きれいです). Khác tính từ い ở chỗ không kết thúc bằng い (きれい là ngoại lệ trông giống い nhưng vẫn là tính từ な).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | きれい | kirei | Đẹp; sạch | きれいな はなです。 (Một bông hoa đẹp.) |
+| ☐ | しずか | shizuka | Yên tĩnh | ここは しずかです。 (Ở đây yên tĩnh.) |
+| ☐ | にぎやか | nigiyaka | Nhộn nhịp | えきの まえは にぎやかです。 (Trước nhà ga nhộn nhịp.) |
+| ☐ | ゆうめい | yuumei | Nổi tiếng | ゆうめいな みせです。 (Một cửa hàng nổi tiếng.) |
+| ☐ | げんき | genki | Khỏe, khỏe mạnh | ちちは げんきです。 (Bố tôi khỏe.) |
+| ☐ | ひま | hima | Rảnh, rỗi | きょうは ひまです。 (Hôm nay tôi rảnh.) |
+| ☐ | べんり | benri | Tiện lợi | コンビニは べんりです。 (Cửa hàng tiện lợi rất tiện.) |
+| ☐ | しんせつ | shinsetsu | Tốt bụng, thân thiện | せんせいは しんせつです。 (Cô giáo tốt bụng.) |
+
+## Tính từ な (2) (`lesson.vocab-naadj-2`)
+
+_Ghi chú:_ Với すき, きらい, じょうず, へた, đối tượng đi với が: ねこが すきです (tôi thích mèo), うたが へたです (tôi hát kém).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | すき | suki | Thích | ねこが すきです。 (Tôi thích mèo.) |
+| ☐ | きらい | kirai | Ghét; không thích | やさいが きらいです。 (Tôi không thích rau.) |
+| ☐ | じょうず | jouzu | Giỏi | ちちは りょうりが じょうずです。 (Bố tôi nấu ăn giỏi.) |
+| ☐ | へた | heta | Kém, dở | わたしは うたが へたです。 (Tôi hát dở.) |
+| ☐ | だいじょうぶ | daijoubu | Ổn, không sao | だいじょうぶです。 (Không sao ạ.) |
+| ☐ | たいへん | taihen | Vất vả, khó khăn | しごとは たいへんです。 (Công việc vất vả.) |
+| ☐ | いろいろ | iroiro | Nhiều loại | いろいろな くだものが あります。 (Có nhiều loại trái cây.) |
+| ☐ | ざんねん | zannen | Đáng tiếc | ざんねんです。 (Tiếc quá.) |
+
+## Sở thích (1) (`lesson.vocab-hobby-1`)
+
+_Ghi chú:_ Giới thiệu sở thích: しゅみは [danh từ] です, ví dụ しゅみは おんがくです (sở thích của tôi là âm nhạc).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | しゅみ | shumi | Sở thích | しゅみは おんがくです。 (Sở thích của tôi là âm nhạc.) |
+| ☐ | おんがく | ongaku | Âm nhạc | おんがくを ききます。 (Tôi nghe nhạc.) |
+| ☐ | うた | uta | Bài hát | うたが すきです。 (Tôi thích bài hát.) |
+| ☐ | ゲーム | geemu | Trò chơi, game | ゲームを します。 (Tôi chơi game.) |
+| ☐ | テレビ | terebi | Ti vi | テレビを みます。 (Tôi xem ti vi.) |
+| ☐ | しゃしん | shashin | Ảnh, bức ảnh | しゃしんを とります。 (Tôi chụp ảnh.) |
+| ☐ | りょうり | ryouri | Món ăn; việc nấu ăn | りょうりが すきです。 (Tôi thích nấu ăn.) |
+| ☐ | りょこう | ryokou | Du lịch | りょこうに いきます。 (Tôi đi du lịch.) |
+
+## Sở thích (2) (`lesson.vocab-hobby-2`)
+
+_Ghi chú:_ Nhiều môn thể thao và nhạc cụ mượn từ tiếng Anh nên viết bằng katakana: テニス, ピアノ, ギター.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | スポーツ | supootsu | Thể thao | スポーツが すきです。 (Tôi thích thể thao.) |
+| ☐ | テニス | tenisu | Quần vợt (tennis) | テニスを します。 (Tôi chơi tennis.) |
+| ☐ | やきゅう | yakyuu | Bóng chày | やきゅうを みます。 (Tôi xem bóng chày.) |
+| ☐ | うんどう | undou | Vận động, tập thể dục | まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.) |
+| ☐ | ピアノ | piano | Đàn piano | ピアノが じょうずです。 (Tôi chơi piano giỏi.) |
+| ☐ | ギター | gitaa | Đàn guitar | ギターを ひきます。 (Tôi chơi guitar.) |
+| ☐ | どくしょ | dokusho | Đọc sách | どくしょは たのしいです。 (Đọc sách vui.) |
+| ☐ | さんぽ | sanpo | Đi dạo | こうえんを さんぽします。 (Tôi đi dạo trong công viên.) |
+
+## Từ để hỏi (`lesson.vocab-question`)
+
+_Ghi chú:_ Câu hỏi tiếng Nhật chỉ cần thêm か ở cuối câu: なにを たべますか (bạn ăn gì?). Dạng đứng trước です thường là なん (これは なんですか).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | なに | nani | Cái gì | なにを たべますか。 (Bạn ăn gì?) |
+| ☐ | だれ | dare | Ai | あの ひとは だれですか。 (Người kia là ai?) |
+| ☐ | いつ | itsu | Khi nào | いつ かえりますか。 (Khi nào bạn về?) |
+| ☐ | どこ | doko | Ở đâu | トイレは どこですか。 (Nhà vệ sinh ở đâu?) |
+| ☐ | どれ | dore | Cái nào (trong nhiều cái) | あなたの かばんは どれですか。 (Cái nào là cặp của bạn?) |
+| ☐ | どう | dou | Thế nào | てんきは どうですか。 (Thời tiết thế nào?) |
+| ☐ | どうして | doushite | Tại sao | どうして べんきょうしますか。 (Tại sao bạn học?) |
+| ☐ | どちら | dochira | Cái nào (trong hai); hướng nào | どちらが すきですか。 (Bạn thích cái nào hơn?) |
+
+## Cái này, cái đó, cái kia (`lesson.vocab-demo`)
+
+_Ghi chú:_ こ = gần người nói, そ = gần người nghe, あ = xa cả hai. Chữ cái đầu thay đổi, phần sau giữ nguyên: これ・それ・あれ (cái), ここ・そこ・あそこ (nơi), この・その・あの (trước danh từ).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | これ | kore | Cái này | これは ほんです。 (Đây là quyển sách.) |
+| ☐ | それ | sore | Cái đó | それは なんですか。 (Cái đó là gì?) |
+| ☐ | あれ | are | Cái kia | あれは えきです。 (Kia là nhà ga.) |
+| ☐ | ここ | koko | Ở đây | ここは がっこうです。 (Đây là trường học.) |
+| ☐ | そこ | soko | Ở đó | そこに かばんが あります。 (Ở đó có cái cặp.) |
+| ☐ | あそこ | asoko | Ở kia | あそこに トイレが あります。 (Ở kia có nhà vệ sinh.) |
+| ☐ | この | kono | ... này (trước danh từ) | この ほんは おもしろいです。 (Quyển sách này thú vị.) |
+| ☐ | その | sono | ... đó (trước danh từ) | その かさは わたしのです。 (Cái ô đó là của tôi.) |
+| ☐ | あの | ano | ... kia (trước danh từ) | あの ひとは せんせいです。 (Người kia là giáo viên.) |
+
+## Từ chỉ mức độ và tần suất (`lesson.vocab-adverb`)
+
+_Ghi chú:_ ぜんぜん thường đi với dạng phủ định: ぜんぜん わかりません (hoàn toàn không hiểu). Dạng phủ định và quá khứ (たべました, わかりません) sẽ học kỹ ở phần ngữ pháp.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | とても | totemo | Rất | とても おいしいです。 (Rất ngon.) |
+| ☐ | すこし | sukoshi | Một chút, ít | すこし たべます。 (Tôi ăn một ít.) |
+| ☐ | たくさん | takusan | Nhiều | ほんを たくさん よみます。 (Tôi đọc nhiều sách.) |
+| ☐ | いつも | itsumo | Luôn luôn | いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.) |
+| ☐ | ときどき | tokidoki | Thỉnh thoảng | ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.) |
+| ☐ | もう | mou | Đã (rồi) | もう たべました。 (Tôi ăn rồi.) |
+| ☐ | まだ | mada | Vẫn chưa; vẫn còn | まだ たべて いません。 (Tôi vẫn chưa ăn.) |
+| ☐ | ぜんぜん | zenzen | Hoàn toàn (không) | ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.) |

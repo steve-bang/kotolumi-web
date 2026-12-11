@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-tsu-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đếm số lượng",
+  "title": "Đếm đồ vật 1 đến 5",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Đếm đồ vật 1 đến 5",
+      "note": "Cách đếm đồ vật chung từ 1 đến 10 kết thúc bằng つ, dùng cho phần lớn đồ vật nhỏ. Mẫu gọi đồ: [đồ vật] を [số lượng] ください.",
+      "chars": [
+        {
+          "code": "vocab.hitotsu",
+          "ch": "ひとつ",
+          "romaji": "hitotsu",
+          "hint": "1 cái",
+          "example": "りんごを ひとつ ください。 (Cho tôi một quả táo.)"
+        },
+        {
+          "code": "vocab.futatsu",
+          "ch": "ふたつ",
+          "romaji": "futatsu",
+          "hint": "2 cái",
+          "example": "コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.)"
+        },
+        {
+          "code": "vocab.mittsu",
+          "ch": "みっつ",
+          "romaji": "mittsu",
+          "hint": "3 cái",
+          "example": "ケーキを みっつ ください。 (Cho tôi ba cái bánh.)"
+        },
+        {
+          "code": "vocab.yottsu",
+          "ch": "よっつ",
+          "romaji": "yottsu",
+          "hint": "4 cái",
+          "example": "パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)"
+        },
+        {
+          "code": "vocab.itsutsu",
+          "ch": "いつつ",
+          "romaji": "itsutsu",
+          "hint": "5 cái",
+          "example": "いつつ かいます。 (Tôi mua năm cái.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-tsu-1.1",
+          "prompt": "Từ 「いつつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.itsutsu",
+              "ch": "5 cái"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "4 cái"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            }
+          ],
+          "answer": "vocab.itsutsu",
+          "explain": "「いつつ」 (itsutsu) nghĩa là \"5 cái\". Ví dụ: いつつ かいます。 (Tôi mua năm cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.2",
+          "prompt": "Từ 「よっつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "5 cái"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "4 cái"
+            }
+          ],
+          "answer": "vocab.yottsu",
+          "explain": "「よっつ」 (yottsu) nghĩa là \"4 cái\". Ví dụ: パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.3",
+          "prompt": "Từ nào nghĩa là \"2 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "よっつ"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "ふたつ"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "ひとつ"
+            }
+          ],
+          "answer": "vocab.futatsu",
+          "explain": "\"2 cái\" là 「ふたつ」 (futatsu). Ví dụ: コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.4",
+          "prompt": "Từ nào nghĩa là \"4 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "みっつ"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "よっつ"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "ひとつ"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "ふたつ"
+            }
+          ],
+          "answer": "vocab.yottsu",
+          "explain": "\"4 cái\" là 「よっつ」 (yottsu). Ví dụ: パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.5",
+          "prompt": "Từ 「ふたつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "2 cái"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "5 cái"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            }
+          ],
+          "answer": "vocab.futatsu",
+          "explain": "「ふたつ」 (futatsu) nghĩa là \"2 cái\". Ví dụ: コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.6",
+          "prompt": "Từ nào nghĩa là \"1 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hitotsu",
+              "ch": "ひとつ"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "ふたつ"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "みっつ"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            }
+          ],
+          "answer": "vocab.hitotsu",
+          "explain": "\"1 cái\" là 「ひとつ」 (hitotsu). Ví dụ: りんごを ひとつ ください。 (Cho tôi một quả táo.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.7",
+          "prompt": "Từ nào nghĩa là \"3 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "ふたつ"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "よっつ"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "みっつ"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "いつつ"
+            }
+          ],
+          "answer": "vocab.mittsu",
+          "explain": "\"3 cái\" là 「みっつ」 (mittsu). Ví dụ: ケーキを みっつ ください。 (Cho tôi ba cái bánh.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.8",
+          "prompt": "Từ 「ひとつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yottsu",
+              "ch": "yottsu"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "hitotsu"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "mittsu"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            }
+          ],
+          "answer": "vocab.hitotsu",
+          "explain": "「ひとつ」 đọc là \"hitotsu\", nghĩa là 1 cái."
+        },
+        {
+          "code": "q.vocab-tsu-1.9",
+          "prompt": "Từ 「いつつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "yottsu"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "itsutsu"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "hitotsu"
+            }
+          ],
+          "answer": "vocab.itsutsu",
+          "explain": "「いつつ」 đọc là \"itsutsu\", nghĩa là 5 cái."
+        },
+        {
+          "code": "q.vocab-tsu-1.10",
+          "prompt": "Từ 「みっつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "mittsu"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "yottsu"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "itsutsu"
+            }
+          ],
+          "answer": "vocab.mittsu",
+          "explain": "「みっつ」 đọc là \"mittsu\", nghĩa là 3 cái."
+        },
+        {
+          "code": "q.vocab-tsu-1.11",
+          "prompt": "Từ 「ひとつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.futatsu",
+              "ch": "2 cái"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "1 cái"
+            },
+            {
+              "code": "vocab.yottsu",
+              "ch": "4 cái"
+            },
+            {
+              "code": "vocab.mittsu",
+              "ch": "3 cái"
+            }
+          ],
+          "answer": "vocab.hitotsu",
+          "explain": "「ひとつ」 (hitotsu) nghĩa là \"1 cái\". Ví dụ: りんごを ひとつ ください。 (Cho tôi một quả táo.)"
+        },
+        {
+          "code": "q.vocab-tsu-1.12",
+          "prompt": "Từ 「ふたつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mittsu",
+              "ch": "mittsu"
+            },
+            {
+              "code": "vocab.itsutsu",
+              "ch": "itsutsu"
+            },
+            {
+              "code": "vocab.futatsu",
+              "ch": "futatsu"
+            },
+            {
+              "code": "vocab.hitotsu",
+              "ch": "hitotsu"
+            }
+          ],
+          "answer": "vocab.futatsu",
+          "explain": "「ふたつ」 đọc là \"futatsu\", nghĩa là 2 cái."
+        }
+      ]
+    }
+  ]
+}

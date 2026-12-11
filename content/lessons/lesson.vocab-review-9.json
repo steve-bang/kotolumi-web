@@ -1,0 +1,515 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-review-9",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tháng và ngày",
+  "title": "Ôn tập: tháng, tuần, ngày",
+  "steps": [
+    {
+      "kind": "quiz",
+      "label": "Ôn tập",
+      "questions": [
+        {
+          "code": "q.vocab-review-9.1",
+          "prompt": "Từ 「いちがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ichigatsu",
+              "ch": "Tháng 1"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "Tháng 2"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "Ngày mùng 8"
+            }
+          ],
+          "answer": "vocab.ichigatsu",
+          "explain": "「いちがつ」 (ichigatsu) nghĩa là \"Tháng 1\". Ví dụ: いちがつは さむいです。 (Tháng 1 lạnh.)"
+        },
+        {
+          "code": "q.vocab-review-9.2",
+          "prompt": "Từ 「さんがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kotoshi",
+              "ch": "kotoshi"
+            },
+            {
+              "code": "vocab.mikka",
+              "ch": "mikka"
+            },
+            {
+              "code": "vocab.sangatsu",
+              "ch": "sangatsu"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "nanoka"
+            }
+          ],
+          "answer": "vocab.sangatsu",
+          "explain": "「さんがつ」 đọc là \"sangatsu\", nghĩa là tháng 3."
+        },
+        {
+          "code": "q.vocab-review-9.3",
+          "prompt": "Từ 「くがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "Tháng 10"
+            },
+            {
+              "code": "vocab.maishuu",
+              "ch": "Mỗi tuần"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "Tháng 9"
+            }
+          ],
+          "answer": "vocab.kugatsu",
+          "explain": "「くがつ」 (kugatsu) nghĩa là \"Tháng 9\". Ví dụ: くがつは あきです。 (Tháng 9 là mùa thu.)"
+        },
+        {
+          "code": "q.vocab-review-9.4",
+          "prompt": "Từ nào nghĩa là \"Tháng 6\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.raishuu",
+              "ch": "らいしゅう"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "くがつ"
+            },
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "ろくがつ"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "なのか"
+            }
+          ],
+          "answer": "vocab.rokugatsu",
+          "explain": "\"Tháng 6\" là 「ろくがつ」 (rokugatsu). Ví dụ: ろくがつは あめが おおいです。 (Tháng 6 mưa nhiều.)"
+        },
+        {
+          "code": "q.vocab-review-9.5",
+          "prompt": "Từ nào nghĩa là \"Tuần trước\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nanoka",
+              "ch": "なのか"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "よっか"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "しちがつ"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            }
+          ],
+          "answer": "vocab.senshuu",
+          "explain": "\"Tuần trước\" là 「せんしゅう」 (senshuu). Ví dụ: せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)"
+        },
+        {
+          "code": "q.vocab-review-9.6",
+          "prompt": "Từ 「じゅうにがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "Ngày mùng 7"
+            },
+            {
+              "code": "vocab.yokka",
+              "ch": "Ngày mùng 4"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "Tháng 12"
+            }
+          ],
+          "answer": "vocab.juunigatsu",
+          "explain": "「じゅうにがつ」 (juunigatsu) nghĩa là \"Tháng 12\". Ví dụ: じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.)"
+        },
+        {
+          "code": "q.vocab-review-9.7",
+          "prompt": "Từ 「ついたち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.rainen",
+              "ch": "rainen"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "tsuitachi"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "nigatsu"
+            }
+          ],
+          "answer": "vocab.tsuitachi",
+          "explain": "「ついたち」 đọc là \"tsuitachi\", nghĩa là ngày mùng 1."
+        },
+        {
+          "code": "q.vocab-review-9.8",
+          "prompt": "Từ nào nghĩa là \"Tháng 7\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "はちがつ"
+            },
+            {
+              "code": "vocab.shichigatsu",
+              "ch": "しちがつ"
+            },
+            {
+              "code": "vocab.rokugatsu",
+              "ch": "ろくがつ"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            }
+          ],
+          "answer": "vocab.shichigatsu",
+          "explain": "\"Tháng 7\" là 「しちがつ」 (shichigatsu). Ví dụ: しちがつは あついです。 (Tháng 7 nóng.)"
+        },
+        {
+          "code": "q.vocab-review-9.9",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 10\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tooka",
+              "ch": "とおか"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "なんがつ"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "なのか"
+            }
+          ],
+          "answer": "vocab.tooka",
+          "explain": "\"Ngày mùng 10\" là 「とおか」 (tooka). Ví dụ: とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.)"
+        },
+        {
+          "code": "q.vocab-review-9.10",
+          "prompt": "Từ nào nghĩa là \"Tháng 10\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.juugatsu",
+              "ch": "じゅうがつ"
+            },
+            {
+              "code": "vocab.tooka",
+              "ch": "とおか"
+            },
+            {
+              "code": "vocab.juunigatsu",
+              "ch": "じゅうにがつ"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "なんがつ"
+            }
+          ],
+          "answer": "vocab.juugatsu",
+          "explain": "\"Tháng 10\" là 「じゅうがつ」 (juugatsu). Ví dụ: じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-review-9.11",
+          "prompt": "Từ 「まいしゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.itsuka",
+              "ch": "Ngày mùng 5"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "Tháng 11"
+            },
+            {
+              "code": "vocab.maishuu",
+              "ch": "Mỗi tuần"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            }
+          ],
+          "answer": "vocab.maishuu",
+          "explain": "「まいしゅう」 (maishuu) nghĩa là \"Mỗi tuần\". Ví dụ: まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-review-9.12",
+          "prompt": "Từ 「はちがつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.maishuu",
+              "ch": "maishuu"
+            },
+            {
+              "code": "vocab.juugatsu",
+              "ch": "juugatsu"
+            },
+            {
+              "code": "vocab.kokonoka",
+              "ch": "kokonoka"
+            },
+            {
+              "code": "vocab.hachigatsu",
+              "ch": "hachigatsu"
+            }
+          ],
+          "answer": "vocab.hachigatsu",
+          "explain": "「はちがつ」 đọc là \"hachigatsu\", nghĩa là tháng 8."
+        },
+        {
+          "code": "q.vocab-review-9.13",
+          "prompt": "Từ 「にがつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.muika",
+              "ch": "Ngày mùng 6"
+            },
+            {
+              "code": "vocab.kyonen",
+              "ch": "Năm ngoái"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "Tháng 2"
+            }
+          ],
+          "answer": "vocab.nigatsu",
+          "explain": "「にがつ」 (nigatsu) nghĩa là \"Tháng 2\". Ví dụ: にがつに しけんが あります。 (Tháng 2 có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-review-9.14",
+          "prompt": "Từ nào nghĩa là \"Ngày mùng 5\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kokonoka",
+              "ch": "ここのか"
+            },
+            {
+              "code": "vocab.itsuka",
+              "ch": "いつか"
+            },
+            {
+              "code": "vocab.muika",
+              "ch": "むいか"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            }
+          ],
+          "answer": "vocab.itsuka",
+          "explain": "\"Ngày mùng 5\" là 「いつか」 (itsuka). Ví dụ: いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.)"
+        },
+        {
+          "code": "q.vocab-review-9.15",
+          "prompt": "Từ 「ようか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tooka",
+              "ch": "Ngày mùng 10"
+            },
+            {
+              "code": "vocab.youka",
+              "ch": "Ngày mùng 8"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "Ngày mùng 1"
+            },
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            }
+          ],
+          "answer": "vocab.youka",
+          "explain": "「ようか」 (youka) nghĩa là \"Ngày mùng 8\". Ví dụ: ようかに かえります。 (Ngày mùng 8 tôi về.)"
+        },
+        {
+          "code": "q.vocab-review-9.16",
+          "prompt": "Từ nào nghĩa là \"Năm nay\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kotoshi",
+              "ch": "ことし"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            },
+            {
+              "code": "vocab.kugatsu",
+              "ch": "くがつ"
+            },
+            {
+              "code": "vocab.raishuu",
+              "ch": "らいしゅう"
+            }
+          ],
+          "answer": "vocab.kotoshi",
+          "explain": "\"Năm nay\" là 「ことし」 (kotoshi). Ví dụ: ことし にほんへ いきます。 (Năm nay tôi sẽ đi Nhật.)"
+        },
+        {
+          "code": "q.vocab-review-9.17",
+          "prompt": "Từ 「らいねん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.maishuu",
+              "ch": "maishuu"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "nanoka"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "tsuitachi"
+            },
+            {
+              "code": "vocab.rainen",
+              "ch": "rainen"
+            }
+          ],
+          "answer": "vocab.rainen",
+          "explain": "「らいねん」 đọc là \"rainen\", nghĩa là năm sau."
+        },
+        {
+          "code": "q.vocab-review-9.18",
+          "prompt": "Từ 「なのか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shuumatsu",
+              "ch": "Cuối tuần"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "Tháng mấy?"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "Ngày mùng 7"
+            },
+            {
+              "code": "vocab.tsuitachi",
+              "ch": "Ngày mùng 1"
+            }
+          ],
+          "answer": "vocab.nanoka",
+          "explain": "「なのか」 (nanoka) nghĩa là \"Ngày mùng 7\". Ví dụ: なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.)"
+        },
+        {
+          "code": "q.vocab-review-9.19",
+          "prompt": "Từ nào nghĩa là \"Tháng 5\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.gogatsu",
+              "ch": "ごがつ"
+            },
+            {
+              "code": "vocab.nangatsu",
+              "ch": "なんがつ"
+            },
+            {
+              "code": "vocab.juuichigatsu",
+              "ch": "じゅういちがつ"
+            },
+            {
+              "code": "vocab.nigatsu",
+              "ch": "にがつ"
+            }
+          ],
+          "answer": "vocab.gogatsu",
+          "explain": "\"Tháng 5\" là 「ごがつ」 (gogatsu). Ví dụ: ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-review-9.20",
+          "prompt": "Từ 「こんしゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.gogatsu",
+              "ch": "Tháng 5"
+            },
+            {
+              "code": "vocab.shigatsu",
+              "ch": "Tháng 4"
+            },
+            {
+              "code": "vocab.nanoka",
+              "ch": "Ngày mùng 7"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            }
+          ],
+          "answer": "vocab.konshuu",
+          "explain": "「こんしゅう」 (konshuu) nghĩa là \"Tuần này\". Ví dụ: こんしゅうは いそがしいです。 (Tuần này tôi bận.)"
+        }
+      ]
+    }
+  ]
+}

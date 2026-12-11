@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-verbs-3",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động từ nâng cao",
+  "title": "Động từ cơ bản 3",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động từ cơ bản 3",
+      "note": "Mọi động từ trong bài đều ở dạng lịch sự (ます), dùng được với người lạ và trong lớp học.",
+      "chars": [
+        {
+          "code": "vocab.asobimasu",
+          "ch": "あそびます",
+          "romaji": "asobimasu",
+          "hint": "Chơi",
+          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "vocab.oyogimasu",
+          "ch": "およぎます",
+          "romaji": "oyogimasu",
+          "hint": "Bơi",
+          "example": "うみで およぎます。 (Tôi bơi ở biển.)"
+        },
+        {
+          "code": "vocab.utaimasu",
+          "ch": "うたいます",
+          "romaji": "utaimasu",
+          "hint": "Hát",
+          "example": "うたを うたいます。 (Tôi hát một bài hát.)"
+        },
+        {
+          "code": "vocab.hanashimasu",
+          "ch": "はなします",
+          "romaji": "hanashimasu",
+          "hint": "Nói chuyện",
+          "example": "ともだちと はなします。 (Tôi nói chuyện với bạn.)"
+        },
+        {
+          "code": "vocab.araimasu",
+          "ch": "あらいます",
+          "romaji": "araimasu",
+          "hint": "Rửa",
+          "example": "くるまを あらいます。 (Tôi rửa xe.)"
+        },
+        {
+          "code": "vocab.akemasu",
+          "ch": "あけます",
+          "romaji": "akemasu",
+          "hint": "Mở",
+          "example": "ほんを あけます。 (Tôi mở sách ra.)"
+        },
+        {
+          "code": "vocab.shimemasu",
+          "ch": "しめます",
+          "romaji": "shimemasu",
+          "hint": "Đóng",
+          "example": "みせを しめます。 (Tôi đóng cửa tiệm.)"
+        },
+        {
+          "code": "vocab.tsukaimasu",
+          "ch": "つかいます",
+          "romaji": "tsukaimasu",
+          "hint": "Dùng, sử dụng",
+          "example": "じしょを つかいます。 (Tôi dùng từ điển.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-verbs-3.1",
+          "prompt": "Từ 「はなします」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "Nói chuyện"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "Hát"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            },
+            {
+              "code": "vocab.asobimasu",
+              "ch": "Chơi"
+            }
+          ],
+          "answer": "vocab.hanashimasu",
+          "explain": "「はなします」 (hanashimasu) nghĩa là \"Nói chuyện\". Ví dụ: ともだちと はなします。 (Tôi nói chuyện với bạn.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.2",
+          "prompt": "Từ 「うたいます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.shimemasu",
+              "ch": "shimemasu"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "utaimasu"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "hanashimasu"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "akemasu"
+            }
+          ],
+          "answer": "vocab.utaimasu",
+          "explain": "「うたいます」 đọc là \"utaimasu\", nghĩa là hát."
+        },
+        {
+          "code": "q.vocab-verbs-3.3",
+          "prompt": "Từ nào nghĩa là \"Đóng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.utaimasu",
+              "ch": "うたいます"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "しめます"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "つかいます"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "はなします"
+            }
+          ],
+          "answer": "vocab.shimemasu",
+          "explain": "\"Đóng\" là 「しめます」 (shimemasu). Ví dụ: みせを しめます。 (Tôi đóng cửa tiệm.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.4",
+          "prompt": "Từ 「あらいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "Mở"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "Nói chuyện"
+            }
+          ],
+          "answer": "vocab.araimasu",
+          "explain": "「あらいます」 (araimasu) nghĩa là \"Rửa\". Ví dụ: くるまを あらいます。 (Tôi rửa xe.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.5",
+          "prompt": "Từ 「あけます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.asobimasu",
+              "ch": "asobimasu"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "akemasu"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "shimemasu"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "oyogimasu"
+            }
+          ],
+          "answer": "vocab.akemasu",
+          "explain": "「あけます」 đọc là \"akemasu\", nghĩa là mở."
+        },
+        {
+          "code": "q.vocab-verbs-3.6",
+          "prompt": "Từ nào nghĩa là \"Hát\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "はなします"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "うたいます"
+            },
+            {
+              "code": "vocab.akemasu",
+              "ch": "あけます"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "およぎます"
+            }
+          ],
+          "answer": "vocab.utaimasu",
+          "explain": "\"Hát\" là 「うたいます」 (utaimasu). Ví dụ: うたを うたいます。 (Tôi hát một bài hát.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.7",
+          "prompt": "Từ nào nghĩa là \"Nói chuyện\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "つかいます"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "はなします"
+            },
+            {
+              "code": "vocab.asobimasu",
+              "ch": "あそびます"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "あらいます"
+            }
+          ],
+          "answer": "vocab.hanashimasu",
+          "explain": "\"Nói chuyện\" là 「はなします」 (hanashimasu). Ví dụ: ともだちと はなします。 (Tôi nói chuyện với bạn.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.8",
+          "prompt": "Từ 「あそびます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.asobimasu",
+              "ch": "Chơi"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "Hát"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "Bơi"
+            }
+          ],
+          "answer": "vocab.asobimasu",
+          "explain": "「あそびます」 (asobimasu) nghĩa là \"Chơi\". Ví dụ: こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.9",
+          "prompt": "Từ nào nghĩa là \"Chơi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.akemasu",
+              "ch": "あけます"
+            },
+            {
+              "code": "vocab.asobimasu",
+              "ch": "あそびます"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "うたいます"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "およぎます"
+            }
+          ],
+          "answer": "vocab.asobimasu",
+          "explain": "\"Chơi\" là 「あそびます」 (asobimasu). Ví dụ: こうえんで あそびます。 (Tôi chơi ở công viên.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.10",
+          "prompt": "Từ 「およぎます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "oyogimasu"
+            },
+            {
+              "code": "vocab.hanashimasu",
+              "ch": "hanashimasu"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "tsukaimasu"
+            },
+            {
+              "code": "vocab.araimasu",
+              "ch": "araimasu"
+            }
+          ],
+          "answer": "vocab.oyogimasu",
+          "explain": "「およぎます」 đọc là \"oyogimasu\", nghĩa là bơi."
+        },
+        {
+          "code": "q.vocab-verbs-3.11",
+          "prompt": "Từ 「つかいます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            },
+            {
+              "code": "vocab.utaimasu",
+              "ch": "Hát"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "Bơi"
+            }
+          ],
+          "answer": "vocab.tsukaimasu",
+          "explain": "「つかいます」 (tsukaimasu) nghĩa là \"Dùng, sử dụng\". Ví dụ: じしょを つかいます。 (Tôi dùng từ điển.)"
+        },
+        {
+          "code": "q.vocab-verbs-3.12",
+          "prompt": "Từ 「およぎます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.araimasu",
+              "ch": "Rửa"
+            },
+            {
+              "code": "vocab.tsukaimasu",
+              "ch": "Dùng, sử dụng"
+            },
+            {
+              "code": "vocab.shimemasu",
+              "ch": "Đóng"
+            },
+            {
+              "code": "vocab.oyogimasu",
+              "ch": "Bơi"
+            }
+          ],
+          "answer": "vocab.oyogimasu",
+          "explain": "「およぎます」 (oyogimasu) nghĩa là \"Bơi\". Ví dụ: うみで およぎます。 (Tôi bơi ở biển.)"
+        }
+      ]
+    }
+  ]
+}

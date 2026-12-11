@@ -998,6 +998,314 @@
               "steps": ["Ôn tập"]
             }
           ]
+        },
+        {
+          "code": "unit.3-15",
+          "number": 15,
+          "title": "Động từ nâng cao",
+          "lessons": [
+            {
+              "code": "lesson.vocab-verbs-3",
+              "title": "Động từ cơ bản 3",
+              "minutes": 7,
+              "summary": "Chơi, bơi, hát, nói chuyện, rửa, mở, đóng, dùng",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-verbs-4",
+              "title": "Động từ cơ bản 4",
+              "minutes": 7,
+              "summary": "Đợi, cầm, có, ở, hiểu, biết, sống, vào",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-verbs-5",
+              "title": "Động từ cơ bản 5",
+              "minutes": 7,
+              "summary": "Ra, dạy, học nghề, nhớ, quên, làm, đi bộ, mượn",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-8",
+              "title": "Ôn tập: động từ 3 đến 5",
+              "minutes": 7,
+              "summary": "Ôn lại 24 động từ của ba bài vừa học",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-16",
+          "number": 16,
+          "title": "Tháng và ngày",
+          "lessons": [
+            {
+              "code": "lesson.vocab-month-1",
+              "title": "Tháng 1 đến tháng 6",
+              "minutes": 7,
+              "summary": "Các tháng từ một đến sáu và câu hỏi \"tháng mấy?\"",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-month-2",
+              "title": "Tháng 7 đến tháng 12",
+              "minutes": 7,
+              "summary": "Các tháng từ bảy đến mười hai",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-week",
+              "title": "Tuần và năm",
+              "minutes": 7,
+              "summary": "Tuần trước, tuần này, tuần sau, cuối tuần, năm nay",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-date-1",
+              "title": "Ngày trong tháng",
+              "minutes": 8,
+              "summary": "Ngày mùng 1 đến mùng 10",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-9",
+              "title": "Ôn tập: tháng, tuần, ngày",
+              "minutes": 7,
+              "summary": "Ôn lại tháng, tuần, năm và ngày trong tháng",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-17",
+          "number": 17,
+          "title": "Đếm số lượng",
+          "lessons": [
+            {
+              "code": "lesson.vocab-tsu-1",
+              "title": "Đếm đồ vật 1 đến 5",
+              "minutes": 6,
+              "summary": "Một cái, hai cái, ba cái, bốn cái, năm cái",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-tsu-2",
+              "title": "Đếm đồ vật 6 đến 10",
+              "minutes": 6,
+              "summary": "Sáu cái đến mười cái và \"mấy cái?\"",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-people-count",
+              "title": "Đếm người",
+              "minutes": 6,
+              "summary": "Một người, hai người, ba người... và \"mấy người?\"",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-age",
+              "title": "Tuổi",
+              "minutes": 6,
+              "summary": "Hỏi và nói tuổi",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-10",
+              "title": "Ôn tập: đếm số lượng và tuổi",
+              "minutes": 7,
+              "summary": "Ôn lại cách đếm đồ vật, người và tuổi",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-18",
+          "number": 18,
+          "title": "Món ăn và bữa ăn",
+          "lessons": [
+            {
+              "code": "lesson.vocab-food-2",
+              "title": "Món ăn Nhật",
+              "minutes": 7,
+              "summary": "Sushi, súp miso, cơm nắm, sashimi, tempura, mì",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-food-3",
+              "title": "Gia vị và bát đũa",
+              "minutes": 7,
+              "summary": "Muối, đường, nước tương, đũa, đĩa, thìa, nĩa, dao",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-restaurant",
+              "title": "Ở nhà hàng",
+              "minutes": 7,
+              "summary": "Nhà hàng, quán cà phê, thực đơn, gọi món, đồ ăn, đồ uống",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-11",
+              "title": "Ôn tập: món ăn và nhà hàng",
+              "minutes": 7,
+              "summary": "Ôn lại món Nhật, gia vị, bát đũa và từ ở nhà hàng",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-19",
+          "number": 19,
+          "title": "Thành phố và đất nước",
+          "lessons": [
+            {
+              "code": "lesson.vocab-place-2",
+              "title": "Nơi chốn trong thành phố",
+              "minutes": 7,
+              "summary": "Thư viện, bưu điện, đồn cảnh sát, siêu thị lớn, cửa hàng tiện lợi...",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-direction-2",
+              "title": "Vị trí và khoảng cách",
+              "minutes": 7,
+              "summary": "Bên cạnh, giữa, gần, xa, thẳng, góc phố",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-country",
+              "title": "Các nước",
+              "minutes": 7,
+              "summary": "Nhật Bản, Việt Nam, Mỹ, Trung Quốc, Hàn Quốc, Pháp, Anh",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-12",
+              "title": "Ôn tập: thành phố và các nước",
+              "minutes": 7,
+              "summary": "Ôn lại nơi chốn, vị trí và tên các nước",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-20",
+          "number": 20,
+          "title": "Động vật, con người, tính từ な",
+          "lessons": [
+            {
+              "code": "lesson.vocab-animals",
+              "title": "Động vật",
+              "minutes": 6,
+              "summary": "Chó, mèo, chim, ngựa, thỏ, khỉ, lợn, voi",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-people-2",
+              "title": "Con người (2)",
+              "minutes": 6,
+              "summary": "Đàn ông, phụ nữ, bé trai, bé gái, em bé, khách, tiền bối, giám đốc",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-naadj-1",
+              "title": "Tính từ な (1)",
+              "minutes": 7,
+              "summary": "Đẹp, yên tĩnh, nhộn nhịp, nổi tiếng, khỏe, rảnh, tiện lợi",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-naadj-2",
+              "title": "Tính từ な (2)",
+              "minutes": 7,
+              "summary": "Thích, ghét, giỏi, kém, ổn, vất vả...",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-13",
+              "title": "Ôn tập: động vật, người, tính từ な",
+              "minutes": 7,
+              "summary": "Ôn lại động vật, con người và tính từ な",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-21",
+          "number": 21,
+          "title": "Sở thích",
+          "lessons": [
+            {
+              "code": "lesson.vocab-hobby-1",
+              "title": "Sở thích (1)",
+              "minutes": 6,
+              "summary": "Sở thích, âm nhạc, bài hát, trò chơi, TV, ảnh, nấu ăn, du lịch",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-hobby-2",
+              "title": "Sở thích (2)",
+              "minutes": 6,
+              "summary": "Thể thao, tennis, bóng chày, tập thể dục, piano, guitar, đọc sách, đi dạo",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-14",
+              "title": "Ôn tập: sở thích",
+              "minutes": 7,
+              "summary": "Ôn lại từ vựng về sở thích, thể thao và giải trí",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-22",
+          "number": 22,
+          "title": "Hỏi đáp và từ thông dụng",
+          "lessons": [
+            {
+              "code": "lesson.vocab-question",
+              "title": "Từ để hỏi",
+              "minutes": 7,
+              "summary": "Cái gì, ai, khi nào, ở đâu, cái nào, thế nào, tại sao",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-demo",
+              "title": "Cái này, cái đó, cái kia",
+              "minutes": 7,
+              "summary": "これ, それ, あれ, ここ, そこ, あそこ, この, その, あの",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-adverb",
+              "title": "Từ chỉ mức độ và tần suất",
+              "minutes": 7,
+              "summary": "Rất, một chút, nhiều, luôn luôn, thỉnh thoảng, đã, chưa...",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-15",
+              "title": "Ôn tập: hỏi đáp và từ thông dụng",
+              "minutes": 7,
+              "summary": "Ôn lại từ để hỏi, chỉ thị và từ chỉ mức độ",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-23",
+          "number": 23,
+          "title": "Ôn tập cuối Phase 3",
+          "lessons": [
+            {
+              "code": "lesson.vocab-final-review",
+              "title": "Ôn tập cuối Phase 3",
+              "minutes": 7,
+              "summary": "Ôn lại từ vựng của mọi chủ đề trong Phase 3",
+              "steps": ["Ôn tập"]
+            }
+          ]
         }
       ]
     },

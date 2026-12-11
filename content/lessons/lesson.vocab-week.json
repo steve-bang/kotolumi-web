@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-week",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tháng và ngày",
+  "title": "Tuần và năm",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tuần và năm",
+      "note": "せん = trước, こん = này, らい = sau, まい = mỗi: ghép với しゅう (tuần) thành せんしゅう, こんしゅう, らいしゅう, まいしゅう. Với năm, きょねん (năm ngoái) là từ riêng. Câu quá khứ (いきました) sẽ học kỹ ở phần ngữ pháp.",
+      "chars": [
+        {
+          "code": "vocab.senshuu",
+          "ch": "せんしゅう",
+          "romaji": "senshuu",
+          "hint": "Tuần trước",
+          "example": "せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)"
+        },
+        {
+          "code": "vocab.konshuu",
+          "ch": "こんしゅう",
+          "romaji": "konshuu",
+          "hint": "Tuần này",
+          "example": "こんしゅうは いそがしいです。 (Tuần này tôi bận.)"
+        },
+        {
+          "code": "vocab.raishuu",
+          "ch": "らいしゅう",
+          "romaji": "raishuu",
+          "hint": "Tuần sau",
+          "example": "らいしゅう しけんが あります。 (Tuần sau có kỳ thi.)"
+        },
+        {
+          "code": "vocab.maishuu",
+          "ch": "まいしゅう",
+          "romaji": "maishuu",
+          "hint": "Mỗi tuần",
+          "example": "まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)"
+        },
+        {
+          "code": "vocab.shuumatsu",
+          "ch": "しゅうまつ",
+          "romaji": "shuumatsu",
+          "hint": "Cuối tuần",
+          "example": "しゅうまつは やすみです。 (Cuối tuần là ngày nghỉ.)"
+        },
+        {
+          "code": "vocab.kotoshi",
+          "ch": "ことし",
+          "romaji": "kotoshi",
+          "hint": "Năm nay",
+          "example": "ことし にほんへ いきます。 (Năm nay tôi sẽ đi Nhật.)"
+        },
+        {
+          "code": "vocab.kyonen",
+          "ch": "きょねん",
+          "romaji": "kyonen",
+          "hint": "Năm ngoái",
+          "example": "きょねん にほんへ いきました。 (Năm ngoái tôi đã đi Nhật.)"
+        },
+        {
+          "code": "vocab.rainen",
+          "ch": "らいねん",
+          "romaji": "rainen",
+          "hint": "Năm sau",
+          "example": "らいねん にほんごを べんきょうします。 (Năm sau tôi sẽ học tiếng Nhật.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-week.1",
+          "prompt": "Từ 「らいねん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.rainen",
+              "ch": "Năm sau"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "Tuần trước"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            },
+            {
+              "code": "vocab.shuumatsu",
+              "ch": "Cuối tuần"
+            }
+          ],
+          "answer": "vocab.rainen",
+          "explain": "「らいねん」 (rainen) nghĩa là \"Năm sau\". Ví dụ: らいねん にほんごを べんきょうします。 (Năm sau tôi sẽ học tiếng Nhật.)"
+        },
+        {
+          "code": "q.vocab-week.2",
+          "prompt": "Từ 「せんしゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            },
+            {
+              "code": "vocab.shuumatsu",
+              "ch": "Cuối tuần"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "Tuần trước"
+            }
+          ],
+          "answer": "vocab.senshuu",
+          "explain": "「せんしゅう」 (senshuu) nghĩa là \"Tuần trước\". Ví dụ: せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)"
+        },
+        {
+          "code": "q.vocab-week.3",
+          "prompt": "Từ nào nghĩa là \"Tuần sau\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kotoshi",
+              "ch": "ことし"
+            },
+            {
+              "code": "vocab.raishuu",
+              "ch": "らいしゅう"
+            },
+            {
+              "code": "vocab.kyonen",
+              "ch": "きょねん"
+            },
+            {
+              "code": "vocab.maishuu",
+              "ch": "まいしゅう"
+            }
+          ],
+          "answer": "vocab.raishuu",
+          "explain": "\"Tuần sau\" là 「らいしゅう」 (raishuu). Ví dụ: らいしゅう しけんが あります。 (Tuần sau có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-week.4",
+          "prompt": "Từ 「こんしゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.rainen",
+              "ch": "rainen"
+            },
+            {
+              "code": "vocab.maishuu",
+              "ch": "maishuu"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "konshuu"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "senshuu"
+            }
+          ],
+          "answer": "vocab.konshuu",
+          "explain": "「こんしゅう」 đọc là \"konshuu\", nghĩa là tuần này."
+        },
+        {
+          "code": "q.vocab-week.5",
+          "prompt": "Từ 「ことし」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.rainen",
+              "ch": "rainen"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "kotoshi"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "konshuu"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "senshuu"
+            }
+          ],
+          "answer": "vocab.kotoshi",
+          "explain": "「ことし」 đọc là \"kotoshi\", nghĩa là năm nay."
+        },
+        {
+          "code": "q.vocab-week.6",
+          "prompt": "Từ 「らいしゅう」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kotoshi",
+              "ch": "kotoshi"
+            },
+            {
+              "code": "vocab.kyonen",
+              "ch": "kyonen"
+            },
+            {
+              "code": "vocab.raishuu",
+              "ch": "raishuu"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "konshuu"
+            }
+          ],
+          "answer": "vocab.raishuu",
+          "explain": "「らいしゅう」 đọc là \"raishuu\", nghĩa là tuần sau."
+        },
+        {
+          "code": "q.vocab-week.7",
+          "prompt": "Từ nào nghĩa là \"Năm ngoái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.rainen",
+              "ch": "らいねん"
+            },
+            {
+              "code": "vocab.kyonen",
+              "ch": "きょねん"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "ことし"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            }
+          ],
+          "answer": "vocab.kyonen",
+          "explain": "\"Năm ngoái\" là 「きょねん」 (kyonen). Ví dụ: きょねん にほんへ いきました。 (Năm ngoái tôi đã đi Nhật.)"
+        },
+        {
+          "code": "q.vocab-week.8",
+          "prompt": "Từ 「まいしゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "Tuần trước"
+            },
+            {
+              "code": "vocab.maishuu",
+              "ch": "Mỗi tuần"
+            },
+            {
+              "code": "vocab.rainen",
+              "ch": "Năm sau"
+            }
+          ],
+          "answer": "vocab.maishuu",
+          "explain": "「まいしゅう」 (maishuu) nghĩa là \"Mỗi tuần\". Ví dụ: まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-week.9",
+          "prompt": "Từ nào nghĩa là \"Mỗi tuần\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.maishuu",
+              "ch": "まいしゅう"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            },
+            {
+              "code": "vocab.shuumatsu",
+              "ch": "しゅうまつ"
+            },
+            {
+              "code": "vocab.raishuu",
+              "ch": "らいしゅう"
+            }
+          ],
+          "answer": "vocab.maishuu",
+          "explain": "\"Mỗi tuần\" là 「まいしゅう」 (maishuu). Ví dụ: まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)"
+        },
+        {
+          "code": "q.vocab-week.10",
+          "prompt": "Từ 「しゅうまつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.shuumatsu",
+              "ch": "Cuối tuần"
+            },
+            {
+              "code": "vocab.rainen",
+              "ch": "Năm sau"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            }
+          ],
+          "answer": "vocab.shuumatsu",
+          "explain": "「しゅうまつ」 (shuumatsu) nghĩa là \"Cuối tuần\". Ví dụ: しゅうまつは やすみです。 (Cuối tuần là ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-week.11",
+          "prompt": "Từ 「こんしゅう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.maishuu",
+              "ch": "Mỗi tuần"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "Tuần trước"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "Năm nay"
+            },
+            {
+              "code": "vocab.konshuu",
+              "ch": "Tuần này"
+            }
+          ],
+          "answer": "vocab.konshuu",
+          "explain": "「こんしゅう」 (konshuu) nghĩa là \"Tuần này\". Ví dụ: こんしゅうは いそがしいです。 (Tuần này tôi bận.)"
+        },
+        {
+          "code": "q.vocab-week.12",
+          "prompt": "Từ nào nghĩa là \"Tuần trước\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.konshuu",
+              "ch": "こんしゅう"
+            },
+            {
+              "code": "vocab.kotoshi",
+              "ch": "ことし"
+            },
+            {
+              "code": "vocab.senshuu",
+              "ch": "せんしゅう"
+            },
+            {
+              "code": "vocab.raishuu",
+              "ch": "らいしゅう"
+            }
+          ],
+          "answer": "vocab.senshuu",
+          "explain": "\"Tuần trước\" là 「せんしゅう」 (senshuu). Ví dụ: せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)"
+        }
+      ]
+    }
+  ]
+}

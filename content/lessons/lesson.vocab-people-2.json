@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-people-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động vật, con người, tính từ な",
+  "title": "Con người (2)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Con người (2)",
+      "note": "おきゃくさん dùng cho khách của cửa hàng, nhà hàng. せんぱい là người vào trường hoặc công ty trước bạn.",
+      "chars": [
+        {
+          "code": "vocab.otoko",
+          "ch": "おとこ",
+          "romaji": "otoko",
+          "hint": "Đàn ông, nam",
+          "example": "おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.)"
+        },
+        {
+          "code": "vocab.onna",
+          "ch": "おんな",
+          "romaji": "onna",
+          "hint": "Phụ nữ, nữ",
+          "example": "おんなの ひとは いしゃです。 (Người phụ nữ đó là bác sĩ.)"
+        },
+        {
+          "code": "vocab.otokonoko",
+          "ch": "おとこのこ",
+          "romaji": "otokonoko",
+          "hint": "Bé trai",
+          "example": "おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.)"
+        },
+        {
+          "code": "vocab.onnanoko",
+          "ch": "おんなのこ",
+          "romaji": "onnanoko",
+          "hint": "Bé gái",
+          "example": "おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)"
+        },
+        {
+          "code": "vocab.akachan",
+          "ch": "あかちゃん",
+          "romaji": "akachan",
+          "hint": "Em bé",
+          "example": "あかちゃんが ねます。 (Em bé ngủ.)"
+        },
+        {
+          "code": "vocab.okyakusan",
+          "ch": "おきゃくさん",
+          "romaji": "okyakusan",
+          "hint": "Khách (của cửa hàng)",
+          "example": "おきゃくさんが きます。 (Khách đến.)"
+        },
+        {
+          "code": "vocab.senpai",
+          "ch": "せんぱい",
+          "romaji": "senpai",
+          "hint": "Tiền bối, đàn anh đàn chị",
+          "example": "せんぱいに あいます。 (Tôi gặp tiền bối.)"
+        },
+        {
+          "code": "vocab.shachou",
+          "ch": "しゃちょう",
+          "romaji": "shachou",
+          "hint": "Giám đốc, chủ tịch công ty",
+          "example": "しゃちょうは いそがしいです。 (Giám đốc bận.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-people-2.1",
+          "prompt": "Từ nào nghĩa là \"Đàn ông, nam\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otoko",
+              "ch": "おとこ"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            },
+            {
+              "code": "vocab.shachou",
+              "ch": "しゃちょう"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "あかちゃん"
+            }
+          ],
+          "answer": "vocab.otoko",
+          "explain": "\"Đàn ông, nam\" là 「おとこ」 (otoko). Ví dụ: おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.)"
+        },
+        {
+          "code": "q.vocab-people-2.2",
+          "prompt": "Từ 「おんなのこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.onnanoko",
+              "ch": "Bé gái"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "Đàn ông, nam"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "Tiền bối, đàn anh đàn chị"
+            }
+          ],
+          "answer": "vocab.onnanoko",
+          "explain": "「おんなのこ」 (onnanoko) nghĩa là \"Bé gái\". Ví dụ: おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)"
+        },
+        {
+          "code": "q.vocab-people-2.3",
+          "prompt": "Từ 「しゃちょう」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.okyakusan",
+              "ch": "Khách (của cửa hàng)"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "Bé trai"
+            },
+            {
+              "code": "vocab.shachou",
+              "ch": "Giám đốc, chủ tịch công ty"
+            }
+          ],
+          "answer": "vocab.shachou",
+          "explain": "「しゃちょう」 (shachou) nghĩa là \"Giám đốc, chủ tịch công ty\". Ví dụ: しゃちょうは いそがしいです。 (Giám đốc bận.)"
+        },
+        {
+          "code": "q.vocab-people-2.4",
+          "prompt": "Từ nào nghĩa là \"Bé trai\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otokonoko",
+              "ch": "おとこのこ"
+            },
+            {
+              "code": "vocab.okyakusan",
+              "ch": "おきゃくさん"
+            },
+            {
+              "code": "vocab.onna",
+              "ch": "おんな"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "せんぱい"
+            }
+          ],
+          "answer": "vocab.otokonoko",
+          "explain": "\"Bé trai\" là 「おとこのこ」 (otokonoko). Ví dụ: おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.)"
+        },
+        {
+          "code": "q.vocab-people-2.5",
+          "prompt": "Từ 「おとこのこ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.akachan",
+              "ch": "akachan"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "otoko"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "senpai"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "otokonoko"
+            }
+          ],
+          "answer": "vocab.otokonoko",
+          "explain": "「おとこのこ」 đọc là \"otokonoko\", nghĩa là bé trai."
+        },
+        {
+          "code": "q.vocab-people-2.6",
+          "prompt": "Từ 「おとこ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "Bé trai"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "Đàn ông, nam"
+            },
+            {
+              "code": "vocab.shachou",
+              "ch": "Giám đốc, chủ tịch công ty"
+            }
+          ],
+          "answer": "vocab.otoko",
+          "explain": "「おとこ」 (otoko) nghĩa là \"Đàn ông, nam\". Ví dụ: おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.)"
+        },
+        {
+          "code": "q.vocab-people-2.7",
+          "prompt": "Từ nào nghĩa là \"Tiền bối, đàn anh đàn chị\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otokonoko",
+              "ch": "おとこのこ"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "せんぱい"
+            },
+            {
+              "code": "vocab.okyakusan",
+              "ch": "おきゃくさん"
+            }
+          ],
+          "answer": "vocab.senpai",
+          "explain": "\"Tiền bối, đàn anh đàn chị\" là 「せんぱい」 (senpai). Ví dụ: せんぱいに あいます。 (Tôi gặp tiền bối.)"
+        },
+        {
+          "code": "q.vocab-people-2.8",
+          "prompt": "Từ 「あかちゃん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.onna",
+              "ch": "Phụ nữ, nữ"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.okyakusan",
+              "ch": "Khách (của cửa hàng)"
+            },
+            {
+              "code": "vocab.shachou",
+              "ch": "Giám đốc, chủ tịch công ty"
+            }
+          ],
+          "answer": "vocab.akachan",
+          "explain": "「あかちゃん」 (akachan) nghĩa là \"Em bé\". Ví dụ: あかちゃんが ねます。 (Em bé ngủ.)"
+        },
+        {
+          "code": "q.vocab-people-2.9",
+          "prompt": "Từ 「おきゃくさん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.okyakusan",
+              "ch": "okyakusan"
+            },
+            {
+              "code": "vocab.shachou",
+              "ch": "shachou"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "senpai"
+            },
+            {
+              "code": "vocab.onna",
+              "ch": "onna"
+            }
+          ],
+          "answer": "vocab.okyakusan",
+          "explain": "「おきゃくさん」 đọc là \"okyakusan\", nghĩa là khách (của cửa hàng)."
+        },
+        {
+          "code": "q.vocab-people-2.10",
+          "prompt": "Từ nào nghĩa là \"Bé gái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otokonoko",
+              "ch": "おとこのこ"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "あかちゃん"
+            },
+            {
+              "code": "vocab.otoko",
+              "ch": "おとこ"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "おんなのこ"
+            }
+          ],
+          "answer": "vocab.onnanoko",
+          "explain": "\"Bé gái\" là 「おんなのこ」 (onnanoko). Ví dụ: おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)"
+        },
+        {
+          "code": "q.vocab-people-2.11",
+          "prompt": "Từ 「おんな」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.onna",
+              "ch": "onna"
+            },
+            {
+              "code": "vocab.senpai",
+              "ch": "senpai"
+            },
+            {
+              "code": "vocab.onnanoko",
+              "ch": "onnanoko"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "akachan"
+            }
+          ],
+          "answer": "vocab.onna",
+          "explain": "「おんな」 đọc là \"onna\", nghĩa là phụ nữ, nữ."
+        },
+        {
+          "code": "q.vocab-people-2.12",
+          "prompt": "Từ 「おんな」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.okyakusan",
+              "ch": "Khách (của cửa hàng)"
+            },
+            {
+              "code": "vocab.akachan",
+              "ch": "Em bé"
+            },
+            {
+              "code": "vocab.otokonoko",
+              "ch": "Bé trai"
+            },
+            {
+              "code": "vocab.onna",
+              "ch": "Phụ nữ, nữ"
+            }
+          ],
+          "answer": "vocab.onna",
+          "explain": "「おんな」 (onna) nghĩa là \"Phụ nữ, nữ\". Ví dụ: おんなの ひとは いしゃです。 (Người phụ nữ đó là bác sĩ.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-tsu-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Đếm số lượng",
+  "title": "Đếm đồ vật 6 đến 10",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Đếm đồ vật 6 đến 10",
+      "note": "とお (10 cái) là trường hợp đặc biệt: không có つ ở cuối. いくつ dùng để hỏi số lượng.",
+      "chars": [
+        {
+          "code": "vocab.muttsu",
+          "ch": "むっつ",
+          "romaji": "muttsu",
+          "hint": "6 cái",
+          "example": "たまごを むっつ ください。 (Cho tôi sáu quả trứng.)"
+        },
+        {
+          "code": "vocab.nanatsu",
+          "ch": "ななつ",
+          "romaji": "nanatsu",
+          "hint": "7 cái",
+          "example": "ななつ あります。 (Có bảy cái.)"
+        },
+        {
+          "code": "vocab.yattsu",
+          "ch": "やっつ",
+          "romaji": "yattsu",
+          "hint": "8 cái",
+          "example": "やっつ ください。 (Cho tôi tám cái.)"
+        },
+        {
+          "code": "vocab.kokonotsu",
+          "ch": "ここのつ",
+          "romaji": "kokonotsu",
+          "hint": "9 cái",
+          "example": "ここのつ かいます。 (Tôi mua chín cái.)"
+        },
+        {
+          "code": "vocab.too",
+          "ch": "とお",
+          "romaji": "too",
+          "hint": "10 cái",
+          "example": "とお あります。 (Có mười cái.)"
+        },
+        {
+          "code": "vocab.ikutsu",
+          "ch": "いくつ",
+          "romaji": "ikutsu",
+          "hint": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)",
+          "example": "りんごは いくつ ありますか。 (Có mấy quả táo?)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-tsu-2.1",
+          "prompt": "Từ 「むっつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "8 cái"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "6 cái"
+            }
+          ],
+          "answer": "vocab.muttsu",
+          "explain": "「むっつ」 (muttsu) nghĩa là \"6 cái\". Ví dụ: たまごを むっつ ください。 (Cho tôi sáu quả trứng.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.2",
+          "prompt": "Từ 「とお」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "too"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "kokonotsu"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "nanatsu"
+            }
+          ],
+          "answer": "vocab.too",
+          "explain": "「とお」 đọc là \"too\", nghĩa là 10 cái."
+        },
+        {
+          "code": "q.vocab-tsu-2.3",
+          "prompt": "Từ 「とお」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.muttsu",
+              "ch": "6 cái"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "9 cái"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "10 cái"
+            }
+          ],
+          "answer": "vocab.too",
+          "explain": "「とお」 (too) nghĩa là \"10 cái\". Ví dụ: とお あります。 (Có mười cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.4",
+          "prompt": "Từ nào nghĩa là \"Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ikutsu",
+              "ch": "いくつ"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "ななつ"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "むっつ"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "ここのつ"
+            }
+          ],
+          "answer": "vocab.ikutsu",
+          "explain": "\"Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)\" là 「いくつ」 (ikutsu). Ví dụ: りんごは いくつ ありますか。 (Có mấy quả táo?)"
+        },
+        {
+          "code": "q.vocab-tsu-2.5",
+          "prompt": "Từ 「やっつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "too"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "kokonotsu"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "ikutsu"
+            }
+          ],
+          "answer": "vocab.yattsu",
+          "explain": "「やっつ」 đọc là \"yattsu\", nghĩa là 8 cái."
+        },
+        {
+          "code": "q.vocab-tsu-2.6",
+          "prompt": "Từ nào nghĩa là \"8 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ikutsu",
+              "ch": "いくつ"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "とお"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "むっつ"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "やっつ"
+            }
+          ],
+          "answer": "vocab.yattsu",
+          "explain": "\"8 cái\" là 「やっつ」 (yattsu). Ví dụ: やっつ ください。 (Cho tôi tám cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.7",
+          "prompt": "Từ 「ななつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "6 cái"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "10 cái"
+            }
+          ],
+          "answer": "vocab.nanatsu",
+          "explain": "「ななつ」 (nanatsu) nghĩa là \"7 cái\". Ví dụ: ななつ あります。 (Có bảy cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.8",
+          "prompt": "Từ nào nghĩa là \"6 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.muttsu",
+              "ch": "むっつ"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "ななつ"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "ここのつ"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "やっつ"
+            }
+          ],
+          "answer": "vocab.muttsu",
+          "explain": "\"6 cái\" là 「むっつ」 (muttsu). Ví dụ: たまごを むっつ ください。 (Cho tôi sáu quả trứng.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.9",
+          "prompt": "Từ 「ここのつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "9 cái"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "10 cái"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "6 cái"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "7 cái"
+            }
+          ],
+          "answer": "vocab.kokonotsu",
+          "explain": "「ここのつ」 (kokonotsu) nghĩa là \"9 cái\". Ví dụ: ここのつ かいます。 (Tôi mua chín cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.10",
+          "prompt": "Từ 「ななつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.muttsu",
+              "ch": "muttsu"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.ikutsu",
+              "ch": "ikutsu"
+            },
+            {
+              "code": "vocab.nanatsu",
+              "ch": "nanatsu"
+            }
+          ],
+          "answer": "vocab.nanatsu",
+          "explain": "「ななつ」 đọc là \"nanatsu\", nghĩa là 7 cái."
+        },
+        {
+          "code": "q.vocab-tsu-2.11",
+          "prompt": "Từ nào nghĩa là \"9 cái\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ikutsu",
+              "ch": "いくつ"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "とお"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "やっつ"
+            },
+            {
+              "code": "vocab.kokonotsu",
+              "ch": "ここのつ"
+            }
+          ],
+          "answer": "vocab.kokonotsu",
+          "explain": "\"9 cái\" là 「ここのつ」 (kokonotsu). Ví dụ: ここのつ かいます。 (Tôi mua chín cái.)"
+        },
+        {
+          "code": "q.vocab-tsu-2.12",
+          "prompt": "Từ 「いくつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ikutsu",
+              "ch": "ikutsu"
+            },
+            {
+              "code": "vocab.yattsu",
+              "ch": "yattsu"
+            },
+            {
+              "code": "vocab.too",
+              "ch": "too"
+            },
+            {
+              "code": "vocab.muttsu",
+              "ch": "muttsu"
+            }
+          ],
+          "answer": "vocab.ikutsu",
+          "explain": "「いくつ」 đọc là \"ikutsu\", nghĩa là mấy cái?; bao nhiêu tuổi (trẻ nhỏ)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-verbs-5",
+  "itemKind": "word",
+  "unit": "Từ vựng · Động từ nâng cao",
+  "title": "Động từ cơ bản 5",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Động từ cơ bản 5",
+      "note": "べんきょうします là học, tự học; ならいます là học từ một người thầy, như học đàn hay học nấu ăn.",
+      "chars": [
+        {
+          "code": "vocab.demasu",
+          "ch": "でます",
+          "romaji": "demasu",
+          "hint": "Ra, đi ra",
+          "example": "いえを でます。 (Tôi ra khỏi nhà.)"
+        },
+        {
+          "code": "vocab.oshiemasu",
+          "ch": "おしえます",
+          "romaji": "oshiemasu",
+          "hint": "Dạy",
+          "example": "にほんごを おしえます。 (Tôi dạy tiếng Nhật.)"
+        },
+        {
+          "code": "vocab.naraimasu",
+          "ch": "ならいます",
+          "romaji": "naraimasu",
+          "hint": "Học (từ thầy cô)",
+          "example": "ピアノを ならいます。 (Tôi học đàn piano.)"
+        },
+        {
+          "code": "vocab.oboemasu",
+          "ch": "おぼえます",
+          "romaji": "oboemasu",
+          "hint": "Nhớ, ghi nhớ",
+          "example": "ことばを おぼえます。 (Tôi ghi nhớ từ vựng.)"
+        },
+        {
+          "code": "vocab.wasuremasu",
+          "ch": "わすれます",
+          "romaji": "wasuremasu",
+          "hint": "Quên",
+          "example": "かさを わすれます。 (Tôi quên ô.)"
+        },
+        {
+          "code": "vocab.tsukurimasu",
+          "ch": "つくります",
+          "romaji": "tsukurimasu",
+          "hint": "Làm, nấu",
+          "example": "ごはんを つくります。 (Tôi nấu cơm.)"
+        },
+        {
+          "code": "vocab.arukimasu",
+          "ch": "あるきます",
+          "romaji": "arukimasu",
+          "hint": "Đi bộ",
+          "example": "えきまで あるきます。 (Tôi đi bộ đến nhà ga.)"
+        },
+        {
+          "code": "vocab.karimasu",
+          "ch": "かります",
+          "romaji": "karimasu",
+          "hint": "Mượn",
+          "example": "ほんを かります。 (Tôi mượn sách.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-verbs-5.1",
+          "prompt": "Từ nào nghĩa là \"Đi bộ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "おしえます"
+            },
+            {
+              "code": "vocab.tsukurimasu",
+              "ch": "つくります"
+            }
+          ],
+          "answer": "vocab.arukimasu",
+          "explain": "\"Đi bộ\" là 「あるきます」 (arukimasu). Ví dụ: えきまで あるきます。 (Tôi đi bộ đến nhà ga.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.2",
+          "prompt": "Từ 「おしえます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.naraimasu",
+              "ch": "naraimasu"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "wasuremasu"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "oboemasu"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "oshiemasu"
+            }
+          ],
+          "answer": "vocab.oshiemasu",
+          "explain": "「おしえます」 đọc là \"oshiemasu\", nghĩa là dạy."
+        },
+        {
+          "code": "q.vocab-verbs-5.3",
+          "prompt": "Từ 「ならいます」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.karimasu",
+              "ch": "karimasu"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "demasu"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "oshiemasu"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "naraimasu"
+            }
+          ],
+          "answer": "vocab.naraimasu",
+          "explain": "「ならいます」 đọc là \"naraimasu\", nghĩa là học (từ thầy cô)."
+        },
+        {
+          "code": "q.vocab-verbs-5.4",
+          "prompt": "Từ 「かります」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.karimasu",
+              "ch": "Mượn"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "Dạy"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            }
+          ],
+          "answer": "vocab.karimasu",
+          "explain": "「かります」 (karimasu) nghĩa là \"Mượn\". Ví dụ: ほんを かります。 (Tôi mượn sách.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.5",
+          "prompt": "Từ 「おしえます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "Dạy"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "Đi bộ"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            }
+          ],
+          "answer": "vocab.oshiemasu",
+          "explain": "「おしえます」 (oshiemasu) nghĩa là \"Dạy\". Ví dụ: にほんごを おしえます。 (Tôi dạy tiếng Nhật.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.6",
+          "prompt": "Từ 「わすれます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.demasu",
+              "ch": "Ra, đi ra"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "Đi bộ"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            }
+          ],
+          "answer": "vocab.wasuremasu",
+          "explain": "「わすれます」 (wasuremasu) nghĩa là \"Quên\". Ví dụ: かさを わすれます。 (Tôi quên ô.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.7",
+          "prompt": "Từ nào nghĩa là \"Học (từ thầy cô)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "わすれます"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "ならいます"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "かります"
+            }
+          ],
+          "answer": "vocab.naraimasu",
+          "explain": "\"Học (từ thầy cô)\" là 「ならいます」 (naraimasu). Ví dụ: ピアノを ならいます。 (Tôi học đàn piano.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.8",
+          "prompt": "Từ 「おぼえます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.naraimasu",
+              "ch": "Học (từ thầy cô)"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "Nhớ, ghi nhớ"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "Mượn"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "Quên"
+            }
+          ],
+          "answer": "vocab.oboemasu",
+          "explain": "「おぼえます」 (oboemasu) nghĩa là \"Nhớ, ghi nhớ\". Ví dụ: ことばを おぼえます。 (Tôi ghi nhớ từ vựng.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.9",
+          "prompt": "Từ 「でます」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.arukimasu",
+              "ch": "Đi bộ"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "Nhớ, ghi nhớ"
+            },
+            {
+              "code": "vocab.tsukurimasu",
+              "ch": "Làm, nấu"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "Ra, đi ra"
+            }
+          ],
+          "answer": "vocab.demasu",
+          "explain": "「でます」 (demasu) nghĩa là \"Ra, đi ra\". Ví dụ: いえを でます。 (Tôi ra khỏi nhà.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.10",
+          "prompt": "Từ nào nghĩa là \"Ra, đi ra\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            },
+            {
+              "code": "vocab.karimasu",
+              "ch": "かります"
+            },
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "でます"
+            }
+          ],
+          "answer": "vocab.demasu",
+          "explain": "\"Ra, đi ra\" là 「でます」 (demasu). Ví dụ: いえを でます。 (Tôi ra khỏi nhà.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.11",
+          "prompt": "Từ nào nghĩa là \"Nhớ, ghi nhớ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.arukimasu",
+              "ch": "あるきます"
+            },
+            {
+              "code": "vocab.naraimasu",
+              "ch": "ならいます"
+            },
+            {
+              "code": "vocab.tsukurimasu",
+              "ch": "つくります"
+            },
+            {
+              "code": "vocab.oboemasu",
+              "ch": "おぼえます"
+            }
+          ],
+          "answer": "vocab.oboemasu",
+          "explain": "\"Nhớ, ghi nhớ\" là 「おぼえます」 (oboemasu). Ví dụ: ことばを おぼえます。 (Tôi ghi nhớ từ vựng.)"
+        },
+        {
+          "code": "q.vocab-verbs-5.12",
+          "prompt": "Từ 「つくります」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.tsukurimasu",
+              "ch": "tsukurimasu"
+            },
+            {
+              "code": "vocab.wasuremasu",
+              "ch": "wasuremasu"
+            },
+            {
+              "code": "vocab.oshiemasu",
+              "ch": "oshiemasu"
+            },
+            {
+              "code": "vocab.demasu",
+              "ch": "demasu"
+            }
+          ],
+          "answer": "vocab.tsukurimasu",
+          "explain": "「つくります」 đọc là \"tsukurimasu\", nghĩa là làm, nấu."
+        }
+      ]
+    }
+  ]
+}

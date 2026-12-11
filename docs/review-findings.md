@@ -45,6 +45,7 @@ Người vừa học bài, chưa ôn lần nào, mở Ôn tập thấy "đã ôn
 **Đề xuất:** tách hai trạng thái: "Chưa có gì đến hạn, lượt ôn đầu sau khoảng 24 giờ" và "Hôm nay bạn đã ôn xong".
 
 ### K5. Onboarding vẫn mở được sau khi xong, và chạy lại sẽ ghi đè
+**Trạng thái: đã sửa (2026-12-11).** Mọi địa chỉ onboarding chuyển người đã xong sang Home (`useLeaveIfOnboarded`); màn "Sẵn sàng" dùng `router.replace` nên Back từ bài đầu không quay lại. Có 2 e2e.
 - Bấm Back từ bài đầu tiên quay về màn "Bạn đã sẵn sàng!" với nút "Bắt đầu bài đầu tiên". Mở thẳng `/onboarding/` và `/onboarding/goal/` cũng vào được.
 - Bấm hoàn tất lần nữa sẽ gọi lại `completeOnboarding`: ghi đè `onboardedAt`, cấp độ, mục tiêu mỗi ngày và hiển thị bằng giá trị mặc định, xóa những gì người dùng chỉnh ở Cài đặt.
 **Đề xuất:** chuyển hướng người đã onboarding sang Home, và dùng `router.replace` khi rời màn "Sẵn sàng" để Back không quay lại.

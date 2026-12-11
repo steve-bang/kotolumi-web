@@ -91,6 +91,32 @@ test('onboarded learner goes straight to Home; unfinished one is sent back', asy
   await expect(page).toHaveURL(/\/home\/$/);
 });
 
+test('a learner who finished onboarding is sent Home from every onboarding address', async ({
+  page,
+}) => {
+  await walkOnboardingToReady(page);
+  await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
+  await expect(page).toHaveURL(/\/home\/$/);
+  for (const path of [
+    '/onboarding/',
+    '/onboarding/level/',
+    '/onboarding/goal/',
+    '/onboarding/ready/',
+  ]) {
+    await page.goto(path);
+    await expect(page).toHaveURL(/\/home\/$/);
+  }
+});
+
+test('Back from the first lesson does not return to the onboarding summary', async ({ page }) => {
+  await walkOnboardingToReady(page);
+  await page.getByRole('button', { name: 'Bắt đầu bài đầu tiên' }).click();
+  await expect(page).toHaveURL(/\/lesson\/lesson\.hira-k\/$/);
+  await page.goBack();
+  await expect(page).toHaveURL(/\/home\/$/);
+  await expect(page.getByRole('heading', { name: 'Bạn đã sẵn sàng!' })).toHaveCount(0);
+});
+
 test('first-run Home starts the first lesson', async ({ page }) => {
   await walkOnboardingToReady(page);
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();

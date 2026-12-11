@@ -7,6 +7,7 @@ import { ROUTES } from '@/lib/routes';
 import { useRoadmapContent } from '@/lib/roadmap/use-roadmap-view';
 import { cn } from '@/lib/utils/cn';
 import { useOnboardingStore } from '../onboarding.store';
+import { useLeaveIfOnboarded } from '../use-leave-if-onboarded';
 
 const copy = vi.onboarding.welcome;
 
@@ -116,6 +117,11 @@ function RoadmapPreview() {
 }
 
 export function WelcomeScreen() {
+  const leaving = useLeaveIfOnboarded();
+  return leaving ? null : <WelcomeContent />;
+}
+
+function WelcomeContent() {
   const setLevel = useOnboardingStore((s) => s.setLevel);
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[1184px] flex-col px-5 lg:px-10">

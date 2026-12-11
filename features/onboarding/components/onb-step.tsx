@@ -1,7 +1,9 @@
+'use client';
 import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import { cn } from '@/lib/utils/cn';
+import { useLeaveIfOnboarded } from '../use-leave-if-onboarded';
 
 export const ONBOARDING_STEPS = 5;
 
@@ -18,6 +20,7 @@ interface Props {
 
 /** Shared frame of onboarding steps 1–4: back, progress bars, skip, title, content, footer. */
 export function OnbStep({ step, backHref, title, sub, children, footer }: Props) {
+  if (useLeaveIfOnboarded()) return null;
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col md:max-w-[560px]">
       <header className="flex items-center gap-1.5 px-2 pt-2 pb-1">

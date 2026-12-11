@@ -11,6 +11,7 @@ import { useRoadmapContent } from '@/lib/roadmap/use-roadmap-view';
 import { updateSessionProfile, useSessionStore } from '@/stores/session.store';
 import { useUiStore } from '@/stores/ui.store';
 import { useOnboardingStore } from '../onboarding.store';
+import { useLeaveIfOnboarded } from '../use-leave-if-onboarded';
 
 const copy = vi.onboarding.ready;
 
@@ -22,8 +23,9 @@ export function ReadyScreen() {
   const defaultGoal = useConfig(CONFIG.onboardingGoalDefaultMinutes);
   const { state } = useRoadmapContent();
   const [saving, setSaving] = useState(false);
+  const leaving = useLeaveIfOnboarded(saving);
 
-  if (session.status !== 'ready') return null;
+  if (session.status !== 'ready' || leaving) return null;
   const { uid, profile } = session;
 
   const firstLesson =
@@ -47,7 +49,8 @@ export function ReadyScreen() {
     syncInBackground(write);
     updateSessionProfile(saved);
     useUiStore.getState().hydrate(draft.display);
-    router.push(destination);
+    // Replace, so Back from the first lesson does not return to this screen.
+    router.replace(destination);
   };
 
   const plan = [

@@ -71,6 +71,8 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 - **N3.** *Hoãn: hiện chỉ có 1 bài, không có bài khóa để thử; địa chỉ bài lạ không được tạo sẵn khi xuất tĩnh nên hosting trả 404. Làm cùng lúc thêm bài.* Bài không có hoặc bài khóa mở bằng địa chỉ đều ra trang chung "Không tìm thấy trang" (liên kết về `/`). Khi lộ trình có nhiều bài, bài khóa cần màn riêng nói rõ "Xong bài trước để mở".
 - **N4.** *Đã sửa: "Quay lại" dùng lịch sử trình duyệt, chỉ về Home khi đây là trang đầu.* "Quay lại" ở Cài đặt luôn về Home dù người dùng đến từ Hành trình.
 - **N5.** *Đã sửa phần báo trạng thái: dải "Không có kết nối…" hiện ở mọi trang trong app khi offline. Service worker vẫn để Giai đoạn 7.* Offline: chuyển trang trong app vẫn chạy, nhưng mở trang mới bằng địa chỉ báo lỗi trình duyệt (chưa có service worker, đã biết ở Giai đoạn 7). Trạng thái đồng bộ chỉ hiện ở trang Tài khoản; người học offline không được báo ở chỗ khác.
+- **L2-7 (Khó hiểu).** Thoát giữa phiên Ôn tập ("Thoát phiên ôn", là liên kết, không hỏi lại) luôn về Home. Điểm, phút học và ngày học của phiên chỉ được ghi ở thẻ cuối (`recordReviewDay` trong `review-session.tsx`), nên người học ôn 4/5 thẻ rồi thoát vẫn thấy Home "Hôm nay bạn chưa học, 0 / 20 phút" và không được tính chuỗi ngày, dù từng thẻ đã được lưu. Cần ghi ngày học theo từng thẻ, hoặc ghi khi thoát. Luyện tập có thể có cùng vấn đề (chưa kiểm tra).
+- **L2-8 (Nhỏ).** Màn "Hôm nay bạn đã ôn xong" cuối phiên chỉ có một nút "Luyện thêm", không có số thẻ đã nhớ, điểm hay đường về Home ngoài thanh điều hướng. Màn kết quả Luyện tập thì đầy đủ (điểm, phút, chữ cần ôn, ba nút), nên hai màn không đồng đều.
 
 ## Đã tốt (ghi nhận)
 
@@ -94,7 +96,8 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 # Lớp 2: từng page và từng trạng thái (dừng giữa chừng, 2026-12-11)
 
 **Phạm vi đã chạy:** 11 trang (Home, Lộ trình, Luyện tập, Ôn tập, Hành trình, Cài đặt, Sao lưu, Nhật Bản đời thường, Tổng kết tuần, Quay lại, Bài học) với hai người học (mới; đã học 1 bài, 3 mục ôn đến hạn) ở ba khung nhìn (360px, 320px với chữ 200%, 1280px): axe WCAG A/AA, tràn ngang, mục tiêu chạm nhỏ, lỗi console, ảnh chụp. Thêm: duyệt bàn phím trên Home, chuyển trang khi offline, bước đầu của phiên Ôn tập.
-**Chưa làm:** cuối phiên Ôn tập và Luyện tập, các trạng thái lỗi tải, đang tải, nhiều tab, đối chiếu canvas từng trang, Bài học theo từng bước, các trang đăng nhập và tài khoản ở lớp 2.
+**Lượt 2 (2026-12-11, chiều):** thêm cuối phiên Ôn tập (toàn Tốt; có Lại), thoát giữa phiên Ôn tập, Luyện tập từ trang chủ đến kết quả (trả lời sai), Bài học bước 1 và thoát giữa bài.
+**Chưa làm:** trạng thái lỗi tải và đang tải thật (chỉ thử offline), nhiều tab, đối chiếu canvas từng trang, các bước sau của Bài học (bước 2 và màn hoàn thành đã có e2e), các trang đăng nhập và tài khoản ở lớp 2, màn hình desktop xem bằng mắt.
 
 ## Phát hiện
 
@@ -112,3 +115,6 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 - Khi offline, chuyển giữa Home, Lộ trình, Luyện tập, Ôn tập, Hành trình vẫn hiện nội dung và có dải "Không có kết nối".
 - Bàn phím: vòng focus nhìn thấy ở mọi điểm dừng trên Home.
 - Phiên Ôn tập: hiện thẻ, "Hiện đáp án", bốn mức đánh giá kèm khoảng cách ôn tiếp theo (Lại/Khó/Tốt/Dễ).
+- Luyện tập: hub, chọn kiểu và số câu, câu hỏi, phản hồi đúng/sai, kết quả (2/5, 40%, +6 điểm, "Cần ôn lại" tự vào hàng ôn tập) hoạt động và khớp lời hứa "Chữ sai sẽ tự vào hàng ôn tập".
+- Bài học: thoát giữa bài hỏi lại ("Các bước đã xong được lưu"); mở lại quay về đầu bước đang dở, đúng với câu đó.
+- Thoát giữa phiên Ôn tập vẫn lưu thẻ đã chấm: mở lại còn 4 thẻ.

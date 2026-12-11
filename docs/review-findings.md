@@ -118,3 +118,31 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 - Luyện tập: hub, chọn kiểu và số câu, câu hỏi, phản hồi đúng/sai, kết quả (2/5, 40%, +6 điểm, "Cần ôn lại" tự vào hàng ôn tập) hoạt động và khớp lời hứa "Chữ sai sẽ tự vào hàng ôn tập".
 - Bài học: thoát giữa bài hỏi lại ("Các bước đã xong được lưu"); mở lại quay về đầu bước đang dở, đúng với câu đó.
 - Thoát giữa phiên Ôn tập vẫn lưu thẻ đã chấm: mở lại còn 4 thẻ.
+
+---
+
+## Lớp 2, lượt 3 (2026-12-11): quét canvas, trạng thái lỗi/đang tải, nhiều tab
+
+**Cách làm.** (1) Quét tự động mọi chuỗi chữ của 151 file canvas, đối chiếu với `lib/copy/vi.ts`, mã nguồn và nội dung; 97 canvas có chuỗi không khớp, phần lớn là số liệu động, nội dung các Phase sau (Từ vựng, Ngữ pháp, Kanji, Ghép cặp, Sắp xếp câu) hoặc bài kiểm tra đầu vào (đã quyết định bỏ). Phần còn lại đã đối chiếu tay với `docs/implementation-plan.md` để loại những mục đã được ghi là lệch. (2) Chặn và làm chậm Firestore trong trình duyệt mới. (3) Hai tab cùng một người học.
+**Chưa chạy được:** gây lỗi render thật (chưa thử), đăng xuất ở tab này khi tab kia đang mở, đổi mục tiêu ở tab này rồi xem tab kia (kịch bản đổi mục tiêu bị kẹt vì chọn sai phần tử, đã bỏ).
+
+### Phát hiện
+
+- **L2-9 (Khó hiểu). Không có màn lỗi chung.** Canvas `ServerErrorMobile` ("Có lỗi từ phía mình", tiến độ trên máy vẫn an toàn, mã lỗi để sao chép). Trong `app/` chỉ có `not-found.tsx` và `layout.tsx`, không có `error.tsx` hay `global-error.tsx` (`docs/conventions.md` có ghi `error.tsx` trong cây thư mục). Lỗi khi hiển thị sẽ ra màn lỗi mặc định của Next, không tiếng Việt, không có nút thử lại. Chưa gây lỗi thật để xác nhận.
+- **L2-10 (Nhỏ, quy ước). Trang 404 trơ.** `app/not-found.tsx` viết cứng chữ trong JSX (trái quy ước `lib/copy/vi.ts`), không biểu tượng, không câu giải thích, nút trỏ về `/`; canvas `NotFoundMobile` có biểu tượng, "Không tìm thấy trang này", câu "Đường dẫn có thể đã đổi hoặc gõ sai…" và nút về trang chủ.
+- **L2-11 (Khó hiểu). Không có phản hồi khi lưu.** Không có chuỗi "Đã lưu" nào và không có thành phần toast trong `components/ui` (canvas `ToastsMobile`: "Đã lưu mục tiêu mới", "Không lưu được. Mình sẽ thử lại.", "Đã sao chép mã lỗi"). Đổi mục tiêu hoặc giờ nhắc ở Cài đặt không báo gì cho người học.
+- **L2-12 (Khó hiểu). Ghi thất bại không hiện ngoài trang Tài khoản.** `syncInBackground` chỉ ghi `console.error` và đặt trạng thái đồng bộ "lỗi"; trạng thái này chỉ thấy ở trang Tài khoản (đã biết ở N5). Canvas `LearnStates` có "Chưa lưu được tiến độ. Bạn vẫn học tiếp được, mình sẽ thử lưu lại." trong bài học; chưa có. Dải "Không có kết nối" (N5) chỉ phủ trường hợp offline, không phủ khi mạng có mà ghi bị từ chối.
+- **L2-13 (Nhỏ). Home tablet/desktop chỉ là cột đơn.** Canvas `HomeTablet`/`Main` có thêm biểu đồ "7 ngày gần nhất", tiến độ "Lộ trình N5 · 7 / 35 bài", danh sách "Cần ôn hôm nay", "Mới mở khóa". `docs/implementation-plan.md` chỉ ghi lệch về nhiệm vụ và điểm, chưa ghi các khối này.
+- **L2-14 (Nhỏ). Một số điểm của canvas Phase 2 bị bỏ mà chưa ghi.** Home lần đầu thiếu "Bỏ qua hướng dẫn" và gợi ý "Đây là bài học tiếp theo của bạn"; onboarding desktop thiếu liên kết "Bỏ qua thiết lập" (và "Xem trước lộ trình" ở màn chào).
+- **L2-15 (Khó hiểu). Không có lời mời đăng ký sau bài đầu tiên.** Canvas `InviteMobile`/`InviteDesktop` ("Bài đầu tiên xong rồi. Giữ tiến độ của bạn an toàn", ba lợi ích, "Đăng ký bằng email", "Bạn vẫn học bình thường nếu để sau"). Hiện lời mời chỉ có ở thẻ trên Hành trình dành cho khách, nên người học không gặp đúng lúc vừa xong bài.
+- **L2-16 (Nhỏ). Màn Luyện tập đang chọn chế độ vẫn nằm trong cây DOM của hub phía sau** (trong khi hộp thoại đã làm trang sau `inert`), nên các thử nghiệm đọc `main` thấy cả hai. Không ảnh hưởng người dùng; ghi lại để khỏi nhầm khi viết test.
+
+### Đã tốt (ghi nhận thêm)
+
+- Firestore bị chặn hẳn: Home, Lộ trình, Ôn tập hiện ngay "Không có kết nối mạng. Tiến độ của bạn vẫn được lưu trên máy và sẽ đồng bộ sau" kèm nút Thử lại.
+- Firestore rất chậm (40 giây mỗi yêu cầu): khung chờ xám (khớp `HomeLoadingMobile`) hiện ngay, sau khoảng 10 giây chuyển sang lỗi có nút Thử lại; không bị treo vô hạn.
+- Hai tab: tab thứ hai dùng chung phiên đăng nhập, không cần đăng nhập lại. Home ở tab kia không tự cập nhật khi tab này vừa ôn xong (chỉ cập nhật khi chuyển trang); chấp nhận được.
+
+### Chưa review ở lớp 2
+
+Đăng xuất ở một tab khi tab kia mở; đổi cài đặt giữa hai tab; gây lỗi render thật; xem bằng mắt toàn bộ màn desktop và tablet so với canvas; các màn của Phase sau và bài kiểm tra đầu vào.

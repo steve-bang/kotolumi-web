@@ -7,6 +7,7 @@ Phạm vi: chỉ trang landing (`/`) được index. Toàn bộ phần học là
 | Trang | Index | Cách làm |
 |---|---|---|
 | `/` | Có (chỉ bản production) | `app/page.tsx`: title tuyệt đối, description, canonical, Open Graph, JSON-LD (WebSite, Course miễn phí, FAQPage lấy đúng nội dung FAQ hiển thị) |
+| `/terms/`, `/privacy/` | Có (chỉ bản production) | `app/terms`, `app/privacy`, nằm trong sitemap và được `robots.txt` cho phép |
 | Mọi trang trong `app/(app)` | Không | `robots: noindex, nofollow` ở `app/(app)/layout.tsx` |
 | 404 | Không | Mặc định `noindex` ở root layout, có title riêng |
 | Dev và preview | Không | `NEXT_PUBLIC_ALLOW_INDEXING` khác `true` thì `robots.txt` chặn tất cả và landing cũng `noindex` |
@@ -26,7 +27,7 @@ Mặc định ở `app/layout.tsx` là `noindex`; chỉ landing tự bật `inde
 1. Đặt biến GitHub `PROD_SITE_URL` (và `DEV_SITE_URL`) trước khi deploy.
 2. Thêm tên miền vào Firebase Hosting; đảm bảo chỉ một phiên bản (có hoặc không `www`) trả 200, bản kia chuyển hướng 301.
 3. Khai báo sitemap trong Google Search Console và kiểm tra bằng Rich Results Test.
-4. Trang Điều khoản và Quyền riêng tư chưa có; khi có, thêm vào sitemap.
+4. Đặt `PROD_CONTACT_EMAIL` và `PROD_OPERATOR_NAME`; nhờ luật sư rà soát nội dung hai trang pháp lý (`lib/copy/legal.ts`) trước khi ra mắt.
 
 ## Giới hạn đã biết
 

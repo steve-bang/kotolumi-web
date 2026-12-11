@@ -1,6 +1,8 @@
 export const ROUTES = {
   /** Public landing page (never signs anyone in). */
   root: '/',
+  terms: '/terms/',
+  privacy: '/privacy/',
   home: '/home/',
   roadmap: '/roadmap/',
   review: '/review/',

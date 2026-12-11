@@ -17,6 +17,8 @@ jobs:
           NEXT_PUBLIC_FIREBASE_PROJECT_ID: ${{ vars.PROD_FIREBASE_PROJECT_ID }}
           NEXT_PUBLIC_FIREBASE_APP_ID: ${{ vars.PROD_FIREBASE_APP_ID }}
           NEXT_PUBLIC_SITE_URL: ${{ vars.PROD_SITE_URL }}
+          NEXT_PUBLIC_OPERATOR_NAME: ${{ vars.PROD_OPERATOR_NAME }}
+          NEXT_PUBLIC_CONTACT_EMAIL: ${{ vars.PROD_CONTACT_EMAIL }}
           NEXT_PUBLIC_ALLOW_INDEXING: 'true'
       - uses: FirebaseExtended/action-hosting-deploy@v0
         with:

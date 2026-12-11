@@ -131,9 +131,23 @@ export function RegisterScreen() {
         <div>
           <Checkbox checked={agreed} onChange={setAgreed} error={Boolean(errors.agree)}>
             {copy.register.agree}{' '}
-            <span className="text-brand-deep underline">{copy.register.terms}</span>{' '}
+            <Link
+              href={ROUTES.terms}
+              target="_blank"
+              rel="noopener"
+              className="text-brand-deep underline"
+            >
+              {copy.register.terms}
+            </Link>{' '}
             {copy.register.and}{' '}
-            <span className="text-brand-deep underline">{copy.register.privacy}</span>
+            <Link
+              href={ROUTES.privacy}
+              target="_blank"
+              rel="noopener"
+              className="text-brand-deep underline"
+            >
+              {copy.register.privacy}
+            </Link>
           </Checkbox>
           {errors.agree && <p className="text-danger-ink m-0 text-xs">{errors.agree}</p>}
         </div>

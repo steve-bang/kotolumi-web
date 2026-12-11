@@ -64,6 +64,7 @@ export const vi = {
     waitHours: (h: number) => (h >= 24 && h % 24 === 0 ? `${h / 24} ngày` : `${h} giờ`),
     practiceNow: 'Luyện tập ngay',
   },
+  legalLinks: { terms: 'Điều khoản', privacy: 'Chính sách quyền riêng tư' },
   seo: {
     name: 'Kotolumi',
     titleDefault: 'Kotolumi – Học tiếng Nhật miễn phí từ số 0 đến N5',

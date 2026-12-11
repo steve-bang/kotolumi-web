@@ -180,10 +180,24 @@ function FaqSection() {
             <details
               key={f.q}
               open={i === 0}
-              className="border-line rounded-2xl border bg-white px-5"
+              className="group border-line rounded-2xl border bg-white px-5"
             >
               <summary className="focus-visible:outline-brand flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold focus-visible:outline-2 [&::-webkit-details-marker]:hidden">
                 {f.q}
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2.2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                  className="text-ink-muted flex-none transition-transform group-open:rotate-180"
+                >
+                  <path d="M6 9l6 6 6-6" />
+                </svg>
               </summary>
               <p className="text-ink-muted mt-0 mb-4 text-[15px] leading-relaxed">{f.a}</p>
             </details>
@@ -220,15 +234,25 @@ function FinalCta({ returning }: { returning: boolean }) {
   );
 }
 
+const FOOTER_LINKS: { href: string; label: string }[] = [
+  { href: ROUTES.terms, label: vi.legalLinks.terms },
+  { href: ROUTES.privacy, label: vi.legalLinks.privacy },
+  { href: ROUTES.login, label: copy.login },
+];
+
 function SiteFooter() {
   return (
     <footer className="border-line -mx-5 border-t px-5 lg:-mx-10 lg:px-10">
       <div className="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-x-6 gap-y-1 py-5">
         <span className="text-ink-muted text-sm">{copy.footerNote}</span>
         <nav aria-label={copy.footerNav}>
-          <Link href={ROUTES.login} className={cn(loginLink, 'no-underline')}>
-            {copy.login}
-          </Link>
+          <div className="flex flex-wrap gap-x-5">
+            {FOOTER_LINKS.map(({ href, label }) => (
+              <Link key={href} href={href} className={cn(loginLink, 'no-underline')}>
+                {label}
+              </Link>
+            ))}
+          </div>
         </nav>
       </div>
     </footer>

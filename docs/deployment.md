@@ -27,6 +27,8 @@ Tất cả là `NEXT_PUBLIC_*`, được nhúng vào bản build. Đây là cấ
 | `NEXT_PUBLIC_APPCHECK_SITE_KEY` | Không | Có trong `.env.example` nhưng **code chưa đọc**; App Check chưa cài |
 | `NEXT_PUBLIC_SITE_URL` | Có (prod) | Tên miền chính thức, không có đường dẫn, ví dụ `https://kotolumi.com`. Dùng cho canonical, sitemap và ảnh chia sẻ |
 | `NEXT_PUBLIC_ALLOW_INDEXING` | Chỉ prod | `true` chỉ ở bản production. Mọi giá trị khác sẽ chặn robots và đặt `noindex`, để dev/preview không lên Google |
+| `NEXT_PUBLIC_OPERATOR_NAME` | Nên có | Tên cá nhân hoặc đơn vị vận hành, in trên trang Điều khoản và Quyền riêng tư. Trống thì hiện "Đội ngũ Kotolumi" |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | **Có (prod)** | Email liên hệ in trên hai trang pháp lý. Trống thì trang ghi "đang được cập nhật", không nên ra mắt như vậy |
 | `NEXT_PUBLIC_USE_EMULATOR` | **Không đặt** | Phải là `false` hoặc bỏ trống khi deploy |
 | `NEXT_PUBLIC_CONFIG_OVERRIDES` | **Không đặt** | Chỉ có tác dụng khi `USE_EMULATOR=true`, dùng cho e2e |
 
@@ -34,7 +36,7 @@ Local: sao chép `.env.example` thành `.env.local` và điền giá trị của
 
 ## 3. Cấu hình GitHub
 
-- **Variables** (Settings → Secrets and variables → Actions → Variables): `DEV_FIREBASE_API_KEY`, `DEV_FIREBASE_AUTH_DOMAIN`, `DEV_FIREBASE_PROJECT_ID`, `DEV_FIREBASE_APP_ID` và bốn biến `PROD_*` tương ứng; thêm `DEV_SITE_URL` và `PROD_SITE_URL`.
+- **Variables** (Settings → Secrets and variables → Actions → Variables): `DEV_FIREBASE_API_KEY`, `DEV_FIREBASE_AUTH_DOMAIN`, `DEV_FIREBASE_PROJECT_ID`, `DEV_FIREBASE_APP_ID` và bốn biến `PROD_*` tương ứng; thêm `DEV_SITE_URL`, `PROD_SITE_URL`, `DEV_OPERATOR_NAME`, `PROD_OPERATOR_NAME`, `DEV_CONTACT_EMAIL`, `PROD_CONTACT_EMAIL`.
 - **Secrets:** `FIREBASE_SERVICE_ACCOUNT_DEV`, `FIREBASE_SERVICE_ACCOUNT_PROD` (JSON của service account có quyền Firebase Hosting Admin, và quyền deploy rules/Remote Config nếu sau này tự động hóa các bước ở mục 4).
 - **Environment** `production` (nên bật required reviewers để có người duyệt trước khi deploy).
 - Workflow `ci.yml` chạy lint, typecheck, unit test, rules test, build và e2e trên mỗi PR và mỗi lần push `main`; chạy xanh trước khi deploy prod.

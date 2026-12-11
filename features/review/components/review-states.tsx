@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { buttonClass } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
+import type { ReviewSummary } from './review-session';
 
 function Hero({ icon, title, body }: { icon: string; title: string; body: string }) {
   return (
@@ -64,10 +65,13 @@ const CLOCK = 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z';
  */
 export function ReviewDone({
   justFinished,
+  summary,
   wait,
   nextLessonHref,
 }: {
   justFinished: boolean;
+  /** The run that just ended; shown only with `justFinished`. */
+  summary?: ReviewSummary;
   wait: string | null;
   nextLessonHref: string | null;
 }) {
@@ -83,6 +87,22 @@ export function ReviewDone({
   return (
     <Frame>
       <Hero icon={justFinished ? CHECK : CLOCK} title={title} body={body} />
+      {justFinished && summary && (
+        <dl className="m-0 grid grid-cols-2 gap-2">
+          {[
+            [copy.summary.remembered, copy.summary.of(summary.remembered, summary.total)],
+            ...(summary.points > 0 ? [[copy.summary.points, `+${summary.points}`]] : []),
+          ].map(([label, value], _i, all) => (
+            <div
+              key={label}
+              className={`border-line rounded-[14px] border bg-white px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
+            >
+              <dd className="m-0 text-lg font-semibold">{value}</dd>
+              <dt className="text-ink-muted mt-0.5 text-[11px]">{label}</dt>
+            </div>
+          ))}
+        </dl>
+      )}
       <div className="h-3" />
       <Link href={ROUTES.practice} className={buttonClass({ size: 'lg' })}>
         {copy.practiceMore}
@@ -90,6 +110,14 @@ export function ReviewDone({
       {nextLessonHref && (
         <Link href={nextLessonHref} className={buttonClass({ variant: 'secondary', size: 'lg' })}>
           {copy.learnNext}
+        </Link>
+      )}
+      {justFinished && (
+        <Link
+          href={ROUTES.home}
+          className="text-ink-muted focus-visible:outline-brand flex h-10 items-center justify-center text-[13px] focus-visible:outline-2"
+        >
+          {copy.toHome}
         </Link>
       )}
     </Frame>

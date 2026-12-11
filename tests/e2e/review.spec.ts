@@ -85,6 +85,13 @@ test('a review session rates cards, reschedules them and records the run', async
   }
   // The forgotten card came back at the end, so three rated 'good' finish the session.
   await expect(page.getByRole('heading', { name: 'Hôm nay bạn đã ôn xong' })).toBeVisible();
+  // Two of three cards were remembered first time (the third was pressed "again"): 2 x 2 points.
+  await expect(page.getByText('2 / 3 thẻ')).toBeVisible();
+  await expect(page.getByText('+4', { exact: true })).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Về trang chủ' })).toHaveAttribute(
+    'href',
+    /\/home\/$/,
+  );
 
   await expect.poll(async () => (await listDocs(`users/${uid}/sessions`)).length).toBe(1);
   const items = await Promise.all(

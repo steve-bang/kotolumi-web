@@ -480,6 +480,12 @@ export const vi = {
       `Lượt ôn tiếp theo có sau khoảng ${wait}. Trong lúc chờ, bạn có thể luyện tập.`,
     notDueNoNext: 'Chữ bạn học sẽ vào hàng ôn tập. Trong lúc chờ, bạn có thể luyện tập.',
     practiceMore: 'Luyện thêm',
+    toHome: 'Về trang chủ',
+    summary: {
+      remembered: 'Nhớ ngay lần đầu',
+      points: 'Điểm',
+      of: (done: number, total: number) => `${done} / ${total} thẻ`,
+    },
     learnNext: 'Học bài tiếp theo',
     emptyTitle: 'Chưa có gì để ôn',
     emptyBody: 'Chữ và từ bạn học sẽ tự vào đây để nhắc đúng lúc. Học bài đầu tiên để bắt đầu.',

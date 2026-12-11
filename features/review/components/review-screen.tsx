@@ -15,7 +15,7 @@ import { formatWait } from '@/lib/time/format';
 import { useSessionStore } from '@/stores/session.store';
 import { useReviewData, type ReviewData } from '../use-review-data';
 import { ReviewQueue, ReviewStatCards } from './review-overview';
-import { ReviewSession } from './review-session';
+import { ReviewSession, type ReviewSummary } from './review-session';
 import { ReviewDone, ReviewEmpty } from './review-states';
 
 export function ReviewScreen() {
@@ -54,7 +54,11 @@ function ReviewContent({
   const sessionSize = useConfig(CONFIG.reviewSessionSize);
   const secondsPerItem = useConfig(CONFIG.reviewSecondsPerItem);
   // Set when the session ends: the schedules it produced replace what was loaded.
-  const [finished, setFinished] = useState<{ items: ItemState[]; at: Date }>();
+  const [finished, setFinished] = useState<{
+    items: ItemState[];
+    at: Date;
+    summary: ReviewSummary;
+  }>();
   const roadmap = useRoadmapView(uid);
 
   const items = finished?.items ?? data.items;
@@ -75,6 +79,7 @@ function ReviewContent({
     return (
       <ReviewDone
         justFinished={finished !== undefined}
+        summary={finished?.summary}
         wait={next ? formatWait(now, next) : null}
         nextLessonHref={hasNextLesson ? lessonHref : null}
       />
@@ -114,7 +119,7 @@ function ReviewContent({
               timeZone={timeZone}
               items={sessionItems}
               chars={data.chars}
-              onFinish={(next) => setFinished({ items: next, at: new Date() })}
+              onFinish={(next, summary) => setFinished({ items: next, at: new Date(), summary })}
             />
           </div>
         </div>

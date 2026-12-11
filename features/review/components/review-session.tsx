@@ -16,14 +16,22 @@ import { currentCode, initialReview, remembered, reviewReducer } from '../review
 import { RateButtons } from './rate-buttons';
 import { ReviewCard } from './review-card';
 
+/** What a finished run produced, for the "all done" screen. */
+export interface ReviewSummary {
+  total: number;
+  /** Cards remembered without ever pressing "again". */
+  remembered: number;
+  points: number;
+}
+
 interface Props {
   uid: string;
   timeZone: string;
   /** Items to review, in order. */
   items: ItemState[];
   chars: CharIndex['chars'];
-  /** Called once with every item's final schedule when the last card is rated. */
-  onFinish: (items: ItemState[]) => void;
+  /** Called once with every item's final schedule and the run's outcome when the last card is rated. */
+  onFinish: (items: ItemState[], summary: ReviewSummary) => void;
 }
 
 export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) {
@@ -83,7 +91,11 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
           }),
         );
       }
-      onFinish([...updated.values()]);
+      onFinish([...updated.values()], {
+        total: after.total,
+        remembered: remembered(after),
+        points: remembered(after) * pointsPerItem,
+      });
     }
   };
 

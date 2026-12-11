@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-school",
+  "itemKind": "word",
+  "unit": "Từ vựng · Trường học và công việc",
+  "title": "Trường học",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Trường học",
+      "note": "きょうしつ có âm kéo dài: viết きょう nhưng đọc gần như \"kyoo\". Romaji trong bài ghi kyou theo cách viết hiragana. かみ (giấy) còn có nghĩa khác như \"tóc\", bạn nhận ra nhờ ngữ cảnh.",
+      "chars": [
+        {
+          "code": "vocab.kyoushitsu",
+          "ch": "きょうしつ",
+          "romaji": "kyoushitsu",
+          "hint": "Lớp học",
+          "example": "きょうしつは ひろいです。 (Lớp học rộng.)"
+        },
+        {
+          "code": "vocab.shukudai",
+          "ch": "しゅくだい",
+          "romaji": "shukudai",
+          "hint": "Bài tập về nhà",
+          "example": "しゅくだいを します。 (Tôi làm bài tập về nhà.)"
+        },
+        {
+          "code": "vocab.shiken",
+          "ch": "しけん",
+          "romaji": "shiken",
+          "hint": "Kỳ thi",
+          "example": "あした しけんが あります。 (Ngày mai có kỳ thi.)"
+        },
+        {
+          "code": "vocab.tsukue",
+          "ch": "つくえ",
+          "romaji": "tsukue",
+          "hint": "Bàn học, bàn làm việc",
+          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+        },
+        {
+          "code": "vocab.isu",
+          "ch": "いす",
+          "romaji": "isu",
+          "hint": "Cái ghế",
+          "example": "いすに すわります。 (Tôi ngồi lên ghế.)"
+        },
+        {
+          "code": "vocab.enpitsu",
+          "ch": "えんぴつ",
+          "romaji": "enpitsu",
+          "hint": "Bút chì",
+          "example": "えんぴつで かきます。 (Tôi viết bằng bút chì.)"
+        },
+        {
+          "code": "vocab.kami",
+          "ch": "かみ",
+          "romaji": "kami",
+          "hint": "Giấy",
+          "example": "かみに かきます。 (Tôi viết lên giấy.)"
+        },
+        {
+          "code": "vocab.jisho",
+          "ch": "じしょ",
+          "romaji": "jisho",
+          "hint": "Từ điển",
+          "example": "じしょを かいます。 (Tôi mua từ điển.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-school.1",
+          "prompt": "Từ nào nghĩa là \"Lớp học\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shukudai",
+              "ch": "しゅくだい"
+            },
+            {
+              "code": "vocab.enpitsu",
+              "ch": "えんぴつ"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "じしょ"
+            },
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "きょうしつ"
+            }
+          ],
+          "answer": "vocab.kyoushitsu",
+          "explain": "\"Lớp học\" là 「きょうしつ」 (kyoushitsu). Ví dụ: きょうしつは ひろいです。 (Lớp học rộng.)"
+        },
+        {
+          "code": "q.vocab-school.2",
+          "prompt": "Từ 「じしょ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.jisho",
+              "ch": "Từ điển"
+            },
+            {
+              "code": "vocab.shukudai",
+              "ch": "Bài tập về nhà"
+            },
+            {
+              "code": "vocab.enpitsu",
+              "ch": "Bút chì"
+            },
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "Lớp học"
+            }
+          ],
+          "answer": "vocab.jisho",
+          "explain": "「じしょ」 (jisho) nghĩa là \"Từ điển\". Ví dụ: じしょを かいます。 (Tôi mua từ điển.)"
+        },
+        {
+          "code": "q.vocab-school.3",
+          "prompt": "Từ 「つくえ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "kyoushitsu"
+            },
+            {
+              "code": "vocab.shukudai",
+              "ch": "shukudai"
+            },
+            {
+              "code": "vocab.tsukue",
+              "ch": "tsukue"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "shiken"
+            }
+          ],
+          "answer": "vocab.tsukue",
+          "explain": "「つくえ」 đọc là \"tsukue\", nghĩa là bàn học, bàn làm việc."
+        },
+        {
+          "code": "q.vocab-school.4",
+          "prompt": "Từ nào nghĩa là \"Kỳ thi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "きょうしつ"
+            },
+            {
+              "code": "vocab.tsukue",
+              "ch": "つくえ"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "しけん"
+            },
+            {
+              "code": "vocab.kami",
+              "ch": "かみ"
+            }
+          ],
+          "answer": "vocab.shiken",
+          "explain": "\"Kỳ thi\" là 「しけん」 (shiken). Ví dụ: あした しけんが あります。 (Ngày mai có kỳ thi.)"
+        },
+        {
+          "code": "q.vocab-school.5",
+          "prompt": "Từ 「きょうしつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.jisho",
+              "ch": "jisho"
+            },
+            {
+              "code": "vocab.shukudai",
+              "ch": "shukudai"
+            },
+            {
+              "code": "vocab.tsukue",
+              "ch": "tsukue"
+            },
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "kyoushitsu"
+            }
+          ],
+          "answer": "vocab.kyoushitsu",
+          "explain": "「きょうしつ」 đọc là \"kyoushitsu\", nghĩa là lớp học."
+        },
+        {
+          "code": "q.vocab-school.6",
+          "prompt": "Từ 「しゅくだい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kami",
+              "ch": "Giấy"
+            },
+            {
+              "code": "vocab.isu",
+              "ch": "Cái ghế"
+            },
+            {
+              "code": "vocab.shukudai",
+              "ch": "Bài tập về nhà"
+            },
+            {
+              "code": "vocab.enpitsu",
+              "ch": "Bút chì"
+            }
+          ],
+          "answer": "vocab.shukudai",
+          "explain": "「しゅくだい」 (shukudai) nghĩa là \"Bài tập về nhà\". Ví dụ: しゅくだいを します。 (Tôi làm bài tập về nhà.)"
+        },
+        {
+          "code": "q.vocab-school.7",
+          "prompt": "Từ 「えんぴつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.enpitsu",
+              "ch": "Bút chì"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "Từ điển"
+            },
+            {
+              "code": "vocab.tsukue",
+              "ch": "Bàn học, bàn làm việc"
+            },
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "Lớp học"
+            }
+          ],
+          "answer": "vocab.enpitsu",
+          "explain": "「えんぴつ」 (enpitsu) nghĩa là \"Bút chì\". Ví dụ: えんぴつで かきます。 (Tôi viết bằng bút chì.)"
+        },
+        {
+          "code": "q.vocab-school.8",
+          "prompt": "Từ nào nghĩa là \"Cái ghế\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.isu",
+              "ch": "いす"
+            },
+            {
+              "code": "vocab.enpitsu",
+              "ch": "えんぴつ"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "じしょ"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "しけん"
+            }
+          ],
+          "answer": "vocab.isu",
+          "explain": "\"Cái ghế\" là 「いす」 (isu). Ví dụ: いすに すわります。 (Tôi ngồi lên ghế.)"
+        },
+        {
+          "code": "q.vocab-school.9",
+          "prompt": "Từ 「えんぴつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.enpitsu",
+              "ch": "enpitsu"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "shiken"
+            },
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "kyoushitsu"
+            },
+            {
+              "code": "vocab.shukudai",
+              "ch": "shukudai"
+            }
+          ],
+          "answer": "vocab.enpitsu",
+          "explain": "「えんぴつ」 đọc là \"enpitsu\", nghĩa là bút chì."
+        },
+        {
+          "code": "q.vocab-school.10",
+          "prompt": "Từ nào nghĩa là \"Giấy\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shukudai",
+              "ch": "しゅくだい"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "しけん"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "じしょ"
+            },
+            {
+              "code": "vocab.kami",
+              "ch": "かみ"
+            }
+          ],
+          "answer": "vocab.kami",
+          "explain": "\"Giấy\" là 「かみ」 (kami). Ví dụ: かみに かきます。 (Tôi viết lên giấy.)"
+        },
+        {
+          "code": "q.vocab-school.11",
+          "prompt": "Từ 「かみ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "kyoushitsu"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "jisho"
+            },
+            {
+              "code": "vocab.shiken",
+              "ch": "shiken"
+            },
+            {
+              "code": "vocab.kami",
+              "ch": "kami"
+            }
+          ],
+          "answer": "vocab.kami",
+          "explain": "「かみ」 đọc là \"kami\", nghĩa là giấy."
+        },
+        {
+          "code": "q.vocab-school.12",
+          "prompt": "Từ 「つくえ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kyoushitsu",
+              "ch": "Lớp học"
+            },
+            {
+              "code": "vocab.jisho",
+              "ch": "Từ điển"
+            },
+            {
+              "code": "vocab.isu",
+              "ch": "Cái ghế"
+            },
+            {
+              "code": "vocab.tsukue",
+              "ch": "Bàn học, bàn làm việc"
+            }
+          ],
+          "answer": "vocab.tsukue",
+          "explain": "「つくえ」 (tsukue) nghĩa là \"Bàn học, bàn làm việc\". Ví dụ: つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+        }
+      ]
+    }
+  ]
+}

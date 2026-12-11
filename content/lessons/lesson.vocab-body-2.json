@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-body-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Cơ thể và sức khỏe",
+  "title": "Cơ thể và sức khỏe",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Cơ thể và sức khỏe",
+      "note": "Muốn nói đau ở đâu, dùng [bộ phận] が いたいです: あしが いたいです (tôi đau chân).",
+      "chars": [
+        {
+          "code": "vocab.te",
+          "ch": "て",
+          "romaji": "te",
+          "hint": "Tay",
+          "example": "てを あらいます。 (Tôi rửa tay.)"
+        },
+        {
+          "code": "vocab.ashi",
+          "ch": "あし",
+          "romaji": "ashi",
+          "hint": "Chân; bàn chân",
+          "example": "あしが いたいです。 (Tôi đau chân.)"
+        },
+        {
+          "code": "vocab.karada",
+          "ch": "からだ",
+          "romaji": "karada",
+          "hint": "Cơ thể",
+          "example": "からだに いいです。 (Tốt cho cơ thể.)"
+        },
+        {
+          "code": "vocab.nodo",
+          "ch": "のど",
+          "romaji": "nodo",
+          "hint": "Cổ họng",
+          "example": "のどが いたいです。 (Tôi đau họng.)"
+        },
+        {
+          "code": "vocab.senaka",
+          "ch": "せなか",
+          "romaji": "senaka",
+          "hint": "Lưng",
+          "example": "せなかが いたいです。 (Tôi đau lưng.)"
+        },
+        {
+          "code": "vocab.itai",
+          "ch": "いたい",
+          "romaji": "itai",
+          "hint": "Đau",
+          "example": "あたまが いたいです。 (Tôi đau đầu.)"
+        },
+        {
+          "code": "vocab.netsu",
+          "ch": "ねつ",
+          "romaji": "netsu",
+          "hint": "Sốt",
+          "example": "ねつが あります。 (Tôi bị sốt.)"
+        },
+        {
+          "code": "vocab.kusuri",
+          "ch": "くすり",
+          "romaji": "kusuri",
+          "hint": "Thuốc",
+          "example": "くすりを のみます。 (Tôi uống thuốc.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-body-2.1",
+          "prompt": "Từ nào nghĩa là \"Cơ thể\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.karada",
+              "ch": "からだ"
+            },
+            {
+              "code": "vocab.netsu",
+              "ch": "ねつ"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "いたい"
+            },
+            {
+              "code": "vocab.ashi",
+              "ch": "あし"
+            }
+          ],
+          "answer": "vocab.karada",
+          "explain": "\"Cơ thể\" là 「からだ」 (karada). Ví dụ: からだに いいです。 (Tốt cho cơ thể.)"
+        },
+        {
+          "code": "q.vocab-body-2.2",
+          "prompt": "Từ nào nghĩa là \"Sốt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.netsu",
+              "ch": "ねつ"
+            },
+            {
+              "code": "vocab.kusuri",
+              "ch": "くすり"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "のど"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "からだ"
+            }
+          ],
+          "answer": "vocab.netsu",
+          "explain": "\"Sốt\" là 「ねつ」 (netsu). Ví dụ: ねつが あります。 (Tôi bị sốt.)"
+        },
+        {
+          "code": "q.vocab-body-2.3",
+          "prompt": "Từ 「くすり」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.netsu",
+              "ch": "Sốt"
+            },
+            {
+              "code": "vocab.ashi",
+              "ch": "Chân; bàn chân"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "Tay"
+            },
+            {
+              "code": "vocab.kusuri",
+              "ch": "Thuốc"
+            }
+          ],
+          "answer": "vocab.kusuri",
+          "explain": "「くすり」 (kusuri) nghĩa là \"Thuốc\". Ví dụ: くすりを のみます。 (Tôi uống thuốc.)"
+        },
+        {
+          "code": "q.vocab-body-2.4",
+          "prompt": "Từ nào nghĩa là \"Lưng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.senaka",
+              "ch": "せなか"
+            },
+            {
+              "code": "vocab.kusuri",
+              "ch": "くすり"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "いたい"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "のど"
+            }
+          ],
+          "answer": "vocab.senaka",
+          "explain": "\"Lưng\" là 「せなか」 (senaka). Ví dụ: せなかが いたいです。 (Tôi đau lưng.)"
+        },
+        {
+          "code": "q.vocab-body-2.5",
+          "prompt": "Từ 「ねつ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.netsu",
+              "ch": "netsu"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "nodo"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "itai"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "te"
+            }
+          ],
+          "answer": "vocab.netsu",
+          "explain": "「ねつ」 đọc là \"netsu\", nghĩa là sốt."
+        },
+        {
+          "code": "q.vocab-body-2.6",
+          "prompt": "Từ 「のど」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ashi",
+              "ch": "Chân; bàn chân"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "Tay"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "Cổ họng"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "Đau"
+            }
+          ],
+          "answer": "vocab.nodo",
+          "explain": "「のど」 (nodo) nghĩa là \"Cổ họng\". Ví dụ: のどが いたいです。 (Tôi đau họng.)"
+        },
+        {
+          "code": "q.vocab-body-2.7",
+          "prompt": "Từ 「いたい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.netsu",
+              "ch": "netsu"
+            },
+            {
+              "code": "vocab.senaka",
+              "ch": "senaka"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "itai"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "karada"
+            }
+          ],
+          "answer": "vocab.itai",
+          "explain": "「いたい」 đọc là \"itai\", nghĩa là đau."
+        },
+        {
+          "code": "q.vocab-body-2.8",
+          "prompt": "Từ nào nghĩa là \"Tay\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kusuri",
+              "ch": "くすり"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "からだ"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "て"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "いたい"
+            }
+          ],
+          "answer": "vocab.te",
+          "explain": "\"Tay\" là 「て」 (te). Ví dụ: てを あらいます。 (Tôi rửa tay.)"
+        },
+        {
+          "code": "q.vocab-body-2.9",
+          "prompt": "Từ 「あし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kusuri",
+              "ch": "Thuốc"
+            },
+            {
+              "code": "vocab.ashi",
+              "ch": "Chân; bàn chân"
+            },
+            {
+              "code": "vocab.netsu",
+              "ch": "Sốt"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "Cổ họng"
+            }
+          ],
+          "answer": "vocab.ashi",
+          "explain": "「あし」 (ashi) nghĩa là \"Chân; bàn chân\". Ví dụ: あしが いたいです。 (Tôi đau chân.)"
+        },
+        {
+          "code": "q.vocab-body-2.10",
+          "prompt": "Từ 「のど」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ashi",
+              "ch": "ashi"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "nodo"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "karada"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "te"
+            }
+          ],
+          "answer": "vocab.nodo",
+          "explain": "「のど」 đọc là \"nodo\", nghĩa là cổ họng."
+        },
+        {
+          "code": "q.vocab-body-2.11",
+          "prompt": "Từ 「て」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ashi",
+              "ch": "ashi"
+            },
+            {
+              "code": "vocab.te",
+              "ch": "te"
+            },
+            {
+              "code": "vocab.nodo",
+              "ch": "nodo"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "karada"
+            }
+          ],
+          "answer": "vocab.te",
+          "explain": "「て」 đọc là \"te\", nghĩa là tay."
+        },
+        {
+          "code": "q.vocab-body-2.12",
+          "prompt": "Từ 「いたい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kusuri",
+              "ch": "Thuốc"
+            },
+            {
+              "code": "vocab.karada",
+              "ch": "Cơ thể"
+            },
+            {
+              "code": "vocab.senaka",
+              "ch": "Lưng"
+            },
+            {
+              "code": "vocab.itai",
+              "ch": "Đau"
+            }
+          ],
+          "answer": "vocab.itai",
+          "explain": "「いたい」 (itai) nghĩa là \"Đau\". Ví dụ: あたまが いたいです。 (Tôi đau đầu.)"
+        }
+      ]
+    }
+  ]
+}

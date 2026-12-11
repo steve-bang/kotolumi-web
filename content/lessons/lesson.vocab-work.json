@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-work",
+  "itemKind": "word",
+  "unit": "Từ vựng · Trường học và công việc",
+  "title": "Công việc",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Công việc",
+      "note": "Để nói nghề nghiệp, thêm です: ちちは いしゃです (bố tôi là bác sĩ).",
+      "chars": [
+        {
+          "code": "vocab.shigoto",
+          "ch": "しごと",
+          "romaji": "shigoto",
+          "hint": "Công việc",
+          "example": "しごとは たのしいです。 (Công việc vui.)"
+        },
+        {
+          "code": "vocab.yasumi",
+          "ch": "やすみ",
+          "romaji": "yasumi",
+          "hint": "Ngày nghỉ; kỳ nghỉ",
+          "example": "あしたは やすみです。 (Ngày mai là ngày nghỉ.)"
+        },
+        {
+          "code": "vocab.isha",
+          "ch": "いしゃ",
+          "romaji": "isha",
+          "hint": "Bác sĩ",
+          "example": "ちちは いしゃです。 (Bố tôi là bác sĩ.)"
+        },
+        {
+          "code": "vocab.kangoshi",
+          "ch": "かんごし",
+          "romaji": "kangoshi",
+          "hint": "Y tá",
+          "example": "あねは かんごしです。 (Chị tôi là y tá.)"
+        },
+        {
+          "code": "vocab.keisatsu",
+          "ch": "けいさつ",
+          "romaji": "keisatsu",
+          "hint": "Cảnh sát; sở cảnh sát",
+          "example": "けいさつは えきの ちかくに あります。 (Sở cảnh sát ở gần nhà ga.)"
+        },
+        {
+          "code": "vocab.kaigi",
+          "ch": "かいぎ",
+          "romaji": "kaigi",
+          "hint": "Cuộc họp",
+          "example": "ごじから かいぎです。 (Từ 5 giờ có cuộc họp.)"
+        },
+        {
+          "code": "vocab.meeru",
+          "ch": "メール",
+          "romaji": "meeru",
+          "hint": "Email, thư điện tử",
+          "example": "メールを かきます。 (Tôi viết email.)"
+        },
+        {
+          "code": "vocab.hiruyasumi",
+          "ch": "ひるやすみ",
+          "romaji": "hiruyasumi",
+          "hint": "Giờ nghỉ trưa",
+          "example": "ひるやすみに ごはんを たべます。 (Tôi ăn cơm vào giờ nghỉ trưa.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-work.1",
+          "prompt": "Từ 「しごと」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yasumi",
+              "ch": "yasumi"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "shigoto"
+            },
+            {
+              "code": "vocab.hiruyasumi",
+              "ch": "hiruyasumi"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "isha"
+            }
+          ],
+          "answer": "vocab.shigoto",
+          "explain": "「しごと」 đọc là \"shigoto\", nghĩa là công việc."
+        },
+        {
+          "code": "q.vocab-work.2",
+          "prompt": "Từ 「かいぎ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaigi",
+              "ch": "kaigi"
+            },
+            {
+              "code": "vocab.hiruyasumi",
+              "ch": "hiruyasumi"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "isha"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "shigoto"
+            }
+          ],
+          "answer": "vocab.kaigi",
+          "explain": "「かいぎ」 đọc là \"kaigi\", nghĩa là cuộc họp."
+        },
+        {
+          "code": "q.vocab-work.3",
+          "prompt": "Từ 「かいぎ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yasumi",
+              "ch": "Ngày nghỉ; kỳ nghỉ"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "Công việc"
+            },
+            {
+              "code": "vocab.kaigi",
+              "ch": "Cuộc họp"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "Bác sĩ"
+            }
+          ],
+          "answer": "vocab.kaigi",
+          "explain": "「かいぎ」 (kaigi) nghĩa là \"Cuộc họp\". Ví dụ: ごじから かいぎです。 (Từ 5 giờ có cuộc họp.)"
+        },
+        {
+          "code": "q.vocab-work.4",
+          "prompt": "Từ 「かんごし」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.isha",
+              "ch": "isha"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "shigoto"
+            },
+            {
+              "code": "vocab.kaigi",
+              "ch": "kaigi"
+            },
+            {
+              "code": "vocab.kangoshi",
+              "ch": "kangoshi"
+            }
+          ],
+          "answer": "vocab.kangoshi",
+          "explain": "「かんごし」 đọc là \"kangoshi\", nghĩa là y tá."
+        },
+        {
+          "code": "q.vocab-work.5",
+          "prompt": "Từ nào nghĩa là \"Bác sĩ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.isha",
+              "ch": "いしゃ"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "しごと"
+            },
+            {
+              "code": "vocab.meeru",
+              "ch": "メール"
+            },
+            {
+              "code": "vocab.keisatsu",
+              "ch": "けいさつ"
+            }
+          ],
+          "answer": "vocab.isha",
+          "explain": "\"Bác sĩ\" là 「いしゃ」 (isha). Ví dụ: ちちは いしゃです。 (Bố tôi là bác sĩ.)"
+        },
+        {
+          "code": "q.vocab-work.6",
+          "prompt": "Từ 「ひるやすみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.yasumi",
+              "ch": "Ngày nghỉ; kỳ nghỉ"
+            },
+            {
+              "code": "vocab.kangoshi",
+              "ch": "Y tá"
+            },
+            {
+              "code": "vocab.hiruyasumi",
+              "ch": "Giờ nghỉ trưa"
+            },
+            {
+              "code": "vocab.meeru",
+              "ch": "Email, thư điện tử"
+            }
+          ],
+          "answer": "vocab.hiruyasumi",
+          "explain": "「ひるやすみ」 (hiruyasumi) nghĩa là \"Giờ nghỉ trưa\". Ví dụ: ひるやすみに ごはんを たべます。 (Tôi ăn cơm vào giờ nghỉ trưa.)"
+        },
+        {
+          "code": "q.vocab-work.7",
+          "prompt": "Từ nào nghĩa là \"Email, thư điện tử\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kaigi",
+              "ch": "かいぎ"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "いしゃ"
+            },
+            {
+              "code": "vocab.kangoshi",
+              "ch": "かんごし"
+            },
+            {
+              "code": "vocab.meeru",
+              "ch": "メール"
+            }
+          ],
+          "answer": "vocab.meeru",
+          "explain": "\"Email, thư điện tử\" là 「メール」 (meeru). Ví dụ: メールを かきます。 (Tôi viết email.)"
+        },
+        {
+          "code": "q.vocab-work.8",
+          "prompt": "Từ 「メール」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.meeru",
+              "ch": "meeru"
+            },
+            {
+              "code": "vocab.keisatsu",
+              "ch": "keisatsu"
+            },
+            {
+              "code": "vocab.hiruyasumi",
+              "ch": "hiruyasumi"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "isha"
+            }
+          ],
+          "answer": "vocab.meeru",
+          "explain": "「メール」 đọc là \"meeru\", nghĩa là email, thư điện tử."
+        },
+        {
+          "code": "q.vocab-work.9",
+          "prompt": "Từ 「やすみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kangoshi",
+              "ch": "Y tá"
+            },
+            {
+              "code": "vocab.keisatsu",
+              "ch": "Cảnh sát; sở cảnh sát"
+            },
+            {
+              "code": "vocab.kaigi",
+              "ch": "Cuộc họp"
+            },
+            {
+              "code": "vocab.yasumi",
+              "ch": "Ngày nghỉ; kỳ nghỉ"
+            }
+          ],
+          "answer": "vocab.yasumi",
+          "explain": "「やすみ」 (yasumi) nghĩa là \"Ngày nghỉ; kỳ nghỉ\". Ví dụ: あしたは やすみです。 (Ngày mai là ngày nghỉ.)"
+        },
+        {
+          "code": "q.vocab-work.10",
+          "prompt": "Từ nào nghĩa là \"Cảnh sát; sở cảnh sát\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yasumi",
+              "ch": "やすみ"
+            },
+            {
+              "code": "vocab.meeru",
+              "ch": "メール"
+            },
+            {
+              "code": "vocab.keisatsu",
+              "ch": "けいさつ"
+            },
+            {
+              "code": "vocab.isha",
+              "ch": "いしゃ"
+            }
+          ],
+          "answer": "vocab.keisatsu",
+          "explain": "\"Cảnh sát; sở cảnh sát\" là 「けいさつ」 (keisatsu). Ví dụ: けいさつは えきの ちかくに あります。 (Sở cảnh sát ở gần nhà ga.)"
+        },
+        {
+          "code": "q.vocab-work.11",
+          "prompt": "Từ nào nghĩa là \"Công việc\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.isha",
+              "ch": "いしゃ"
+            },
+            {
+              "code": "vocab.shigoto",
+              "ch": "しごと"
+            },
+            {
+              "code": "vocab.yasumi",
+              "ch": "やすみ"
+            },
+            {
+              "code": "vocab.kangoshi",
+              "ch": "かんごし"
+            }
+          ],
+          "answer": "vocab.shigoto",
+          "explain": "\"Công việc\" là 「しごと」 (shigoto). Ví dụ: しごとは たのしいです。 (Công việc vui.)"
+        },
+        {
+          "code": "q.vocab-work.12",
+          "prompt": "Từ 「かんごし」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kaigi",
+              "ch": "Cuộc họp"
+            },
+            {
+              "code": "vocab.kangoshi",
+              "ch": "Y tá"
+            },
+            {
+              "code": "vocab.hiruyasumi",
+              "ch": "Giờ nghỉ trưa"
+            },
+            {
+              "code": "vocab.yasumi",
+              "ch": "Ngày nghỉ; kỳ nghỉ"
+            }
+          ],
+          "answer": "vocab.kangoshi",
+          "explain": "「かんごし」 (kangoshi) nghĩa là \"Y tá\". Ví dụ: あねは かんごしです。 (Chị tôi là y tá.)"
+        }
+      ]
+    }
+  ]
+}

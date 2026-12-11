@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-money",
+  "itemKind": "word",
+  "unit": "Từ vựng · Mua sắm",
+  "title": "Tiền và giá cả",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tiền và giá cả",
+      "note": "いくらですか (bao nhiêu tiền?) là câu hỏi giá quen thuộc nhất. Giá viết bằng số + えん: ひゃくえん (100 yên), せんえん (1000 yên).",
+      "chars": [
+        {
+          "code": "vocab.ikura",
+          "ch": "いくら",
+          "romaji": "ikura",
+          "hint": "Bao nhiêu tiền?",
+          "example": "これは いくらですか。 (Cái này bao nhiêu tiền?)"
+        },
+        {
+          "code": "vocab.okane",
+          "ch": "おかね",
+          "romaji": "okane",
+          "hint": "Tiền",
+          "example": "おかねが ありません。 (Tôi không có tiền.)"
+        },
+        {
+          "code": "vocab.en",
+          "ch": "えん",
+          "romaji": "en",
+          "hint": "Yên (tiền Nhật)",
+          "example": "ひゃくえんです。 (100 yên.)"
+        },
+        {
+          "code": "vocab.nedan",
+          "ch": "ねだん",
+          "romaji": "nedan",
+          "hint": "Giá tiền",
+          "example": "ねだんは たかいです。 (Giá đắt.)"
+        },
+        {
+          "code": "vocab.otsuri",
+          "ch": "おつり",
+          "romaji": "otsuri",
+          "hint": "Tiền thối",
+          "example": "おつりを ください。 (Làm ơn cho tôi tiền thối.)"
+        },
+        {
+          "code": "vocab.reji",
+          "ch": "レジ",
+          "romaji": "reji",
+          "hint": "Quầy thanh toán",
+          "example": "レジは あちらです。 (Quầy thanh toán ở đằng kia.)"
+        },
+        {
+          "code": "vocab.kaimono",
+          "ch": "かいもの",
+          "romaji": "kaimono",
+          "hint": "Việc mua sắm",
+          "example": "かいものを します。 (Tôi đi mua sắm.)"
+        },
+        {
+          "code": "vocab.fukuro",
+          "ch": "ふくろ",
+          "romaji": "fukuro",
+          "hint": "Cái túi (đựng đồ)",
+          "example": "ふくろを ください。 (Cho tôi một cái túi.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-money.1",
+          "prompt": "Từ 「ねだん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.otsuri",
+              "ch": "Tiền thối"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "Cái túi (đựng đồ)"
+            },
+            {
+              "code": "vocab.kaimono",
+              "ch": "Việc mua sắm"
+            },
+            {
+              "code": "vocab.nedan",
+              "ch": "Giá tiền"
+            }
+          ],
+          "answer": "vocab.nedan",
+          "explain": "「ねだん」 (nedan) nghĩa là \"Giá tiền\". Ví dụ: ねだんは たかいです。 (Giá đắt.)"
+        },
+        {
+          "code": "q.vocab-money.2",
+          "prompt": "Từ 「おかね」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.okane",
+              "ch": "Tiền"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "Yên (tiền Nhật)"
+            },
+            {
+              "code": "vocab.ikura",
+              "ch": "Bao nhiêu tiền?"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "Cái túi (đựng đồ)"
+            }
+          ],
+          "answer": "vocab.okane",
+          "explain": "「おかね」 (okane) nghĩa là \"Tiền\". Ví dụ: おかねが ありません。 (Tôi không có tiền.)"
+        },
+        {
+          "code": "q.vocab-money.3",
+          "prompt": "Từ 「いくら」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.fukuro",
+              "ch": "fukuro"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "en"
+            },
+            {
+              "code": "vocab.ikura",
+              "ch": "ikura"
+            },
+            {
+              "code": "vocab.nedan",
+              "ch": "nedan"
+            }
+          ],
+          "answer": "vocab.ikura",
+          "explain": "「いくら」 đọc là \"ikura\", nghĩa là bao nhiêu tiền?."
+        },
+        {
+          "code": "q.vocab-money.4",
+          "prompt": "Từ nào nghĩa là \"Việc mua sắm\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ikura",
+              "ch": "いくら"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "えん"
+            },
+            {
+              "code": "vocab.kaimono",
+              "ch": "かいもの"
+            },
+            {
+              "code": "vocab.otsuri",
+              "ch": "おつり"
+            }
+          ],
+          "answer": "vocab.kaimono",
+          "explain": "\"Việc mua sắm\" là 「かいもの」 (kaimono). Ví dụ: かいものを します。 (Tôi đi mua sắm.)"
+        },
+        {
+          "code": "q.vocab-money.5",
+          "prompt": "Từ nào nghĩa là \"Bao nhiêu tiền?\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nedan",
+              "ch": "ねだん"
+            },
+            {
+              "code": "vocab.kaimono",
+              "ch": "かいもの"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "えん"
+            },
+            {
+              "code": "vocab.ikura",
+              "ch": "いくら"
+            }
+          ],
+          "answer": "vocab.ikura",
+          "explain": "\"Bao nhiêu tiền?\" là 「いくら」 (ikura). Ví dụ: これは いくらですか。 (Cái này bao nhiêu tiền?)"
+        },
+        {
+          "code": "q.vocab-money.6",
+          "prompt": "Từ nào nghĩa là \"Tiền thối\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otsuri",
+              "ch": "おつり"
+            },
+            {
+              "code": "vocab.ikura",
+              "ch": "いくら"
+            },
+            {
+              "code": "vocab.okane",
+              "ch": "おかね"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "えん"
+            }
+          ],
+          "answer": "vocab.otsuri",
+          "explain": "\"Tiền thối\" là 「おつり」 (otsuri). Ví dụ: おつりを ください。 (Làm ơn cho tôi tiền thối.)"
+        },
+        {
+          "code": "q.vocab-money.7",
+          "prompt": "Từ 「ふくろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.ikura",
+              "ch": "Bao nhiêu tiền?"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "Cái túi (đựng đồ)"
+            },
+            {
+              "code": "vocab.okane",
+              "ch": "Tiền"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "Yên (tiền Nhật)"
+            }
+          ],
+          "answer": "vocab.fukuro",
+          "explain": "「ふくろ」 (fukuro) nghĩa là \"Cái túi (đựng đồ)\". Ví dụ: ふくろを ください。 (Cho tôi một cái túi.)"
+        },
+        {
+          "code": "q.vocab-money.8",
+          "prompt": "Từ 「レジ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.reji",
+              "ch": "reji"
+            },
+            {
+              "code": "vocab.okane",
+              "ch": "okane"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "fukuro"
+            },
+            {
+              "code": "vocab.ikura",
+              "ch": "ikura"
+            }
+          ],
+          "answer": "vocab.reji",
+          "explain": "「レジ」 đọc là \"reji\", nghĩa là quầy thanh toán."
+        },
+        {
+          "code": "q.vocab-money.9",
+          "prompt": "Từ 「かいもの」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.reji",
+              "ch": "reji"
+            },
+            {
+              "code": "vocab.kaimono",
+              "ch": "kaimono"
+            },
+            {
+              "code": "vocab.okane",
+              "ch": "okane"
+            },
+            {
+              "code": "vocab.nedan",
+              "ch": "nedan"
+            }
+          ],
+          "answer": "vocab.kaimono",
+          "explain": "「かいもの」 đọc là \"kaimono\", nghĩa là việc mua sắm."
+        },
+        {
+          "code": "q.vocab-money.10",
+          "prompt": "Từ 「レジ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.reji",
+              "ch": "Quầy thanh toán"
+            },
+            {
+              "code": "vocab.kaimono",
+              "ch": "Việc mua sắm"
+            },
+            {
+              "code": "vocab.fukuro",
+              "ch": "Cái túi (đựng đồ)"
+            },
+            {
+              "code": "vocab.nedan",
+              "ch": "Giá tiền"
+            }
+          ],
+          "answer": "vocab.reji",
+          "explain": "「レジ」 (reji) nghĩa là \"Quầy thanh toán\". Ví dụ: レジは あちらです。 (Quầy thanh toán ở đằng kia.)"
+        },
+        {
+          "code": "q.vocab-money.11",
+          "prompt": "Từ nào nghĩa là \"Yên (tiền Nhật)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.otsuri",
+              "ch": "おつり"
+            },
+            {
+              "code": "vocab.reji",
+              "ch": "レジ"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "えん"
+            },
+            {
+              "code": "vocab.okane",
+              "ch": "おかね"
+            }
+          ],
+          "answer": "vocab.en",
+          "explain": "\"Yên (tiền Nhật)\" là 「えん」 (en). Ví dụ: ひゃくえんです。 (100 yên.)"
+        },
+        {
+          "code": "q.vocab-money.12",
+          "prompt": "Từ 「ねだん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ikura",
+              "ch": "ikura"
+            },
+            {
+              "code": "vocab.otsuri",
+              "ch": "otsuri"
+            },
+            {
+              "code": "vocab.nedan",
+              "ch": "nedan"
+            },
+            {
+              "code": "vocab.en",
+              "ch": "en"
+            }
+          ],
+          "answer": "vocab.nedan",
+          "explain": "「ねだん」 đọc là \"nedan\", nghĩa là giá tiền."
+        }
+      ]
+    }
+  ]
+}

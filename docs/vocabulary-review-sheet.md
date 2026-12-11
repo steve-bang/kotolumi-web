@@ -361,3 +361,152 @@ _Ghi chú:_ します nghĩa là "làm" và ghép với danh từ để thành �
 | ☐ | あいます | aimasu | Gặp | ともだちに あいます。 (Tôi gặp bạn.) |
 | ☐ | かえります | kaerimasu | Về | いえへ かえります。 (Tôi về nhà.) |
 
+## Tính từ い (1) (`lesson.vocab-adj-1`)
+
+_Ghi chú:_ Tính từ đuôi い đứng thẳng trước danh từ (ちいさい いぬ) hoặc thêm です để kết thúc câu (いぬは ちいさいです). Bạn đã gặp おおきい ở bài trước.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ちいさい | chiisai | Nhỏ, bé | ちいさい いぬです。 (Một chú chó nhỏ.) |
+| ☐ | あたらしい | atarashii | Mới | あたらしい くつを かいます。 (Tôi mua đôi giày mới.) |
+| ☐ | ふるい | furui | Cũ | ふるい とけいです。 (Đây là chiếc đồng hồ cũ.) |
+| ☐ | たかい | takai | Cao; đắt | この かばんは たかいです。 (Cái cặp này đắt.) |
+| ☐ | やすい | yasui | Rẻ | この ほんは やすいです。 (Cuốn sách này rẻ.) |
+| ☐ | いい | ii | Tốt; được | いい てんきですね。 (Thời tiết đẹp nhỉ.) |
+| ☐ | わるい | warui | Xấu, tệ | てんきが わるいです。 (Thời tiết xấu.) |
+| ☐ | ながい | nagai | Dài | ながい かわです。 (Một con sông dài.) |
+
+## Tính từ い (2) (`lesson.vocab-adj-2`)
+
+_Ghi chú:_ Cùng cách dùng với bài trước: おいしい ラーメン (món ramen ngon), ラーメンは おいしいです (món ramen thì ngon). やさしい có hai nghĩa: "dễ" và "hiền, dịu dàng".
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | おいしい | oishii | Ngon | この ラーメンは おいしいです。 (Món ramen này ngon.) |
+| ☐ | むずかしい | muzukashii | Khó | にほんごは むずかしいです。 (Tiếng Nhật khó.) |
+| ☐ | やさしい | yasashii | Dễ; hiền | この もんだいは やさしいです。 (Bài này dễ.) |
+| ☐ | たのしい | tanoshii | Vui | がっこうは たのしいです。 (Trường học vui.) |
+| ☐ | おもしろい | omoshiroi | Thú vị; buồn cười | この えいがは おもしろいです。 (Bộ phim này thú vị.) |
+| ☐ | いそがしい | isogashii | Bận | きょうは いそがしいです。 (Hôm nay tôi bận.) |
+| ☐ | ひろい | hiroi | Rộng | ひろい こうえんです。 (Một công viên rộng.) |
+| ☐ | せまい | semai | Chật, hẹp | せまい へやです。 (Một căn phòng chật.) |
+
+## Cơ thể (1) (`lesson.vocab-body-1`)
+
+_Ghi chú:_ Hầu hết từ chỉ bộ phận cơ thể rất ngắn. は (răng) viết giống trợ từ は, nhưng khi là "răng" thì đọc "ha"; はな (mũi) cũng trùng chữ với "hoa", bạn nhận ra nhờ ngữ cảnh.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | あたま | atama | Đầu | あたまを あらいます。 (Tôi gội đầu.) |
+| ☐ | かお | kao | Khuôn mặt | かおを あらいます。 (Tôi rửa mặt.) |
+| ☐ | め | me | Mắt | めが おおきいです。 (Mắt to.) |
+| ☐ | みみ | mimi | Tai | うさぎは みみが ながいです。 (Thỏ có đôi tai dài.) |
+| ☐ | はな | hana | Mũi | はなが たかいです。 (Mũi cao.) |
+| ☐ | くち | kuchi | Miệng | くちを あけます。 (Tôi mở miệng.) |
+| ☐ | は | ha | Răng | はを みがきます。 (Tôi đánh răng.) |
+| ☐ | おなか | onaka | Bụng | おなかが いたいです。 (Tôi đau bụng.) |
+
+## Cơ thể và sức khỏe (`lesson.vocab-body-2`)
+
+_Ghi chú:_ Muốn nói đau ở đâu, dùng [bộ phận] が いたいです: あしが いたいです (tôi đau chân).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | て | te | Tay | てを あらいます。 (Tôi rửa tay.) |
+| ☐ | あし | ashi | Chân; bàn chân | あしが いたいです。 (Tôi đau chân.) |
+| ☐ | からだ | karada | Cơ thể | からだに いいです。 (Tốt cho cơ thể.) |
+| ☐ | のど | nodo | Cổ họng | のどが いたいです。 (Tôi đau họng.) |
+| ☐ | せなか | senaka | Lưng | せなかが いたいです。 (Tôi đau lưng.) |
+| ☐ | いたい | itai | Đau | あたまが いたいです。 (Tôi đau đầu.) |
+| ☐ | ねつ | netsu | Sốt | ねつが あります。 (Tôi bị sốt.) |
+| ☐ | くすり | kusuri | Thuốc | くすりを のみます。 (Tôi uống thuốc.) |
+
+## Trường học (`lesson.vocab-school`)
+
+_Ghi chú:_ きょうしつ có âm kéo dài: viết きょう nhưng đọc gần như "kyoo". Romaji trong bài ghi kyou theo cách viết hiragana. かみ (giấy) còn có nghĩa khác như "tóc", bạn nhận ra nhờ ngữ cảnh.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | きょうしつ | kyoushitsu | Lớp học | きょうしつは ひろいです。 (Lớp học rộng.) |
+| ☐ | しゅくだい | shukudai | Bài tập về nhà | しゅくだいを します。 (Tôi làm bài tập về nhà.) |
+| ☐ | しけん | shiken | Kỳ thi | あした しけんが あります。 (Ngày mai có kỳ thi.) |
+| ☐ | つくえ | tsukue | Bàn học, bàn làm việc | つくえの うえに ほんが あります。 (Trên bàn có quyển sách.) |
+| ☐ | いす | isu | Cái ghế | いすに すわります。 (Tôi ngồi lên ghế.) |
+| ☐ | えんぴつ | enpitsu | Bút chì | えんぴつで かきます。 (Tôi viết bằng bút chì.) |
+| ☐ | かみ | kami | Giấy | かみに かきます。 (Tôi viết lên giấy.) |
+| ☐ | じしょ | jisho | Từ điển | じしょを かいます。 (Tôi mua từ điển.) |
+
+## Công việc (`lesson.vocab-work`)
+
+_Ghi chú:_ Để nói nghề nghiệp, thêm です: ちちは いしゃです (bố tôi là bác sĩ).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | しごと | shigoto | Công việc | しごとは たのしいです。 (Công việc vui.) |
+| ☐ | やすみ | yasumi | Ngày nghỉ; kỳ nghỉ | あしたは やすみです。 (Ngày mai là ngày nghỉ.) |
+| ☐ | いしゃ | isha | Bác sĩ | ちちは いしゃです。 (Bố tôi là bác sĩ.) |
+| ☐ | かんごし | kangoshi | Y tá | あねは かんごしです。 (Chị tôi là y tá.) |
+| ☐ | けいさつ | keisatsu | Cảnh sát; sở cảnh sát | けいさつは えきの ちかくに あります。 (Sở cảnh sát ở gần nhà ga.) |
+| ☐ | かいぎ | kaigi | Cuộc họp | ごじから かいぎです。 (Từ 5 giờ có cuộc họp.) |
+| ☐ | メール | meeru | Email, thư điện tử | メールを かきます。 (Tôi viết email.) |
+| ☐ | ひるやすみ | hiruyasumi | Giờ nghỉ trưa | ひるやすみに ごはんを たべます。 (Tôi ăn cơm vào giờ nghỉ trưa.) |
+
+## Tiền và giá cả (`lesson.vocab-money`)
+
+_Ghi chú:_ いくらですか (bao nhiêu tiền?) là câu hỏi giá quen thuộc nhất. Giá viết bằng số + えん: ひゃくえん (100 yên), せんえん (1000 yên).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | いくら | ikura | Bao nhiêu tiền? | これは いくらですか。 (Cái này bao nhiêu tiền?) |
+| ☐ | おかね | okane | Tiền | おかねが ありません。 (Tôi không có tiền.) |
+| ☐ | えん | en | Yên (tiền Nhật) | ひゃくえんです。 (100 yên.) |
+| ☐ | ねだん | nedan | Giá tiền | ねだんは たかいです。 (Giá đắt.) |
+| ☐ | おつり | otsuri | Tiền thối | おつりを ください。 (Làm ơn cho tôi tiền thối.) |
+| ☐ | レジ | reji | Quầy thanh toán | レジは あちらです。 (Quầy thanh toán ở đằng kia.) |
+| ☐ | かいもの | kaimono | Việc mua sắm | かいものを します。 (Tôi đi mua sắm.) |
+| ☐ | ふくろ | fukuro | Cái túi (đựng đồ) | ふくろを ください。 (Cho tôi một cái túi.) |
+
+## Quần áo (`lesson.vocab-clothes`)
+
+_Ghi chú:_ Tiếng Nhật dùng động từ "mặc" khác nhau theo bộ phận (mặc áo, đi giày, đội mũ). Chưa cần nhớ ở bài này, chỉ cần nhận ra tên các món đồ.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | ふく | fuku | Quần áo | ふくを かいます。 (Tôi mua quần áo.) |
+| ☐ | シャツ | shatsu | Áo sơ mi | しろい シャツです。 (Một chiếc áo sơ mi trắng.) |
+| ☐ | ぼうし | boushi | Mũ, nón | ぼうしを かぶります。 (Tôi đội mũ.) |
+| ☐ | くつした | kutsushita | Tất, vớ | くつしたは どこですか。 (Tất ở đâu?) |
+| ☐ | ズボン | zubon | Quần dài | くろい ズボンです。 (Chiếc quần dài màu đen.) |
+| ☐ | スカート | sukaato | Váy | あかい スカートです。 (Chiếc váy đỏ.) |
+| ☐ | コート | kooto | Áo khoác | ながい コートです。 (Chiếc áo khoác dài.) |
+| ☐ | てぶくろ | tebukuro | Găng tay | てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.) |
+
+## Nhà cửa (`lesson.vocab-house`)
+
+_Ghi chú:_ Ở Nhật, người ta cởi giày ở げんかん (lối vào) trước khi bước vào nhà.
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | へや | heya | Phòng | わたしの へやです。 (Đây là phòng của tôi.) |
+| ☐ | まど | mado | Cửa sổ | まどを あけます。 (Tôi mở cửa sổ.) |
+| ☐ | ドア | doa | Cửa ra vào | ドアを しめます。 (Tôi đóng cửa.) |
+| ☐ | にわ | niwa | Vườn, sân vườn | にわに はなが あります。 (Trong vườn có hoa.) |
+| ☐ | だいどころ | daidokoro | Bếp | だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.) |
+| ☐ | おふろ | ofuro | Bồn tắm; việc tắm | おふろに はいります。 (Tôi vào tắm.) |
+| ☐ | げんかん | genkan | Lối vào nhà | げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.) |
+| ☐ | かいだん | kaidan | Cầu thang | かいだんは せまいです。 (Cầu thang hẹp.) |
+
+## Bốn mùa (`lesson.vocab-season`)
+
+_Ghi chú:_ Nhật Bản có bốn mùa rõ rệt. あつい dùng cho thời tiết nóng; "nước nóng" là おゆ (bạn đã học).
+
+| ☐ | Từ | Romaji | Nghĩa | Ví dụ |
+|---|---|---|---|---|
+| ☐ | はる | haru | Mùa xuân | はるは あたたかいです。 (Mùa xuân ấm áp.) |
+| ☐ | なつ | natsu | Mùa hè | なつは あついです。 (Mùa hè nóng.) |
+| ☐ | あき | aki | Mùa thu | あきは すずしいです。 (Mùa thu mát mẻ.) |
+| ☐ | ふゆ | fuyu | Mùa đông | ふゆは さむいです。 (Mùa đông lạnh.) |
+| ☐ | あつい | atsui | Nóng (thời tiết) | きょうは あついです。 (Hôm nay nóng.) |
+| ☐ | さむい | samui | Lạnh (thời tiết) | あさは さむいです。 (Buổi sáng lạnh.) |
+| ☐ | すずしい | suzushii | Mát mẻ | ここは すずしいです。 (Ở đây mát.) |
+| ☐ | あたたかい | atatakai | Ấm | あたたかい おちゃを のみます。 (Tôi uống trà ấm.) |

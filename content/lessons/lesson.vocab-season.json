@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-season",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nhà cửa và bốn mùa",
+  "title": "Bốn mùa",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Bốn mùa",
+      "note": "Nhật Bản có bốn mùa rõ rệt. あつい dùng cho thời tiết nóng; \"nước nóng\" là おゆ (bạn đã học).",
+      "chars": [
+        {
+          "code": "vocab.haru",
+          "ch": "はる",
+          "romaji": "haru",
+          "hint": "Mùa xuân",
+          "example": "はるは あたたかいです。 (Mùa xuân ấm áp.)"
+        },
+        {
+          "code": "vocab.natsu",
+          "ch": "なつ",
+          "romaji": "natsu",
+          "hint": "Mùa hè",
+          "example": "なつは あついです。 (Mùa hè nóng.)"
+        },
+        {
+          "code": "vocab.aki",
+          "ch": "あき",
+          "romaji": "aki",
+          "hint": "Mùa thu",
+          "example": "あきは すずしいです。 (Mùa thu mát mẻ.)"
+        },
+        {
+          "code": "vocab.fuyu",
+          "ch": "ふゆ",
+          "romaji": "fuyu",
+          "hint": "Mùa đông",
+          "example": "ふゆは さむいです。 (Mùa đông lạnh.)"
+        },
+        {
+          "code": "vocab.atsui",
+          "ch": "あつい",
+          "romaji": "atsui",
+          "hint": "Nóng (thời tiết)",
+          "example": "きょうは あついです。 (Hôm nay nóng.)"
+        },
+        {
+          "code": "vocab.samui",
+          "ch": "さむい",
+          "romaji": "samui",
+          "hint": "Lạnh (thời tiết)",
+          "example": "あさは さむいです。 (Buổi sáng lạnh.)"
+        },
+        {
+          "code": "vocab.suzushii",
+          "ch": "すずしい",
+          "romaji": "suzushii",
+          "hint": "Mát mẻ",
+          "example": "ここは すずしいです。 (Ở đây mát.)"
+        },
+        {
+          "code": "vocab.atatakai",
+          "ch": "あたたかい",
+          "romaji": "atatakai",
+          "hint": "Ấm",
+          "example": "あたたかい おちゃを のみます。 (Tôi uống trà ấm.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-season.1",
+          "prompt": "Từ 「なつ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.aki",
+              "ch": "Mùa thu"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "Ấm"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "Mùa đông"
+            },
+            {
+              "code": "vocab.natsu",
+              "ch": "Mùa hè"
+            }
+          ],
+          "answer": "vocab.natsu",
+          "explain": "「なつ」 (natsu) nghĩa là \"Mùa hè\". Ví dụ: なつは あついです。 (Mùa hè nóng.)"
+        },
+        {
+          "code": "q.vocab-season.2",
+          "prompt": "Từ 「はる」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.haru",
+              "ch": "haru"
+            },
+            {
+              "code": "vocab.natsu",
+              "ch": "natsu"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "fuyu"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "atatakai"
+            }
+          ],
+          "answer": "vocab.haru",
+          "explain": "「はる」 đọc là \"haru\", nghĩa là mùa xuân."
+        },
+        {
+          "code": "q.vocab-season.3",
+          "prompt": "Từ nào nghĩa là \"Mùa xuân\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.natsu",
+              "ch": "なつ"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "あつい"
+            },
+            {
+              "code": "vocab.haru",
+              "ch": "はる"
+            },
+            {
+              "code": "vocab.suzushii",
+              "ch": "すずしい"
+            }
+          ],
+          "answer": "vocab.haru",
+          "explain": "\"Mùa xuân\" là 「はる」 (haru). Ví dụ: はるは あたたかいです。 (Mùa xuân ấm áp.)"
+        },
+        {
+          "code": "q.vocab-season.4",
+          "prompt": "Từ nào nghĩa là \"Nóng (thời tiết)\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.atsui",
+              "ch": "あつい"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "ふゆ"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "あたたかい"
+            },
+            {
+              "code": "vocab.haru",
+              "ch": "はる"
+            }
+          ],
+          "answer": "vocab.atsui",
+          "explain": "\"Nóng (thời tiết)\" là 「あつい」 (atsui). Ví dụ: きょうは あついです。 (Hôm nay nóng.)"
+        },
+        {
+          "code": "q.vocab-season.5",
+          "prompt": "Từ 「ふゆ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.fuyu",
+              "ch": "fuyu"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "atsui"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "atatakai"
+            },
+            {
+              "code": "vocab.haru",
+              "ch": "haru"
+            }
+          ],
+          "answer": "vocab.fuyu",
+          "explain": "「ふゆ」 đọc là \"fuyu\", nghĩa là mùa đông."
+        },
+        {
+          "code": "q.vocab-season.6",
+          "prompt": "Từ 「あたたかい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.haru",
+              "ch": "Mùa xuân"
+            },
+            {
+              "code": "vocab.samui",
+              "ch": "Lạnh (thời tiết)"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "Ấm"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "Nóng (thời tiết)"
+            }
+          ],
+          "answer": "vocab.atatakai",
+          "explain": "「あたたかい」 (atatakai) nghĩa là \"Ấm\". Ví dụ: あたたかい おちゃを のみます。 (Tôi uống trà ấm.)"
+        },
+        {
+          "code": "q.vocab-season.7",
+          "prompt": "Từ 「ふゆ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.atatakai",
+              "ch": "Ấm"
+            },
+            {
+              "code": "vocab.samui",
+              "ch": "Lạnh (thời tiết)"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "Mùa đông"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "Nóng (thời tiết)"
+            }
+          ],
+          "answer": "vocab.fuyu",
+          "explain": "「ふゆ」 (fuyu) nghĩa là \"Mùa đông\". Ví dụ: ふゆは さむいです。 (Mùa đông lạnh.)"
+        },
+        {
+          "code": "q.vocab-season.8",
+          "prompt": "Từ nào nghĩa là \"Mùa thu\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.fuyu",
+              "ch": "ふゆ"
+            },
+            {
+              "code": "vocab.natsu",
+              "ch": "なつ"
+            },
+            {
+              "code": "vocab.aki",
+              "ch": "あき"
+            },
+            {
+              "code": "vocab.suzushii",
+              "ch": "すずしい"
+            }
+          ],
+          "answer": "vocab.aki",
+          "explain": "\"Mùa thu\" là 「あき」 (aki). Ví dụ: あきは すずしいです。 (Mùa thu mát mẻ.)"
+        },
+        {
+          "code": "q.vocab-season.9",
+          "prompt": "Từ nào nghĩa là \"Mát mẻ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.suzushii",
+              "ch": "すずしい"
+            },
+            {
+              "code": "vocab.atatakai",
+              "ch": "あたたかい"
+            },
+            {
+              "code": "vocab.samui",
+              "ch": "さむい"
+            },
+            {
+              "code": "vocab.haru",
+              "ch": "はる"
+            }
+          ],
+          "answer": "vocab.suzushii",
+          "explain": "\"Mát mẻ\" là 「すずしい」 (suzushii). Ví dụ: ここは すずしいです。 (Ở đây mát.)"
+        },
+        {
+          "code": "q.vocab-season.10",
+          "prompt": "Từ 「すずしい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.suzushii",
+              "ch": "suzushii"
+            },
+            {
+              "code": "vocab.aki",
+              "ch": "aki"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "fuyu"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "atsui"
+            }
+          ],
+          "answer": "vocab.suzushii",
+          "explain": "「すずしい」 đọc là \"suzushii\", nghĩa là mát mẻ."
+        },
+        {
+          "code": "q.vocab-season.11",
+          "prompt": "Từ 「さむい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.atsui",
+              "ch": "atsui"
+            },
+            {
+              "code": "vocab.samui",
+              "ch": "samui"
+            },
+            {
+              "code": "vocab.fuyu",
+              "ch": "fuyu"
+            },
+            {
+              "code": "vocab.natsu",
+              "ch": "natsu"
+            }
+          ],
+          "answer": "vocab.samui",
+          "explain": "「さむい」 đọc là \"samui\", nghĩa là lạnh (thời tiết)."
+        },
+        {
+          "code": "q.vocab-season.12",
+          "prompt": "Từ 「さむい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.aki",
+              "ch": "Mùa thu"
+            },
+            {
+              "code": "vocab.atsui",
+              "ch": "Nóng (thời tiết)"
+            },
+            {
+              "code": "vocab.haru",
+              "ch": "Mùa xuân"
+            },
+            {
+              "code": "vocab.samui",
+              "ch": "Lạnh (thời tiết)"
+            }
+          ],
+          "answer": "vocab.samui",
+          "explain": "「さむい」 (samui) nghĩa là \"Lạnh (thời tiết)\". Ví dụ: あさは さむいです。 (Buổi sáng lạnh.)"
+        }
+      ]
+    }
+  ]
+}

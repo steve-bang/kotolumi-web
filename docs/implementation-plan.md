@@ -31,7 +31,7 @@ Tổng khoảng 10–13 tuần.
 
 Kiểm thử: 219 unit test, 77 e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
 
-**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), cùng hai bài trường âm ー và âm ngắt ッ (dạy qua từ vựng). Phase 3 mới có 26 bài (gần 190 từ, bảng rà: [vocabulary-review-sheet.md](./vocabulary-review-sheet.md)), còn 47 bài chưa soạn; Phase 4–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
+**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), cùng hai bài trường âm ー và âm ngắt ッ (dạy qua từ vựng). Phase 3 mới có 38 bài (hơn 250 từ, bảng rà: [vocabulary-review-sheet.md](./vocabulary-review-sheet.md)), còn 35 bài chưa soạn; Phase 4–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
  Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
 
 ## 2. Quy trình làm việc
@@ -74,7 +74,7 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 | Không có lối vào Cài đặt/Tài khoản trên thanh điều hướng mobile | K7: cần quyết định thiết kế | Chờ quyết định |
 | Biến thể Roadmap "Phase hoàn thành" chỉ làm hàng thu gọn | Chưa có bài nào để hoàn thành cả Phase | Khi đủ nội dung Phase 1 |
 | Bài kiểm tra xếp trình độ (`feature.placement_test=false`) | Quyết định: không làm ở MVP. Còn câu hỏi mở: có bỏ liên kết onboarding → kiểm tra trên canvas không | Sau ra mắt nếu dữ liệu cần |
-| Phase 1 đã có 31 bài (11 unit) và Phase 2 có 31 bài Katakana (11 unit). Còn lại: rà soát tiếng Nhật; Phase 3 mới soạn 26 trên 73 bài; Phase 4–7 chưa có bài nào | Xem mục 4 | Song song, **ưu tiên cao nhất** |
+| Phase 1 đã có 31 bài (11 unit) và Phase 2 có 31 bài Katakana (11 unit). Còn lại: rà soát tiếng Nhật; Phase 3 mới soạn 38 trên 73 bài; Phase 4–7 chưa có bài nào | Xem mục 4 | Song song, **ưu tiên cao nhất** |
 | Phát âm dùng giọng đọc ja-JP của trình duyệt, chưa có audio thu sẵn | Cần audio và chốt nguồn | Trước Giai đoạn 6 |
 | Tải lại trang khi đang offline chưa chạy (chưa có service worker) | PWA ngoại tuyến | Giai đoạn 7 |
 | Hai thiết kế còn thiếu: hộp xác nhận lại mật khẩu; gộp/bỏ dữ liệu khách | Code đang dùng lại style dialog (xem Giai đoạn 4) | Cần vẽ trước khi ra mắt |
@@ -160,7 +160,7 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 | Hiragana: 46 chữ, nhóm hàng, romaji, âm thanh, nét viết | Giai đoạn 2 | **Đã soạn (2026-12-11)**: 102 chữ (46 cơ bản, 23 âm đục và bán đục, 33 âm ghép) với gợi ý đọc và từ ví dụ; chưa có nét viết, chưa có audio thu sẵn; chưa rà soát |
 | Bài học Hiragana và câu hỏi (3 loại) | Giai đoạn 2 | **Đã soạn**: 31 bài, 334 câu. Mới có 2 kiểu câu hỏi: "chữ nào đọc là …" và "từ … có chứa chữ nào". Chưa có "ghép chữ với âm" hay đọc từ ngắn |
 | Katakana tương tự | Giai đoạn 3 | **Đã soạn (2026-12-11)**: 102 chữ, 31 bài, 293 câu, cùng cách làm với Hiragana, kèm mẹo phân biệt chữ dễ nhầm (シ/ツ, ソ/ン…). Hai bài trường âm ー và âm ngắt ッ đã soạn (2026-12-11, dạy qua từ vựng). Chưa có âm mở rộng (ファ, ティ…) |
-| Từ vựng khởi đầu cho luyện tập | Giai đoạn 3 | **Đã soạn 26 bài (2026-12-11)**: chào hỏi, số đếm và giờ giấc, thứ trong tuần, gia đình và con người, ăn uống, nơi chốn và phương tiện, đồ vật, màu sắc, thiên nhiên, động từ cơ bản (gồm 5 bài ôn) với gần 190 từ, mỗi từ có nghĩa, ví dụ và giọng đọc của trình duyệt. Còn 47 bài theo kế hoạch 73 bài; chưa rà soát |
+| Từ vựng khởi đầu cho luyện tập | Giai đoạn 3 | **Đã soạn 38 bài (2026-12-11)**: chào hỏi, số đếm và giờ giấc, thứ trong tuần, gia đình và con người, ăn uống, nơi chốn và phương tiện, đồ vật, màu sắc, thiên nhiên, động từ cơ bản, tính từ い, cơ thể và sức khỏe, trường học, công việc, mua sắm (tiền, quần áo), nhà cửa, bốn mùa (gồm 7 bài ôn) với hơn 250 từ, mỗi từ có nghĩa, ví dụ và giọng đọc của trình duyệt. Còn 35 bài theo kế hoạch 73 bài; chưa rà soát. Một số từ (かんごし, けいさつ, かいぎ, ひるやすみ) chưa xác minh có thuộc danh sách N5 chính thức |
 | Nội dung đời thường: biển hiệu, thực đơn, tên ga | Giai đoạn 5 | Mỗi nhóm 5–8 tình huống ở MVP (thiết kế mới có 1) |
 | Rà soát bởi người rành tiếng Nhật | Trước Giai đoạn 6 | Bắt buộc cho nội dung đời thường |
 

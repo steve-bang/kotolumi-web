@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-house",
+  "itemKind": "word",
+  "unit": "Từ vựng · Nhà cửa và bốn mùa",
+  "title": "Nhà cửa",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Nhà cửa",
+      "note": "Ở Nhật, người ta cởi giày ở げんかん (lối vào) trước khi bước vào nhà.",
+      "chars": [
+        {
+          "code": "vocab.heya",
+          "ch": "へや",
+          "romaji": "heya",
+          "hint": "Phòng",
+          "example": "わたしの へやです。 (Đây là phòng của tôi.)"
+        },
+        {
+          "code": "vocab.mado",
+          "ch": "まど",
+          "romaji": "mado",
+          "hint": "Cửa sổ",
+          "example": "まどを あけます。 (Tôi mở cửa sổ.)"
+        },
+        {
+          "code": "vocab.doa",
+          "ch": "ドア",
+          "romaji": "doa",
+          "hint": "Cửa ra vào",
+          "example": "ドアを しめます。 (Tôi đóng cửa.)"
+        },
+        {
+          "code": "vocab.niwa",
+          "ch": "にわ",
+          "romaji": "niwa",
+          "hint": "Vườn, sân vườn",
+          "example": "にわに はなが あります。 (Trong vườn có hoa.)"
+        },
+        {
+          "code": "vocab.daidokoro",
+          "ch": "だいどころ",
+          "romaji": "daidokoro",
+          "hint": "Bếp",
+          "example": "だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.)"
+        },
+        {
+          "code": "vocab.ofuro",
+          "ch": "おふろ",
+          "romaji": "ofuro",
+          "hint": "Bồn tắm; việc tắm",
+          "example": "おふろに はいります。 (Tôi vào tắm.)"
+        },
+        {
+          "code": "vocab.genkan",
+          "ch": "げんかん",
+          "romaji": "genkan",
+          "hint": "Lối vào nhà",
+          "example": "げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.)"
+        },
+        {
+          "code": "vocab.kaidan",
+          "ch": "かいだん",
+          "romaji": "kaidan",
+          "hint": "Cầu thang",
+          "example": "かいだんは せまいです。 (Cầu thang hẹp.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-house.1",
+          "prompt": "Từ nào nghĩa là \"Phòng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.heya",
+              "ch": "へや"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "にわ"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "かいだん"
+            },
+            {
+              "code": "vocab.genkan",
+              "ch": "げんかん"
+            }
+          ],
+          "answer": "vocab.heya",
+          "explain": "\"Phòng\" là 「へや」 (heya). Ví dụ: わたしの へやです。 (Đây là phòng của tôi.)"
+        },
+        {
+          "code": "q.vocab-house.2",
+          "prompt": "Từ 「かいだん」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.heya",
+              "ch": "Phòng"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "Cầu thang"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "Vườn, sân vườn"
+            },
+            {
+              "code": "vocab.genkan",
+              "ch": "Lối vào nhà"
+            }
+          ],
+          "answer": "vocab.kaidan",
+          "explain": "「かいだん」 (kaidan) nghĩa là \"Cầu thang\". Ví dụ: かいだんは せまいです。 (Cầu thang hẹp.)"
+        },
+        {
+          "code": "q.vocab-house.3",
+          "prompt": "Từ nào nghĩa là \"Lối vào nhà\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.heya",
+              "ch": "へや"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "にわ"
+            },
+            {
+              "code": "vocab.genkan",
+              "ch": "げんかん"
+            },
+            {
+              "code": "vocab.daidokoro",
+              "ch": "だいどころ"
+            }
+          ],
+          "answer": "vocab.genkan",
+          "explain": "\"Lối vào nhà\" là 「げんかん」 (genkan). Ví dụ: げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.)"
+        },
+        {
+          "code": "q.vocab-house.4",
+          "prompt": "Từ 「おふろ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.heya",
+              "ch": "heya"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "ofuro"
+            },
+            {
+              "code": "vocab.mado",
+              "ch": "mado"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "kaidan"
+            }
+          ],
+          "answer": "vocab.ofuro",
+          "explain": "「おふろ」 đọc là \"ofuro\", nghĩa là bồn tắm; việc tắm."
+        },
+        {
+          "code": "q.vocab-house.5",
+          "prompt": "Từ 「へや」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kaidan",
+              "ch": "kaidan"
+            },
+            {
+              "code": "vocab.doa",
+              "ch": "doa"
+            },
+            {
+              "code": "vocab.daidokoro",
+              "ch": "daidokoro"
+            },
+            {
+              "code": "vocab.heya",
+              "ch": "heya"
+            }
+          ],
+          "answer": "vocab.heya",
+          "explain": "「へや」 đọc là \"heya\", nghĩa là phòng."
+        },
+        {
+          "code": "q.vocab-house.6",
+          "prompt": "Từ 「まど」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mado",
+              "ch": "Cửa sổ"
+            },
+            {
+              "code": "vocab.daidokoro",
+              "ch": "Bếp"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "Cầu thang"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "Bồn tắm; việc tắm"
+            }
+          ],
+          "answer": "vocab.mado",
+          "explain": "「まど」 (mado) nghĩa là \"Cửa sổ\". Ví dụ: まどを あけます。 (Tôi mở cửa sổ.)"
+        },
+        {
+          "code": "q.vocab-house.7",
+          "prompt": "Từ 「げんかん」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ofuro",
+              "ch": "ofuro"
+            },
+            {
+              "code": "vocab.genkan",
+              "ch": "genkan"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "kaidan"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "niwa"
+            }
+          ],
+          "answer": "vocab.genkan",
+          "explain": "「げんかん」 đọc là \"genkan\", nghĩa là lối vào nhà."
+        },
+        {
+          "code": "q.vocab-house.8",
+          "prompt": "Từ 「おふろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.doa",
+              "ch": "Cửa ra vào"
+            },
+            {
+              "code": "vocab.genkan",
+              "ch": "Lối vào nhà"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "Vườn, sân vườn"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "Bồn tắm; việc tắm"
+            }
+          ],
+          "answer": "vocab.ofuro",
+          "explain": "「おふろ」 (ofuro) nghĩa là \"Bồn tắm; việc tắm\". Ví dụ: おふろに はいります。 (Tôi vào tắm.)"
+        },
+        {
+          "code": "q.vocab-house.9",
+          "prompt": "Từ 「にわ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.daidokoro",
+              "ch": "daidokoro"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "niwa"
+            },
+            {
+              "code": "vocab.kaidan",
+              "ch": "kaidan"
+            },
+            {
+              "code": "vocab.doa",
+              "ch": "doa"
+            }
+          ],
+          "answer": "vocab.niwa",
+          "explain": "「にわ」 đọc là \"niwa\", nghĩa là vườn, sân vườn."
+        },
+        {
+          "code": "q.vocab-house.10",
+          "prompt": "Từ nào nghĩa là \"Bếp\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.daidokoro",
+              "ch": "だいどころ"
+            },
+            {
+              "code": "vocab.heya",
+              "ch": "へや"
+            },
+            {
+              "code": "vocab.doa",
+              "ch": "ドア"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "おふろ"
+            }
+          ],
+          "answer": "vocab.daidokoro",
+          "explain": "\"Bếp\" là 「だいどころ」 (daidokoro). Ví dụ: だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.)"
+        },
+        {
+          "code": "q.vocab-house.11",
+          "prompt": "Từ 「にわ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.niwa",
+              "ch": "Vườn, sân vườn"
+            },
+            {
+              "code": "vocab.doa",
+              "ch": "Cửa ra vào"
+            },
+            {
+              "code": "vocab.daidokoro",
+              "ch": "Bếp"
+            },
+            {
+              "code": "vocab.heya",
+              "ch": "Phòng"
+            }
+          ],
+          "answer": "vocab.niwa",
+          "explain": "「にわ」 (niwa) nghĩa là \"Vườn, sân vườn\". Ví dụ: にわに はなが あります。 (Trong vườn có hoa.)"
+        },
+        {
+          "code": "q.vocab-house.12",
+          "prompt": "Từ nào nghĩa là \"Cửa ra vào\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.doa",
+              "ch": "ドア"
+            },
+            {
+              "code": "vocab.ofuro",
+              "ch": "おふろ"
+            },
+            {
+              "code": "vocab.mado",
+              "ch": "まど"
+            },
+            {
+              "code": "vocab.niwa",
+              "ch": "にわ"
+            }
+          ],
+          "answer": "vocab.doa",
+          "explain": "\"Cửa ra vào\" là 「ドア」 (doa). Ví dụ: ドアを しめます。 (Tôi đóng cửa.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-adj-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tính từ",
+  "title": "Tính từ い (1)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tính từ い (1)",
+      "note": "Tính từ đuôi い đứng thẳng trước danh từ (ちいさい いぬ) hoặc thêm です để kết thúc câu (いぬは ちいさいです). Bạn đã gặp おおきい ở bài trước.",
+      "chars": [
+        {
+          "code": "vocab.chiisai",
+          "ch": "ちいさい",
+          "romaji": "chiisai",
+          "hint": "Nhỏ, bé",
+          "example": "ちいさい いぬです。 (Một chú chó nhỏ.)"
+        },
+        {
+          "code": "vocab.atarashii",
+          "ch": "あたらしい",
+          "romaji": "atarashii",
+          "hint": "Mới",
+          "example": "あたらしい くつを かいます。 (Tôi mua đôi giày mới.)"
+        },
+        {
+          "code": "vocab.furui",
+          "ch": "ふるい",
+          "romaji": "furui",
+          "hint": "Cũ",
+          "example": "ふるい とけいです。 (Đây là chiếc đồng hồ cũ.)"
+        },
+        {
+          "code": "vocab.takai",
+          "ch": "たかい",
+          "romaji": "takai",
+          "hint": "Cao; đắt",
+          "example": "この かばんは たかいです。 (Cái cặp này đắt.)"
+        },
+        {
+          "code": "vocab.yasui",
+          "ch": "やすい",
+          "romaji": "yasui",
+          "hint": "Rẻ",
+          "example": "この ほんは やすいです。 (Cuốn sách này rẻ.)"
+        },
+        {
+          "code": "vocab.ii",
+          "ch": "いい",
+          "romaji": "ii",
+          "hint": "Tốt; được",
+          "example": "いい てんきですね。 (Thời tiết đẹp nhỉ.)"
+        },
+        {
+          "code": "vocab.warui",
+          "ch": "わるい",
+          "romaji": "warui",
+          "hint": "Xấu, tệ",
+          "example": "てんきが わるいです。 (Thời tiết xấu.)"
+        },
+        {
+          "code": "vocab.nagai",
+          "ch": "ながい",
+          "romaji": "nagai",
+          "hint": "Dài",
+          "example": "ながい かわです。 (Một con sông dài.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-adj-1.1",
+          "prompt": "Từ 「たかい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.nagai",
+              "ch": "Dài"
+            },
+            {
+              "code": "vocab.yasui",
+              "ch": "Rẻ"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "Cao; đắt"
+            },
+            {
+              "code": "vocab.furui",
+              "ch": "Cũ"
+            }
+          ],
+          "answer": "vocab.takai",
+          "explain": "「たかい」 (takai) nghĩa là \"Cao; đắt\". Ví dụ: この かばんは たかいです。 (Cái cặp này đắt.)"
+        },
+        {
+          "code": "q.vocab-adj-1.2",
+          "prompt": "Từ nào nghĩa là \"Cũ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.takai",
+              "ch": "たかい"
+            },
+            {
+              "code": "vocab.furui",
+              "ch": "ふるい"
+            },
+            {
+              "code": "vocab.nagai",
+              "ch": "ながい"
+            },
+            {
+              "code": "vocab.ii",
+              "ch": "いい"
+            }
+          ],
+          "answer": "vocab.furui",
+          "explain": "\"Cũ\" là 「ふるい」 (furui). Ví dụ: ふるい とけいです。 (Đây là chiếc đồng hồ cũ.)"
+        },
+        {
+          "code": "q.vocab-adj-1.3",
+          "prompt": "Từ 「たかい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.atarashii",
+              "ch": "atarashii"
+            },
+            {
+              "code": "vocab.furui",
+              "ch": "furui"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "warui"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "takai"
+            }
+          ],
+          "answer": "vocab.takai",
+          "explain": "「たかい」 đọc là \"takai\", nghĩa là cao; đắt."
+        },
+        {
+          "code": "q.vocab-adj-1.4",
+          "prompt": "Từ nào nghĩa là \"Xấu, tệ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.nagai",
+              "ch": "ながい"
+            },
+            {
+              "code": "vocab.ii",
+              "ch": "いい"
+            },
+            {
+              "code": "vocab.chiisai",
+              "ch": "ちいさい"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "わるい"
+            }
+          ],
+          "answer": "vocab.warui",
+          "explain": "\"Xấu, tệ\" là 「わるい」 (warui). Ví dụ: てんきが わるいです。 (Thời tiết xấu.)"
+        },
+        {
+          "code": "q.vocab-adj-1.5",
+          "prompt": "Từ 「あたらしい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.atarashii",
+              "ch": "Mới"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "Cao; đắt"
+            },
+            {
+              "code": "vocab.nagai",
+              "ch": "Dài"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "Xấu, tệ"
+            }
+          ],
+          "answer": "vocab.atarashii",
+          "explain": "「あたらしい」 (atarashii) nghĩa là \"Mới\". Ví dụ: あたらしい くつを かいます。 (Tôi mua đôi giày mới.)"
+        },
+        {
+          "code": "q.vocab-adj-1.6",
+          "prompt": "Từ 「わるい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.nagai",
+              "ch": "nagai"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "warui"
+            },
+            {
+              "code": "vocab.chiisai",
+              "ch": "chiisai"
+            },
+            {
+              "code": "vocab.atarashii",
+              "ch": "atarashii"
+            }
+          ],
+          "answer": "vocab.warui",
+          "explain": "「わるい」 đọc là \"warui\", nghĩa là xấu, tệ."
+        },
+        {
+          "code": "q.vocab-adj-1.7",
+          "prompt": "Từ 「ながい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.warui",
+              "ch": "Xấu, tệ"
+            },
+            {
+              "code": "vocab.chiisai",
+              "ch": "Nhỏ, bé"
+            },
+            {
+              "code": "vocab.yasui",
+              "ch": "Rẻ"
+            },
+            {
+              "code": "vocab.nagai",
+              "ch": "Dài"
+            }
+          ],
+          "answer": "vocab.nagai",
+          "explain": "「ながい」 (nagai) nghĩa là \"Dài\". Ví dụ: ながい かわです。 (Một con sông dài.)"
+        },
+        {
+          "code": "q.vocab-adj-1.8",
+          "prompt": "Từ 「いい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.takai",
+              "ch": "Cao; đắt"
+            },
+            {
+              "code": "vocab.nagai",
+              "ch": "Dài"
+            },
+            {
+              "code": "vocab.furui",
+              "ch": "Cũ"
+            },
+            {
+              "code": "vocab.ii",
+              "ch": "Tốt; được"
+            }
+          ],
+          "answer": "vocab.ii",
+          "explain": "「いい」 (ii) nghĩa là \"Tốt; được\". Ví dụ: いい てんきですね。 (Thời tiết đẹp nhỉ.)"
+        },
+        {
+          "code": "q.vocab-adj-1.9",
+          "prompt": "Từ 「いい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.ii",
+              "ch": "ii"
+            },
+            {
+              "code": "vocab.atarashii",
+              "ch": "atarashii"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "warui"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "takai"
+            }
+          ],
+          "answer": "vocab.ii",
+          "explain": "「いい」 đọc là \"ii\", nghĩa là tốt; được."
+        },
+        {
+          "code": "q.vocab-adj-1.10",
+          "prompt": "Từ 「ちいさい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.chiisai",
+              "ch": "chiisai"
+            },
+            {
+              "code": "vocab.ii",
+              "ch": "ii"
+            },
+            {
+              "code": "vocab.warui",
+              "ch": "warui"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "takai"
+            }
+          ],
+          "answer": "vocab.chiisai",
+          "explain": "「ちいさい」 đọc là \"chiisai\", nghĩa là nhỏ, bé."
+        },
+        {
+          "code": "q.vocab-adj-1.11",
+          "prompt": "Từ nào nghĩa là \"Rẻ\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.furui",
+              "ch": "ふるい"
+            },
+            {
+              "code": "vocab.chiisai",
+              "ch": "ちいさい"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "たかい"
+            },
+            {
+              "code": "vocab.yasui",
+              "ch": "やすい"
+            }
+          ],
+          "answer": "vocab.yasui",
+          "explain": "\"Rẻ\" là 「やすい」 (yasui). Ví dụ: この ほんは やすいです。 (Cuốn sách này rẻ.)"
+        },
+        {
+          "code": "q.vocab-adj-1.12",
+          "prompt": "Từ nào nghĩa là \"Nhỏ, bé\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.atarashii",
+              "ch": "あたらしい"
+            },
+            {
+              "code": "vocab.chiisai",
+              "ch": "ちいさい"
+            },
+            {
+              "code": "vocab.takai",
+              "ch": "たかい"
+            },
+            {
+              "code": "vocab.nagai",
+              "ch": "ながい"
+            }
+          ],
+          "answer": "vocab.chiisai",
+          "explain": "\"Nhỏ, bé\" là 「ちいさい」 (chiisai). Ví dụ: ちいさい いぬです。 (Một chú chó nhỏ.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-adj-2",
+  "itemKind": "word",
+  "unit": "Từ vựng · Tính từ",
+  "title": "Tính từ い (2)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Tính từ い (2)",
+      "note": "Cùng cách dùng với bài trước: おいしい ラーメン (món ramen ngon), ラーメンは おいしいです (món ramen thì ngon). やさしい có hai nghĩa: \"dễ\" và \"hiền, dịu dàng\".",
+      "chars": [
+        {
+          "code": "vocab.oishii",
+          "ch": "おいしい",
+          "romaji": "oishii",
+          "hint": "Ngon",
+          "example": "この ラーメンは おいしいです。 (Món ramen này ngon.)"
+        },
+        {
+          "code": "vocab.muzukashii",
+          "ch": "むずかしい",
+          "romaji": "muzukashii",
+          "hint": "Khó",
+          "example": "にほんごは むずかしいです。 (Tiếng Nhật khó.)"
+        },
+        {
+          "code": "vocab.yasashii",
+          "ch": "やさしい",
+          "romaji": "yasashii",
+          "hint": "Dễ; hiền",
+          "example": "この もんだいは やさしいです。 (Bài này dễ.)"
+        },
+        {
+          "code": "vocab.tanoshii",
+          "ch": "たのしい",
+          "romaji": "tanoshii",
+          "hint": "Vui",
+          "example": "がっこうは たのしいです。 (Trường học vui.)"
+        },
+        {
+          "code": "vocab.omoshiroi",
+          "ch": "おもしろい",
+          "romaji": "omoshiroi",
+          "hint": "Thú vị; buồn cười",
+          "example": "この えいがは おもしろいです。 (Bộ phim này thú vị.)"
+        },
+        {
+          "code": "vocab.isogashii",
+          "ch": "いそがしい",
+          "romaji": "isogashii",
+          "hint": "Bận",
+          "example": "きょうは いそがしいです。 (Hôm nay tôi bận.)"
+        },
+        {
+          "code": "vocab.hiroi",
+          "ch": "ひろい",
+          "romaji": "hiroi",
+          "hint": "Rộng",
+          "example": "ひろい こうえんです。 (Một công viên rộng.)"
+        },
+        {
+          "code": "vocab.semai",
+          "ch": "せまい",
+          "romaji": "semai",
+          "hint": "Chật, hẹp",
+          "example": "せまい へやです。 (Một căn phòng chật.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-adj-2.1",
+          "prompt": "Từ 「おいしい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.isogashii",
+              "ch": "isogashii"
+            },
+            {
+              "code": "vocab.oishii",
+              "ch": "oishii"
+            },
+            {
+              "code": "vocab.omoshiroi",
+              "ch": "omoshiroi"
+            },
+            {
+              "code": "vocab.yasashii",
+              "ch": "yasashii"
+            }
+          ],
+          "answer": "vocab.oishii",
+          "explain": "「おいしい」 đọc là \"oishii\", nghĩa là ngon."
+        },
+        {
+          "code": "q.vocab-adj-2.2",
+          "prompt": "Từ 「ひろい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hiroi",
+              "ch": "hiroi"
+            },
+            {
+              "code": "vocab.muzukashii",
+              "ch": "muzukashii"
+            },
+            {
+              "code": "vocab.omoshiroi",
+              "ch": "omoshiroi"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "isogashii"
+            }
+          ],
+          "answer": "vocab.hiroi",
+          "explain": "「ひろい」 đọc là \"hiroi\", nghĩa là rộng."
+        },
+        {
+          "code": "q.vocab-adj-2.3",
+          "prompt": "Từ 「せまい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tanoshii",
+              "ch": "Vui"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "Bận"
+            },
+            {
+              "code": "vocab.semai",
+              "ch": "Chật, hẹp"
+            },
+            {
+              "code": "vocab.oishii",
+              "ch": "Ngon"
+            }
+          ],
+          "answer": "vocab.semai",
+          "explain": "「せまい」 (semai) nghĩa là \"Chật, hẹp\". Ví dụ: せまい へやです。 (Một căn phòng chật.)"
+        },
+        {
+          "code": "q.vocab-adj-2.4",
+          "prompt": "Từ nào nghĩa là \"Ngon\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.muzukashii",
+              "ch": "むずかしい"
+            },
+            {
+              "code": "vocab.omoshiroi",
+              "ch": "おもしろい"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "いそがしい"
+            },
+            {
+              "code": "vocab.oishii",
+              "ch": "おいしい"
+            }
+          ],
+          "answer": "vocab.oishii",
+          "explain": "\"Ngon\" là 「おいしい」 (oishii). Ví dụ: この ラーメンは おいしいです。 (Món ramen này ngon.)"
+        },
+        {
+          "code": "q.vocab-adj-2.5",
+          "prompt": "Từ nào nghĩa là \"Rộng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hiroi",
+              "ch": "ひろい"
+            },
+            {
+              "code": "vocab.oishii",
+              "ch": "おいしい"
+            },
+            {
+              "code": "vocab.yasashii",
+              "ch": "やさしい"
+            },
+            {
+              "code": "vocab.muzukashii",
+              "ch": "むずかしい"
+            }
+          ],
+          "answer": "vocab.hiroi",
+          "explain": "\"Rộng\" là 「ひろい」 (hiroi). Ví dụ: ひろい こうえんです。 (Một công viên rộng.)"
+        },
+        {
+          "code": "q.vocab-adj-2.6",
+          "prompt": "Từ 「たのしい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tanoshii",
+              "ch": "Vui"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "Bận"
+            },
+            {
+              "code": "vocab.semai",
+              "ch": "Chật, hẹp"
+            },
+            {
+              "code": "vocab.hiroi",
+              "ch": "Rộng"
+            }
+          ],
+          "answer": "vocab.tanoshii",
+          "explain": "「たのしい」 (tanoshii) nghĩa là \"Vui\". Ví dụ: がっこうは たのしいです。 (Trường học vui.)"
+        },
+        {
+          "code": "q.vocab-adj-2.7",
+          "prompt": "Từ 「いそがしい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.yasashii",
+              "ch": "yasashii"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "isogashii"
+            },
+            {
+              "code": "vocab.semai",
+              "ch": "semai"
+            },
+            {
+              "code": "vocab.hiroi",
+              "ch": "hiroi"
+            }
+          ],
+          "answer": "vocab.isogashii",
+          "explain": "「いそがしい」 đọc là \"isogashii\", nghĩa là bận."
+        },
+        {
+          "code": "q.vocab-adj-2.8",
+          "prompt": "Từ 「たのしい」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hiroi",
+              "ch": "hiroi"
+            },
+            {
+              "code": "vocab.tanoshii",
+              "ch": "tanoshii"
+            },
+            {
+              "code": "vocab.semai",
+              "ch": "semai"
+            },
+            {
+              "code": "vocab.muzukashii",
+              "ch": "muzukashii"
+            }
+          ],
+          "answer": "vocab.tanoshii",
+          "explain": "「たのしい」 đọc là \"tanoshii\", nghĩa là vui."
+        },
+        {
+          "code": "q.vocab-adj-2.9",
+          "prompt": "Từ 「いそがしい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.isogashii",
+              "ch": "Bận"
+            },
+            {
+              "code": "vocab.semai",
+              "ch": "Chật, hẹp"
+            },
+            {
+              "code": "vocab.hiroi",
+              "ch": "Rộng"
+            },
+            {
+              "code": "vocab.tanoshii",
+              "ch": "Vui"
+            }
+          ],
+          "answer": "vocab.isogashii",
+          "explain": "「いそがしい」 (isogashii) nghĩa là \"Bận\". Ví dụ: きょうは いそがしいです。 (Hôm nay tôi bận.)"
+        },
+        {
+          "code": "q.vocab-adj-2.10",
+          "prompt": "Từ nào nghĩa là \"Dễ; hiền\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.isogashii",
+              "ch": "いそがしい"
+            },
+            {
+              "code": "vocab.muzukashii",
+              "ch": "むずかしい"
+            },
+            {
+              "code": "vocab.hiroi",
+              "ch": "ひろい"
+            },
+            {
+              "code": "vocab.yasashii",
+              "ch": "やさしい"
+            }
+          ],
+          "answer": "vocab.yasashii",
+          "explain": "\"Dễ; hiền\" là 「やさしい」 (yasashii). Ví dụ: この もんだいは やさしいです。 (Bài này dễ.)"
+        },
+        {
+          "code": "q.vocab-adj-2.11",
+          "prompt": "Từ nào nghĩa là \"Thú vị; buồn cười\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.yasashii",
+              "ch": "やさしい"
+            },
+            {
+              "code": "vocab.hiroi",
+              "ch": "ひろい"
+            },
+            {
+              "code": "vocab.oishii",
+              "ch": "おいしい"
+            },
+            {
+              "code": "vocab.omoshiroi",
+              "ch": "おもしろい"
+            }
+          ],
+          "answer": "vocab.omoshiroi",
+          "explain": "\"Thú vị; buồn cười\" là 「おもしろい」 (omoshiroi). Ví dụ: この えいがは おもしろいです。 (Bộ phim này thú vị.)"
+        },
+        {
+          "code": "q.vocab-adj-2.12",
+          "prompt": "Từ 「むずかしい」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.tanoshii",
+              "ch": "Vui"
+            },
+            {
+              "code": "vocab.omoshiroi",
+              "ch": "Thú vị; buồn cười"
+            },
+            {
+              "code": "vocab.isogashii",
+              "ch": "Bận"
+            },
+            {
+              "code": "vocab.muzukashii",
+              "ch": "Khó"
+            }
+          ],
+          "answer": "vocab.muzukashii",
+          "explain": "「むずかしい」 (muzukashii) nghĩa là \"Khó\". Ví dụ: にほんごは むずかしいです。 (Tiếng Nhật khó.)"
+        }
+      ]
+    }
+  ]
+}

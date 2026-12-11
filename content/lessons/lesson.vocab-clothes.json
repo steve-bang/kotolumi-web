@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-clothes",
+  "itemKind": "word",
+  "unit": "Từ vựng · Mua sắm",
+  "title": "Quần áo",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Quần áo",
+      "note": "Tiếng Nhật dùng động từ \"mặc\" khác nhau theo bộ phận (mặc áo, đi giày, đội mũ). Chưa cần nhớ ở bài này, chỉ cần nhận ra tên các món đồ.",
+      "chars": [
+        {
+          "code": "vocab.fuku",
+          "ch": "ふく",
+          "romaji": "fuku",
+          "hint": "Quần áo",
+          "example": "ふくを かいます。 (Tôi mua quần áo.)"
+        },
+        {
+          "code": "vocab.shatsu",
+          "ch": "シャツ",
+          "romaji": "shatsu",
+          "hint": "Áo sơ mi",
+          "example": "しろい シャツです。 (Một chiếc áo sơ mi trắng.)"
+        },
+        {
+          "code": "vocab.boushi",
+          "ch": "ぼうし",
+          "romaji": "boushi",
+          "hint": "Mũ, nón",
+          "example": "ぼうしを かぶります。 (Tôi đội mũ.)"
+        },
+        {
+          "code": "vocab.kutsushita",
+          "ch": "くつした",
+          "romaji": "kutsushita",
+          "hint": "Tất, vớ",
+          "example": "くつしたは どこですか。 (Tất ở đâu?)"
+        },
+        {
+          "code": "vocab.zubon",
+          "ch": "ズボン",
+          "romaji": "zubon",
+          "hint": "Quần dài",
+          "example": "くろい ズボンです。 (Chiếc quần dài màu đen.)"
+        },
+        {
+          "code": "vocab.sukaato",
+          "ch": "スカート",
+          "romaji": "sukaato",
+          "hint": "Váy",
+          "example": "あかい スカートです。 (Chiếc váy đỏ.)"
+        },
+        {
+          "code": "vocab.kooto",
+          "ch": "コート",
+          "romaji": "kooto",
+          "hint": "Áo khoác",
+          "example": "ながい コートです。 (Chiếc áo khoác dài.)"
+        },
+        {
+          "code": "vocab.tebukuro",
+          "ch": "てぶくろ",
+          "romaji": "tebukuro",
+          "hint": "Găng tay",
+          "example": "てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-clothes.1",
+          "prompt": "Từ 「くつした」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.zubon",
+              "ch": "Quần dài"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "Tất, vớ"
+            },
+            {
+              "code": "vocab.sukaato",
+              "ch": "Váy"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "Áo sơ mi"
+            }
+          ],
+          "answer": "vocab.kutsushita",
+          "explain": "「くつした」 (kutsushita) nghĩa là \"Tất, vớ\". Ví dụ: くつしたは どこですか。 (Tất ở đâu?)"
+        },
+        {
+          "code": "q.vocab-clothes.2",
+          "prompt": "Từ 「シャツ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.fuku",
+              "ch": "Quần áo"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "Áo sơ mi"
+            },
+            {
+              "code": "vocab.tebukuro",
+              "ch": "Găng tay"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "Tất, vớ"
+            }
+          ],
+          "answer": "vocab.shatsu",
+          "explain": "「シャツ」 (shatsu) nghĩa là \"Áo sơ mi\". Ví dụ: しろい シャツです。 (Một chiếc áo sơ mi trắng.)"
+        },
+        {
+          "code": "q.vocab-clothes.3",
+          "prompt": "Từ nào nghĩa là \"Mũ, nón\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.zubon",
+              "ch": "ズボン"
+            },
+            {
+              "code": "vocab.fuku",
+              "ch": "ふく"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "シャツ"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "ぼうし"
+            }
+          ],
+          "answer": "vocab.boushi",
+          "explain": "\"Mũ, nón\" là 「ぼうし」 (boushi). Ví dụ: ぼうしを かぶります。 (Tôi đội mũ.)"
+        },
+        {
+          "code": "q.vocab-clothes.4",
+          "prompt": "Từ 「ふく」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.kooto",
+              "ch": "kooto"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "kutsushita"
+            },
+            {
+              "code": "vocab.fuku",
+              "ch": "fuku"
+            },
+            {
+              "code": "vocab.sukaato",
+              "ch": "sukaato"
+            }
+          ],
+          "answer": "vocab.fuku",
+          "explain": "「ふく」 đọc là \"fuku\", nghĩa là quần áo."
+        },
+        {
+          "code": "q.vocab-clothes.5",
+          "prompt": "Từ 「くつした」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.fuku",
+              "ch": "fuku"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "kutsushita"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "boushi"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "shatsu"
+            }
+          ],
+          "answer": "vocab.kutsushita",
+          "explain": "「くつした」 đọc là \"kutsushita\", nghĩa là tất, vớ."
+        },
+        {
+          "code": "q.vocab-clothes.6",
+          "prompt": "Từ 「コート」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.fuku",
+              "ch": "fuku"
+            },
+            {
+              "code": "vocab.sukaato",
+              "ch": "sukaato"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "boushi"
+            },
+            {
+              "code": "vocab.kooto",
+              "ch": "kooto"
+            }
+          ],
+          "answer": "vocab.kooto",
+          "explain": "「コート」 đọc là \"kooto\", nghĩa là áo khoác."
+        },
+        {
+          "code": "q.vocab-clothes.7",
+          "prompt": "Từ 「スカート」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kutsushita",
+              "ch": "Tất, vớ"
+            },
+            {
+              "code": "vocab.sukaato",
+              "ch": "Váy"
+            },
+            {
+              "code": "vocab.zubon",
+              "ch": "Quần dài"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "Áo sơ mi"
+            }
+          ],
+          "answer": "vocab.sukaato",
+          "explain": "「スカート」 (sukaato) nghĩa là \"Váy\". Ví dụ: あかい スカートです。 (Chiếc váy đỏ.)"
+        },
+        {
+          "code": "q.vocab-clothes.8",
+          "prompt": "Từ nào nghĩa là \"Quần áo\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.shatsu",
+              "ch": "シャツ"
+            },
+            {
+              "code": "vocab.fuku",
+              "ch": "ふく"
+            },
+            {
+              "code": "vocab.boushi",
+              "ch": "ぼうし"
+            },
+            {
+              "code": "vocab.zubon",
+              "ch": "ズボン"
+            }
+          ],
+          "answer": "vocab.fuku",
+          "explain": "\"Quần áo\" là 「ふく」 (fuku). Ví dụ: ふくを かいます。 (Tôi mua quần áo.)"
+        },
+        {
+          "code": "q.vocab-clothes.9",
+          "prompt": "Từ nào nghĩa là \"Áo khoác\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.sukaato",
+              "ch": "スカート"
+            },
+            {
+              "code": "vocab.kooto",
+              "ch": "コート"
+            },
+            {
+              "code": "vocab.tebukuro",
+              "ch": "てぶくろ"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "くつした"
+            }
+          ],
+          "answer": "vocab.kooto",
+          "explain": "\"Áo khoác\" là 「コート」 (kooto). Ví dụ: ながい コートです。 (Chiếc áo khoác dài.)"
+        },
+        {
+          "code": "q.vocab-clothes.10",
+          "prompt": "Từ 「スカート」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.sukaato",
+              "ch": "sukaato"
+            },
+            {
+              "code": "vocab.kutsushita",
+              "ch": "kutsushita"
+            },
+            {
+              "code": "vocab.kooto",
+              "ch": "kooto"
+            },
+            {
+              "code": "vocab.zubon",
+              "ch": "zubon"
+            }
+          ],
+          "answer": "vocab.sukaato",
+          "explain": "「スカート」 đọc là \"sukaato\", nghĩa là váy."
+        },
+        {
+          "code": "q.vocab-clothes.11",
+          "prompt": "Từ nào nghĩa là \"Quần dài\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kooto",
+              "ch": "コート"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "シャツ"
+            },
+            {
+              "code": "vocab.fuku",
+              "ch": "ふく"
+            },
+            {
+              "code": "vocab.zubon",
+              "ch": "ズボン"
+            }
+          ],
+          "answer": "vocab.zubon",
+          "explain": "\"Quần dài\" là 「ズボン」 (zubon). Ví dụ: くろい ズボンです。 (Chiếc quần dài màu đen.)"
+        },
+        {
+          "code": "q.vocab-clothes.12",
+          "prompt": "Từ 「てぶくろ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kutsushita",
+              "ch": "Tất, vớ"
+            },
+            {
+              "code": "vocab.tebukuro",
+              "ch": "Găng tay"
+            },
+            {
+              "code": "vocab.shatsu",
+              "ch": "Áo sơ mi"
+            },
+            {
+              "code": "vocab.zubon",
+              "ch": "Quần dài"
+            }
+          ],
+          "answer": "vocab.tebukuro",
+          "explain": "「てぶくろ」 (tebukuro) nghĩa là \"Găng tay\". Ví dụ: てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)"
+        }
+      ]
+    }
+  ]
+}

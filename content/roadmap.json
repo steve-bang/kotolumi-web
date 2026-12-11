@@ -879,6 +879,125 @@
               "steps": ["Ôn tập"]
             }
           ]
+        },
+        {
+          "code": "unit.3-10",
+          "number": 10,
+          "title": "Tính từ cơ bản",
+          "lessons": [
+            {
+              "code": "lesson.vocab-adj-1",
+              "title": "Tính từ い (1)",
+              "minutes": 6,
+              "summary": "Nhỏ, mới, cũ, đắt, rẻ, tốt, xấu, dài",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-adj-2",
+              "title": "Tính từ い (2)",
+              "minutes": 7,
+              "summary": "Ngon, khó, dễ, vui, thú vị, bận, rộng, chật",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-11",
+          "number": 11,
+          "title": "Cơ thể và sức khỏe",
+          "lessons": [
+            {
+              "code": "lesson.vocab-body-1",
+              "title": "Cơ thể (1)",
+              "minutes": 6,
+              "summary": "Đầu, mặt, mắt, tai, mũi, miệng, răng, bụng",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-body-2",
+              "title": "Cơ thể và sức khỏe",
+              "minutes": 7,
+              "summary": "Tay, chân, họng, lưng, đau, sốt, thuốc",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-12",
+          "number": 12,
+          "title": "Trường học và công việc",
+          "lessons": [
+            {
+              "code": "lesson.vocab-school",
+              "title": "Trường học",
+              "minutes": 7,
+              "summary": "Lớp học, bài tập, kỳ thi, bàn, ghế, bút chì, giấy, từ điển",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-work",
+              "title": "Công việc",
+              "minutes": 7,
+              "summary": "Công việc, ngày nghỉ, bác sĩ, y tá, cảnh sát, cuộc họp, email",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-6",
+              "title": "Ôn tập: tính từ, cơ thể, công việc",
+              "minutes": 7,
+              "summary": "Ôn lại tính từ, bộ phận cơ thể, đồ dùng học tập và công việc",
+              "steps": ["Ôn tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-13",
+          "number": 13,
+          "title": "Mua sắm",
+          "lessons": [
+            {
+              "code": "lesson.vocab-money",
+              "title": "Tiền và giá cả",
+              "minutes": 6,
+              "summary": "Bao nhiêu tiền, tiền, yên, giá, tiền thối, quầy thanh toán",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-clothes",
+              "title": "Quần áo",
+              "minutes": 6,
+              "summary": "Quần áo, áo sơ mi, mũ, tất, quần, váy, áo khoác, găng tay",
+              "steps": ["Học", "Luyện tập"]
+            }
+          ]
+        },
+        {
+          "code": "unit.3-14",
+          "number": 14,
+          "title": "Nhà cửa và bốn mùa",
+          "lessons": [
+            {
+              "code": "lesson.vocab-house",
+              "title": "Nhà cửa",
+              "minutes": 6,
+              "summary": "Phòng, cửa sổ, cửa ra vào, vườn, bếp, bồn tắm, lối vào, cầu thang",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-season",
+              "title": "Bốn mùa",
+              "minutes": 6,
+              "summary": "Xuân, hạ, thu, đông và các từ nóng, lạnh, mát, ấm",
+              "steps": ["Học", "Luyện tập"]
+            },
+            {
+              "code": "lesson.vocab-review-7",
+              "title": "Ôn tập: mua sắm, nhà và bốn mùa",
+              "minutes": 7,
+              "summary": "Ôn lại tiền, quần áo, nhà cửa và các mùa",
+              "steps": ["Ôn tập"]
+            }
+          ]
         }
       ]
     },

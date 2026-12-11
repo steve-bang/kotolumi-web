@@ -1,0 +1,379 @@
+{
+  "schemaVersion": 1,
+  "code": "lesson.vocab-body-1",
+  "itemKind": "word",
+  "unit": "Từ vựng · Cơ thể và sức khỏe",
+  "title": "Cơ thể (1)",
+  "steps": [
+    {
+      "kind": "learn",
+      "label": "Học",
+      "title": "Cơ thể (1)",
+      "note": "Hầu hết từ chỉ bộ phận cơ thể rất ngắn. は (răng) viết giống trợ từ は, nhưng khi là \"răng\" thì đọc \"ha\"; はな (mũi) cũng trùng chữ với \"hoa\", bạn nhận ra nhờ ngữ cảnh.",
+      "chars": [
+        {
+          "code": "vocab.atama",
+          "ch": "あたま",
+          "romaji": "atama",
+          "hint": "Đầu",
+          "example": "あたまを あらいます。 (Tôi gội đầu.)"
+        },
+        {
+          "code": "vocab.kao",
+          "ch": "かお",
+          "romaji": "kao",
+          "hint": "Khuôn mặt",
+          "example": "かおを あらいます。 (Tôi rửa mặt.)"
+        },
+        {
+          "code": "vocab.me",
+          "ch": "め",
+          "romaji": "me",
+          "hint": "Mắt",
+          "example": "めが おおきいです。 (Mắt to.)"
+        },
+        {
+          "code": "vocab.mimi",
+          "ch": "みみ",
+          "romaji": "mimi",
+          "hint": "Tai",
+          "example": "うさぎは みみが ながいです。 (Thỏ có đôi tai dài.)"
+        },
+        {
+          "code": "vocab.hana",
+          "ch": "はな",
+          "romaji": "hana",
+          "hint": "Mũi",
+          "example": "はなが たかいです。 (Mũi cao.)"
+        },
+        {
+          "code": "vocab.kuchi",
+          "ch": "くち",
+          "romaji": "kuchi",
+          "hint": "Miệng",
+          "example": "くちを あけます。 (Tôi mở miệng.)"
+        },
+        {
+          "code": "vocab.ha",
+          "ch": "は",
+          "romaji": "ha",
+          "hint": "Răng",
+          "example": "はを みがきます。 (Tôi đánh răng.)"
+        },
+        {
+          "code": "vocab.onaka",
+          "ch": "おなか",
+          "romaji": "onaka",
+          "hint": "Bụng",
+          "example": "おなかが いたいです。 (Tôi đau bụng.)"
+        }
+      ]
+    },
+    {
+      "kind": "quiz",
+      "label": "Luyện tập",
+      "questions": [
+        {
+          "code": "q.vocab-body-1.1",
+          "prompt": "Từ nào nghĩa là \"Đầu\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.hana",
+              "ch": "はな"
+            },
+            {
+              "code": "vocab.me",
+              "ch": "め"
+            },
+            {
+              "code": "vocab.ha",
+              "ch": "は"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "あたま"
+            }
+          ],
+          "answer": "vocab.atama",
+          "explain": "\"Đầu\" là 「あたま」 (atama). Ví dụ: あたまを あらいます。 (Tôi gội đầu.)"
+        },
+        {
+          "code": "q.vocab-body-1.2",
+          "prompt": "Từ 「くち」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mimi",
+              "ch": "Tai"
+            },
+            {
+              "code": "vocab.kuchi",
+              "ch": "Miệng"
+            },
+            {
+              "code": "vocab.kao",
+              "ch": "Khuôn mặt"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "Đầu"
+            }
+          ],
+          "answer": "vocab.kuchi",
+          "explain": "「くち」 (kuchi) nghĩa là \"Miệng\". Ví dụ: くちを あけます。 (Tôi mở miệng.)"
+        },
+        {
+          "code": "q.vocab-body-1.3",
+          "prompt": "Từ 「みみ」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mimi",
+              "ch": "Tai"
+            },
+            {
+              "code": "vocab.hana",
+              "ch": "Mũi"
+            },
+            {
+              "code": "vocab.ha",
+              "ch": "Răng"
+            },
+            {
+              "code": "vocab.me",
+              "ch": "Mắt"
+            }
+          ],
+          "answer": "vocab.mimi",
+          "explain": "「みみ」 (mimi) nghĩa là \"Tai\". Ví dụ: うさぎは みみが ながいです。 (Thỏ có đôi tai dài.)"
+        },
+        {
+          "code": "q.vocab-body-1.4",
+          "prompt": "Từ 「あたま」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.hana",
+              "ch": "hana"
+            },
+            {
+              "code": "vocab.ha",
+              "ch": "ha"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "atama"
+            },
+            {
+              "code": "vocab.mimi",
+              "ch": "mimi"
+            }
+          ],
+          "answer": "vocab.atama",
+          "explain": "「あたま」 đọc là \"atama\", nghĩa là đầu."
+        },
+        {
+          "code": "q.vocab-body-1.5",
+          "prompt": "Từ 「かお」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.kao",
+              "ch": "Khuôn mặt"
+            },
+            {
+              "code": "vocab.mimi",
+              "ch": "Tai"
+            },
+            {
+              "code": "vocab.me",
+              "ch": "Mắt"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "Đầu"
+            }
+          ],
+          "answer": "vocab.kao",
+          "explain": "「かお」 (kao) nghĩa là \"Khuôn mặt\". Ví dụ: かおを あらいます。 (Tôi rửa mặt.)"
+        },
+        {
+          "code": "q.vocab-body-1.6",
+          "prompt": "Từ 「は」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.mimi",
+              "ch": "mimi"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "atama"
+            },
+            {
+              "code": "vocab.onaka",
+              "ch": "onaka"
+            },
+            {
+              "code": "vocab.ha",
+              "ch": "ha"
+            }
+          ],
+          "answer": "vocab.ha",
+          "explain": "「は」 đọc là \"ha\", nghĩa là răng."
+        },
+        {
+          "code": "q.vocab-body-1.7",
+          "prompt": "Từ 「みみ」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.me",
+              "ch": "me"
+            },
+            {
+              "code": "vocab.mimi",
+              "ch": "mimi"
+            },
+            {
+              "code": "vocab.ha",
+              "ch": "ha"
+            },
+            {
+              "code": "vocab.kao",
+              "ch": "kao"
+            }
+          ],
+          "answer": "vocab.mimi",
+          "explain": "「みみ」 đọc là \"mimi\", nghĩa là tai."
+        },
+        {
+          "code": "q.vocab-body-1.8",
+          "prompt": "Từ 「おなか」 nghĩa là gì?",
+          "optionShows": "hint",
+          "options": [
+            {
+              "code": "vocab.mimi",
+              "ch": "Tai"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "Đầu"
+            },
+            {
+              "code": "vocab.kuchi",
+              "ch": "Miệng"
+            },
+            {
+              "code": "vocab.onaka",
+              "ch": "Bụng"
+            }
+          ],
+          "answer": "vocab.onaka",
+          "explain": "「おなか」 (onaka) nghĩa là \"Bụng\". Ví dụ: おなかが いたいです。 (Tôi đau bụng.)"
+        },
+        {
+          "code": "q.vocab-body-1.9",
+          "prompt": "Từ nào nghĩa là \"Mắt\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.onaka",
+              "ch": "おなか"
+            },
+            {
+              "code": "vocab.hana",
+              "ch": "はな"
+            },
+            {
+              "code": "vocab.me",
+              "ch": "め"
+            },
+            {
+              "code": "vocab.atama",
+              "ch": "あたま"
+            }
+          ],
+          "answer": "vocab.me",
+          "explain": "\"Mắt\" là 「め」 (me). Ví dụ: めが おおきいです。 (Mắt to.)"
+        },
+        {
+          "code": "q.vocab-body-1.10",
+          "prompt": "Từ 「くち」 đọc là gì?",
+          "optionShows": "romaji",
+          "options": [
+            {
+              "code": "vocab.atama",
+              "ch": "atama"
+            },
+            {
+              "code": "vocab.kuchi",
+              "ch": "kuchi"
+            },
+            {
+              "code": "vocab.mimi",
+              "ch": "mimi"
+            },
+            {
+              "code": "vocab.kao",
+              "ch": "kao"
+            }
+          ],
+          "answer": "vocab.kuchi",
+          "explain": "「くち」 đọc là \"kuchi\", nghĩa là miệng."
+        },
+        {
+          "code": "q.vocab-body-1.11",
+          "prompt": "Từ nào nghĩa là \"Mũi\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.kuchi",
+              "ch": "くち"
+            },
+            {
+              "code": "vocab.hana",
+              "ch": "はな"
+            },
+            {
+              "code": "vocab.me",
+              "ch": "め"
+            },
+            {
+              "code": "vocab.onaka",
+              "ch": "おなか"
+            }
+          ],
+          "answer": "vocab.hana",
+          "explain": "\"Mũi\" là 「はな」 (hana). Ví dụ: はなが たかいです。 (Mũi cao.)"
+        },
+        {
+          "code": "q.vocab-body-1.12",
+          "prompt": "Từ nào nghĩa là \"Răng\"?",
+          "optionShows": "ch",
+          "options": [
+            {
+              "code": "vocab.ha",
+              "ch": "は"
+            },
+            {
+              "code": "vocab.hana",
+              "ch": "はな"
+            },
+            {
+              "code": "vocab.kao",
+              "ch": "かお"
+            },
+            {
+              "code": "vocab.kuchi",
+              "ch": "くち"
+            }
+          ],
+          "answer": "vocab.ha",
+          "explain": "\"Răng\" là 「は」 (ha). Ví dụ: はを みがきます。 (Tôi đánh răng.)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,6 +1,14 @@
 import AxeBuilder from '@axe-core/playwright';
 import { expect, test, type Page } from '@playwright/test';
-import { firstUid, listDocs, onboard, readDoc, resetEmulators, seedItems } from './helpers';
+import {
+  firstUid,
+  learnerToday,
+  listDocs,
+  onboard,
+  readDoc,
+  resetEmulators,
+  seedItems,
+} from './helpers';
 
 const KA_ROW = ['hira.ka', 'hira.ki', 'hira.ku', 'hira.ke', 'hira.ko'];
 const READING: Record<string, string> = { か: 'ka', き: 'ki', く: 'ku', け: 'ke', こ: 'ko' };
@@ -166,4 +174,19 @@ test('practice screens pass the accessibility scan', async ({ page }) => {
   await scan();
   await answerRead(page, true);
   await scan();
+});
+
+test('leaving a practice run half-way still counts the day and the answers given', async ({
+  page,
+}) => {
+  await onboard(page);
+  const uid = await firstUid();
+  await seedItems(uid, KA_ROW, FUTURE, { box: 3 });
+  await openMode(page, 5);
+  await answerRead(page, false); // one right answer, then leave
+  await page.getByRole('link', { name: 'Thoát' }).first().click();
+  const today = await learnerToday(uid);
+  await expect
+    .poll(async () => (await readDoc(`users/${uid}/days/${today}`)) ?? {})
+    .toMatchObject({ reviews: { integerValue: '1' }, points: { integerValue: '3' } });
 });

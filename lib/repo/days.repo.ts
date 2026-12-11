@@ -28,16 +28,23 @@ export function recordLessonDay(
   );
 }
 
-/** Adds one finished review/practice run to the learner's day. Do not await while offline. */
-export function recordReviewDay(
+/**
+ * Adds one step of a review/practice run to the learner's day, so a session left half-way still counts.
+ * The first step of a run (`first`) also counts the run itself, which is what makes the day "studied".
+ * Do not await while offline.
+ */
+export function recordReviewStep(
   uid: string,
   day: string,
-  minutes: number,
-  points: number,
+  step: { first: boolean; minutes: number; points: number },
 ): Promise<void> {
   return setDoc(
     doc(getDb(), paths.dayDoc(uid, day)),
-    { reviews: increment(1), minutes: increment(minutes), points: increment(points) },
+    {
+      ...(step.first ? { reviews: increment(1) } : {}),
+      minutes: increment(step.minutes),
+      points: increment(step.points),
+    },
     { merge: true },
   );
 }

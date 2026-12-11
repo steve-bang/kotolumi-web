@@ -4,6 +4,7 @@ import {
   answerQuiz,
   finishLearnStep,
   firstUid,
+  learnerToday,
   listDocs,
   onboard,
   readDoc,
@@ -154,4 +155,30 @@ test('review screens pass the accessibility scan', async ({ page }) => {
   await scan();
   await page.getByRole('button', { name: 'Hiện đáp án' }).click();
   await scan();
+});
+
+test('leaving a review half-way still counts the day, its points and the rated cards', async ({
+  page,
+}) => {
+  await onboard(page);
+  const uid = await firstUid();
+  await seedItems(
+    uid,
+    ['hira.ka', 'hira.ki', 'hira.ku'],
+    new Date(Date.now() - 3_600_000).toISOString(),
+  );
+  await page.goto('/review/');
+  for (let i = 0; i < 2; i++) {
+    await page.getByRole('button', { name: 'Hiện đáp án' }).click();
+    await page.getByRole('button', { name: /^Tốt/ }).click();
+  }
+  await page.getByRole('link', { name: 'Thoát phiên ôn' }).click();
+  await expect(page).toHaveURL(/\/home\/$/);
+  const today = await learnerToday(uid);
+  await expect
+    .poll(async () => (await readDoc(`users/${uid}/days/${today}`)) ?? {})
+    .toMatchObject({
+      reviews: { integerValue: '1' },
+      points: { integerValue: '4' }, // two cards, two points each
+    });
 });

@@ -1,6 +1,6 @@
 'use client';
 import Link from 'next/link';
-import { useEffect, useReducer, useState } from 'react';
+import { useEffect, useReducer, useRef, useState } from 'react';
 import { AudioButton } from '@/components/jp/audio-button';
 import { Button } from '@/components/ui/button';
 import { ProgressBar } from '@/components/ui/progress-bar';
@@ -10,7 +10,7 @@ import type { CharIndex } from '@/lib/content/schema';
 import { vi } from '@/lib/copy/vi';
 import { pronounce } from '@/lib/audio/speak';
 import type { Question } from '@/lib/practice/questions';
-import { recordReviewDay, saveItem, saveSession, syncInBackground } from '@/lib/repo';
+import { recordReviewStep, saveItem, saveSession, syncInBackground } from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
 import { applyGrade } from '@/lib/srs/grade';
 import type { ItemState } from '@/lib/srs/types';
@@ -58,6 +58,7 @@ const OPTION_STYLE: Record<OptionState, string> = {
 export function PracticeSession({ uid, timeZone, questions, items, chars, onFinish }: Props) {
   const [state, dispatch] = useReducer(practiceReducer, questions, initialPractice);
   const [startedAt] = useState(() => Date.now());
+  const started = useRef(false); // set on the first answer
   const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
   const pointsPerAnswer = useConfig(CONFIG.pointsPerPracticeAnswer);
 
@@ -77,6 +78,16 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
   const pick = (code: string) => {
     if (answered) return;
     dispatch({ type: 'pick', code });
+    // Count the day on the first answer so a half-finished run keeps its streak and points.
+    const first = !started.current;
+    started.current = true;
+    syncInBackground(
+      recordReviewStep(uid, toLocalDate(new Date(), timeZone), {
+        first,
+        minutes: first ? 1 : 0, // a run counts at least a minute; the rest is added at the end
+        points: code === q.code ? pointsPerAnswer : 0,
+      }),
+    );
     if (code !== q.code) {
       // A miss puts the character back into today's review queue (box 1, lapse counted).
       const item = items.find((i) => i.code === q.code);
@@ -92,7 +103,15 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
     const result = { total: after.questions.length, correct: correctCount(after), minutes };
     syncInBackground(saveSession(uid, { kind: 'practice', ...result }));
     const points = result.correct * pointsPerAnswer;
-    syncInBackground(recordReviewDay(uid, toLocalDate(new Date(), timeZone), minutes, points));
+    if (minutes > 1) {
+      syncInBackground(
+        recordReviewStep(uid, toLocalDate(new Date(), timeZone), {
+          first: false,
+          minutes: minutes - 1,
+          points: 0,
+        }),
+      );
+    }
     onFinish({
       ...result,
       seconds: Math.round(elapsed / 1000),

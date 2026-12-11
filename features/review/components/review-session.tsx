@@ -1,13 +1,13 @@
 'use client';
 import Link from 'next/link';
-import { useReducer, useState } from 'react';
+import { useReducer, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { ProgressBar } from '@/components/ui/progress-bar';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import type { CharIndex } from '@/lib/content/schema';
 import { vi } from '@/lib/copy/vi';
-import { recordReviewDay, saveItem, saveSession, syncInBackground } from '@/lib/repo';
+import { recordReviewStep, saveItem, saveSession, syncInBackground } from '@/lib/repo';
 import { ROUTES } from '@/lib/routes';
 import { applyGrade, type Grade } from '@/lib/srs/grade';
 import type { ItemState } from '@/lib/srs/types';
@@ -32,6 +32,7 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
   );
   const [byCode, setByCode] = useState(() => new Map(items.map((i) => [i.code, i])));
   const [startedAt] = useState(() => Date.now());
+  const started = useRef(false); // set on the first rated card
   const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
   const pointsPerItem = useConfig(CONFIG.pointsPerReviewItem);
 
@@ -48,6 +49,19 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
     syncInBackground(saveItem(uid, next)); // not awaited: works offline
     dispatch({ type: 'rate', grade });
 
+    // Count the day as soon as the first card is rated: leaving half-way must not lose the streak or the points.
+    // A card earns points once, and only if it was never pressed "again".
+    const earned = grade !== 'again' && !state.forgotten.includes(item.code);
+    const first = !started.current;
+    started.current = true;
+    syncInBackground(
+      recordReviewStep(uid, toLocalDate(now, timeZone), {
+        first,
+        minutes: first ? 1 : 0, // a run counts at least a minute; the rest is added at the end
+        points: earned ? pointsPerItem : 0,
+      }),
+    );
+
     // Mirror the reducer to learn whether this was the last card, without effects.
     const after = reviewReducer(reviewReducer(state, { type: 'reveal' }), { type: 'rate', grade });
     if (after.finished) {
@@ -60,14 +74,15 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
           minutes,
         }),
       );
-      syncInBackground(
-        recordReviewDay(
-          uid,
-          toLocalDate(now, timeZone),
-          minutes,
-          remembered(after) * pointsPerItem,
-        ),
-      );
+      if (minutes > 1) {
+        syncInBackground(
+          recordReviewStep(uid, toLocalDate(now, timeZone), {
+            first: false,
+            minutes: minutes - 1,
+            points: 0,
+          }),
+        );
+      }
       onFinish([...updated.values()]);
     }
   };

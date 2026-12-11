@@ -178,6 +178,35 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 
 Kế hoạch chuyển truy cập dữ liệu từ client gọi thẳng Firestore sang API của Next.js (REST, hợp đồng Zod dùng chung, phiên cookie, outbox offline, rules từ chối tất cả) nằm ở [api-server-plan.md](./api-server-plan.md). Chưa triển khai; cần chốt các câu hỏi ở mục 13 của tài liệu đó trước. Thay đổi này bỏ `output: 'export'` và cần gói Blaze.
 
+### Ghi chú tính năng (chưa làm): luyện tập đa dạng, bớt nhàm
+
+Yêu cầu của chủ dự án (2026-12-11). Mới chỉ ghi lại, chưa thiết kế hay code. Hiện mọi câu hỏi chỉ có một kiểu: chọn một trong bốn đáp án, hiển thị chữ, romaji hoặc nghĩa (`optionShows`: `ch`, `romaji`, `hint`).
+
+**1. Nhiều dạng câu hỏi hơn.** Ý tưởng cần cân nhắc, làm dần từng dạng:
+- nghe giọng đọc rồi chọn chữ hoặc nghĩa (đã có giọng đọc của trình duyệt);
+- ghép cặp: nối từ với nghĩa;
+- điền chỗ trống trong câu ví dụ (đã có sẵn `example` của mỗi từ);
+- gõ romaji hoặc kana (cần xử lý nhập IME, dễ lỗi trên điện thoại);
+- sắp xếp lại các chữ hoặc các từ thành câu;
+- đúng hoặc sai.
+Cần: mở rộng schema (`kind` của câu hỏi, giữ tương thích `schemaVersion`), một component riêng cho mỗi dạng, và tỷ lệ các dạng nên đặt trong Remote Config thay vì hard-code.
+
+**2. Câu hỏi hoặc đáp án có hình ảnh thực tế.** Phù hợp nhất với từ vựng cụ thể (đồ ăn, động vật, đồ vật, nơi chốn, biển hiệu). Cần chốt trước:
+- nguồn ảnh và **giấy phép** (ảnh tự chụp, ảnh có giấy phép cho phép dùng thương mại và ghi nguồn, hoặc kho ảnh trả phí). Không lấy ảnh từ web tùy ý;
+- dung lượng và tải ảnh: site là tĩnh nên ảnh nằm trong bản build hoặc trên Storage/CDN, cần nén (WebP/AVIF), kích thước cố định để không nhảy bố cục, và tải trước ảnh của câu kế tiếp;
+- truy cập: mọi ảnh cần văn bản thay thế (`alt`), và ảnh không được là cách duy nhất để trả lời;
+- offline: ảnh có được cache không (liên quan đến service worker ở Giai đoạn 7);
+- schema: thêm trường `image` (đường dẫn, `alt`, nguồn, giấy phép) cho từ, rồi dùng được ở cả đề bài lẫn đáp án.
+
+**3. Chế độ học trộn lộn xộn (xáo trộn).** Trộn từ nhiều bài và nhiều chủ đề thay vì học theo thứ tự. Cần chốt:
+- lấy từ những mục đã học (không đưa từ chưa gặp vào), ưu tiên mục đến hạn ôn theo SRS;
+- có tính điểm và hàng ôn tập như phiên Luyện tập hiện tại hay chỉ là chế độ thử sức;
+- phạm vi trộn: cả Hiragana, Katakana và từ vựng, hay cho người học chọn;
+- kết hợp với mục 1: mỗi phiên xen nhiều dạng câu hỏi;
+- số câu mỗi phiên, thứ tự ngẫu nhiên có hạt giống để test được, và các ngưỡng này đặt trong Remote Config.
+
+Gợi ý thứ tự: (3) trộn từ đã học trước, vì ít đụng schema và tận dụng được Luyện tập hiện có; rồi (1) vài dạng dễ nhất (nghe, đúng sai, điền chỗ trống); (2) làm sau cùng vì phụ thuộc vào việc có ảnh hợp lệ. Cần thiết kế trên canvas (`design/canvas`) cho các dạng câu hỏi mới trước khi code.
+
 ## 5. Danh sách kiểm tra ra mắt
 
 - Các giai đoạn 0–5 đạt nghiệm thu.

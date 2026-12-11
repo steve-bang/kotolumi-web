@@ -88,3 +88,27 @@ Thanh dưới chỉ có 5 mục (Trang chủ, Học, Luyện tập, Ôn tập, H
 3. **K2, K3, K4** (lời nhắc và lối dẫn sau bài học); K3 cần bạn chốt thêm nội dung.
 4. **K7** cần quyết định thiết kế.
 5. Nhỏ gom vào một lượt.
+
+---
+
+# Lớp 2: từng page và từng trạng thái (dừng giữa chừng, 2026-12-11)
+
+**Phạm vi đã chạy:** 11 trang (Home, Lộ trình, Luyện tập, Ôn tập, Hành trình, Cài đặt, Sao lưu, Nhật Bản đời thường, Tổng kết tuần, Quay lại, Bài học) với hai người học (mới; đã học 1 bài, 3 mục ôn đến hạn) ở ba khung nhìn (360px, 320px với chữ 200%, 1280px): axe WCAG A/AA, tràn ngang, mục tiêu chạm nhỏ, lỗi console, ảnh chụp. Thêm: duyệt bàn phím trên Home, chuyển trang khi offline, bước đầu của phiên Ôn tập.
+**Chưa làm:** cuối phiên Ôn tập và Luyện tập, các trạng thái lỗi tải, đang tải, nhiều tab, đối chiếu canvas từng trang, Bài học theo từng bước, các trang đăng nhập và tài khoản ở lớp 2.
+
+## Phát hiện
+
+- **L2-1 (Khó hiểu, truy cập).** Trang Sao lưu: ô chọn tệp ẩn (`data-testid="backup-file"`) không có nhãn, axe báo `label` (WCAG A). Tính năng đang ẩn sau cờ `feature.backup` nên chưa ảnh hưởng người dùng; cần sửa trước khi bật cờ.
+- **L2-2 (Khó hiểu, nội dung).** Tổng kết tuần khi chưa học buổi nào ghi "Tuần này chưa có buổi học nào", trong khi trang tổng kết tuần vừa qua. Nên là "Tuần qua chưa có buổi học nào".
+- **L2-3 (Nhỏ, truy cập).** Ở 320px và chữ 200%, thanh điều hướng dưới tràn ngang (mục "Ôn tập" ra ngoài màn hình) trên mọi trang có thanh này. Home (chip chuỗi, nút "Khám phá") và đầu trang Ôn tập cũng tràn.
+- **L2-4 (Nhỏ).** Lộ trình ở 360px: dãy "か・き・く・け・こ" xuống dòng và để chữ "こ" đứng một mình.
+- **L2-5 (Nhỏ).** Luyện tập khi chưa đủ chữ có nút "Học tiếp bài hiện tại"; khi không còn bài kế tiếp nút dẫn về Lộ trình, nhãn không khớp đích.
+- **L2-6 (Nhỏ).** Màn phiên Ôn tập và Luyện tập không có tiêu đề h1 (không vi phạm WCAG A/AA).
+
+## Đã tốt (ghi nhận)
+
+- axe sạch (WCAG A/AA) ở mọi trang kể trên, cả ba khung nhìn, trừ L2-1.
+- Không có lỗi console, không có chuyển hướng bất ngờ; `/account/` của khách chuyển sang Sao lưu theo thiết kế.
+- Khi offline, chuyển giữa Home, Lộ trình, Luyện tập, Ôn tập, Hành trình vẫn hiện nội dung và có dải "Không có kết nối".
+- Bàn phím: vòng focus nhìn thấy ở mọi điểm dừng trên Home.
+- Phiên Ôn tập: hiện thẻ, "Hiện đáp án", bốn mức đánh giá kèm khoảng cách ôn tiếp theo (Lại/Khó/Tốt/Dễ).

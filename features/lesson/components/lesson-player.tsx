@@ -7,7 +7,7 @@ import { getConfig } from '@/lib/config/config-store';
 import { CONFIG } from '@/lib/config/keys';
 import {
   completeLesson,
-  ensureItems,
+  queueLearnedItems,
   recordLessonDay,
   saveStep,
   syncInBackground,
@@ -66,9 +66,7 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       syncInBackground(completeLesson(uid, lesson.code, { correct, total }));
       syncInBackground(recordLessonDay(uid, today, minutes, getConfig(CONFIG.pointsPerLesson)));
       // Learned characters enter the review queue (an existing schedule is never reset).
-      syncInBackground(
-        ensureItems(uid, learnedCodes(lesson), now, getConfig(CONFIG.reviewFirstIntervalHours)),
-      );
+      queueLearnedItems(uid, learnedCodes(lesson), now, getConfig(CONFIG.reviewFirstIntervalHours));
       setCompletion({ minutes, today });
     } else if (next.stepIndex !== state.stepIndex) {
       syncInBackground(saveStep(uid, lesson.code, next.stepIndex));

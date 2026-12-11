@@ -13,6 +13,8 @@ import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { createItem } from '@/lib/srs/leitner';
 import type { ItemState } from '@/lib/srs/types';
 import { itemSchema } from './schemas';
+import { dequeueItems, queueItems, readQueuedItems } from './items-outbox';
+import { syncInBackground } from './write';
 
 function toState(code: string, data: unknown): ItemState | null {
   const parsed = itemSchema.safeParse(data);
@@ -63,17 +65,23 @@ export function saveItem(uid: string, state: ItemState): Promise<void> {
 
 /**
  * Creates items for newly learned codes, leaving existing ones untouched (replaying a lesson must
- * not reset a schedule). Reads first, then writes one batch. Do not await while offline.
+ * not reset a schedule). Reads first, then writes one batch. `onQueued` runs as soon as the batch
+ * has been handed to Firestore (which keeps it in its offline queue), not when the server answers.
+ * The returned promise settles with the server's answer: do not await it while offline.
  */
 export async function ensureItems(
   uid: string,
   codes: readonly string[],
   now: Date,
   firstIntervalHours: number,
+  onQueued?: () => void,
 ): Promise<void> {
   const existing = new Set((await listItems(uid)).map((i) => i.code));
   const fresh = codes.filter((c) => !existing.has(c));
-  if (fresh.length === 0) return;
+  if (fresh.length === 0) {
+    onQueued?.();
+    return;
+  }
   const batch = writeBatch(getDb());
   for (const code of fresh) {
     batch.set(
@@ -81,5 +89,59 @@ export async function ensureItems(
       toData(createItem(code, now, firstIntervalHours)),
     );
   }
-  return batch.commit();
+  const committed = batch.commit();
+  onQueued?.();
+  return committed;
+}
+
+/**
+ * Puts learned characters in the review queue: stores the intent first (survives a reload), then
+ * writes in the background. Call it from the tap that finishes a lesson or situation.
+ */
+export function queueLearnedItems(
+  uid: string,
+  codes: readonly string[],
+  now: Date,
+  firstIntervalHours: number,
+): void {
+  queueItems(uid, codes, now.getTime());
+  flushQueuedItems(uid, firstIntervalHours).catch((e: unknown) => {
+    // Left stored: the next start replays it.
+    console.error('[items] could not queue learned items yet', e);
+  });
+}
+
+let flushing: Promise<void> | undefined;
+
+/**
+ * Replays stored intents (also called at start-up for ones left by a closed page). Resolves once
+ * every entry has been handed to Firestore, whose offline queue then owns it; a failed read leaves
+ * the entry stored for the next start. Runs one at a time and picks up entries queued meanwhile.
+ */
+export function flushQueuedItems(uid: string, firstIntervalHours: number): Promise<void> {
+  const run = async () => {
+    for (let entry = readQueuedItems(uid)[0]; entry; entry = readQueuedItems(uid)[0]) {
+      const done = entry;
+      await new Promise<void>((resolve, reject) => {
+        let handedOver = false;
+        const committed = ensureItems(
+          uid,
+          done.codes,
+          new Date(done.atMs),
+          firstIntervalHours,
+          () => {
+            handedOver = true;
+            dequeueItems(uid, done);
+            resolve();
+          },
+        );
+        committed.catch((e: unknown) => {
+          if (!handedOver) reject(e);
+        });
+        syncInBackground(committed); // reports the server's answer (e.g. a rules rejection)
+      });
+    }
+  };
+  flushing = (flushing ?? Promise.resolve()).then(run, run);
+  return flushing;
 }

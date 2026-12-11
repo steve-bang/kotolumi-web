@@ -9,7 +9,7 @@ import { getConfig } from '@/lib/config/config-store';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import type { RealLifeGroup, RealLifeSituation } from '@/lib/content/schema';
-import { ensureItems, finishSituation, syncInBackground } from '@/lib/repo';
+import { finishSituation, queueLearnedItems, syncInBackground } from '@/lib/repo';
 import { buildHub, nextAfter, situationWords } from '@/lib/real-life/model';
 import { ROUTES } from '@/lib/routes';
 import { useSessionStore } from '@/stores/session.store';
@@ -116,8 +116,11 @@ function Player({
     if (saved.current) return;
     saved.current = true;
     const now = new Date();
-    syncInBackground(
-      ensureItems(uid, situationWords(situation), now, getConfig(CONFIG.reviewFirstIntervalHours)),
+    queueLearnedItems(
+      uid,
+      situationWords(situation),
+      now,
+      getConfig(CONFIG.reviewFirstIntervalHours),
     );
     syncInBackground(finishSituation(uid, situation.code));
   };

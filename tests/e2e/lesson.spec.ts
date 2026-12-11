@@ -5,6 +5,8 @@ import {
   finishLearnStep,
   firstUid,
   LESSON_URL,
+  listDocs,
+  onboard,
   readDoc,
   resetEmulators,
 } from './helpers';
@@ -109,4 +111,17 @@ test('completion screen shows the learning streak', async ({ page }) => {
   await finishLearnStep(page);
   await answerQuiz(page);
   await expect(page.getByText('Chuỗi 1 ngày')).toBeVisible();
+});
+
+test('reloading right after finishing a lesson still queues its characters for review', async ({
+  page,
+}) => {
+  await onboard(page);
+  await page.goto(LESSON_URL);
+  await finishLearnStep(page);
+  await answerQuiz(page);
+  await expect(page.getByRole('heading', { name: 'Hoàn thành bài học!' })).toBeVisible();
+  await page.reload();
+  const uid = await firstUid();
+  await expect.poll(() => listDocs(`users/${uid}/items`), { timeout: 15000 }).toHaveLength(5);
 });

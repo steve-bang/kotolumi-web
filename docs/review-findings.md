@@ -17,6 +17,8 @@ Ngày: 2026-12-11. Theo `docs/review-criteria.md`. Cách làm: lập bản đồ
 ## Chặn
 
 ### C1. Mất điểm, chuỗi và hàng ôn tập nếu tải lại hoặc đóng tab ngay sau khi xong bài
+**Trạng thái: đã sửa phần hàng ôn tập (2026-12-11).** Ý định "đưa chữ vào hàng ôn" được lưu vào localStorage ngay lúc bấm hoàn thành (`lib/repo/items-outbox.ts`), ghi nền như cũ, và được phát lại khi app khởi động nếu trang bị đóng giữa chừng (áp dụng cả cho tình huống đời thường). Có unit test và e2e "tải lại ngay sau bài". **Còn lại:** điểm/chuỗi (`days`) và tiến độ bài vẫn dựa vào hàng đợi ghi của Firestore; nếu trang bị đóng trong vài mili giây đầu thì lệnh ghi có thể chưa kịp lưu. Khung rủi ro rất hẹp so với trước (vài giây), chưa xử lý vì phát lại lệnh `increment` có nguy cơ cộng đôi.
+
 - **Tái hiện:** xong bài `lesson.hira-k`, màn "Hoàn thành bài học!" hiện ra, tải lại trang ngay. Chờ 6 giây rồi đọc Firestore: `progress` có bài, nhưng `items` = 0, `days` trống, `sessions` = 0.
 - **Hậu quả:** bài được đánh dấu xong nhưng 5 chữ không vào hàng ôn tập, điểm và chuỗi ngày không được tính. Người dùng không hề biết. Trên mobile, chuyển app hoặc khóa máy ngay sau bài là đủ gây ra.
 - **Nguyên nhân khả dĩ:** `ensureItems` đọc danh sách mục (`await listItems`) rồi mới ghi, nên khi trang bị hủy giữa chừng thì lệnh ghi chưa từng được xếp hàng. Ghi `days` và `sessions` cần kiểm tra cùng cách.

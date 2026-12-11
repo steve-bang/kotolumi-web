@@ -1,7 +1,9 @@
 import type { User } from 'firebase/auth';
 import { ensureUser, onAuthChange, readAccount } from '@/lib/firebase/auth';
 import { loadRemoteConfig } from '@/lib/firebase/remote-config';
-import { getOrCreateProfile } from '@/lib/repo';
+import { flushQueuedItems, getOrCreateProfile } from '@/lib/repo';
+import { getConfig } from '@/lib/config/config-store';
+import { CONFIG } from '@/lib/config/keys';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { consumeExpectedSignOut } from './sign-out-flag';
 import { useSessionStore } from './session.store';
@@ -40,6 +42,10 @@ export async function adoptUser(user: User): Promise<void> {
   useSessionStore.setState(
     { status: 'ready', uid: user.uid, profile, account: readAccount(user) },
     true,
+  );
+  // Characters learned just before the page was closed: put them in the review queue now.
+  flushQueuedItems(user.uid, getConfig(CONFIG.reviewFirstIntervalHours)).catch((e: unknown) =>
+    console.error('[session] could not replay queued items', e),
   );
 }
 

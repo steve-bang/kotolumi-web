@@ -109,21 +109,24 @@
           "ch": "じゃ",
           "romaji": "ja",
           "hint": "じ + ゃ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh. Không tách thành \"ji-ya\".",
-          "example": "じゃがいも (khoai tây)"
+          "example": "じゃがいも (khoai tây)",
+          "audio": "/audio/hiragana/ja.mp3"
         },
         {
           "code": "hira.ju",
           "ch": "じゅ",
           "romaji": "ju",
           "hint": "じ + ゅ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh. Không tách thành \"ji-yu\".",
-          "example": "じゅぎょう (giờ học)"
+          "example": "じゅぎょう (giờ học)",
+          "audio": "/audio/hiragana/ju.mp3"
         },
         {
           "code": "hira.jo",
           "ch": "じょ",
           "romaji": "jo",
           "hint": "じ + ょ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh. Không tách thành \"ji-yo\".",
-          "example": "じょうず (giỏi)"
+          "example": "じょうず (giỏi)",
+          "audio": "/audio/hiragana/jo.mp3"
         }
       ]
     },
@@ -137,20 +140,23 @@
           "ch": "びゃ",
           "romaji": "bya",
           "hint": "び + ゃ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh. Không tách thành \"bi-ya\".",
-          "example": "さんびゃく (ba trăm)"
+          "example": "さんびゃく (ba trăm)",
+          "audio": "/audio/hiragana/bya.mp3"
         },
         {
           "code": "hira.byu",
           "ch": "びゅ",
           "romaji": "byu",
-          "hint": "び + ゅ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp."
+          "hint": "び + ゅ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/byu.mp3"
         },
         {
           "code": "hira.byo",
           "ch": "びょ",
           "romaji": "byo",
           "hint": "び + ょ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh. Không tách thành \"bi-yo\".",
-          "example": "びょういん (bệnh viện)"
+          "example": "びょういん (bệnh viện)",
+          "audio": "/audio/hiragana/byo.mp3"
         }
       ]
     },
@@ -163,19 +169,22 @@
           "code": "hira.pya",
           "ch": "ぴゃ",
           "romaji": "pya",
-          "hint": "ぴ + ゃ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp."
+          "hint": "ぴ + ゃ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pya.mp3"
         },
         {
           "code": "hira.pyu",
           "ch": "ぴゅ",
           "romaji": "pyu",
-          "hint": "ぴ + ゅ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp."
+          "hint": "ぴ + ゅ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pyu.mp3"
         },
         {
           "code": "hira.pyo",
           "ch": "ぴょ",
           "romaji": "pyo",
-          "hint": "ぴ + ょ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp."
+          "hint": "ぴ + ょ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pyo.mp3"
         }
       ]
     },

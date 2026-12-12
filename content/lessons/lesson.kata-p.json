@@ -14,35 +14,40 @@
           "ch": "パ",
           "romaji": "pa",
           "hint": "Là ハ thêm dấu ゜ (maru), âm \"ha\" thành \"pa\". Đọc gần như \"pa\" trong tiếng Việt.",
-          "example": "パン (bánh mì)"
+          "example": "パン (bánh mì)",
+          "audio": "/audio/hiragana/pa.mp3"
         },
         {
           "code": "kata.pi",
           "ch": "ピ",
           "romaji": "pi",
           "hint": "Là ヒ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\". Đọc gần như \"pi\" trong tiếng Việt.",
-          "example": "ピアノ (đàn piano)"
+          "example": "ピアノ (đàn piano)",
+          "audio": "/audio/hiragana/pi.mp3"
         },
         {
           "code": "kata.pu",
           "ch": "プ",
           "romaji": "pu",
           "hint": "Là フ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\". Đọc gần như \"pu\" trong tiếng Việt.",
-          "example": "プラン (kế hoạch)"
+          "example": "プラン (kế hoạch)",
+          "audio": "/audio/hiragana/pu.mp3"
         },
         {
           "code": "kata.pe",
           "ch": "ペ",
           "romaji": "pe",
           "hint": "Là ヘ thêm dấu ゜ (maru), âm \"he\" thành \"pe\". Đọc gần như \"pê\" trong tiếng Việt.",
-          "example": "ペン (cây bút)"
+          "example": "ペン (cây bút)",
+          "audio": "/audio/hiragana/pe.mp3"
         },
         {
           "code": "kata.po",
           "ch": "ポ",
           "romaji": "po",
           "hint": "Là ホ thêm dấu ゜ (maru), âm \"ho\" thành \"po\". Đọc gần như \"pô\" trong tiếng Việt.",
-          "example": "ポスト (hòm thư)"
+          "example": "ポスト (hòm thư)",
+          "audio": "/audio/hiragana/po.mp3"
         }
       ]
     },

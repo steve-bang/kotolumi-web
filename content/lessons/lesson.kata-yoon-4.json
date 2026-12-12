@@ -13,19 +13,22 @@
           "code": "kata.rya",
           "ch": "リャ",
           "romaji": "rya",
-          "hint": "リ + ャ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh. Không tách thành \"ri-ya\"."
+          "hint": "リ + ャ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh. Không tách thành \"ri-ya\".",
+          "audio": "/audio/hiragana/rya.mp3"
         },
         {
           "code": "kata.ryu",
           "ch": "リュ",
           "romaji": "ryu",
-          "hint": "リ + ュ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh. Không tách thành \"ri-yu\"."
+          "hint": "リ + ュ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh. Không tách thành \"ri-yu\".",
+          "audio": "/audio/hiragana/ryu.mp3"
         },
         {
           "code": "kata.ryo",
           "ch": "リョ",
           "romaji": "ryo",
-          "hint": "リ + ョ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh. Không tách thành \"ri-yo\"."
+          "hint": "リ + ョ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh. Không tách thành \"ri-yo\".",
+          "audio": "/audio/hiragana/ryo.mp3"
         }
       ]
     },
@@ -39,19 +42,22 @@
           "ch": "ギャ",
           "romaji": "gya",
           "hint": "ギ + ャ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh. Không tách thành \"gi-ya\".",
-          "example": "ギャグ (trò hài)"
+          "example": "ギャグ (trò hài)",
+          "audio": "/audio/hiragana/gya.mp3"
         },
         {
           "code": "kata.gyu",
           "ch": "ギュ",
           "romaji": "gyu",
-          "hint": "ギ + ュ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh. Không tách thành \"gi-yu\"."
+          "hint": "ギ + ュ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh. Không tách thành \"gi-yu\".",
+          "audio": "/audio/hiragana/gyu.mp3"
         },
         {
           "code": "kata.gyo",
           "ch": "ギョ",
           "romaji": "gyo",
-          "hint": "ギ + ョ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh. Không tách thành \"gi-yo\"."
+          "hint": "ギ + ョ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh. Không tách thành \"gi-yo\".",
+          "audio": "/audio/hiragana/gyo.mp3"
         }
       ]
     },

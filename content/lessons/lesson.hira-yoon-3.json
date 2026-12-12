@@ -87,20 +87,23 @@
           "ch": "ひゃ",
           "romaji": "hya",
           "hint": "ひ + ゃ nhỏ thành một âm \"hya\", đọc liền một nhịp, gần như \"hia\" đọc nhanh. Không tách thành \"hi-ya\".",
-          "example": "ひゃく (một trăm)"
+          "example": "ひゃく (một trăm)",
+          "audio": "/audio/hiragana/hya.mp3"
         },
         {
           "code": "hira.hyu",
           "ch": "ひゅ",
           "romaji": "hyu",
-          "hint": "ひ + ゅ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh. Không tách thành \"hi-yu\". Âm này ít gặp."
+          "hint": "ひ + ゅ nhỏ thành một âm \"hyu\", đọc liền một nhịp, gần như \"hiu\" đọc nhanh. Không tách thành \"hi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/hyu.mp3"
         },
         {
           "code": "hira.hyo",
           "ch": "ひょ",
           "romaji": "hyo",
           "hint": "ひ + ょ nhỏ thành một âm \"hyo\", đọc liền một nhịp, gần như \"hiô\" đọc nhanh. Không tách thành \"hi-yo\".",
-          "example": "ひょう (bảng biểu)"
+          "example": "ひょう (bảng biểu)",
+          "audio": "/audio/hiragana/hyo.mp3"
         }
       ]
     },
@@ -113,20 +116,23 @@
           "code": "hira.mya",
           "ch": "みゃ",
           "romaji": "mya",
-          "hint": "み + ゃ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh. Không tách thành \"mi-ya\". Âm này ít gặp."
+          "hint": "み + ゃ nhỏ thành một âm \"mya\", đọc liền một nhịp, gần như \"mia\" đọc nhanh. Không tách thành \"mi-ya\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/mya.mp3"
         },
         {
           "code": "hira.myu",
           "ch": "みゅ",
           "romaji": "myu",
-          "hint": "み + ゅ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh. Không tách thành \"mi-yu\". Âm này ít gặp."
+          "hint": "み + ゅ nhỏ thành một âm \"myu\", đọc liền một nhịp, gần như \"miu\" đọc nhanh. Không tách thành \"mi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/myu.mp3"
         },
         {
           "code": "hira.myo",
           "ch": "みょ",
           "romaji": "myo",
           "hint": "み + ょ nhỏ thành một âm \"myo\", đọc liền một nhịp, gần như \"miô\" đọc nhanh. Không tách thành \"mi-yo\".",
-          "example": "みょうじ (họ (tên họ))"
+          "example": "みょうじ (họ (tên họ))",
+          "audio": "/audio/hiragana/myo.mp3"
         }
       ]
     },

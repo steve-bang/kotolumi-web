@@ -104,35 +104,40 @@
           "ch": "ぱ",
           "romaji": "pa",
           "hint": "Là は thêm dấu ゜ (maru), âm \"ha\" thành \"pa\". Đọc gần như \"pa\" trong tiếng Việt.",
-          "example": "ぱん (bánh mì)"
+          "example": "ぱん (bánh mì)",
+          "audio": "/audio/hiragana/pa.mp3"
         },
         {
           "code": "hira.pi",
           "ch": "ぴ",
           "romaji": "pi",
           "hint": "Là ひ thêm dấu ゜ (maru), âm \"hi\" thành \"pi\". Đọc gần như \"pi\" trong tiếng Việt.",
-          "example": "えんぴつ (bút chì)"
+          "example": "えんぴつ (bút chì)",
+          "audio": "/audio/hiragana/pi.mp3"
         },
         {
           "code": "hira.pu",
           "ch": "ぷ",
           "romaji": "pu",
           "hint": "Là ふ thêm dấu ゜ (maru), âm \"fu\" thành \"pu\". Đọc gần như \"pu\" trong tiếng Việt.",
-          "example": "てんぷら (tempura)"
+          "example": "てんぷら (tempura)",
+          "audio": "/audio/hiragana/pu.mp3"
         },
         {
           "code": "hira.pe",
           "ch": "ぺ",
           "romaji": "pe",
           "hint": "Là へ thêm dấu ゜ (maru), âm \"he\" thành \"pe\". Đọc gần như \"pê\" trong tiếng Việt.",
-          "example": "ぺらぺら (trôi chảy)"
+          "example": "ぺらぺら (trôi chảy)",
+          "audio": "/audio/hiragana/pe.mp3"
         },
         {
           "code": "hira.po",
           "ch": "ぽ",
           "romaji": "po",
           "hint": "Là ほ thêm dấu ゜ (maru), âm \"ho\" thành \"po\". Đọc gần như \"pô\" trong tiếng Việt.",
-          "example": "さんぽ (đi dạo)"
+          "example": "さんぽ (đi dạo)",
+          "audio": "/audio/hiragana/po.mp3"
         }
       ]
     },

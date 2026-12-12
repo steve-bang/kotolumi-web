@@ -14,35 +14,40 @@
           "ch": "ザ",
           "romaji": "za",
           "hint": "Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Nam.",
-          "example": "ピザ (bánh pizza)"
+          "example": "ピザ (bánh pizza)",
+          "audio": "/audio/hiragana/za.mp3"
         },
         {
           "code": "kata.ji",
           "ch": "ジ",
           "romaji": "ji",
           "hint": "Là シ thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\". Đọc gần như \"gi\" trong \"gì\", đọc ngắn. Chữ ヂ cũng đọc là \"ji\" nhưng rất ít dùng nên chưa học.",
-          "example": "ジム (phòng tập gym)"
+          "example": "ジム (phòng tập gym)",
+          "audio": "/audio/hiragana/ji.mp3"
         },
         {
           "code": "kata.zu",
           "ch": "ズ",
           "romaji": "zu",
           "hint": "Là ス thêm dấu ゛ (tenten), âm \"su\" thành \"zu\". Đọc gần như \"zu\", môi không chu tròn. Chữ ヅ cũng đọc là \"zu\" nhưng rất ít dùng nên chưa học.",
-          "example": "ズボン (quần dài)"
+          "example": "ズボン (quần dài)",
+          "audio": "/audio/hiragana/zu.mp3"
         },
         {
           "code": "kata.ze",
           "ch": "ゼ",
           "romaji": "ze",
           "hint": "Là セ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\". Đọc gần như \"dê\" trong tiếng Việt.",
-          "example": "ゼロ (số không)"
+          "example": "ゼロ (số không)",
+          "audio": "/audio/hiragana/ze.mp3"
         },
         {
           "code": "kata.zo",
           "ch": "ゾ",
           "romaji": "zo",
           "hint": "Là ソ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\". Đọc gần như \"dô\" trong tiếng Việt.",
-          "example": "オゾン (tầng ô-zôn)"
+          "example": "オゾン (tầng ô-zôn)",
+          "audio": "/audio/hiragana/zo.mp3"
         }
       ]
     },

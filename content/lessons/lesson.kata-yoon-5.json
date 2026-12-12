@@ -14,21 +14,24 @@
           "ch": "ジャ",
           "romaji": "ja",
           "hint": "ジ + ャ nhỏ thành một âm \"ja\", đọc liền một nhịp, gần như \"gia\" đọc nhanh. Không tách thành \"ji-ya\".",
-          "example": "ジャム (mứt)"
+          "example": "ジャム (mứt)",
+          "audio": "/audio/hiragana/ja.mp3"
         },
         {
           "code": "kata.ju",
           "ch": "ジュ",
           "romaji": "ju",
           "hint": "ジ + ュ nhỏ thành một âm \"ju\", đọc liền một nhịp, gần như \"giu\" đọc nhanh. Không tách thành \"ji-yu\".",
-          "example": "ジュース (nước ép)"
+          "example": "ジュース (nước ép)",
+          "audio": "/audio/hiragana/ju.mp3"
         },
         {
           "code": "kata.jo",
           "ch": "ジョ",
           "romaji": "jo",
           "hint": "ジ + ョ nhỏ thành một âm \"jo\", đọc liền một nhịp, gần như \"giô\" đọc nhanh. Không tách thành \"ji-yo\".",
-          "example": "ジョギング (chạy bộ)"
+          "example": "ジョギング (chạy bộ)",
+          "audio": "/audio/hiragana/jo.mp3"
         }
       ]
     },
@@ -41,19 +44,22 @@
           "code": "kata.bya",
           "ch": "ビャ",
           "romaji": "bya",
-          "hint": "ビ + ャ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh. Không tách thành \"bi-ya\"."
+          "hint": "ビ + ャ nhỏ thành một âm \"bya\", đọc liền một nhịp, gần như \"bia\" đọc nhanh. Không tách thành \"bi-ya\".",
+          "audio": "/audio/hiragana/bya.mp3"
         },
         {
           "code": "kata.byu",
           "ch": "ビュ",
           "romaji": "byu",
-          "hint": "ビ + ュ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp."
+          "hint": "ビ + ュ nhỏ thành một âm \"byu\", đọc liền một nhịp, gần như \"biu\" đọc nhanh. Không tách thành \"bi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/byu.mp3"
         },
         {
           "code": "kata.byo",
           "ch": "ビョ",
           "romaji": "byo",
-          "hint": "ビ + ョ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh. Không tách thành \"bi-yo\"."
+          "hint": "ビ + ョ nhỏ thành một âm \"byo\", đọc liền một nhịp, gần như \"biô\" đọc nhanh. Không tách thành \"bi-yo\".",
+          "audio": "/audio/hiragana/byo.mp3"
         }
       ]
     },
@@ -66,19 +72,22 @@
           "code": "kata.pya",
           "ch": "ピャ",
           "romaji": "pya",
-          "hint": "ピ + ャ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp."
+          "hint": "ピ + ャ nhỏ thành một âm \"pya\", đọc liền một nhịp, gần như \"pia\" đọc nhanh. Không tách thành \"pi-ya\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pya.mp3"
         },
         {
           "code": "kata.pyu",
           "ch": "ピュ",
           "romaji": "pyu",
-          "hint": "ピ + ュ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp."
+          "hint": "ピ + ュ nhỏ thành một âm \"pyu\", đọc liền một nhịp, gần như \"piu\" đọc nhanh. Không tách thành \"pi-yu\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pyu.mp3"
         },
         {
           "code": "kata.pyo",
           "ch": "ピョ",
           "romaji": "pyo",
-          "hint": "ピ + ョ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp."
+          "hint": "ピ + ョ nhỏ thành một âm \"pyo\", đọc liền một nhịp, gần như \"piô\" đọc nhanh. Không tách thành \"pi-yo\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/pyo.mp3"
         }
       ]
     },

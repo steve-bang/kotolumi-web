@@ -98,35 +98,40 @@
           "ch": "ざ",
           "romaji": "za",
           "hint": "Là さ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Nam.",
-          "example": "ざぶとん (đệm ngồi)"
+          "example": "ざぶとん (đệm ngồi)",
+          "audio": "/audio/hiragana/za.mp3"
         },
         {
           "code": "hira.ji",
           "ch": "じ",
           "romaji": "ji",
           "hint": "Là し thêm dấu ゛ (tenten), âm \"shi\" thành \"ji\". Đọc gần như \"gi\" trong \"gì\", đọc ngắn. Chữ ぢ cũng đọc là \"ji\" nhưng rất ít dùng nên chưa học.",
-          "example": "じかん (thời gian)"
+          "example": "じかん (thời gian)",
+          "audio": "/audio/hiragana/ji.mp3"
         },
         {
           "code": "hira.zu",
           "ch": "ず",
           "romaji": "zu",
           "hint": "Là す thêm dấu ゛ (tenten), âm \"su\" thành \"zu\". Đọc gần như \"zu\", môi không chu tròn. Chữ づ cũng đọc là \"zu\" nhưng rất ít dùng nên chưa học.",
-          "example": "みず (nước)"
+          "example": "みず (nước)",
+          "audio": "/audio/hiragana/zu.mp3"
         },
         {
           "code": "hira.ze",
           "ch": "ぜ",
           "romaji": "ze",
           "hint": "Là せ thêm dấu ゛ (tenten), âm \"se\" thành \"ze\". Đọc gần như \"dê\" trong tiếng Việt.",
-          "example": "ぜんぶ (tất cả)"
+          "example": "ぜんぶ (tất cả)",
+          "audio": "/audio/hiragana/ze.mp3"
         },
         {
           "code": "hira.zo",
           "ch": "ぞ",
           "romaji": "zo",
           "hint": "Là そ thêm dấu ゛ (tenten), âm \"so\" thành \"zo\". Đọc gần như \"dô\" trong tiếng Việt.",
-          "example": "ぞう (con voi)"
+          "example": "ぞう (con voi)",
+          "audio": "/audio/hiragana/zo.mp3"
         }
       ]
     },

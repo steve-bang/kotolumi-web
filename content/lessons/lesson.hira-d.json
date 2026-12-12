@@ -89,21 +89,24 @@
           "ch": "だ",
           "romaji": "da",
           "hint": "Là た thêm dấu ゛ (tenten), âm \"ta\" thành \"da\". Đọc gần như \"đa\" trong tiếng Việt.",
-          "example": "だいがく (đại học)"
+          "example": "だいがく (đại học)",
+          "audio": "/audio/hiragana/da.mp3"
         },
         {
           "code": "hira.de",
           "ch": "で",
           "romaji": "de",
           "hint": "Là て thêm dấu ゛ (tenten), âm \"te\" thành \"de\". Đọc gần như \"đê\" trong tiếng Việt.",
-          "example": "でんわ (điện thoại)"
+          "example": "でんわ (điện thoại)",
+          "audio": "/audio/hiragana/de.mp3"
         },
         {
           "code": "hira.do",
           "ch": "ど",
           "romaji": "do",
           "hint": "Là と thêm dấu ゛ (tenten), âm \"to\" thành \"do\". Đọc gần như \"đô\" trong tiếng Việt.",
-          "example": "どうぶつ (động vật)"
+          "example": "どうぶつ (động vật)",
+          "audio": "/audio/hiragana/do.mp3"
         }
       ]
     },

@@ -97,21 +97,24 @@
           "ch": "ちゃ",
           "romaji": "cha",
           "hint": "ち + ゃ nhỏ thành một âm \"cha\", đọc liền một nhịp, gần như \"chia\" đọc nhanh. Không tách thành \"chi-ya\".",
-          "example": "おちゃ (trà)"
+          "example": "おちゃ (trà)",
+          "audio": "/audio/hiragana/cha.mp3"
         },
         {
           "code": "hira.chu",
           "ch": "ちゅ",
           "romaji": "chu",
           "hint": "ち + ゅ nhỏ thành một âm \"chu\", đọc liền một nhịp, gần như \"chiu\" đọc nhanh. Không tách thành \"chi-yu\".",
-          "example": "ちゅうい (chú ý)"
+          "example": "ちゅうい (chú ý)",
+          "audio": "/audio/hiragana/chu.mp3"
         },
         {
           "code": "hira.cho",
           "ch": "ちょ",
           "romaji": "cho",
           "hint": "ち + ょ nhỏ thành một âm \"cho\", đọc liền một nhịp, gần như \"chiô\" đọc nhanh. Không tách thành \"chi-yo\".",
-          "example": "ちょきん (tiết kiệm)"
+          "example": "ちょきん (tiết kiệm)",
+          "audio": "/audio/hiragana/cho.mp3"
         }
       ]
     },
@@ -125,20 +128,23 @@
           "ch": "にゃ",
           "romaji": "nya",
           "hint": "に + ゃ nhỏ thành một âm \"nya\", đọc liền một nhịp, gần như \"nia\" đọc nhanh. Không tách thành \"ni-ya\".",
-          "example": "こんにゃく (konnyaku)"
+          "example": "こんにゃく (konnyaku)",
+          "audio": "/audio/hiragana/nya.mp3"
         },
         {
           "code": "hira.nyu",
           "ch": "にゅ",
           "romaji": "nyu",
           "hint": "に + ゅ nhỏ thành một âm \"nyu\", đọc liền một nhịp, gần như \"niu\" đọc nhanh. Không tách thành \"ni-yu\".",
-          "example": "ぎゅうにゅう (sữa bò)"
+          "example": "ぎゅうにゅう (sữa bò)",
+          "audio": "/audio/hiragana/nyu.mp3"
         },
         {
           "code": "hira.nyo",
           "ch": "にょ",
           "romaji": "nyo",
-          "hint": "に + ょ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh. Không tách thành \"ni-yo\". Âm này ít gặp."
+          "hint": "に + ょ nhỏ thành một âm \"nyo\", đọc liền một nhịp, gần như \"niô\" đọc nhanh. Không tách thành \"ni-yo\". Âm này ít gặp.",
+          "audio": "/audio/hiragana/nyo.mp3"
         }
       ]
     },

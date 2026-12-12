@@ -14,35 +14,40 @@
           "ch": "ガ",
           "romaji": "ga",
           "hint": "Là カ thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\". Đọc gần như \"ga\" trong tiếng Việt.",
-          "example": "ガス (khí ga)"
+          "example": "ガス (khí ga)",
+          "audio": "/audio/hiragana/ga.mp3"
         },
         {
           "code": "kata.gi",
           "ch": "ギ",
           "romaji": "gi",
           "hint": "Là キ thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\". Đọc gần như \"ghi\" trong tiếng Việt.",
-          "example": "ギフト (quà tặng)"
+          "example": "ギフト (quà tặng)",
+          "audio": "/audio/hiragana/gi.mp3"
         },
         {
           "code": "kata.gu",
           "ch": "グ",
           "romaji": "gu",
           "hint": "Là ク thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\". Đọc gần như \"gu\" trong tiếng Việt.",
-          "example": "グラス (cái ly)"
+          "example": "グラス (cái ly)",
+          "audio": "/audio/hiragana/gu.mp3"
         },
         {
           "code": "kata.ge",
           "ch": "ゲ",
           "romaji": "ge",
           "hint": "Là ケ thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\". Đọc gần như \"ghê\" trong tiếng Việt.",
-          "example": "ゲーム (trò chơi)"
+          "example": "ゲーム (trò chơi)",
+          "audio": "/audio/hiragana/ge.mp3"
         },
         {
           "code": "kata.go",
           "ch": "ゴ",
           "romaji": "go",
           "hint": "Là コ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\". Đọc gần như \"gô\" trong tiếng Việt.",
-          "example": "ゴルフ (gôn)"
+          "example": "ゴルフ (gôn)",
+          "audio": "/audio/hiragana/go.mp3"
         }
       ]
     },

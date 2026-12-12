@@ -14,35 +14,40 @@
           "ch": "バ",
           "romaji": "ba",
           "hint": "Là ハ thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\". Đọc gần như \"ba\" trong tiếng Việt.",
-          "example": "バス (xe buýt)"
+          "example": "バス (xe buýt)",
+          "audio": "/audio/hiragana/ba.mp3"
         },
         {
           "code": "kata.bi",
           "ch": "ビ",
           "romaji": "bi",
           "hint": "Là ヒ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\". Đọc gần như \"bi\" trong tiếng Việt.",
-          "example": "ビル (tòa nhà)"
+          "example": "ビル (tòa nhà)",
+          "audio": "/audio/hiragana/bi.mp3"
         },
         {
           "code": "kata.bu",
           "ch": "ブ",
           "romaji": "bu",
           "hint": "Là フ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\". Đọc gần như \"bu\" trong tiếng Việt.",
-          "example": "ブラシ (bàn chải)"
+          "example": "ブラシ (bàn chải)",
+          "audio": "/audio/hiragana/bu.mp3"
         },
         {
           "code": "kata.be",
           "ch": "ベ",
           "romaji": "be",
           "hint": "Là ヘ thêm dấu ゛ (tenten), âm \"he\" thành \"be\". Đọc gần như \"bê\" trong tiếng Việt.",
-          "example": "ベル (cái chuông)"
+          "example": "ベル (cái chuông)",
+          "audio": "/audio/hiragana/be.mp3"
         },
         {
           "code": "kata.bo",
           "ch": "ボ",
           "romaji": "bo",
           "hint": "Là ホ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\". Đọc gần như \"bô\" trong tiếng Việt.",
-          "example": "ボタン (cái nút)"
+          "example": "ボタン (cái nút)",
+          "audio": "/audio/hiragana/bo.mp3"
         }
       ]
     },

@@ -16,56 +16,64 @@
           "ch": "ちいさい",
           "romaji": "chiisai",
           "hint": "Nhỏ, bé",
-          "example": "ちいさい いぬです。 (Một chú chó nhỏ.)"
+          "example": "ちいさい いぬです。 (Một chú chó nhỏ.)",
+          "audio": "/audio/vocab/chiisai.mp3"
         },
         {
           "code": "vocab.atarashii",
           "ch": "あたらしい",
           "romaji": "atarashii",
           "hint": "Mới",
-          "example": "あたらしい くつを かいます。 (Tôi mua đôi giày mới.)"
+          "example": "あたらしい くつを かいます。 (Tôi mua đôi giày mới.)",
+          "audio": "/audio/vocab/atarashii.mp3"
         },
         {
           "code": "vocab.furui",
           "ch": "ふるい",
           "romaji": "furui",
           "hint": "Cũ",
-          "example": "ふるい とけいです。 (Đây là chiếc đồng hồ cũ.)"
+          "example": "ふるい とけいです。 (Đây là chiếc đồng hồ cũ.)",
+          "audio": "/audio/vocab/furui.mp3"
         },
         {
           "code": "vocab.takai",
           "ch": "たかい",
           "romaji": "takai",
           "hint": "Cao; đắt",
-          "example": "この かばんは たかいです。 (Cái cặp này đắt.)"
+          "example": "この かばんは たかいです。 (Cái cặp này đắt.)",
+          "audio": "/audio/vocab/takai.mp3"
         },
         {
           "code": "vocab.yasui",
           "ch": "やすい",
           "romaji": "yasui",
           "hint": "Rẻ",
-          "example": "この ほんは やすいです。 (Cuốn sách này rẻ.)"
+          "example": "この ほんは やすいです。 (Cuốn sách này rẻ.)",
+          "audio": "/audio/vocab/yasui.mp3"
         },
         {
           "code": "vocab.ii",
           "ch": "いい",
           "romaji": "ii",
           "hint": "Tốt; được",
-          "example": "いい てんきですね。 (Thời tiết đẹp nhỉ.)"
+          "example": "いい てんきですね。 (Thời tiết đẹp nhỉ.)",
+          "audio": "/audio/vocab/ii.mp3"
         },
         {
           "code": "vocab.warui",
           "ch": "わるい",
           "romaji": "warui",
           "hint": "Xấu, tệ",
-          "example": "てんきが わるいです。 (Thời tiết xấu.)"
+          "example": "てんきが わるいです。 (Thời tiết xấu.)",
+          "audio": "/audio/vocab/warui.mp3"
         },
         {
           "code": "vocab.nagai",
           "ch": "ながい",
           "romaji": "nagai",
           "hint": "Dài",
-          "example": "ながい かわです。 (Một con sông dài.)"
+          "example": "ながい かわです。 (Một con sông dài.)",
+          "audio": "/audio/vocab/nagai.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.nagai",
-              "ch": "Dài"
+              "ch": "Dài",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.yasui",
-              "ch": "Rẻ"
+              "ch": "Rẻ",
+              "audio": "/audio/vocab/yasui.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "Cao; đắt"
+              "ch": "Cao; đắt",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.furui",
-              "ch": "Cũ"
+              "ch": "Cũ",
+              "audio": "/audio/vocab/furui.mp3"
             }
           ],
           "answer": "vocab.takai",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.takai",
-              "ch": "たかい"
+              "ch": "たかい",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.furui",
-              "ch": "ふるい"
+              "ch": "ふるい",
+              "audio": "/audio/vocab/furui.mp3"
             },
             {
               "code": "vocab.nagai",
-              "ch": "ながい"
+              "ch": "ながい",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.ii",
-              "ch": "いい"
+              "ch": "いい",
+              "audio": "/audio/vocab/ii.mp3"
             }
           ],
           "answer": "vocab.furui",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.atarashii",
-              "ch": "atarashii"
+              "ch": "atarashii",
+              "audio": "/audio/vocab/atarashii.mp3"
             },
             {
               "code": "vocab.furui",
-              "ch": "furui"
+              "ch": "furui",
+              "audio": "/audio/vocab/furui.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "warui"
+              "ch": "warui",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "takai"
+              "ch": "takai",
+              "audio": "/audio/vocab/takai.mp3"
             }
           ],
           "answer": "vocab.takai",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.nagai",
-              "ch": "ながい"
+              "ch": "ながい",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.ii",
-              "ch": "いい"
+              "ch": "いい",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "ちいさい"
+              "ch": "ちいさい",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "わるい"
+              "ch": "わるい",
+              "audio": "/audio/vocab/warui.mp3"
             }
           ],
           "answer": "vocab.warui",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.atarashii",
-              "ch": "Mới"
+              "ch": "Mới",
+              "audio": "/audio/vocab/atarashii.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "Cao; đắt"
+              "ch": "Cao; đắt",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.nagai",
-              "ch": "Dài"
+              "ch": "Dài",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "Xấu, tệ"
+              "ch": "Xấu, tệ",
+              "audio": "/audio/vocab/warui.mp3"
             }
           ],
           "answer": "vocab.atarashii",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.nagai",
-              "ch": "nagai"
+              "ch": "nagai",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "warui"
+              "ch": "warui",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "chiisai"
+              "ch": "chiisai",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.atarashii",
-              "ch": "atarashii"
+              "ch": "atarashii",
+              "audio": "/audio/vocab/atarashii.mp3"
             }
           ],
           "answer": "vocab.warui",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.warui",
-              "ch": "Xấu, tệ"
+              "ch": "Xấu, tệ",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "Nhỏ, bé"
+              "ch": "Nhỏ, bé",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.yasui",
-              "ch": "Rẻ"
+              "ch": "Rẻ",
+              "audio": "/audio/vocab/yasui.mp3"
             },
             {
               "code": "vocab.nagai",
-              "ch": "Dài"
+              "ch": "Dài",
+              "audio": "/audio/vocab/nagai.mp3"
             }
           ],
           "answer": "vocab.nagai",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.takai",
-              "ch": "Cao; đắt"
+              "ch": "Cao; đắt",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.nagai",
-              "ch": "Dài"
+              "ch": "Dài",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.furui",
-              "ch": "Cũ"
+              "ch": "Cũ",
+              "audio": "/audio/vocab/furui.mp3"
             },
             {
               "code": "vocab.ii",
-              "ch": "Tốt; được"
+              "ch": "Tốt; được",
+              "audio": "/audio/vocab/ii.mp3"
             }
           ],
           "answer": "vocab.ii",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.ii",
-              "ch": "ii"
+              "ch": "ii",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.atarashii",
-              "ch": "atarashii"
+              "ch": "atarashii",
+              "audio": "/audio/vocab/atarashii.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "warui"
+              "ch": "warui",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "takai"
+              "ch": "takai",
+              "audio": "/audio/vocab/takai.mp3"
             }
           ],
           "answer": "vocab.ii",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.chiisai",
-              "ch": "chiisai"
+              "ch": "chiisai",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.ii",
-              "ch": "ii"
+              "ch": "ii",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.warui",
-              "ch": "warui"
+              "ch": "warui",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "takai"
+              "ch": "takai",
+              "audio": "/audio/vocab/takai.mp3"
             }
           ],
           "answer": "vocab.chiisai",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.furui",
-              "ch": "ふるい"
+              "ch": "ふるい",
+              "audio": "/audio/vocab/furui.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "ちいさい"
+              "ch": "ちいさい",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "たかい"
+              "ch": "たかい",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.yasui",
-              "ch": "やすい"
+              "ch": "やすい",
+              "audio": "/audio/vocab/yasui.mp3"
             }
           ],
           "answer": "vocab.yasui",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.atarashii",
-              "ch": "あたらしい"
+              "ch": "あたらしい",
+              "audio": "/audio/vocab/atarashii.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "ちいさい"
+              "ch": "ちいさい",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.takai",
-              "ch": "たかい"
+              "ch": "たかい",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.nagai",
-              "ch": "ながい"
+              "ch": "ながい",
+              "audio": "/audio/vocab/nagai.mp3"
             }
           ],
           "answer": "vocab.chiisai",

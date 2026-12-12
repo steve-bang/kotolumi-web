@@ -16,56 +16,64 @@
           "ch": "きょう",
           "romaji": "kyou",
           "hint": "Hôm nay",
-          "example": "きょうは いい てんきです。 (Hôm nay trời đẹp.)"
+          "example": "きょうは いい てんきです。 (Hôm nay trời đẹp.)",
+          "audio": "/audio/vocab/kyou.mp3"
         },
         {
           "code": "vocab.ashita",
           "ch": "あした",
           "romaji": "ashita",
           "hint": "Ngày mai",
-          "example": "あした また きます。 (Ngày mai tôi lại đến.)"
+          "example": "あした また きます。 (Ngày mai tôi lại đến.)",
+          "audio": "/audio/vocab/ashita.mp3"
         },
         {
           "code": "vocab.kinou",
           "ch": "きのう",
           "romaji": "kinou",
           "hint": "Hôm qua",
-          "example": "きのう えいがを みました。 (Hôm qua tôi đã xem phim.)"
+          "example": "きのう えいがを みました。 (Hôm qua tôi đã xem phim.)",
+          "audio": "/audio/vocab/kinou.mp3"
         },
         {
           "code": "vocab.asa",
           "ch": "あさ",
           "romaji": "asa",
           "hint": "Buổi sáng",
-          "example": "あさ ごはんを たべます。 (Buổi sáng tôi ăn cơm.)"
+          "example": "あさ ごはんを たべます。 (Buổi sáng tôi ăn cơm.)",
+          "audio": "/audio/vocab/asa.mp3"
         },
         {
           "code": "vocab.hiru",
           "ch": "ひる",
           "romaji": "hiru",
           "hint": "Buổi trưa",
-          "example": "ひるは ラーメンです。 (Trưa nay tôi ăn ramen.)"
+          "example": "ひるは ラーメンです。 (Trưa nay tôi ăn ramen.)",
+          "audio": "/audio/vocab/hiru.mp3"
         },
         {
           "code": "vocab.yoru",
           "ch": "よる",
           "romaji": "yoru",
           "hint": "Buổi tối, ban đêm",
-          "example": "よる、ともだちと あいます。 (Buổi tối tôi gặp bạn.)"
+          "example": "よる、ともだちと あいます。 (Buổi tối tôi gặp bạn.)",
+          "audio": "/audio/vocab/yoru.mp3"
         },
         {
           "code": "vocab.ima",
           "ch": "いま",
           "romaji": "ima",
           "hint": "Bây giờ",
-          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)"
+          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)",
+          "audio": "/audio/vocab/ima.mp3"
         },
         {
           "code": "vocab.mainichi",
           "ch": "まいにち",
           "romaji": "mainichi",
           "hint": "Mỗi ngày",
-          "example": "まいにち にほんごを べんきょうします。 (Mỗi ngày tôi học tiếng Nhật.)"
+          "example": "まいにち にほんごを べんきょうします。 (Mỗi ngày tôi học tiếng Nhật.)",
+          "audio": "/audio/vocab/mainichi.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.ima",
-              "ch": "ima"
+              "ch": "ima",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "ashita"
+              "ch": "ashita",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.asa",
-              "ch": "asa"
+              "ch": "asa",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.kinou",
-              "ch": "kinou"
+              "ch": "kinou",
+              "audio": "/audio/vocab/kinou.mp3"
             }
           ],
           "answer": "vocab.kinou",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.yoru",
-              "ch": "よる"
+              "ch": "よる",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "あした"
+              "ch": "あした",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.ima",
-              "ch": "いま"
+              "ch": "いま",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.asa",
-              "ch": "あさ"
+              "ch": "あさ",
+              "audio": "/audio/vocab/asa.mp3"
             }
           ],
           "answer": "vocab.ashita",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.ashita",
-              "ch": "ashita"
+              "ch": "ashita",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.kyou",
-              "ch": "kyou"
+              "ch": "kyou",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.ima",
-              "ch": "ima"
+              "ch": "ima",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.kinou",
-              "ch": "kinou"
+              "ch": "kinou",
+              "audio": "/audio/vocab/kinou.mp3"
             }
           ],
           "answer": "vocab.ima",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.mainichi",
-              "ch": "まいにち"
+              "ch": "まいにち",
+              "audio": "/audio/vocab/mainichi.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "ひる"
+              "ch": "ひる",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.asa",
-              "ch": "あさ"
+              "ch": "あさ",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "よる"
+              "ch": "よる",
+              "audio": "/audio/vocab/yoru.mp3"
             }
           ],
           "answer": "vocab.yoru",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.ima",
-              "ch": "Bây giờ"
+              "ch": "Bây giờ",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "Buổi tối, ban đêm"
+              "ch": "Buổi tối, ban đêm",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.kyou",
-              "ch": "Hôm nay"
+              "ch": "Hôm nay",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "Ngày mai"
+              "ch": "Ngày mai",
+              "audio": "/audio/vocab/ashita.mp3"
             }
           ],
           "answer": "vocab.ima",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kinou",
-              "ch": "Hôm qua"
+              "ch": "Hôm qua",
+              "audio": "/audio/vocab/kinou.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "Ngày mai"
+              "ch": "Ngày mai",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.kyou",
-              "ch": "Hôm nay"
+              "ch": "Hôm nay",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "Buổi trưa"
+              "ch": "Buổi trưa",
+              "audio": "/audio/vocab/hiru.mp3"
             }
           ],
           "answer": "vocab.kyou",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kinou",
-              "ch": "きのう"
+              "ch": "きのう",
+              "audio": "/audio/vocab/kinou.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "あした"
+              "ch": "あした",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "ひる"
+              "ch": "ひる",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.mainichi",
-              "ch": "まいにち"
+              "ch": "まいにち",
+              "audio": "/audio/vocab/mainichi.mp3"
             }
           ],
           "answer": "vocab.mainichi",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kyou",
-              "ch": "kyou"
+              "ch": "kyou",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "yoru"
+              "ch": "yoru",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "ashita"
+              "ch": "ashita",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "hiru"
+              "ch": "hiru",
+              "audio": "/audio/vocab/hiru.mp3"
             }
           ],
           "answer": "vocab.kyou",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kyou",
-              "ch": "kyou"
+              "ch": "kyou",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "hiru"
+              "ch": "hiru",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "yoru"
+              "ch": "yoru",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "ashita"
+              "ch": "ashita",
+              "audio": "/audio/vocab/ashita.mp3"
             }
           ],
           "answer": "vocab.hiru",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.asa",
-              "ch": "あさ"
+              "ch": "あさ",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.ima",
-              "ch": "いま"
+              "ch": "いま",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.kinou",
-              "ch": "きのう"
+              "ch": "きのう",
+              "audio": "/audio/vocab/kinou.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "ひる"
+              "ch": "ひる",
+              "audio": "/audio/vocab/hiru.mp3"
             }
           ],
           "answer": "vocab.asa",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.hiru",
-              "ch": "Buổi trưa"
+              "ch": "Buổi trưa",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "Buổi tối, ban đêm"
+              "ch": "Buổi tối, ban đêm",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.asa",
-              "ch": "Buổi sáng"
+              "ch": "Buổi sáng",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.mainichi",
-              "ch": "Mỗi ngày"
+              "ch": "Mỗi ngày",
+              "audio": "/audio/vocab/mainichi.mp3"
             }
           ],
           "answer": "vocab.hiru",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kyou",
-              "ch": "Hôm nay"
+              "ch": "Hôm nay",
+              "audio": "/audio/vocab/kyou.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "Buổi tối, ban đêm"
+              "ch": "Buổi tối, ban đêm",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.kinou",
-              "ch": "Hôm qua"
+              "ch": "Hôm qua",
+              "audio": "/audio/vocab/kinou.mp3"
             },
             {
               "code": "vocab.mainichi",
-              "ch": "Mỗi ngày"
+              "ch": "Mỗi ngày",
+              "audio": "/audio/vocab/mainichi.mp3"
             }
           ],
           "answer": "vocab.kinou",

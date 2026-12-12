@@ -16,56 +16,64 @@
           "ch": "うえ",
           "romaji": "ue",
           "hint": "Trên",
-          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)",
+          "audio": "/audio/vocab/ue.mp3"
         },
         {
           "code": "vocab.shita",
           "ch": "した",
           "romaji": "shita",
           "hint": "Dưới",
-          "example": "つくえの したに ねこが います。 (Dưới bàn có con mèo.)"
+          "example": "つくえの したに ねこが います。 (Dưới bàn có con mèo.)",
+          "audio": "/audio/vocab/shita.mp3"
         },
         {
           "code": "vocab.mae",
           "ch": "まえ",
           "romaji": "mae",
           "hint": "Phía trước; trước",
-          "example": "えきの まえで あいましょう。 (Hẹn gặp trước nhà ga.)"
+          "example": "えきの まえで あいましょう。 (Hẹn gặp trước nhà ga.)",
+          "audio": "/audio/vocab/mae.mp3"
         },
         {
           "code": "vocab.ushiro",
           "ch": "うしろ",
           "romaji": "ushiro",
           "hint": "Phía sau",
-          "example": "くるまの うしろに います。 (Tôi ở phía sau xe.)"
+          "example": "くるまの うしろに います。 (Tôi ở phía sau xe.)",
+          "audio": "/audio/vocab/ushiro.mp3"
         },
         {
           "code": "vocab.naka",
           "ch": "なか",
           "romaji": "naka",
           "hint": "Bên trong",
-          "example": "かばんの なかに あります。 (Nó ở trong cặp.)"
+          "example": "かばんの なかに あります。 (Nó ở trong cặp.)",
+          "audio": "/audio/vocab/naka.mp3"
         },
         {
           "code": "vocab.soto",
           "ch": "そと",
           "romaji": "soto",
           "hint": "Bên ngoài",
-          "example": "そとは さむいです。 (Bên ngoài lạnh.)"
+          "example": "そとは さむいです。 (Bên ngoài lạnh.)",
+          "audio": "/audio/vocab/soto.mp3"
         },
         {
           "code": "vocab.migi",
           "ch": "みぎ",
           "romaji": "migi",
           "hint": "Bên phải",
-          "example": "みぎに まがります。 (Rẽ phải.)"
+          "example": "みぎに まがります。 (Rẽ phải.)",
+          "audio": "/audio/vocab/migi.mp3"
         },
         {
           "code": "vocab.hidari",
           "ch": "ひだり",
           "romaji": "hidari",
           "hint": "Bên trái",
-          "example": "ひだりに ぎんこうが あります。 (Bên trái có ngân hàng.)"
+          "example": "ひだりに ぎんこうが あります。 (Bên trái có ngân hàng.)",
+          "audio": "/audio/vocab/hidari.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.migi",
-              "ch": "migi"
+              "ch": "migi",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.ushiro",
-              "ch": "ushiro"
+              "ch": "ushiro",
+              "audio": "/audio/vocab/ushiro.mp3"
             },
             {
               "code": "vocab.mae",
-              "ch": "mae"
+              "ch": "mae",
+              "audio": "/audio/vocab/mae.mp3"
             },
             {
               "code": "vocab.ue",
-              "ch": "ue"
+              "ch": "ue",
+              "audio": "/audio/vocab/ue.mp3"
             }
           ],
           "answer": "vocab.mae",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.mae",
-              "ch": "mae"
+              "ch": "mae",
+              "audio": "/audio/vocab/mae.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "migi"
+              "ch": "migi",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.soto",
-              "ch": "soto"
+              "ch": "soto",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.shita",
-              "ch": "shita"
+              "ch": "shita",
+              "audio": "/audio/vocab/shita.mp3"
             }
           ],
           "answer": "vocab.migi",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.mae",
-              "ch": "Phía trước; trước"
+              "ch": "Phía trước; trước",
+              "audio": "/audio/vocab/mae.mp3"
             },
             {
               "code": "vocab.soto",
-              "ch": "Bên ngoài"
+              "ch": "Bên ngoài",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "Bên trong"
+              "ch": "Bên trong",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.ue",
-              "ch": "Trên"
+              "ch": "Trên",
+              "audio": "/audio/vocab/ue.mp3"
             }
           ],
           "answer": "vocab.naka",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.soto",
-              "ch": "そと"
+              "ch": "そと",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "なか"
+              "ch": "なか",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "みぎ"
+              "ch": "みぎ",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.shita",
-              "ch": "した"
+              "ch": "した",
+              "audio": "/audio/vocab/shita.mp3"
             }
           ],
           "answer": "vocab.shita",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.soto",
-              "ch": "soto"
+              "ch": "soto",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "naka"
+              "ch": "naka",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "migi"
+              "ch": "migi",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.mae",
-              "ch": "mae"
+              "ch": "mae",
+              "audio": "/audio/vocab/mae.mp3"
             }
           ],
           "answer": "vocab.naka",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.ue",
-              "ch": "ue"
+              "ch": "ue",
+              "audio": "/audio/vocab/ue.mp3"
             },
             {
               "code": "vocab.ushiro",
-              "ch": "ushiro"
+              "ch": "ushiro",
+              "audio": "/audio/vocab/ushiro.mp3"
             },
             {
               "code": "vocab.shita",
-              "ch": "shita"
+              "ch": "shita",
+              "audio": "/audio/vocab/shita.mp3"
             },
             {
               "code": "vocab.soto",
-              "ch": "soto"
+              "ch": "soto",
+              "audio": "/audio/vocab/soto.mp3"
             }
           ],
           "answer": "vocab.ue",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.ushiro",
-              "ch": "Phía sau"
+              "ch": "Phía sau",
+              "audio": "/audio/vocab/ushiro.mp3"
             },
             {
               "code": "vocab.hidari",
-              "ch": "Bên trái"
+              "ch": "Bên trái",
+              "audio": "/audio/vocab/hidari.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "Bên phải"
+              "ch": "Bên phải",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "Bên trong"
+              "ch": "Bên trong",
+              "audio": "/audio/vocab/naka.mp3"
             }
           ],
           "answer": "vocab.migi",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.ushiro",
-              "ch": "Phía sau"
+              "ch": "Phía sau",
+              "audio": "/audio/vocab/ushiro.mp3"
             },
             {
               "code": "vocab.soto",
-              "ch": "Bên ngoài"
+              "ch": "Bên ngoài",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.ue",
-              "ch": "Trên"
+              "ch": "Trên",
+              "audio": "/audio/vocab/ue.mp3"
             },
             {
               "code": "vocab.shita",
-              "ch": "Dưới"
+              "ch": "Dưới",
+              "audio": "/audio/vocab/shita.mp3"
             }
           ],
           "answer": "vocab.ue",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.ue",
-              "ch": "Trên"
+              "ch": "Trên",
+              "audio": "/audio/vocab/ue.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "Bên trong"
+              "ch": "Bên trong",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.mae",
-              "ch": "Phía trước; trước"
+              "ch": "Phía trước; trước",
+              "audio": "/audio/vocab/mae.mp3"
             },
             {
               "code": "vocab.hidari",
-              "ch": "Bên trái"
+              "ch": "Bên trái",
+              "audio": "/audio/vocab/hidari.mp3"
             }
           ],
           "answer": "vocab.mae",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.soto",
-              "ch": "そと"
+              "ch": "そと",
+              "audio": "/audio/vocab/soto.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "なか"
+              "ch": "なか",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.hidari",
-              "ch": "ひだり"
+              "ch": "ひだり",
+              "audio": "/audio/vocab/hidari.mp3"
             },
             {
               "code": "vocab.ushiro",
-              "ch": "うしろ"
+              "ch": "うしろ",
+              "audio": "/audio/vocab/ushiro.mp3"
             }
           ],
           "answer": "vocab.soto",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.ushiro",
-              "ch": "うしろ"
+              "ch": "うしろ",
+              "audio": "/audio/vocab/ushiro.mp3"
             },
             {
               "code": "vocab.ue",
-              "ch": "うえ"
+              "ch": "うえ",
+              "audio": "/audio/vocab/ue.mp3"
             },
             {
               "code": "vocab.naka",
-              "ch": "なか"
+              "ch": "なか",
+              "audio": "/audio/vocab/naka.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "みぎ"
+              "ch": "みぎ",
+              "audio": "/audio/vocab/migi.mp3"
             }
           ],
           "answer": "vocab.ushiro",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.shita",
-              "ch": "した"
+              "ch": "した",
+              "audio": "/audio/vocab/shita.mp3"
             },
             {
               "code": "vocab.migi",
-              "ch": "みぎ"
+              "ch": "みぎ",
+              "audio": "/audio/vocab/migi.mp3"
             },
             {
               "code": "vocab.ue",
-              "ch": "うえ"
+              "ch": "うえ",
+              "audio": "/audio/vocab/ue.mp3"
             },
             {
               "code": "vocab.hidari",
-              "ch": "ひだり"
+              "ch": "ひだり",
+              "audio": "/audio/vocab/hidari.mp3"
             }
           ],
           "answer": "vocab.hidari",

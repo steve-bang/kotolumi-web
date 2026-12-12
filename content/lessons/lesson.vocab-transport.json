@@ -16,56 +16,64 @@
           "ch": "でんしゃ",
           "romaji": "densha",
           "hint": "Tàu điện",
-          "example": "でんしゃで いきます。 (Tôi đi bằng tàu điện.)"
+          "example": "でんしゃで いきます。 (Tôi đi bằng tàu điện.)",
+          "audio": "/audio/vocab/densha.mp3"
         },
         {
           "code": "vocab.basu",
           "ch": "バス",
           "romaji": "basu",
           "hint": "Xe buýt",
-          "example": "バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.)"
+          "example": "バスで がっこうに いきます。 (Tôi đến trường bằng xe buýt.)",
+          "audio": "/audio/vocab/basu.mp3"
         },
         {
           "code": "vocab.kuruma",
           "ch": "くるま",
           "romaji": "kuruma",
           "hint": "Ô tô",
-          "example": "くるまで いきます。 (Tôi đi bằng ô tô.)"
+          "example": "くるまで いきます。 (Tôi đi bằng ô tô.)",
+          "audio": "/audio/vocab/kuruma.mp3"
         },
         {
           "code": "vocab.jitensha",
           "ch": "じてんしゃ",
           "romaji": "jitensha",
           "hint": "Xe đạp",
-          "example": "じてんしゃで かいしゃに いきます。 (Tôi đi làm bằng xe đạp.)"
+          "example": "じてんしゃで かいしゃに いきます。 (Tôi đi làm bằng xe đạp.)",
+          "audio": "/audio/vocab/jitensha.mp3"
         },
         {
           "code": "vocab.chikatetsu",
           "ch": "ちかてつ",
           "romaji": "chikatetsu",
           "hint": "Tàu điện ngầm",
-          "example": "ちかてつは はやいです。 (Tàu điện ngầm nhanh.)"
+          "example": "ちかてつは はやいです。 (Tàu điện ngầm nhanh.)",
+          "audio": "/audio/vocab/chikatetsu.mp3"
         },
         {
           "code": "vocab.shinkansen",
           "ch": "しんかんせん",
           "romaji": "shinkansen",
           "hint": "Tàu cao tốc Shinkansen",
-          "example": "しんかんせんで きょうとへ いきます。 (Tôi đi Kyoto bằng tàu Shinkansen.)"
+          "example": "しんかんせんで きょうとへ いきます。 (Tôi đi Kyoto bằng tàu Shinkansen.)",
+          "audio": "/audio/vocab/shinkansen.mp3"
         },
         {
           "code": "vocab.ootobai",
           "ch": "オートバイ",
           "romaji": "ootobai",
           "hint": "Xe máy, mô tô",
-          "example": "オートバイで いきます。 (Tôi đi bằng xe máy.)"
+          "example": "オートバイで いきます。 (Tôi đi bằng xe máy.)",
+          "audio": "/audio/vocab/ootobai.mp3"
         },
         {
           "code": "vocab.fune",
           "ch": "ふね",
           "romaji": "fune",
           "hint": "Tàu thuyền",
-          "example": "ふねで しまへ いきます。 (Tôi đi ra đảo bằng thuyền.)"
+          "example": "ふねで しまへ いきます。 (Tôi đi ra đảo bằng thuyền.)",
+          "audio": "/audio/vocab/fune.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.jitensha",
-              "ch": "じてんしゃ"
+              "ch": "じてんしゃ",
+              "audio": "/audio/vocab/jitensha.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "でんしゃ"
+              "ch": "でんしゃ",
+              "audio": "/audio/vocab/densha.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "ちかてつ"
+              "ch": "ちかてつ",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.shinkansen",
-              "ch": "しんかんせん"
+              "ch": "しんかんせん",
+              "audio": "/audio/vocab/shinkansen.mp3"
             }
           ],
           "answer": "vocab.shinkansen",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.chikatetsu",
-              "ch": "chikatetsu"
+              "ch": "chikatetsu",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.kuruma",
-              "ch": "kuruma"
+              "ch": "kuruma",
+              "audio": "/audio/vocab/kuruma.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "fune"
+              "ch": "fune",
+              "audio": "/audio/vocab/fune.mp3"
             },
             {
               "code": "vocab.jitensha",
-              "ch": "jitensha"
+              "ch": "jitensha",
+              "audio": "/audio/vocab/jitensha.mp3"
             }
           ],
           "answer": "vocab.kuruma",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.chikatetsu",
-              "ch": "chikatetsu"
+              "ch": "chikatetsu",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "fune"
+              "ch": "fune",
+              "audio": "/audio/vocab/fune.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "basu"
+              "ch": "basu",
+              "audio": "/audio/vocab/basu.mp3"
             },
             {
               "code": "vocab.shinkansen",
-              "ch": "shinkansen"
+              "ch": "shinkansen",
+              "audio": "/audio/vocab/shinkansen.mp3"
             }
           ],
           "answer": "vocab.chikatetsu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ootobai",
-              "ch": "ootobai"
+              "ch": "ootobai",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "densha"
+              "ch": "densha",
+              "audio": "/audio/vocab/densha.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "basu"
+              "ch": "basu",
+              "audio": "/audio/vocab/basu.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "chikatetsu"
+              "ch": "chikatetsu",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             }
           ],
           "answer": "vocab.densha",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kuruma",
-              "ch": "Ô tô"
+              "ch": "Ô tô",
+              "audio": "/audio/vocab/kuruma.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "Tàu điện ngầm"
+              "ch": "Tàu điện ngầm",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "Tàu thuyền"
+              "ch": "Tàu thuyền",
+              "audio": "/audio/vocab/fune.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "Tàu điện"
+              "ch": "Tàu điện",
+              "audio": "/audio/vocab/densha.mp3"
             }
           ],
           "answer": "vocab.kuruma",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.ootobai",
-              "ch": "Xe máy, mô tô"
+              "ch": "Xe máy, mô tô",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "Tàu điện ngầm"
+              "ch": "Tàu điện ngầm",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "Tàu thuyền"
+              "ch": "Tàu thuyền",
+              "audio": "/audio/vocab/fune.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "Xe buýt"
+              "ch": "Xe buýt",
+              "audio": "/audio/vocab/basu.mp3"
             }
           ],
           "answer": "vocab.chikatetsu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.shinkansen",
-              "ch": "しんかんせん"
+              "ch": "しんかんせん",
+              "audio": "/audio/vocab/shinkansen.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "バス"
+              "ch": "バス",
+              "audio": "/audio/vocab/basu.mp3"
             },
             {
               "code": "vocab.ootobai",
-              "ch": "オートバイ"
+              "ch": "オートバイ",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "ふね"
+              "ch": "ふね",
+              "audio": "/audio/vocab/fune.mp3"
             }
           ],
           "answer": "vocab.fune",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kuruma",
-              "ch": "Ô tô"
+              "ch": "Ô tô",
+              "audio": "/audio/vocab/kuruma.mp3"
             },
             {
               "code": "vocab.ootobai",
-              "ch": "Xe máy, mô tô"
+              "ch": "Xe máy, mô tô",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "Tàu điện"
+              "ch": "Tàu điện",
+              "audio": "/audio/vocab/densha.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "Tàu thuyền"
+              "ch": "Tàu thuyền",
+              "audio": "/audio/vocab/fune.mp3"
             }
           ],
           "answer": "vocab.densha",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.ootobai",
-              "ch": "ootobai"
+              "ch": "ootobai",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.fune",
-              "ch": "fune"
+              "ch": "fune",
+              "audio": "/audio/vocab/fune.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "chikatetsu"
+              "ch": "chikatetsu",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.shinkansen",
-              "ch": "shinkansen"
+              "ch": "shinkansen",
+              "audio": "/audio/vocab/shinkansen.mp3"
             }
           ],
           "answer": "vocab.ootobai",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.chikatetsu",
-              "ch": "ちかてつ"
+              "ch": "ちかてつ",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "でんしゃ"
+              "ch": "でんしゃ",
+              "audio": "/audio/vocab/densha.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "バス"
+              "ch": "バス",
+              "audio": "/audio/vocab/basu.mp3"
             },
             {
               "code": "vocab.shinkansen",
-              "ch": "しんかんせん"
+              "ch": "しんかんせん",
+              "audio": "/audio/vocab/shinkansen.mp3"
             }
           ],
           "answer": "vocab.basu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.chikatetsu",
-              "ch": "ちかてつ"
+              "ch": "ちかてつ",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             },
             {
               "code": "vocab.densha",
-              "ch": "でんしゃ"
+              "ch": "でんしゃ",
+              "audio": "/audio/vocab/densha.mp3"
             },
             {
               "code": "vocab.jitensha",
-              "ch": "じてんしゃ"
+              "ch": "じてんしゃ",
+              "audio": "/audio/vocab/jitensha.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "バス"
+              "ch": "バス",
+              "audio": "/audio/vocab/basu.mp3"
             }
           ],
           "answer": "vocab.jitensha",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kuruma",
-              "ch": "Ô tô"
+              "ch": "Ô tô",
+              "audio": "/audio/vocab/kuruma.mp3"
             },
             {
               "code": "vocab.basu",
-              "ch": "Xe buýt"
+              "ch": "Xe buýt",
+              "audio": "/audio/vocab/basu.mp3"
             },
             {
               "code": "vocab.ootobai",
-              "ch": "Xe máy, mô tô"
+              "ch": "Xe máy, mô tô",
+              "audio": "/audio/vocab/ootobai.mp3"
             },
             {
               "code": "vocab.chikatetsu",
-              "ch": "Tàu điện ngầm"
+              "ch": "Tàu điện ngầm",
+              "audio": "/audio/vocab/chikatetsu.mp3"
             }
           ],
           "answer": "vocab.ootobai",

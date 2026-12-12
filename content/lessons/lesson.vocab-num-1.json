@@ -16,42 +16,48 @@
           "ch": "ぜろ",
           "romaji": "zero",
           "hint": "Số 0",
-          "example": "ゼロから はじめましょう。 (Hãy bắt đầu từ số không.)"
+          "example": "ゼロから はじめましょう。 (Hãy bắt đầu từ số không.)",
+          "audio": "/audio/vocab/zero.mp3"
         },
         {
           "code": "vocab.ichi",
           "ch": "いち",
           "romaji": "ichi",
           "hint": "Số 1",
-          "example": "いち、に、さん！ (Một, hai, ba!)"
+          "example": "いち、に、さん！ (Một, hai, ba!)",
+          "audio": "/audio/vocab/ichi.mp3"
         },
         {
           "code": "vocab.ni",
           "ch": "に",
           "romaji": "ni",
           "hint": "Số 2",
-          "example": "にまい ください。 (Cho tôi hai tờ.)"
+          "example": "にまい ください。 (Cho tôi hai tờ.)",
+          "audio": "/audio/vocab/ni.mp3"
         },
         {
           "code": "vocab.san",
           "ch": "さん",
           "romaji": "san",
           "hint": "Số 3",
-          "example": "さんにんです。 (Ba người.)"
+          "example": "さんにんです。 (Ba người.)",
+          "audio": "/audio/vocab/san.mp3"
         },
         {
           "code": "vocab.yon",
           "ch": "よん",
           "romaji": "yon",
           "hint": "Số 4",
-          "example": "よんさいです。 (Bốn tuổi.)"
+          "example": "よんさいです。 (Bốn tuổi.)",
+          "audio": "/audio/vocab/yon.mp3"
         },
         {
           "code": "vocab.go",
           "ch": "ご",
           "romaji": "go",
           "hint": "Số 5",
-          "example": "ごがつです。 (Tháng năm.)"
+          "example": "ごがつです。 (Tháng năm.)",
+          "audio": "/audio/vocab/go.mp3"
         }
       ]
     },
@@ -66,19 +72,23 @@
           "options": [
             {
               "code": "vocab.zero",
-              "ch": "zero"
+              "ch": "zero",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.ichi",
-              "ch": "ichi"
+              "ch": "ichi",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "yon"
+              "ch": "yon",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.san",
-              "ch": "san"
+              "ch": "san",
+              "audio": "/audio/vocab/san.mp3"
             }
           ],
           "answer": "vocab.yon",
@@ -91,19 +101,23 @@
           "options": [
             {
               "code": "vocab.ni",
-              "ch": "ni"
+              "ch": "ni",
+              "audio": "/audio/vocab/ni.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "yon"
+              "ch": "yon",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "go"
+              "ch": "go",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "zero"
+              "ch": "zero",
+              "audio": "/audio/vocab/zero.mp3"
             }
           ],
           "answer": "vocab.ni",
@@ -116,19 +130,23 @@
           "options": [
             {
               "code": "vocab.zero",
-              "ch": "ぜろ"
+              "ch": "ぜろ",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.ichi",
-              "ch": "いち"
+              "ch": "いち",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "ご"
+              "ch": "ご",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.san",
-              "ch": "さん"
+              "ch": "さん",
+              "audio": "/audio/vocab/san.mp3"
             }
           ],
           "answer": "vocab.go",
@@ -141,19 +159,23 @@
           "options": [
             {
               "code": "vocab.ni",
-              "ch": "に"
+              "ch": "に",
+              "audio": "/audio/vocab/ni.mp3"
             },
             {
               "code": "vocab.san",
-              "ch": "さん"
+              "ch": "さん",
+              "audio": "/audio/vocab/san.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "よん"
+              "ch": "よん",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "ご"
+              "ch": "ご",
+              "audio": "/audio/vocab/go.mp3"
             }
           ],
           "answer": "vocab.san",
@@ -166,19 +188,23 @@
           "options": [
             {
               "code": "vocab.san",
-              "ch": "Số 3"
+              "ch": "Số 3",
+              "audio": "/audio/vocab/san.mp3"
             },
             {
               "code": "vocab.ichi",
-              "ch": "Số 1"
+              "ch": "Số 1",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "Số 4"
+              "ch": "Số 4",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "Số 0"
+              "ch": "Số 0",
+              "audio": "/audio/vocab/zero.mp3"
             }
           ],
           "answer": "vocab.yon",
@@ -191,19 +217,23 @@
           "options": [
             {
               "code": "vocab.zero",
-              "ch": "zero"
+              "ch": "zero",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.san",
-              "ch": "san"
+              "ch": "san",
+              "audio": "/audio/vocab/san.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "yon"
+              "ch": "yon",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.ichi",
-              "ch": "ichi"
+              "ch": "ichi",
+              "audio": "/audio/vocab/ichi.mp3"
             }
           ],
           "answer": "vocab.zero",
@@ -216,19 +246,23 @@
           "options": [
             {
               "code": "vocab.san",
-              "ch": "Số 3"
+              "ch": "Số 3",
+              "audio": "/audio/vocab/san.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "Số 5"
+              "ch": "Số 5",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "Số 0"
+              "ch": "Số 0",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.ni",
-              "ch": "Số 2"
+              "ch": "Số 2",
+              "audio": "/audio/vocab/ni.mp3"
             }
           ],
           "answer": "vocab.ni",
@@ -241,19 +275,23 @@
           "options": [
             {
               "code": "vocab.ichi",
-              "ch": "いち"
+              "ch": "いち",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "よん"
+              "ch": "よん",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "ご"
+              "ch": "ご",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "ぜろ"
+              "ch": "ぜろ",
+              "audio": "/audio/vocab/zero.mp3"
             }
           ],
           "answer": "vocab.ichi",
@@ -266,19 +304,23 @@
           "options": [
             {
               "code": "vocab.ichi",
-              "ch": "Số 1"
+              "ch": "Số 1",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "Số 0"
+              "ch": "Số 0",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.yon",
-              "ch": "Số 4"
+              "ch": "Số 4",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.ni",
-              "ch": "Số 2"
+              "ch": "Số 2",
+              "audio": "/audio/vocab/ni.mp3"
             }
           ],
           "answer": "vocab.zero",

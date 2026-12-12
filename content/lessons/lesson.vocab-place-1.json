@@ -16,56 +16,64 @@
           "ch": "いえ",
           "romaji": "ie",
           "hint": "Nhà",
-          "example": "いえに かえります。 (Tôi về nhà.)"
+          "example": "いえに かえります。 (Tôi về nhà.)",
+          "audio": "/audio/vocab/ie.mp3"
         },
         {
           "code": "vocab.kaisha",
           "ch": "かいしゃ",
           "romaji": "kaisha",
           "hint": "Công ty",
-          "example": "かいしゃは えきの ちかくです。 (Công ty ở gần ga.)"
+          "example": "かいしゃは えきの ちかくです。 (Công ty ở gần ga.)",
+          "audio": "/audio/vocab/kaisha.mp3"
         },
         {
           "code": "vocab.eki",
           "ch": "えき",
           "romaji": "eki",
           "hint": "Nhà ga",
-          "example": "えきで ともだちに あいます。 (Tôi gặp bạn ở ga.)"
+          "example": "えきで ともだちに あいます。 (Tôi gặp bạn ở ga.)",
+          "audio": "/audio/vocab/eki.mp3"
         },
         {
           "code": "vocab.ginkou",
           "ch": "ぎんこう",
           "romaji": "ginkou",
           "hint": "Ngân hàng",
-          "example": "ぎんこうは どこですか。 (Ngân hàng ở đâu?)"
+          "example": "ぎんこうは どこですか。 (Ngân hàng ở đâu?)",
+          "audio": "/audio/vocab/ginkou.mp3"
         },
         {
           "code": "vocab.byouin",
           "ch": "びょういん",
           "romaji": "byouin",
           "hint": "Bệnh viện",
-          "example": "びょういんに いきます。 (Tôi đến bệnh viện.)"
+          "example": "びょういんに いきます。 (Tôi đến bệnh viện.)",
+          "audio": "/audio/vocab/byouin.mp3"
         },
         {
           "code": "vocab.mise",
           "ch": "みせ",
           "romaji": "mise",
           "hint": "Cửa hàng",
-          "example": "あの みせは やすいです。 (Cửa hàng kia rẻ.)"
+          "example": "あの みせは やすいです。 (Cửa hàng kia rẻ.)",
+          "audio": "/audio/vocab/mise.mp3"
         },
         {
           "code": "vocab.hoteru",
           "ch": "ホテル",
           "romaji": "hoteru",
           "hint": "Khách sạn",
-          "example": "ホテルは えきの そばです。 (Khách sạn ở cạnh ga.)"
+          "example": "ホテルは えきの そばです。 (Khách sạn ở cạnh ga.)",
+          "audio": "/audio/vocab/hoteru.mp3"
         },
         {
           "code": "vocab.toire",
           "ch": "トイレ",
           "romaji": "toire",
           "hint": "Nhà vệ sinh",
-          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)",
+          "audio": "/audio/vocab/toire.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.eki",
-              "ch": "eki"
+              "ch": "eki",
+              "audio": "/audio/vocab/eki.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "ginkou"
+              "ch": "ginkou",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "toire"
+              "ch": "toire",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.hoteru",
-              "ch": "hoteru"
+              "ch": "hoteru",
+              "audio": "/audio/vocab/hoteru.mp3"
             }
           ],
           "answer": "vocab.eki",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.toire",
-              "ch": "toire"
+              "ch": "toire",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.eki",
-              "ch": "eki"
+              "ch": "eki",
+              "audio": "/audio/vocab/eki.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "ginkou"
+              "ch": "ginkou",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "ie"
+              "ch": "ie",
+              "audio": "/audio/vocab/ie.mp3"
             }
           ],
           "answer": "vocab.ie",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.ginkou",
-              "ch": "ぎんこう"
+              "ch": "ぎんこう",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "トイレ"
+              "ch": "トイレ",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "いえ"
+              "ch": "いえ",
+              "audio": "/audio/vocab/ie.mp3"
             },
             {
               "code": "vocab.kaisha",
-              "ch": "かいしゃ"
+              "ch": "かいしゃ",
+              "audio": "/audio/vocab/kaisha.mp3"
             }
           ],
           "answer": "vocab.toire",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ginkou",
-              "ch": "ぎんこう"
+              "ch": "ぎんこう",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "トイレ"
+              "ch": "トイレ",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.mise",
-              "ch": "みせ"
+              "ch": "みせ",
+              "audio": "/audio/vocab/mise.mp3"
             },
             {
               "code": "vocab.byouin",
-              "ch": "びょういん"
+              "ch": "びょういん",
+              "audio": "/audio/vocab/byouin.mp3"
             }
           ],
           "answer": "vocab.ginkou",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kaisha",
-              "ch": "Công ty"
+              "ch": "Công ty",
+              "audio": "/audio/vocab/kaisha.mp3"
             },
             {
               "code": "vocab.mise",
-              "ch": "Cửa hàng"
+              "ch": "Cửa hàng",
+              "audio": "/audio/vocab/mise.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "Nhà"
+              "ch": "Nhà",
+              "audio": "/audio/vocab/ie.mp3"
             },
             {
               "code": "vocab.hoteru",
-              "ch": "Khách sạn"
+              "ch": "Khách sạn",
+              "audio": "/audio/vocab/hoteru.mp3"
             }
           ],
           "answer": "vocab.hoteru",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.ginkou",
-              "ch": "Ngân hàng"
+              "ch": "Ngân hàng",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "Nhà"
+              "ch": "Nhà",
+              "audio": "/audio/vocab/ie.mp3"
             },
             {
               "code": "vocab.eki",
-              "ch": "Nhà ga"
+              "ch": "Nhà ga",
+              "audio": "/audio/vocab/eki.mp3"
             },
             {
               "code": "vocab.byouin",
-              "ch": "Bệnh viện"
+              "ch": "Bệnh viện",
+              "audio": "/audio/vocab/byouin.mp3"
             }
           ],
           "answer": "vocab.byouin",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.hoteru",
-              "ch": "hoteru"
+              "ch": "hoteru",
+              "audio": "/audio/vocab/hoteru.mp3"
             },
             {
               "code": "vocab.byouin",
-              "ch": "byouin"
+              "ch": "byouin",
+              "audio": "/audio/vocab/byouin.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "toire"
+              "ch": "toire",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "ie"
+              "ch": "ie",
+              "audio": "/audio/vocab/ie.mp3"
             }
           ],
           "answer": "vocab.hoteru",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.toire",
-              "ch": "トイレ"
+              "ch": "トイレ",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "ぎんこう"
+              "ch": "ぎんこう",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.kaisha",
-              "ch": "かいしゃ"
+              "ch": "かいしゃ",
+              "audio": "/audio/vocab/kaisha.mp3"
             },
             {
               "code": "vocab.mise",
-              "ch": "みせ"
+              "ch": "みせ",
+              "audio": "/audio/vocab/mise.mp3"
             }
           ],
           "answer": "vocab.mise",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kaisha",
-              "ch": "Công ty"
+              "ch": "Công ty",
+              "audio": "/audio/vocab/kaisha.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "Nhà vệ sinh"
+              "ch": "Nhà vệ sinh",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "Ngân hàng"
+              "ch": "Ngân hàng",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.ie",
-              "ch": "Nhà"
+              "ch": "Nhà",
+              "audio": "/audio/vocab/ie.mp3"
             }
           ],
           "answer": "vocab.ie",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.eki",
-              "ch": "Nhà ga"
+              "ch": "Nhà ga",
+              "audio": "/audio/vocab/eki.mp3"
             },
             {
               "code": "vocab.toire",
-              "ch": "Nhà vệ sinh"
+              "ch": "Nhà vệ sinh",
+              "audio": "/audio/vocab/toire.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "Ngân hàng"
+              "ch": "Ngân hàng",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.mise",
-              "ch": "Cửa hàng"
+              "ch": "Cửa hàng",
+              "audio": "/audio/vocab/mise.mp3"
             }
           ],
           "answer": "vocab.eki",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.eki",
-              "ch": "えき"
+              "ch": "えき",
+              "audio": "/audio/vocab/eki.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "ぎんこう"
+              "ch": "ぎんこう",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.byouin",
-              "ch": "びょういん"
+              "ch": "びょういん",
+              "audio": "/audio/vocab/byouin.mp3"
             },
             {
               "code": "vocab.kaisha",
-              "ch": "かいしゃ"
+              "ch": "かいしゃ",
+              "audio": "/audio/vocab/kaisha.mp3"
             }
           ],
           "answer": "vocab.kaisha",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.mise",
-              "ch": "mise"
+              "ch": "mise",
+              "audio": "/audio/vocab/mise.mp3"
             },
             {
               "code": "vocab.byouin",
-              "ch": "byouin"
+              "ch": "byouin",
+              "audio": "/audio/vocab/byouin.mp3"
             },
             {
               "code": "vocab.ginkou",
-              "ch": "ginkou"
+              "ch": "ginkou",
+              "audio": "/audio/vocab/ginkou.mp3"
             },
             {
               "code": "vocab.eki",
-              "ch": "eki"
+              "ch": "eki",
+              "audio": "/audio/vocab/eki.mp3"
             }
           ],
           "answer": "vocab.byouin",

@@ -16,56 +16,64 @@
           "ch": "あか",
           "romaji": "aka",
           "hint": "Màu đỏ",
-          "example": "あかい りんごです。 (Quả táo đỏ.)"
+          "example": "あかい りんごです。 (Quả táo đỏ.)",
+          "audio": "/audio/vocab/aka.mp3"
         },
         {
           "code": "vocab.ao",
           "ch": "あお",
           "romaji": "ao",
           "hint": "Màu xanh dương",
-          "example": "そらは あおいです。 (Bầu trời xanh.)"
+          "example": "そらは あおいです。 (Bầu trời xanh.)",
+          "audio": "/audio/vocab/ao.mp3"
         },
         {
           "code": "vocab.shiro",
           "ch": "しろ",
           "romaji": "shiro",
           "hint": "Màu trắng",
-          "example": "しろい くるまです。 (Chiếc ô tô trắng.)"
+          "example": "しろい くるまです。 (Chiếc ô tô trắng.)",
+          "audio": "/audio/vocab/shiro.mp3"
         },
         {
           "code": "vocab.kuro",
           "ch": "くろ",
           "romaji": "kuro",
           "hint": "Màu đen",
-          "example": "くろい くつを かいます。 (Tôi mua đôi giày đen.)"
+          "example": "くろい くつを かいます。 (Tôi mua đôi giày đen.)",
+          "audio": "/audio/vocab/kuro.mp3"
         },
         {
           "code": "vocab.kiiro",
           "ch": "きいろ",
           "romaji": "kiiro",
           "hint": "Màu vàng",
-          "example": "きいろい バナナです。 (Quả chuối vàng.)"
+          "example": "きいろい バナナです。 (Quả chuối vàng.)",
+          "audio": "/audio/vocab/kiiro.mp3"
         },
         {
           "code": "vocab.midori",
           "ch": "みどり",
           "romaji": "midori",
           "hint": "Màu xanh lá",
-          "example": "みどりの はっぱです。 (Chiếc lá xanh.)"
+          "example": "みどりの はっぱです。 (Chiếc lá xanh.)",
+          "audio": "/audio/vocab/midori.mp3"
         },
         {
           "code": "vocab.chairo",
           "ch": "ちゃいろ",
           "romaji": "chairo",
           "hint": "Màu nâu",
-          "example": "ちゃいろの かばんです。 (Chiếc cặp màu nâu.)"
+          "example": "ちゃいろの かばんです。 (Chiếc cặp màu nâu.)",
+          "audio": "/audio/vocab/chairo.mp3"
         },
         {
           "code": "vocab.pinku",
           "ch": "ピンク",
           "romaji": "pinku",
           "hint": "Màu hồng",
-          "example": "ピンクの かさです。 (Chiếc ô màu hồng.)"
+          "example": "ピンクの かさです。 (Chiếc ô màu hồng.)",
+          "audio": "/audio/vocab/pinku.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.chairo",
-              "ch": "ちゃいろ"
+              "ch": "ちゃいろ",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "くろ"
+              "ch": "くろ",
+              "audio": "/audio/vocab/kuro.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "あか"
+              "ch": "あか",
+              "audio": "/audio/vocab/aka.mp3"
             },
             {
               "code": "vocab.pinku",
-              "ch": "ピンク"
+              "ch": "ピンク",
+              "audio": "/audio/vocab/pinku.mp3"
             }
           ],
           "answer": "vocab.kuro",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.pinku",
-              "ch": "Màu hồng"
+              "ch": "Màu hồng",
+              "audio": "/audio/vocab/pinku.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "Màu đen"
+              "ch": "Màu đen",
+              "audio": "/audio/vocab/kuro.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "Màu nâu"
+              "ch": "Màu nâu",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "Màu đỏ"
+              "ch": "Màu đỏ",
+              "audio": "/audio/vocab/aka.mp3"
             }
           ],
           "answer": "vocab.chairo",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.kiiro",
-              "ch": "きいろ"
+              "ch": "きいろ",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "ちゃいろ"
+              "ch": "ちゃいろ",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.midori",
-              "ch": "みどり"
+              "ch": "みどり",
+              "audio": "/audio/vocab/midori.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "くろ"
+              "ch": "くろ",
+              "audio": "/audio/vocab/kuro.mp3"
             }
           ],
           "answer": "vocab.midori",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ao",
-              "ch": "あお"
+              "ch": "あお",
+              "audio": "/audio/vocab/ao.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "きいろ"
+              "ch": "きいろ",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.pinku",
-              "ch": "ピンク"
+              "ch": "ピンク",
+              "audio": "/audio/vocab/pinku.mp3"
             },
             {
               "code": "vocab.shiro",
-              "ch": "しろ"
+              "ch": "しろ",
+              "audio": "/audio/vocab/shiro.mp3"
             }
           ],
           "answer": "vocab.pinku",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.midori",
-              "ch": "Màu xanh lá"
+              "ch": "Màu xanh lá",
+              "audio": "/audio/vocab/midori.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "Màu nâu"
+              "ch": "Màu nâu",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.shiro",
-              "ch": "Màu trắng"
+              "ch": "Màu trắng",
+              "audio": "/audio/vocab/shiro.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "Màu đen"
+              "ch": "Màu đen",
+              "audio": "/audio/vocab/kuro.mp3"
             }
           ],
           "answer": "vocab.shiro",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.shiro",
-              "ch": "Màu trắng"
+              "ch": "Màu trắng",
+              "audio": "/audio/vocab/shiro.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "Màu vàng"
+              "ch": "Màu vàng",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "Màu đỏ"
+              "ch": "Màu đỏ",
+              "audio": "/audio/vocab/aka.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "Màu nâu"
+              "ch": "Màu nâu",
+              "audio": "/audio/vocab/chairo.mp3"
             }
           ],
           "answer": "vocab.aka",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kuro",
-              "ch": "kuro"
+              "ch": "kuro",
+              "audio": "/audio/vocab/kuro.mp3"
             },
             {
               "code": "vocab.shiro",
-              "ch": "shiro"
+              "ch": "shiro",
+              "audio": "/audio/vocab/shiro.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "aka"
+              "ch": "aka",
+              "audio": "/audio/vocab/aka.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "kiiro"
+              "ch": "kiiro",
+              "audio": "/audio/vocab/kiiro.mp3"
             }
           ],
           "answer": "vocab.shiro",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.midori",
-              "ch": "midori"
+              "ch": "midori",
+              "audio": "/audio/vocab/midori.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "kuro"
+              "ch": "kuro",
+              "audio": "/audio/vocab/kuro.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "kiiro"
+              "ch": "kiiro",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "aka"
+              "ch": "aka",
+              "audio": "/audio/vocab/aka.mp3"
             }
           ],
           "answer": "vocab.aka",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.chairo",
-              "ch": "Màu nâu"
+              "ch": "Màu nâu",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.shiro",
-              "ch": "Màu trắng"
+              "ch": "Màu trắng",
+              "audio": "/audio/vocab/shiro.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "Màu vàng"
+              "ch": "Màu vàng",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.midori",
-              "ch": "Màu xanh lá"
+              "ch": "Màu xanh lá",
+              "audio": "/audio/vocab/midori.mp3"
             }
           ],
           "answer": "vocab.kiiro",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.ao",
-              "ch": "あお"
+              "ch": "あお",
+              "audio": "/audio/vocab/ao.mp3"
             },
             {
               "code": "vocab.pinku",
-              "ch": "ピンク"
+              "ch": "ピンク",
+              "audio": "/audio/vocab/pinku.mp3"
             },
             {
               "code": "vocab.midori",
-              "ch": "みどり"
+              "ch": "みどり",
+              "audio": "/audio/vocab/midori.mp3"
             },
             {
               "code": "vocab.aka",
-              "ch": "あか"
+              "ch": "あか",
+              "audio": "/audio/vocab/aka.mp3"
             }
           ],
           "answer": "vocab.ao",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.shiro",
-              "ch": "shiro"
+              "ch": "shiro",
+              "audio": "/audio/vocab/shiro.mp3"
             },
             {
               "code": "vocab.pinku",
-              "ch": "pinku"
+              "ch": "pinku",
+              "audio": "/audio/vocab/pinku.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "chairo"
+              "ch": "chairo",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.ao",
-              "ch": "ao"
+              "ch": "ao",
+              "audio": "/audio/vocab/ao.mp3"
             }
           ],
           "answer": "vocab.chairo",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.pinku",
-              "ch": "pinku"
+              "ch": "pinku",
+              "audio": "/audio/vocab/pinku.mp3"
             },
             {
               "code": "vocab.chairo",
-              "ch": "chairo"
+              "ch": "chairo",
+              "audio": "/audio/vocab/chairo.mp3"
             },
             {
               "code": "vocab.kiiro",
-              "ch": "kiiro"
+              "ch": "kiiro",
+              "audio": "/audio/vocab/kiiro.mp3"
             },
             {
               "code": "vocab.kuro",
-              "ch": "kuro"
+              "ch": "kuro",
+              "audio": "/audio/vocab/kuro.mp3"
             }
           ],
           "answer": "vocab.kiiro",

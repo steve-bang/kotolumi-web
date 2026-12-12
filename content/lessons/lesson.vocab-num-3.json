@@ -16,63 +16,72 @@
           "ch": "じゅういち",
           "romaji": "juuichi",
           "hint": "Số 11",
-          "example": "じゅういちじです。 (Mười một giờ.)"
+          "example": "じゅういちじです。 (Mười một giờ.)",
+          "audio": "/audio/vocab/juuichi.mp3"
         },
         {
           "code": "vocab.juuni",
           "ch": "じゅうに",
           "romaji": "juuni",
           "hint": "Số 12",
-          "example": "じゅうにがつです。 (Tháng mười hai.)"
+          "example": "じゅうにがつです。 (Tháng mười hai.)",
+          "audio": "/audio/vocab/juuni.mp3"
         },
         {
           "code": "vocab.nijuu",
           "ch": "にじゅう",
           "romaji": "nijuu",
           "hint": "Số 20",
-          "example": "にじゅうにん います。 (Có hai mươi người.)"
+          "example": "にじゅうにん います。 (Có hai mươi người.)",
+          "audio": "/audio/vocab/nijuu.mp3"
         },
         {
           "code": "vocab.sanjuu",
           "ch": "さんじゅう",
           "romaji": "sanjuu",
           "hint": "Số 30",
-          "example": "さんじゅうえんです。 (Ba mươi yên.)"
+          "example": "さんじゅうえんです。 (Ba mươi yên.)",
+          "audio": "/audio/vocab/sanjuu.mp3"
         },
         {
           "code": "vocab.gojuu",
           "ch": "ごじゅう",
           "romaji": "gojuu",
           "hint": "Số 50",
-          "example": "ごじゅうえんです。 (Năm mươi yên.)"
+          "example": "ごじゅうえんです。 (Năm mươi yên.)",
+          "audio": "/audio/vocab/gojuu.mp3"
         },
         {
           "code": "vocab.kyuujuukyuu",
           "ch": "きゅうじゅうきゅう",
           "romaji": "kyuujuukyuu",
           "hint": "Số 99",
-          "example": "きゅうじゅうきゅうえんです。 (Chín mươi chín yên.)"
+          "example": "きゅうじゅうきゅうえんです。 (Chín mươi chín yên.)",
+          "audio": "/audio/vocab/kyuujuukyuu.mp3"
         },
         {
           "code": "vocab.sanbyaku",
           "ch": "さんびゃく",
           "romaji": "sanbyaku",
           "hint": "Số 300",
-          "example": "さんびゃくえんです。 (Ba trăm yên.)"
+          "example": "さんびゃくえんです。 (Ba trăm yên.)",
+          "audio": "/audio/vocab/sanbyaku.mp3"
         },
         {
           "code": "vocab.roppyaku",
           "ch": "ろっぴゃく",
           "romaji": "roppyaku",
           "hint": "Số 600",
-          "example": "ろっぴゃくえんです。 (Sáu trăm yên.)"
+          "example": "ろっぴゃくえんです。 (Sáu trăm yên.)",
+          "audio": "/audio/vocab/roppyaku.mp3"
         },
         {
           "code": "vocab.happyaku",
           "ch": "はっぴゃく",
           "romaji": "happyaku",
           "hint": "Số 800",
-          "example": "はっぴゃくえんです。 (Tám trăm yên.)"
+          "example": "はっぴゃくえんです。 (Tám trăm yên.)",
+          "audio": "/audio/vocab/happyaku.mp3"
         }
       ]
     },
@@ -87,19 +96,23 @@
           "options": [
             {
               "code": "vocab.happyaku",
-              "ch": "Số 800"
+              "ch": "Số 800",
+              "audio": "/audio/vocab/happyaku.mp3"
             },
             {
               "code": "vocab.juuichi",
-              "ch": "Số 11"
+              "ch": "Số 11",
+              "audio": "/audio/vocab/juuichi.mp3"
             },
             {
               "code": "vocab.sanjuu",
-              "ch": "Số 30"
+              "ch": "Số 30",
+              "audio": "/audio/vocab/sanjuu.mp3"
             },
             {
               "code": "vocab.sanbyaku",
-              "ch": "Số 300"
+              "ch": "Số 300",
+              "audio": "/audio/vocab/sanbyaku.mp3"
             }
           ],
           "answer": "vocab.juuichi",
@@ -112,19 +125,23 @@
           "options": [
             {
               "code": "vocab.kyuujuukyuu",
-              "ch": "きゅうじゅうきゅう"
+              "ch": "きゅうじゅうきゅう",
+              "audio": "/audio/vocab/kyuujuukyuu.mp3"
             },
             {
               "code": "vocab.juuichi",
-              "ch": "じゅういち"
+              "ch": "じゅういち",
+              "audio": "/audio/vocab/juuichi.mp3"
             },
             {
               "code": "vocab.roppyaku",
-              "ch": "ろっぴゃく"
+              "ch": "ろっぴゃく",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.juuni",
-              "ch": "じゅうに"
+              "ch": "じゅうに",
+              "audio": "/audio/vocab/juuni.mp3"
             }
           ],
           "answer": "vocab.kyuujuukyuu",
@@ -137,19 +154,23 @@
           "options": [
             {
               "code": "vocab.juuichi",
-              "ch": "Số 11"
+              "ch": "Số 11",
+              "audio": "/audio/vocab/juuichi.mp3"
             },
             {
               "code": "vocab.roppyaku",
-              "ch": "Số 600"
+              "ch": "Số 600",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "Số 50"
+              "ch": "Số 50",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.happyaku",
-              "ch": "Số 800"
+              "ch": "Số 800",
+              "audio": "/audio/vocab/happyaku.mp3"
             }
           ],
           "answer": "vocab.happyaku",
@@ -162,19 +183,23 @@
           "options": [
             {
               "code": "vocab.nijuu",
-              "ch": "にじゅう"
+              "ch": "にじゅう",
+              "audio": "/audio/vocab/nijuu.mp3"
             },
             {
               "code": "vocab.sanjuu",
-              "ch": "さんじゅう"
+              "ch": "さんじゅう",
+              "audio": "/audio/vocab/sanjuu.mp3"
             },
             {
               "code": "vocab.happyaku",
-              "ch": "はっぴゃく"
+              "ch": "はっぴゃく",
+              "audio": "/audio/vocab/happyaku.mp3"
             },
             {
               "code": "vocab.kyuujuukyuu",
-              "ch": "きゅうじゅうきゅう"
+              "ch": "きゅうじゅうきゅう",
+              "audio": "/audio/vocab/kyuujuukyuu.mp3"
             }
           ],
           "answer": "vocab.sanjuu",
@@ -187,19 +212,23 @@
           "options": [
             {
               "code": "vocab.nijuu",
-              "ch": "にじゅう"
+              "ch": "にじゅう",
+              "audio": "/audio/vocab/nijuu.mp3"
             },
             {
               "code": "vocab.juuni",
-              "ch": "じゅうに"
+              "ch": "じゅうに",
+              "audio": "/audio/vocab/juuni.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "ごじゅう"
+              "ch": "ごじゅう",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.juuichi",
-              "ch": "じゅういち"
+              "ch": "じゅういち",
+              "audio": "/audio/vocab/juuichi.mp3"
             }
           ],
           "answer": "vocab.juuni",
@@ -212,19 +241,23 @@
           "options": [
             {
               "code": "vocab.juuni",
-              "ch": "Số 12"
+              "ch": "Số 12",
+              "audio": "/audio/vocab/juuni.mp3"
             },
             {
               "code": "vocab.sanbyaku",
-              "ch": "Số 300"
+              "ch": "Số 300",
+              "audio": "/audio/vocab/sanbyaku.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "Số 50"
+              "ch": "Số 50",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.happyaku",
-              "ch": "Số 800"
+              "ch": "Số 800",
+              "audio": "/audio/vocab/happyaku.mp3"
             }
           ],
           "answer": "vocab.gojuu",
@@ -237,19 +270,23 @@
           "options": [
             {
               "code": "vocab.roppyaku",
-              "ch": "ろっぴゃく"
+              "ch": "ろっぴゃく",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.juuichi",
-              "ch": "じゅういち"
+              "ch": "じゅういち",
+              "audio": "/audio/vocab/juuichi.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "ごじゅう"
+              "ch": "ごじゅう",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.nijuu",
-              "ch": "にじゅう"
+              "ch": "にじゅう",
+              "audio": "/audio/vocab/nijuu.mp3"
             }
           ],
           "answer": "vocab.roppyaku",
@@ -262,19 +299,23 @@
           "options": [
             {
               "code": "vocab.happyaku",
-              "ch": "happyaku"
+              "ch": "happyaku",
+              "audio": "/audio/vocab/happyaku.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "gojuu"
+              "ch": "gojuu",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.nijuu",
-              "ch": "nijuu"
+              "ch": "nijuu",
+              "audio": "/audio/vocab/nijuu.mp3"
             },
             {
               "code": "vocab.juuni",
-              "ch": "juuni"
+              "ch": "juuni",
+              "audio": "/audio/vocab/juuni.mp3"
             }
           ],
           "answer": "vocab.gojuu",
@@ -287,19 +328,23 @@
           "options": [
             {
               "code": "vocab.sanbyaku",
-              "ch": "Số 300"
+              "ch": "Số 300",
+              "audio": "/audio/vocab/sanbyaku.mp3"
             },
             {
               "code": "vocab.happyaku",
-              "ch": "Số 800"
+              "ch": "Số 800",
+              "audio": "/audio/vocab/happyaku.mp3"
             },
             {
               "code": "vocab.nijuu",
-              "ch": "Số 20"
+              "ch": "Số 20",
+              "audio": "/audio/vocab/nijuu.mp3"
             },
             {
               "code": "vocab.sanjuu",
-              "ch": "Số 30"
+              "ch": "Số 30",
+              "audio": "/audio/vocab/sanjuu.mp3"
             }
           ],
           "answer": "vocab.sanbyaku",
@@ -312,19 +357,23 @@
           "options": [
             {
               "code": "vocab.nijuu",
-              "ch": "nijuu"
+              "ch": "nijuu",
+              "audio": "/audio/vocab/nijuu.mp3"
             },
             {
               "code": "vocab.juuichi",
-              "ch": "juuichi"
+              "ch": "juuichi",
+              "audio": "/audio/vocab/juuichi.mp3"
             },
             {
               "code": "vocab.roppyaku",
-              "ch": "roppyaku"
+              "ch": "roppyaku",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.kyuujuukyuu",
-              "ch": "kyuujuukyuu"
+              "ch": "kyuujuukyuu",
+              "audio": "/audio/vocab/kyuujuukyuu.mp3"
             }
           ],
           "answer": "vocab.juuichi",
@@ -337,19 +386,23 @@
           "options": [
             {
               "code": "vocab.roppyaku",
-              "ch": "Số 600"
+              "ch": "Số 600",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.happyaku",
-              "ch": "Số 800"
+              "ch": "Số 800",
+              "audio": "/audio/vocab/happyaku.mp3"
             },
             {
               "code": "vocab.gojuu",
-              "ch": "Số 50"
+              "ch": "Số 50",
+              "audio": "/audio/vocab/gojuu.mp3"
             },
             {
               "code": "vocab.nijuu",
-              "ch": "Số 20"
+              "ch": "Số 20",
+              "audio": "/audio/vocab/nijuu.mp3"
             }
           ],
           "answer": "vocab.nijuu",
@@ -362,19 +415,23 @@
           "options": [
             {
               "code": "vocab.roppyaku",
-              "ch": "roppyaku"
+              "ch": "roppyaku",
+              "audio": "/audio/vocab/roppyaku.mp3"
             },
             {
               "code": "vocab.sanjuu",
-              "ch": "sanjuu"
+              "ch": "sanjuu",
+              "audio": "/audio/vocab/sanjuu.mp3"
             },
             {
               "code": "vocab.kyuujuukyuu",
-              "ch": "kyuujuukyuu"
+              "ch": "kyuujuukyuu",
+              "audio": "/audio/vocab/kyuujuukyuu.mp3"
             },
             {
               "code": "vocab.nijuu",
-              "ch": "nijuu"
+              "ch": "nijuu",
+              "audio": "/audio/vocab/nijuu.mp3"
             }
           ],
           "answer": "vocab.nijuu",

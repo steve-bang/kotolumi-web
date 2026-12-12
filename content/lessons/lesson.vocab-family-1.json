@@ -16,56 +16,64 @@
           "ch": "ちち",
           "romaji": "chichi",
           "hint": "Bố (của mình)",
-          "example": "ちちは かいしゃいんです。 (Bố tôi là nhân viên công ty.)"
+          "example": "ちちは かいしゃいんです。 (Bố tôi là nhân viên công ty.)",
+          "audio": "/audio/vocab/chichi.mp3"
         },
         {
           "code": "vocab.haha",
           "ch": "はは",
           "romaji": "haha",
           "hint": "Mẹ (của mình)",
-          "example": "わたしの はは は せんせいです。 (Mẹ tôi là giáo viên.)"
+          "example": "わたしの はは は せんせいです。 (Mẹ tôi là giáo viên.)",
+          "audio": "/audio/vocab/haha.mp3"
         },
         {
           "code": "vocab.ani",
           "ch": "あに",
           "romaji": "ani",
           "hint": "Anh trai (của mình)",
-          "example": "あには だいがくせいです。 (Anh trai tôi là sinh viên đại học.)"
+          "example": "あには だいがくせいです。 (Anh trai tôi là sinh viên đại học.)",
+          "audio": "/audio/vocab/ani.mp3"
         },
         {
           "code": "vocab.ane",
           "ch": "あね",
           "romaji": "ane",
           "hint": "Chị gái (của mình)",
-          "example": "あねは ぎんこうで はたらいて います。 (Chị tôi làm ở ngân hàng.)"
+          "example": "あねは ぎんこうで はたらいて います。 (Chị tôi làm ở ngân hàng.)",
+          "audio": "/audio/vocab/ane.mp3"
         },
         {
           "code": "vocab.otouto",
           "ch": "おとうと",
           "romaji": "otouto",
           "hint": "Em trai (của mình)",
-          "example": "おとうとは ごさいです。 (Em trai tôi năm tuổi.)"
+          "example": "おとうとは ごさいです。 (Em trai tôi năm tuổi.)",
+          "audio": "/audio/vocab/otouto.mp3"
         },
         {
           "code": "vocab.imouto",
           "ch": "いもうと",
           "romaji": "imouto",
           "hint": "Em gái (của mình)",
-          "example": "いもうとは サッカーが すきです。 (Em gái tôi thích bóng đá.)"
+          "example": "いもうとは サッカーが すきです。 (Em gái tôi thích bóng đá.)",
+          "audio": "/audio/vocab/imouto.mp3"
         },
         {
           "code": "vocab.kazoku",
           "ch": "かぞく",
           "romaji": "kazoku",
           "hint": "Gia đình",
-          "example": "かぞくは ごにんです。 (Gia đình tôi có năm người.)"
+          "example": "かぞくは ごにんです。 (Gia đình tôi có năm người.)",
+          "audio": "/audio/vocab/kazoku.mp3"
         },
         {
           "code": "vocab.ryoushin",
           "ch": "りょうしん",
           "romaji": "ryoushin",
           "hint": "Bố mẹ",
-          "example": "りょうしんは ベトナムに います。 (Bố mẹ tôi ở Việt Nam.)"
+          "example": "りょうしんは ベトナムに います。 (Bố mẹ tôi ở Việt Nam.)",
+          "audio": "/audio/vocab/ryoushin.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.haha",
-              "ch": "haha"
+              "ch": "haha",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "otouto"
+              "ch": "otouto",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "imouto"
+              "ch": "imouto",
+              "audio": "/audio/vocab/imouto.mp3"
             },
             {
               "code": "vocab.kazoku",
-              "ch": "kazoku"
+              "ch": "kazoku",
+              "audio": "/audio/vocab/kazoku.mp3"
             }
           ],
           "answer": "vocab.kazoku",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.haha",
-              "ch": "haha"
+              "ch": "haha",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "ryoushin"
+              "ch": "ryoushin",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.ani",
-              "ch": "ani"
+              "ch": "ani",
+              "audio": "/audio/vocab/ani.mp3"
             },
             {
               "code": "vocab.ane",
-              "ch": "ane"
+              "ch": "ane",
+              "audio": "/audio/vocab/ane.mp3"
             }
           ],
           "answer": "vocab.ani",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.haha",
-              "ch": "haha"
+              "ch": "haha",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.chichi",
-              "ch": "chichi"
+              "ch": "chichi",
+              "audio": "/audio/vocab/chichi.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "imouto"
+              "ch": "imouto",
+              "audio": "/audio/vocab/imouto.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "otouto"
+              "ch": "otouto",
+              "audio": "/audio/vocab/otouto.mp3"
             }
           ],
           "answer": "vocab.chichi",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kazoku",
-              "ch": "かぞく"
+              "ch": "かぞく",
+              "audio": "/audio/vocab/kazoku.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "りょうしん"
+              "ch": "りょうしん",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.haha",
-              "ch": "はは"
+              "ch": "はは",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.ane",
-              "ch": "あね"
+              "ch": "あね",
+              "audio": "/audio/vocab/ane.mp3"
             }
           ],
           "answer": "vocab.ane",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.haha",
-              "ch": "Mẹ (của mình)"
+              "ch": "Mẹ (của mình)",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.ane",
-              "ch": "Chị gái (của mình)"
+              "ch": "Chị gái (của mình)",
+              "audio": "/audio/vocab/ane.mp3"
             },
             {
               "code": "vocab.ani",
-              "ch": "Anh trai (của mình)"
+              "ch": "Anh trai (của mình)",
+              "audio": "/audio/vocab/ani.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "Bố mẹ"
+              "ch": "Bố mẹ",
+              "audio": "/audio/vocab/ryoushin.mp3"
             }
           ],
           "answer": "vocab.ani",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kazoku",
-              "ch": "Gia đình"
+              "ch": "Gia đình",
+              "audio": "/audio/vocab/kazoku.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "Em gái (của mình)"
+              "ch": "Em gái (của mình)",
+              "audio": "/audio/vocab/imouto.mp3"
             },
             {
               "code": "vocab.ani",
-              "ch": "Anh trai (của mình)"
+              "ch": "Anh trai (của mình)",
+              "audio": "/audio/vocab/ani.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "Em trai (của mình)"
+              "ch": "Em trai (của mình)",
+              "audio": "/audio/vocab/otouto.mp3"
             }
           ],
           "answer": "vocab.kazoku",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.chichi",
-              "ch": "ちち"
+              "ch": "ちち",
+              "audio": "/audio/vocab/chichi.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "りょうしん"
+              "ch": "りょうしん",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "おとうと"
+              "ch": "おとうと",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.haha",
-              "ch": "はは"
+              "ch": "はは",
+              "audio": "/audio/vocab/haha.mp3"
             }
           ],
           "answer": "vocab.ryoushin",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kazoku",
-              "ch": "Gia đình"
+              "ch": "Gia đình",
+              "audio": "/audio/vocab/kazoku.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "Em trai (của mình)"
+              "ch": "Em trai (của mình)",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.chichi",
-              "ch": "Bố (của mình)"
+              "ch": "Bố (của mình)",
+              "audio": "/audio/vocab/chichi.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "Em gái (của mình)"
+              "ch": "Em gái (của mình)",
+              "audio": "/audio/vocab/imouto.mp3"
             }
           ],
           "answer": "vocab.chichi",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.otouto",
-              "ch": "Em trai (của mình)"
+              "ch": "Em trai (của mình)",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.haha",
-              "ch": "Mẹ (của mình)"
+              "ch": "Mẹ (của mình)",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "Em gái (của mình)"
+              "ch": "Em gái (của mình)",
+              "audio": "/audio/vocab/imouto.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "Bố mẹ"
+              "ch": "Bố mẹ",
+              "audio": "/audio/vocab/ryoushin.mp3"
             }
           ],
           "answer": "vocab.otouto",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.ane",
-              "ch": "あね"
+              "ch": "あね",
+              "audio": "/audio/vocab/ane.mp3"
             },
             {
               "code": "vocab.haha",
-              "ch": "はは"
+              "ch": "はは",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "おとうと"
+              "ch": "おとうと",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.chichi",
-              "ch": "ちち"
+              "ch": "ちち",
+              "audio": "/audio/vocab/chichi.mp3"
             }
           ],
           "answer": "vocab.haha",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.ryoushin",
-              "ch": "ryoushin"
+              "ch": "ryoushin",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "otouto"
+              "ch": "otouto",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "imouto"
+              "ch": "imouto",
+              "audio": "/audio/vocab/imouto.mp3"
             },
             {
               "code": "vocab.ani",
-              "ch": "ani"
+              "ch": "ani",
+              "audio": "/audio/vocab/ani.mp3"
             }
           ],
           "answer": "vocab.otouto",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.haha",
-              "ch": "はは"
+              "ch": "はは",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.otouto",
-              "ch": "おとうと"
+              "ch": "おとうと",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "りょうしん"
+              "ch": "りょうしん",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.imouto",
-              "ch": "いもうと"
+              "ch": "いもうと",
+              "audio": "/audio/vocab/imouto.mp3"
             }
           ],
           "answer": "vocab.imouto",

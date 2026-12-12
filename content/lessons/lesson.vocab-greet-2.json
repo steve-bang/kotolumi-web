@@ -16,56 +16,64 @@
           "ch": "はい",
           "romaji": "hai",
           "hint": "Vâng, dạ",
-          "example": "はい、わかりました。 (Vâng, tôi hiểu rồi.)"
+          "example": "はい、わかりました。 (Vâng, tôi hiểu rồi.)",
+          "audio": "/audio/vocab/hai.mp3"
         },
         {
           "code": "vocab.iie",
           "ch": "いいえ",
           "romaji": "iie",
           "hint": "Không",
-          "example": "いいえ、ちがいます。 (Không, không phải.)"
+          "example": "いいえ、ちがいます。 (Không, không phải.)",
+          "audio": "/audio/vocab/iie.mp3"
         },
         {
           "code": "vocab.onegaishimasu",
           "ch": "おねがいします",
           "romaji": "onegaishimasu",
           "hint": "Làm ơn; nhờ bạn giúp",
-          "example": "これを おねがいします。 (Cho tôi cái này nhé.)"
+          "example": "これを おねがいします。 (Cho tôi cái này nhé.)",
+          "audio": "/audio/vocab/onegaishimasu.mp3"
         },
         {
           "code": "vocab.douitashimashite",
           "ch": "どういたしまして",
           "romaji": "douitashimashite",
           "hint": "Không có gì (đáp lại lời cảm ơn)",
-          "example": "ありがとう。 どういたしまして。 (Cảm ơn. Không có gì.)"
+          "example": "ありがとう。 どういたしまして。 (Cảm ơn. Không có gì.)",
+          "audio": "/audio/vocab/douitashimashite.mp3"
         },
         {
           "code": "vocab.itadakimasu",
           "ch": "いただきます",
           "romaji": "itadakimasu",
           "hint": "Xin mời (nói trước khi ăn)",
-          "example": "いただきます！ (Xin phép được ăn ạ!)"
+          "example": "いただきます！ (Xin phép được ăn ạ!)",
+          "audio": "/audio/vocab/itadakimasu.mp3"
         },
         {
           "code": "vocab.gochisousama",
           "ch": "ごちそうさま",
           "romaji": "gochisousama",
           "hint": "Cảm ơn bữa ăn (nói sau khi ăn)",
-          "example": "ごちそうさまでした。 (Cảm ơn vì bữa ăn.)"
+          "example": "ごちそうさまでした。 (Cảm ơn vì bữa ăn.)",
+          "audio": "/audio/vocab/gochisousama.mp3"
         },
         {
           "code": "vocab.hajimemashite",
           "ch": "はじめまして",
           "romaji": "hajimemashite",
           "hint": "Rất vui được gặp (lần đầu)",
-          "example": "はじめまして、ミンです。 (Rất vui được gặp, tôi là Minh.)"
+          "example": "はじめまして、ミンです。 (Rất vui được gặp, tôi là Minh.)",
+          "audio": "/audio/vocab/hajimemashite.mp3"
         },
         {
           "code": "vocab.yoroshikuonegaishimasu",
           "ch": "よろしくおねがいします",
           "romaji": "yoroshiku onegaishimasu",
           "hint": "Mong được giúp đỡ",
-          "example": "どうぞ よろしく おねがいします。 (Rất mong được bạn giúp đỡ.)"
+          "example": "どうぞ よろしく おねがいします。 (Rất mong được bạn giúp đỡ.)",
+          "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.douitashimashite",
-              "ch": "Không có gì (đáp lại lời cảm ơn)"
+              "ch": "Không có gì (đáp lại lời cảm ơn)",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "Không"
+              "ch": "Không",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "Vâng, dạ"
+              "ch": "Vâng, dạ",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "Xin mời (nói trước khi ăn)"
+              "ch": "Xin mời (nói trước khi ăn)",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             }
           ],
           "answer": "vocab.hai",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "Mong được giúp đỡ"
+              "ch": "Mong được giúp đỡ",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.douitashimashite",
-              "ch": "Không có gì (đáp lại lời cảm ơn)"
+              "ch": "Không có gì (đáp lại lời cảm ơn)",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.onegaishimasu",
-              "ch": "Làm ơn; nhờ bạn giúp"
+              "ch": "Làm ơn; nhờ bạn giúp",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             },
             {
               "code": "vocab.gochisousama",
-              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)"
+              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)",
+              "audio": "/audio/vocab/gochisousama.mp3"
             }
           ],
           "answer": "vocab.onegaishimasu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.douitashimashite",
-              "ch": "どういたしまして"
+              "ch": "どういたしまして",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "よろしくおねがいします"
+              "ch": "よろしくおねがいします",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "はい"
+              "ch": "はい",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "いただきます"
+              "ch": "いただきます",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             }
           ],
           "answer": "vocab.douitashimashite",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.onegaishimasu",
-              "ch": "onegaishimasu"
+              "ch": "onegaishimasu",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             },
             {
               "code": "vocab.gochisousama",
-              "ch": "gochisousama"
+              "ch": "gochisousama",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "hai"
+              "ch": "hai",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "iie"
+              "ch": "iie",
+              "audio": "/audio/vocab/iie.mp3"
             }
           ],
           "answer": "vocab.hai",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.iie",
-              "ch": "Không"
+              "ch": "Không",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.gochisousama",
-              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)"
+              "ch": "Cảm ơn bữa ăn (nói sau khi ăn)",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "Xin mời (nói trước khi ăn)"
+              "ch": "Xin mời (nói trước khi ăn)",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             },
             {
               "code": "vocab.onegaishimasu",
-              "ch": "Làm ơn; nhờ bạn giúp"
+              "ch": "Làm ơn; nhờ bạn giúp",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             }
           ],
           "answer": "vocab.itadakimasu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.itadakimasu",
-              "ch": "itadakimasu"
+              "ch": "itadakimasu",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             },
             {
               "code": "vocab.hajimemashite",
-              "ch": "hajimemashite"
+              "ch": "hajimemashite",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "yoroshiku onegaishimasu"
+              "ch": "yoroshiku onegaishimasu",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "hai"
+              "ch": "hai",
+              "audio": "/audio/vocab/hai.mp3"
             }
           ],
           "answer": "vocab.hajimemashite",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.douitashimashite",
-              "ch": "douitashimashite"
+              "ch": "douitashimashite",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "yoroshiku onegaishimasu"
+              "ch": "yoroshiku onegaishimasu",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "itadakimasu"
+              "ch": "itadakimasu",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             },
             {
               "code": "vocab.onegaishimasu",
-              "ch": "onegaishimasu"
+              "ch": "onegaishimasu",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             }
           ],
           "answer": "vocab.itadakimasu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.hajimemashite",
-              "ch": "Rất vui được gặp (lần đầu)"
+              "ch": "Rất vui được gặp (lần đầu)",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             },
             {
               "code": "vocab.onegaishimasu",
-              "ch": "Làm ơn; nhờ bạn giúp"
+              "ch": "Làm ơn; nhờ bạn giúp",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "Xin mời (nói trước khi ăn)"
+              "ch": "Xin mời (nói trước khi ăn)",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "Vâng, dạ"
+              "ch": "Vâng, dạ",
+              "audio": "/audio/vocab/hai.mp3"
             }
           ],
           "answer": "vocab.hajimemashite",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.gochisousama",
-              "ch": "ごちそうさま"
+              "ch": "ごちそうさま",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "よろしくおねがいします"
+              "ch": "よろしくおねがいします",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.douitashimashite",
-              "ch": "どういたしまして"
+              "ch": "どういたしまして",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.hajimemashite",
-              "ch": "はじめまして"
+              "ch": "はじめまして",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             }
           ],
           "answer": "vocab.yoroshikuonegaishimasu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.iie",
-              "ch": "iie"
+              "ch": "iie",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "hai"
+              "ch": "hai",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.douitashimashite",
-              "ch": "douitashimashite"
+              "ch": "douitashimashite",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.onegaishimasu",
-              "ch": "onegaishimasu"
+              "ch": "onegaishimasu",
+              "audio": "/audio/vocab/onegaishimasu.mp3"
             }
           ],
           "answer": "vocab.onegaishimasu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.gochisousama",
-              "ch": "ごちそうさま"
+              "ch": "ごちそうさま",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "いいえ"
+              "ch": "いいえ",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.hajimemashite",
-              "ch": "はじめまして"
+              "ch": "はじめまして",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "いただきます"
+              "ch": "いただきます",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             }
           ],
           "answer": "vocab.iie",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.gochisousama",
-              "ch": "ごちそうさま"
+              "ch": "ごちそうさま",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.hai",
-              "ch": "はい"
+              "ch": "はい",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "よろしくおねがいします"
+              "ch": "よろしくおねがいします",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "いいえ"
+              "ch": "いいえ",
+              "audio": "/audio/vocab/iie.mp3"
             }
           ],
           "answer": "vocab.gochisousama",

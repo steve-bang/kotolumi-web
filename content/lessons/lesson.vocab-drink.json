@@ -16,49 +16,56 @@
           "ch": "みず",
           "romaji": "mizu",
           "hint": "Nước lọc",
-          "example": "みずを ください。 (Cho tôi nước.)"
+          "example": "みずを ください。 (Cho tôi nước.)",
+          "audio": "/audio/vocab/mizu.mp3"
         },
         {
           "code": "vocab.ocha",
           "ch": "おちゃ",
           "romaji": "ocha",
           "hint": "Trà",
-          "example": "あたたかい おちゃを のみます。 (Tôi uống trà nóng.)"
+          "example": "あたたかい おちゃを のみます。 (Tôi uống trà nóng.)",
+          "audio": "/audio/vocab/ocha.mp3"
         },
         {
           "code": "vocab.gyuunyuu",
           "ch": "ぎゅうにゅう",
           "romaji": "gyuunyuu",
           "hint": "Sữa bò",
-          "example": "まいあさ ぎゅうにゅうを のみます。 (Mỗi sáng tôi uống sữa.)"
+          "example": "まいあさ ぎゅうにゅうを のみます。 (Mỗi sáng tôi uống sữa.)",
+          "audio": "/audio/vocab/gyuunyuu.mp3"
         },
         {
           "code": "vocab.juusu",
           "ch": "ジュース",
           "romaji": "juusu",
           "hint": "Nước ép, nước ngọt",
-          "example": "オレンジジュースを ください。 (Cho tôi nước cam.)"
+          "example": "オレンジジュースを ください。 (Cho tôi nước cam.)",
+          "audio": "/audio/vocab/juusu.mp3"
         },
         {
           "code": "vocab.wain",
           "ch": "ワイン",
           "romaji": "wain",
           "hint": "Rượu vang",
-          "example": "ワインを いっぱい ください。 (Cho tôi một ly rượu vang.)"
+          "example": "ワインを いっぱい ください。 (Cho tôi một ly rượu vang.)",
+          "audio": "/audio/vocab/wain.mp3"
         },
         {
           "code": "vocab.osake",
           "ch": "おさけ",
           "romaji": "osake",
           "hint": "Rượu (nói chung, kể cả sake)",
-          "example": "にほんの おさけは おいしいです。 (Rượu của Nhật rất ngon.)"
+          "example": "にほんの おさけは おいしいです。 (Rượu của Nhật rất ngon.)",
+          "audio": "/audio/vocab/osake.mp3"
         },
         {
           "code": "vocab.oyu",
           "ch": "おゆ",
           "romaji": "oyu",
           "hint": "Nước nóng",
-          "example": "おゆを ください。 (Cho tôi nước nóng.)"
+          "example": "おゆを ください。 (Cho tôi nước nóng.)",
+          "audio": "/audio/vocab/oyu.mp3"
         }
       ]
     },
@@ -73,19 +80,23 @@
           "options": [
             {
               "code": "vocab.ocha",
-              "ch": "おちゃ"
+              "ch": "おちゃ",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "ぎゅうにゅう"
+              "ch": "ぎゅうにゅう",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "みず"
+              "ch": "みず",
+              "audio": "/audio/vocab/mizu.mp3"
             },
             {
               "code": "vocab.osake",
-              "ch": "おさけ"
+              "ch": "おさけ",
+              "audio": "/audio/vocab/osake.mp3"
             }
           ],
           "answer": "vocab.osake",
@@ -98,19 +109,23 @@
           "options": [
             {
               "code": "vocab.wain",
-              "ch": "Rượu vang"
+              "ch": "Rượu vang",
+              "audio": "/audio/vocab/wain.mp3"
             },
             {
               "code": "vocab.oyu",
-              "ch": "Nước nóng"
+              "ch": "Nước nóng",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.osake",
-              "ch": "Rượu (nói chung, kể cả sake)"
+              "ch": "Rượu (nói chung, kể cả sake)",
+              "audio": "/audio/vocab/osake.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "Sữa bò"
+              "ch": "Sữa bò",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             }
           ],
           "answer": "vocab.oyu",
@@ -123,19 +138,23 @@
           "options": [
             {
               "code": "vocab.oyu",
-              "ch": "oyu"
+              "ch": "oyu",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "ocha"
+              "ch": "ocha",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.wain",
-              "ch": "wain"
+              "ch": "wain",
+              "audio": "/audio/vocab/wain.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "gyuunyuu"
+              "ch": "gyuunyuu",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             }
           ],
           "answer": "vocab.wain",
@@ -148,19 +167,23 @@
           "options": [
             {
               "code": "vocab.oyu",
-              "ch": "oyu"
+              "ch": "oyu",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "mizu"
+              "ch": "mizu",
+              "audio": "/audio/vocab/mizu.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "gyuunyuu"
+              "ch": "gyuunyuu",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             },
             {
               "code": "vocab.osake",
-              "ch": "osake"
+              "ch": "osake",
+              "audio": "/audio/vocab/osake.mp3"
             }
           ],
           "answer": "vocab.mizu",
@@ -173,19 +196,23 @@
           "options": [
             {
               "code": "vocab.ocha",
-              "ch": "Trà"
+              "ch": "Trà",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "Sữa bò"
+              "ch": "Sữa bò",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             },
             {
               "code": "vocab.oyu",
-              "ch": "Nước nóng"
+              "ch": "Nước nóng",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.juusu",
-              "ch": "Nước ép, nước ngọt"
+              "ch": "Nước ép, nước ngọt",
+              "audio": "/audio/vocab/juusu.mp3"
             }
           ],
           "answer": "vocab.gyuunyuu",
@@ -198,19 +225,23 @@
           "options": [
             {
               "code": "vocab.wain",
-              "ch": "wain"
+              "ch": "wain",
+              "audio": "/audio/vocab/wain.mp3"
             },
             {
               "code": "vocab.oyu",
-              "ch": "oyu"
+              "ch": "oyu",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "ocha"
+              "ch": "ocha",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "mizu"
+              "ch": "mizu",
+              "audio": "/audio/vocab/mizu.mp3"
             }
           ],
           "answer": "vocab.oyu",
@@ -223,19 +254,23 @@
           "options": [
             {
               "code": "vocab.oyu",
-              "ch": "Nước nóng"
+              "ch": "Nước nóng",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "Nước lọc"
+              "ch": "Nước lọc",
+              "audio": "/audio/vocab/mizu.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "Trà"
+              "ch": "Trà",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.wain",
-              "ch": "Rượu vang"
+              "ch": "Rượu vang",
+              "audio": "/audio/vocab/wain.mp3"
             }
           ],
           "answer": "vocab.wain",
@@ -248,19 +283,23 @@
           "options": [
             {
               "code": "vocab.wain",
-              "ch": "ワイン"
+              "ch": "ワイン",
+              "audio": "/audio/vocab/wain.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "みず"
+              "ch": "みず",
+              "audio": "/audio/vocab/mizu.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "おちゃ"
+              "ch": "おちゃ",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.oyu",
-              "ch": "おゆ"
+              "ch": "おゆ",
+              "audio": "/audio/vocab/oyu.mp3"
             }
           ],
           "answer": "vocab.ocha",
@@ -273,19 +312,23 @@
           "options": [
             {
               "code": "vocab.oyu",
-              "ch": "おゆ"
+              "ch": "おゆ",
+              "audio": "/audio/vocab/oyu.mp3"
             },
             {
               "code": "vocab.osake",
-              "ch": "おさけ"
+              "ch": "おさけ",
+              "audio": "/audio/vocab/osake.mp3"
             },
             {
               "code": "vocab.juusu",
-              "ch": "ジュース"
+              "ch": "ジュース",
+              "audio": "/audio/vocab/juusu.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "おちゃ"
+              "ch": "おちゃ",
+              "audio": "/audio/vocab/ocha.mp3"
             }
           ],
           "answer": "vocab.juusu",
@@ -298,19 +341,23 @@
           "options": [
             {
               "code": "vocab.osake",
-              "ch": "Rượu (nói chung, kể cả sake)"
+              "ch": "Rượu (nói chung, kể cả sake)",
+              "audio": "/audio/vocab/osake.mp3"
             },
             {
               "code": "vocab.ocha",
-              "ch": "Trà"
+              "ch": "Trà",
+              "audio": "/audio/vocab/ocha.mp3"
             },
             {
               "code": "vocab.wain",
-              "ch": "Rượu vang"
+              "ch": "Rượu vang",
+              "audio": "/audio/vocab/wain.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "Nước lọc"
+              "ch": "Nước lọc",
+              "audio": "/audio/vocab/mizu.mp3"
             }
           ],
           "answer": "vocab.mizu",
@@ -323,19 +370,23 @@
           "options": [
             {
               "code": "vocab.osake",
-              "ch": "osake"
+              "ch": "osake",
+              "audio": "/audio/vocab/osake.mp3"
             },
             {
               "code": "vocab.gyuunyuu",
-              "ch": "gyuunyuu"
+              "ch": "gyuunyuu",
+              "audio": "/audio/vocab/gyuunyuu.mp3"
             },
             {
               "code": "vocab.mizu",
-              "ch": "mizu"
+              "ch": "mizu",
+              "audio": "/audio/vocab/mizu.mp3"
             },
             {
               "code": "vocab.oyu",
-              "ch": "oyu"
+              "ch": "oyu",
+              "audio": "/audio/vocab/oyu.mp3"
             }
           ],
           "answer": "vocab.gyuunyuu",

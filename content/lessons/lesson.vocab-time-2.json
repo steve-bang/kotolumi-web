@@ -16,56 +16,64 @@
           "ch": "いちじ",
           "romaji": "ichiji",
           "hint": "1 giờ",
-          "example": "いちじに あいましょう。 (Hẹn gặp lúc một giờ.)"
+          "example": "いちじに あいましょう。 (Hẹn gặp lúc một giờ.)",
+          "audio": "/audio/vocab/ichiji.mp3"
         },
         {
           "code": "vocab.niji",
           "ch": "にじ",
           "romaji": "niji",
           "hint": "2 giờ",
-          "example": "にじに かいぎが あります。 (Có cuộc họp lúc hai giờ.)"
+          "example": "にじに かいぎが あります。 (Có cuộc họp lúc hai giờ.)",
+          "audio": "/audio/vocab/niji.mp3"
         },
         {
           "code": "vocab.yoji",
           "ch": "よじ",
           "romaji": "yoji",
           "hint": "4 giờ",
-          "example": "よじに かえります。 (Tôi về lúc bốn giờ.)"
+          "example": "よじに かえります。 (Tôi về lúc bốn giờ.)",
+          "audio": "/audio/vocab/yoji.mp3"
         },
         {
           "code": "vocab.shichiji",
           "ch": "しちじ",
           "romaji": "shichiji",
           "hint": "7 giờ",
-          "example": "しちじに おきます。 (Tôi dậy lúc bảy giờ.)"
+          "example": "しちじに おきます。 (Tôi dậy lúc bảy giờ.)",
+          "audio": "/audio/vocab/shichiji.mp3"
         },
         {
           "code": "vocab.kuji",
           "ch": "くじ",
           "romaji": "kuji",
           "hint": "9 giờ",
-          "example": "くじに しごとが はじまります。 (Công việc bắt đầu lúc chín giờ.)"
+          "example": "くじに しごとが はじまります。 (Công việc bắt đầu lúc chín giờ.)",
+          "audio": "/audio/vocab/kuji.mp3"
         },
         {
           "code": "vocab.juuniji",
           "ch": "じゅうにじ",
           "romaji": "juuniji",
           "hint": "12 giờ",
-          "example": "じゅうにじに ひるごはんを たべます。 (Tôi ăn trưa lúc mười hai giờ.)"
+          "example": "じゅうにじに ひるごはんを たべます。 (Tôi ăn trưa lúc mười hai giờ.)",
+          "audio": "/audio/vocab/juuniji.mp3"
         },
         {
           "code": "vocab.han",
           "ch": "はん",
           "romaji": "han",
           "hint": "Rưỡi (nửa giờ)",
-          "example": "さんじはんです。 (Ba giờ rưỡi.)"
+          "example": "さんじはんです。 (Ba giờ rưỡi.)",
+          "audio": "/audio/vocab/han.mp3"
         },
         {
           "code": "vocab.nanji",
           "ch": "なんじ",
           "romaji": "nanji",
           "hint": "Mấy giờ?",
-          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)"
+          "example": "いま、なんじですか。 (Bây giờ là mấy giờ?)",
+          "audio": "/audio/vocab/nanji.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.yoji",
-              "ch": "よじ"
+              "ch": "よじ",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.shichiji",
-              "ch": "しちじ"
+              "ch": "しちじ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.ichiji",
-              "ch": "いちじ"
+              "ch": "いちじ",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.nanji",
-              "ch": "なんじ"
+              "ch": "なんじ",
+              "audio": "/audio/vocab/nanji.mp3"
             }
           ],
           "answer": "vocab.nanji",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.niji",
-              "ch": "2 giờ"
+              "ch": "2 giờ",
+              "audio": "/audio/vocab/niji.mp3"
             },
             {
               "code": "vocab.shichiji",
-              "ch": "7 giờ"
+              "ch": "7 giờ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.nanji",
-              "ch": "Mấy giờ?"
+              "ch": "Mấy giờ?",
+              "audio": "/audio/vocab/nanji.mp3"
             },
             {
               "code": "vocab.kuji",
-              "ch": "9 giờ"
+              "ch": "9 giờ",
+              "audio": "/audio/vocab/kuji.mp3"
             }
           ],
           "answer": "vocab.kuji",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.ichiji",
-              "ch": "ichiji"
+              "ch": "ichiji",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "juuniji"
+              "ch": "juuniji",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.yoji",
-              "ch": "yoji"
+              "ch": "yoji",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.kuji",
-              "ch": "kuji"
+              "ch": "kuji",
+              "audio": "/audio/vocab/kuji.mp3"
             }
           ],
           "answer": "vocab.yoji",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.juuniji",
-              "ch": "juuniji"
+              "ch": "juuniji",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.ichiji",
-              "ch": "ichiji"
+              "ch": "ichiji",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.shichiji",
-              "ch": "shichiji"
+              "ch": "shichiji",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.kuji",
-              "ch": "kuji"
+              "ch": "kuji",
+              "audio": "/audio/vocab/kuji.mp3"
             }
           ],
           "answer": "vocab.kuji",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.ichiji",
-              "ch": "ichiji"
+              "ch": "ichiji",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.kuji",
-              "ch": "kuji"
+              "ch": "kuji",
+              "audio": "/audio/vocab/kuji.mp3"
             },
             {
               "code": "vocab.nanji",
-              "ch": "nanji"
+              "ch": "nanji",
+              "audio": "/audio/vocab/nanji.mp3"
             },
             {
               "code": "vocab.han",
-              "ch": "han"
+              "ch": "han",
+              "audio": "/audio/vocab/han.mp3"
             }
           ],
           "answer": "vocab.han",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kuji",
-              "ch": "9 giờ"
+              "ch": "9 giờ",
+              "audio": "/audio/vocab/kuji.mp3"
             },
             {
               "code": "vocab.yoji",
-              "ch": "4 giờ"
+              "ch": "4 giờ",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.han",
-              "ch": "Rưỡi (nửa giờ)"
+              "ch": "Rưỡi (nửa giờ)",
+              "audio": "/audio/vocab/han.mp3"
             },
             {
               "code": "vocab.ichiji",
-              "ch": "1 giờ"
+              "ch": "1 giờ",
+              "audio": "/audio/vocab/ichiji.mp3"
             }
           ],
           "answer": "vocab.ichiji",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.niji",
-              "ch": "2 giờ"
+              "ch": "2 giờ",
+              "audio": "/audio/vocab/niji.mp3"
             },
             {
               "code": "vocab.shichiji",
-              "ch": "7 giờ"
+              "ch": "7 giờ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.yoji",
-              "ch": "4 giờ"
+              "ch": "4 giờ",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "12 giờ"
+              "ch": "12 giờ",
+              "audio": "/audio/vocab/juuniji.mp3"
             }
           ],
           "answer": "vocab.yoji",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.shichiji",
-              "ch": "しちじ"
+              "ch": "しちじ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.ichiji",
-              "ch": "いちじ"
+              "ch": "いちじ",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.yoji",
-              "ch": "よじ"
+              "ch": "よじ",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.kuji",
-              "ch": "くじ"
+              "ch": "くじ",
+              "audio": "/audio/vocab/kuji.mp3"
             }
           ],
           "answer": "vocab.shichiji",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.ichiji",
-              "ch": "いちじ"
+              "ch": "いちじ",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.shichiji",
-              "ch": "しちじ"
+              "ch": "しちじ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "じゅうにじ"
+              "ch": "じゅうにじ",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.han",
-              "ch": "はん"
+              "ch": "はん",
+              "audio": "/audio/vocab/han.mp3"
             }
           ],
           "answer": "vocab.juuniji",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.kuji",
-              "ch": "kuji"
+              "ch": "kuji",
+              "audio": "/audio/vocab/kuji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "juuniji"
+              "ch": "juuniji",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.ichiji",
-              "ch": "ichiji"
+              "ch": "ichiji",
+              "audio": "/audio/vocab/ichiji.mp3"
             },
             {
               "code": "vocab.han",
-              "ch": "han"
+              "ch": "han",
+              "audio": "/audio/vocab/han.mp3"
             }
           ],
           "answer": "vocab.ichiji",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.shichiji",
-              "ch": "7 giờ"
+              "ch": "7 giờ",
+              "audio": "/audio/vocab/shichiji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "12 giờ"
+              "ch": "12 giờ",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.han",
-              "ch": "Rưỡi (nửa giờ)"
+              "ch": "Rưỡi (nửa giờ)",
+              "audio": "/audio/vocab/han.mp3"
             },
             {
               "code": "vocab.yoji",
-              "ch": "4 giờ"
+              "ch": "4 giờ",
+              "audio": "/audio/vocab/yoji.mp3"
             }
           ],
           "answer": "vocab.han",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.yoji",
-              "ch": "よじ"
+              "ch": "よじ",
+              "audio": "/audio/vocab/yoji.mp3"
             },
             {
               "code": "vocab.nanji",
-              "ch": "なんじ"
+              "ch": "なんじ",
+              "audio": "/audio/vocab/nanji.mp3"
             },
             {
               "code": "vocab.juuniji",
-              "ch": "じゅうにじ"
+              "ch": "じゅうにじ",
+              "audio": "/audio/vocab/juuniji.mp3"
             },
             {
               "code": "vocab.niji",
-              "ch": "にじ"
+              "ch": "にじ",
+              "audio": "/audio/vocab/niji.mp3"
             }
           ],
           "answer": "vocab.niji",

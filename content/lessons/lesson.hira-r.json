@@ -102,35 +102,40 @@
           "ch": "ら",
           "romaji": "ra",
           "hint": "Âm r của tiếng Nhật nằm giữa r, l và d: đầu lưỡi chạm nhẹ lợi trên. Đọc gần \"ra\".",
-          "example": "らいねん (năm sau)"
+          "example": "らいねん (năm sau)",
+          "audio": "/audio/hiragana/ra.mp3"
         },
         {
           "code": "hira.ri",
           "ch": "り",
           "romaji": "ri",
           "hint": "Phụ âm r ghép với nguyên âm i. Đọc gần \"ri\", đầu lưỡi chạm nhẹ lợi trên.",
-          "example": "りんご (quả táo)"
+          "example": "りんご (quả táo)",
+          "audio": "/audio/hiragana/ri.mp3"
         },
         {
           "code": "hira.ru",
           "ch": "る",
           "romaji": "ru",
           "hint": "Phụ âm r ghép với nguyên âm u. Đọc gần \"ru\", đầu lưỡi chạm nhẹ lợi trên.",
-          "example": "くるま (xe hơi)"
+          "example": "くるま (xe hơi)",
+          "audio": "/audio/hiragana/ru.mp3"
         },
         {
           "code": "hira.re",
           "ch": "れ",
           "romaji": "re",
           "hint": "Phụ âm r ghép với nguyên âm e. Đọc gần \"rê\", đầu lưỡi chạm nhẹ lợi trên.",
-          "example": "れきし (lịch sử)"
+          "example": "れきし (lịch sử)",
+          "audio": "/audio/hiragana/re.mp3"
         },
         {
           "code": "hira.ro",
           "ch": "ろ",
           "romaji": "ro",
           "hint": "Phụ âm r ghép với nguyên âm o. Đọc gần \"rô\", đầu lưỡi chạm nhẹ lợi trên.",
-          "example": "ろく (số sáu)"
+          "example": "ろく (số sáu)",
+          "audio": "/audio/hiragana/ro.mp3"
         }
       ]
     },

@@ -164,3 +164,19 @@ describe('lectures', () => {
     }
   });
 });
+
+describe('recorded audio', () => {
+  it('should point every audio path at a file that exists in public/', async () => {
+    const { existsSync } = await import('node:fs');
+    for (const l of lessons) {
+      for (const s of l.steps) {
+        if (s.kind !== 'learn') continue;
+        for (const c of s.chars) {
+          if (!c.audio) continue;
+          expect(c.audio.startsWith('/audio/'), `${l.code} ${c.code}`).toBe(true);
+          expect(existsSync(`public${c.audio}`), `${l.code} ${c.code} ${c.audio}`).toBe(true);
+        }
+      }
+    }
+  });
+});

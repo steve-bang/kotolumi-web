@@ -102,35 +102,40 @@
           "ch": "ま",
           "romaji": "ma",
           "hint": "Phụ âm m ghép với nguyên âm a. Đọc gần như \"ma\" trong tiếng Việt.",
-          "example": "まど (cửa sổ)"
+          "example": "まど (cửa sổ)",
+          "audio": "/audio/hiragana/ma.mp3"
         },
         {
           "code": "hira.mi",
           "ch": "み",
           "romaji": "mi",
           "hint": "Phụ âm m ghép với nguyên âm i. Đọc gần như \"mi\" trong tiếng Việt.",
-          "example": "みみ (cái tai)"
+          "example": "みみ (cái tai)",
+          "audio": "/audio/hiragana/mi.mp3"
         },
         {
           "code": "hira.mu",
           "ch": "む",
           "romaji": "mu",
           "hint": "Phụ âm m ghép với nguyên âm u. Đọc gần \"mu\" nhưng môi không chu tròn.",
-          "example": "むし (côn trùng)"
+          "example": "むし (côn trùng)",
+          "audio": "/audio/hiragana/mu.mp3"
         },
         {
           "code": "hira.me",
           "ch": "め",
           "romaji": "me",
           "hint": "Phụ âm m ghép với nguyên âm e. Đọc gần như \"mê\" trong tiếng Việt.",
-          "example": "め (con mắt)"
+          "example": "め (con mắt)",
+          "audio": "/audio/hiragana/me.mp3"
         },
         {
           "code": "hira.mo",
           "ch": "も",
           "romaji": "mo",
           "hint": "Phụ âm m ghép với nguyên âm o. Đọc gần như \"mô\" trong tiếng Việt.",
-          "example": "もも (quả đào)"
+          "example": "もも (quả đào)",
+          "audio": "/audio/hiragana/mo.mp3"
         }
       ]
     },

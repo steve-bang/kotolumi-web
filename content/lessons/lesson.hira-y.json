@@ -90,21 +90,24 @@
           "ch": "や",
           "romaji": "ya",
           "hint": "Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh.",
-          "example": "やま (ngọn núi)"
+          "example": "やま (ngọn núi)",
+          "audio": "/audio/hiragana/ya.mp3"
         },
         {
           "code": "hira.yu",
           "ch": "ゆ",
           "romaji": "yu",
           "hint": "Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh.",
-          "example": "ゆき (tuyết)"
+          "example": "ゆき (tuyết)",
+          "audio": "/audio/hiragana/yu.mp3"
         },
         {
           "code": "hira.yo",
           "ch": "よ",
           "romaji": "yo",
           "hint": "Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh.",
-          "example": "よる (ban đêm)"
+          "example": "よる (ban đêm)",
+          "audio": "/audio/hiragana/yo.mp3"
         }
       ]
     },

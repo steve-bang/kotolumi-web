@@ -102,35 +102,40 @@
           "ch": "な",
           "romaji": "na",
           "hint": "Phụ âm n ghép với nguyên âm a. Đọc gần như \"na\" trong tiếng Việt.",
-          "example": "なつ (mùa hè)"
+          "example": "なつ (mùa hè)",
+          "audio": "/audio/hiragana/na.mp3"
         },
         {
           "code": "hira.ni",
           "ch": "に",
           "romaji": "ni",
           "hint": "Phụ âm n ghép với nguyên âm i. Đọc gần như \"ni\" trong tiếng Việt.",
-          "example": "にく (thịt)"
+          "example": "にく (thịt)",
+          "audio": "/audio/hiragana/ni.mp3"
         },
         {
           "code": "hira.nu",
           "ch": "ぬ",
           "romaji": "nu",
           "hint": "Phụ âm n ghép với nguyên âm u. Đọc gần như \"nu\" trong tiếng Việt.",
-          "example": "ぬの (tấm vải)"
+          "example": "ぬの (tấm vải)",
+          "audio": "/audio/hiragana/nu.mp3"
         },
         {
           "code": "hira.ne",
           "ch": "ね",
           "romaji": "ne",
           "hint": "Phụ âm n ghép với nguyên âm e. Đọc gần như \"nê\" trong tiếng Việt.",
-          "example": "ねこ (con mèo)"
+          "example": "ねこ (con mèo)",
+          "audio": "/audio/hiragana/ne.mp3"
         },
         {
           "code": "hira.no",
           "ch": "の",
           "romaji": "no",
           "hint": "Phụ âm n ghép với nguyên âm o. Đọc gần như \"nô\" trong tiếng Việt.",
-          "example": "のり (rong biển)"
+          "example": "のり (rong biển)",
+          "audio": "/audio/hiragana/no.mp3"
         }
       ]
     },

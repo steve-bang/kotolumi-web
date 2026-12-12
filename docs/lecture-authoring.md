@@ -49,3 +49,7 @@ Nên đa dạng: không bài nào cũng dùng đủ các khối. Mỗi bài gi�
 - Ví dụ chỉ dùng chữ và từ **đã học ở các bài trước** (Hiragana theo thứ tự trong lộ trình).
 - Không viết khẳng định chưa chắc chắn về tiếng Nhật; ghi chú những điểm cần người bản ngữ rà soát vào `docs/vocabulary-review-sheet.md` hoặc phiếu rà soát tương ứng.
 - Chuỗi hiển thị cố định (nhãn nút, tiêu đề hộp) nằm ở `lib/copy/vi.ts`, khối `lesson`.
+
+## Âm thanh ghi sẵn
+
+Chữ nào có trường `audio` (đường dẫn dạng `/audio/hiragana/ka.mp3`, file nằm trong `public/audio/`) thì phát file đó; chữ không có thì đọc bằng giọng tiếng Nhật của trình duyệt. Hiện có 46 file cho 46 chữ Hiragana cơ bản. Âm đục, bán đục, âm ghép, Katakana và từ vựng vẫn dùng giọng trình duyệt. Muốn thêm file: bỏ mp3 vào `public/audio/<nhóm>/`, thêm `audio` cho chữ trong file bài học; test `curriculum.test.ts` sẽ báo nếu đường dẫn sai.

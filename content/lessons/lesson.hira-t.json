@@ -103,35 +103,40 @@
           "ch": "た",
           "romaji": "ta",
           "hint": "Phụ âm t ghép với nguyên âm a. Đọc gần như \"ta\" trong tiếng Việt.",
-          "example": "たまご (quả trứng)"
+          "example": "たまご (quả trứng)",
+          "audio": "/audio/hiragana/ta.mp3"
         },
         {
           "code": "hira.chi",
           "ch": "ち",
           "romaji": "chi",
           "hint": "Đọc là \"chi\", gần như \"chi\" trong tiếng Việt. Không đọc là \"ti\".",
-          "example": "ちず (bản đồ)"
+          "example": "ちず (bản đồ)",
+          "audio": "/audio/hiragana/chi.mp3"
         },
         {
           "code": "hira.tsu",
           "ch": "つ",
           "romaji": "tsu",
           "hint": "Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn.",
-          "example": "つくえ (cái bàn)"
+          "example": "つくえ (cái bàn)",
+          "audio": "/audio/hiragana/tsu.mp3"
         },
         {
           "code": "hira.te",
           "ch": "て",
           "romaji": "te",
           "hint": "Phụ âm t ghép với nguyên âm e. Đọc gần như \"tê\" trong tiếng Việt.",
-          "example": "て (bàn tay)"
+          "example": "て (bàn tay)",
+          "audio": "/audio/hiragana/te.mp3"
         },
         {
           "code": "hira.to",
           "ch": "と",
           "romaji": "to",
           "hint": "Phụ âm t ghép với nguyên âm o. Đọc gần như \"tô\" trong tiếng Việt.",
-          "example": "とり (con chim)"
+          "example": "とり (con chim)",
+          "audio": "/audio/hiragana/to.mp3"
         }
       ]
     },

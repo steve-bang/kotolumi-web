@@ -109,35 +109,40 @@
           "ch": "さ",
           "romaji": "sa",
           "hint": "Phụ âm s ghép với nguyên âm a. Đọc gần như \"sa\" trong tiếng Việt.",
-          "example": "さかな (con cá)"
+          "example": "さかな (con cá)",
+          "audio": "/audio/hiragana/sa.mp3"
         },
         {
           "code": "hira.shi",
           "ch": "し",
           "romaji": "shi",
           "hint": "Đọc là \"shi\", gần như \"xi\" trong tiếng Việt. Không đọc là \"si\".",
-          "example": "しお (muối)"
+          "example": "しお (muối)",
+          "audio": "/audio/hiragana/shi.mp3"
         },
         {
           "code": "hira.su",
           "ch": "す",
           "romaji": "su",
           "hint": "Phụ âm s ghép với nguyên âm u. Đọc gần \"su\" nhưng môi không chu tròn.",
-          "example": "すし (sushi)"
+          "example": "すし (sushi)",
+          "audio": "/audio/hiragana/su.mp3"
         },
         {
           "code": "hira.se",
           "ch": "せ",
           "romaji": "se",
           "hint": "Phụ âm s ghép với nguyên âm e. Đọc gần như \"xê\" trong tiếng Việt.",
-          "example": "せかい (thế giới)"
+          "example": "せかい (thế giới)",
+          "audio": "/audio/hiragana/se.mp3"
         },
         {
           "code": "hira.so",
           "ch": "そ",
           "romaji": "so",
           "hint": "Phụ âm s ghép với nguyên âm o. Đọc gần như \"xô\" trong tiếng Việt.",
-          "example": "そら (bầu trời)"
+          "example": "そら (bầu trời)",
+          "audio": "/audio/hiragana/so.mp3"
         }
       ]
     },

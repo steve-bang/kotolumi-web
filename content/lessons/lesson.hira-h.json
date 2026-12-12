@@ -98,35 +98,40 @@
           "ch": "は",
           "romaji": "ha",
           "hint": "Phụ âm h ghép với nguyên âm a, đọc \"ha\". Khi là trợ từ (như わたしは), は đọc là \"wa\".",
-          "example": "はな (bông hoa)"
+          "example": "はな (bông hoa)",
+          "audio": "/audio/hiragana/ha.mp3"
         },
         {
           "code": "hira.hi",
           "ch": "ひ",
           "romaji": "hi",
           "hint": "Phụ âm h ghép với nguyên âm i. Đọc gần như \"hi\" trong tiếng Việt.",
-          "example": "ひと (con người)"
+          "example": "ひと (con người)",
+          "audio": "/audio/hiragana/hi.mp3"
         },
         {
           "code": "hira.fu",
           "ch": "ふ",
           "romaji": "fu",
           "hint": "Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới.",
-          "example": "ふね (con thuyền)"
+          "example": "ふね (con thuyền)",
+          "audio": "/audio/hiragana/fu.mp3"
         },
         {
           "code": "hira.he",
           "ch": "へ",
           "romaji": "he",
           "hint": "Phụ âm h ghép với nguyên âm e, đọc \"hê\". Khi là trợ từ chỉ hướng (như うちへ), へ đọc là \"e\".",
-          "example": "へや (căn phòng)"
+          "example": "へや (căn phòng)",
+          "audio": "/audio/hiragana/he.mp3"
         },
         {
           "code": "hira.ho",
           "ch": "ほ",
           "romaji": "ho",
           "hint": "Phụ âm h ghép với nguyên âm o. Đọc gần như \"hô\" trong tiếng Việt.",
-          "example": "ほし (ngôi sao)"
+          "example": "ほし (ngôi sao)",
+          "audio": "/audio/hiragana/ho.mp3"
         }
       ]
     },

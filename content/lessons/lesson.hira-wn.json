@@ -90,21 +90,24 @@
           "ch": "わ",
           "romaji": "wa",
           "hint": "Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h.",
-          "example": "わたし (tôi)"
+          "example": "わたし (tôi)",
+          "audio": "/audio/hiragana/wa.mp3"
         },
         {
           "code": "hira.wo",
           "ch": "を",
           "romaji": "wo",
           "hint": "Đọc là \"o\", giống お. Chỉ dùng làm trợ từ chỉ đối tượng (như ほんを よむ). Ghi là \"wo\" nhưng nghe là \"o\".",
-          "example": "ほんを よむ (đọc sách)"
+          "example": "ほんを よむ (đọc sách)",
+          "audio": "/audio/hiragana/wo.mp3"
         },
         {
           "code": "hira.n",
           "ch": "ん",
           "romaji": "n",
           "hint": "Âm mũi, đứng cuối âm tiết. Đọc gần như âm \"n\" cuối của \"ăn\", \"ôn\".",
-          "example": "ほん (quyển sách)"
+          "example": "ほん (quyển sách)",
+          "audio": "/audio/hiragana/n.mp3"
         }
       ]
     },

@@ -98,35 +98,40 @@
           "ch": "か",
           "romaji": "ka",
           "hint": "Phụ âm k ghép với nguyên âm a. Đọc gần như \"ka\" trong tiếng Việt.",
-          "example": "かさ (cái ô)"
+          "example": "かさ (cái ô)",
+          "audio": "/audio/hiragana/ka.mp3"
         },
         {
           "code": "hira.ki",
           "ch": "き",
           "romaji": "ki",
           "hint": "Phụ âm k ghép với nguyên âm i. Đọc gần như \"ki\" trong tiếng Việt.",
-          "example": "きって (con tem)"
+          "example": "きって (con tem)",
+          "audio": "/audio/hiragana/ki.mp3"
         },
         {
           "code": "hira.ku",
           "ch": "く",
           "romaji": "ku",
           "hint": "Phụ âm k ghép với nguyên âm u. Đọc gần như \"ku\" trong tiếng Việt.",
-          "example": "くつ (đôi giày)"
+          "example": "くつ (đôi giày)",
+          "audio": "/audio/hiragana/ku.mp3"
         },
         {
           "code": "hira.ke",
           "ch": "け",
           "romaji": "ke",
           "hint": "Phụ âm k ghép với nguyên âm e. Đọc gần như \"kê\" trong tiếng Việt.",
-          "example": "けさ (sáng nay)"
+          "example": "けさ (sáng nay)",
+          "audio": "/audio/hiragana/ke.mp3"
         },
         {
           "code": "hira.ko",
           "ch": "こ",
           "romaji": "ko",
           "hint": "Phụ âm k ghép với nguyên âm o. Đọc gần như \"cô\" trong tiếng Việt.",
-          "example": "こども (trẻ em)"
+          "example": "こども (trẻ em)",
+          "audio": "/audio/hiragana/ko.mp3"
         }
       ]
     },

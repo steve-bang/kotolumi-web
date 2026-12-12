@@ -109,35 +109,40 @@
           "ch": "あ",
           "romaji": "a",
           "hint": "Nguyên âm a. Đọc như \"a\" trong tiếng Việt.",
-          "example": "あい (tình yêu)"
+          "example": "あい (tình yêu)",
+          "audio": "/audio/hiragana/a.mp3"
         },
         {
           "code": "hira.i",
           "ch": "い",
           "romaji": "i",
           "hint": "Nguyên âm i. Đọc như \"i\" trong tiếng Việt, môi kéo ngang nhẹ.",
-          "example": "いえ (ngôi nhà)"
+          "example": "いえ (ngôi nhà)",
+          "audio": "/audio/hiragana/i.mp3"
         },
         {
           "code": "hira.u",
           "ch": "う",
           "romaji": "u",
           "hint": "Nguyên âm u. Đọc giống \"u\" nhưng môi không chu tròn, nằm giữa \"u\" và \"ư\".",
-          "example": "うえ (phía trên)"
+          "example": "うえ (phía trên)",
+          "audio": "/audio/hiragana/u.mp3"
         },
         {
           "code": "hira.e",
           "ch": "え",
           "romaji": "e",
           "hint": "Nguyên âm e. Đọc gần như \"ê\" trong tiếng Việt.",
-          "example": "え (bức tranh)"
+          "example": "え (bức tranh)",
+          "audio": "/audio/hiragana/e.mp3"
         },
         {
           "code": "hira.o",
           "ch": "お",
           "romaji": "o",
           "hint": "Nguyên âm o. Đọc gần như \"ô\" trong tiếng Việt, môi hơi tròn.",
-          "example": "あおい (màu xanh)"
+          "example": "あおい (màu xanh)",
+          "audio": "/audio/hiragana/o.mp3"
         }
       ]
     },

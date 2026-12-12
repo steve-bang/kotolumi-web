@@ -14,21 +14,24 @@
           "ch": "ヤ",
           "romaji": "ya",
           "hint": "Đọc là \"ya\": bắt đầu bằng \"i\" rất ngắn rồi \"a\", nghe gần như \"ia\" đọc nhanh.",
-          "example": "タイヤ (lốp xe)"
+          "example": "タイヤ (lốp xe)",
+          "audio": "/audio/katakana/ya.mp3"
         },
         {
           "code": "kata.yu",
           "ch": "ユ",
           "romaji": "yu",
           "hint": "Đọc là \"yu\": \"i\" rất ngắn rồi \"u\", nghe gần như \"iu\" đọc nhanh. Dễ nhầm với コ.",
-          "example": "ユーモア (hài hước)"
+          "example": "ユーモア (hài hước)",
+          "audio": "/audio/katakana/yu.mp3"
         },
         {
           "code": "kata.yo",
           "ch": "ヨ",
           "romaji": "yo",
           "hint": "Đọc là \"yo\": \"i\" rất ngắn rồi \"o\", nghe gần như \"iô\" đọc nhanh.",
-          "example": "ヨガ (yoga)"
+          "example": "ヨガ (yoga)",
+          "audio": "/audio/katakana/yo.mp3"
         }
       ]
     },

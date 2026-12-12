@@ -14,20 +14,23 @@
           "ch": "ワ",
           "romaji": "wa",
           "hint": "Đọc là \"wa\", nghe gần như \"oa\" trong \"hoa\" bỏ âm h. Dễ nhầm với ク, タ và ウ.",
-          "example": "ワニ (cá sấu)"
+          "example": "ワニ (cá sấu)",
+          "audio": "/audio/katakana/wa.mp3"
         },
         {
           "code": "kata.wo",
           "ch": "ヲ",
           "romaji": "wo",
-          "hint": "Đọc là \"o\", giống オ. Rất ít khi gặp trong chữ Katakana. Ghi là \"wo\" nhưng nghe là \"o\"."
+          "hint": "Đọc là \"o\", giống オ. Rất ít khi gặp trong chữ Katakana. Ghi là \"wo\" nhưng nghe là \"o\".",
+          "audio": "/audio/katakana/wo.mp3"
         },
         {
           "code": "kata.n",
           "ch": "ン",
           "romaji": "n",
           "hint": "Âm mũi, đứng cuối âm tiết. Đọc gần như âm \"n\" cuối của \"ăn\", \"ôn\". Dễ nhầm với ソ: ン có nét ngắn nằm ngang.",
-          "example": "ワイン (rượu vang)"
+          "example": "ワイン (rượu vang)",
+          "audio": "/audio/katakana/n.mp3"
         }
       ]
     },

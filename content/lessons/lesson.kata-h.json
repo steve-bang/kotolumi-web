@@ -14,35 +14,40 @@
           "ch": "ハ",
           "romaji": "ha",
           "hint": "Phụ âm h ghép với nguyên âm a. Đọc gần như \"ha\" trong tiếng Việt.",
-          "example": "ハム (giăm bông)"
+          "example": "ハム (giăm bông)",
+          "audio": "/audio/katakana/ha.mp3"
         },
         {
           "code": "kata.hi",
           "ch": "ヒ",
           "romaji": "hi",
           "hint": "Phụ âm h ghép với nguyên âm i. Đọc gần như \"hi\" trong tiếng Việt.",
-          "example": "ヒント (gợi ý)"
+          "example": "ヒント (gợi ý)",
+          "audio": "/audio/katakana/hi.mp3"
         },
         {
           "code": "kata.fu",
           "ch": "フ",
           "romaji": "fu",
           "hint": "Đọc là \"fu\": âm giữa \"hu\" và \"phu\", thổi nhẹ qua hai môi, không cắn môi dưới. Dễ nhầm với ラ và ワ.",
-          "example": "フロント (quầy lễ tân)"
+          "example": "フロント (quầy lễ tân)",
+          "audio": "/audio/katakana/fu.mp3"
         },
         {
           "code": "kata.he",
           "ch": "ヘ",
           "romaji": "he",
           "hint": "Phụ âm h ghép với nguyên âm e. Đọc gần như \"hê\" trong tiếng Việt.",
-          "example": "ヘルス (sức khỏe)"
+          "example": "ヘルス (sức khỏe)",
+          "audio": "/audio/katakana/he.mp3"
         },
         {
           "code": "kata.ho",
           "ch": "ホ",
           "romaji": "ho",
           "hint": "Phụ âm h ghép với nguyên âm o. Đọc gần như \"hô\" trong tiếng Việt.",
-          "example": "ホテル (khách sạn)"
+          "example": "ホテル (khách sạn)",
+          "audio": "/audio/katakana/ho.mp3"
         }
       ]
     },

@@ -52,4 +52,4 @@ Nên đa dạng: không bài nào cũng dùng đủ các khối. Mỗi bài gi�
 
 ## Âm thanh ghi sẵn
 
-Chữ nào có trường `audio` (đường dẫn dạng `/audio/hiragana/ka.mp3`, file nằm trong `public/audio/`) thì phát file đó; chữ không có thì đọc bằng giọng tiếng Nhật của trình duyệt. Hiện có 46 file cho 46 chữ Hiragana cơ bản. Âm đục, bán đục, âm ghép, Katakana và từ vựng vẫn dùng giọng trình duyệt. Muốn thêm file: bỏ mp3 vào `public/audio/<nhóm>/`, thêm `audio` cho chữ trong file bài học; test `curriculum.test.ts` sẽ báo nếu đường dẫn sai.
+Chữ nào có trường `audio` (đường dẫn dạng `/audio/hiragana/ka.mp3`, file nằm trong `public/audio/`) thì phát file đó; chữ không có thì đọc bằng giọng tiếng Nhật của trình duyệt. Hiện có file cho 46 chữ Hiragana cơ bản (`hiragana/`) và 46 chữ Katakana cơ bản (`katakana/`). Âm đục, bán đục, âm ghép và từ vựng vẫn dùng giọng trình duyệt. Muốn thêm file: bỏ mp3 vào `public/audio/<nhóm>/`, thêm `audio` cho chữ trong file bài học; test `curriculum.test.ts` sẽ báo nếu đường dẫn sai.

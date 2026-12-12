@@ -14,35 +14,40 @@
           "ch": "マ",
           "romaji": "ma",
           "hint": "Phụ âm m ghép với nguyên âm a. Đọc gần như \"ma\" trong tiếng Việt. Dễ nhầm với ム.",
-          "example": "マイク (micro)"
+          "example": "マイク (micro)",
+          "audio": "/audio/katakana/ma.mp3"
         },
         {
           "code": "kata.mi",
           "ch": "ミ",
           "romaji": "mi",
           "hint": "Phụ âm m ghép với nguyên âm i. Đọc gần như \"mi\" trong tiếng Việt.",
-          "example": "ミルク (sữa)"
+          "example": "ミルク (sữa)",
+          "audio": "/audio/katakana/mi.mp3"
         },
         {
           "code": "kata.mu",
           "ch": "ム",
           "romaji": "mu",
           "hint": "Phụ âm m ghép với nguyên âm u. Đọc gần \"mu\" nhưng môi không chu tròn. Dễ nhầm với マ.",
-          "example": "ムード (không khí)"
+          "example": "ムード (không khí)",
+          "audio": "/audio/katakana/mu.mp3"
         },
         {
           "code": "kata.me",
           "ch": "メ",
           "romaji": "me",
           "hint": "Phụ âm m ghép với nguyên âm e. Đọc gần như \"mê\" trong tiếng Việt. Dễ nhầm với ヌ.",
-          "example": "メモ (ghi chú)"
+          "example": "メモ (ghi chú)",
+          "audio": "/audio/katakana/me.mp3"
         },
         {
           "code": "kata.mo",
           "ch": "モ",
           "romaji": "mo",
           "hint": "Phụ âm m ghép với nguyên âm o. Đọc gần như \"mô\" trong tiếng Việt.",
-          "example": "モデル (người mẫu)"
+          "example": "モデル (người mẫu)",
+          "audio": "/audio/katakana/mo.mp3"
         }
       ]
     },

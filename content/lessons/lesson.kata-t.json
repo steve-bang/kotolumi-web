@@ -14,35 +14,40 @@
           "ch": "タ",
           "romaji": "ta",
           "hint": "Phụ âm t ghép với nguyên âm a. Đọc gần như \"ta\" trong tiếng Việt. Dễ nhầm với ク và ワ.",
-          "example": "タオル (khăn tắm)"
+          "example": "タオル (khăn tắm)",
+          "audio": "/audio/katakana/ta.mp3"
         },
         {
           "code": "kata.chi",
           "ch": "チ",
           "romaji": "chi",
           "hint": "Đọc là \"chi\", gần như \"chi\" trong tiếng Việt. Không đọc là \"ti\".",
-          "example": "チキン (thịt gà)"
+          "example": "チキン (thịt gà)",
+          "audio": "/audio/katakana/chi.mp3"
         },
         {
           "code": "kata.tsu",
           "ch": "ツ",
           "romaji": "tsu",
           "hint": "Không có sẵn trong tiếng Việt: đọc \"tsu\", đầu lưỡi chạm sau răng cửa như \"t-xư\", môi không chu tròn. Dễ nhầm với シ: ツ có hai chấm dựng đứng.",
-          "example": "ツナ (cá ngừ)"
+          "example": "ツナ (cá ngừ)",
+          "audio": "/audio/katakana/tsu.mp3"
         },
         {
           "code": "kata.te",
           "ch": "テ",
           "romaji": "te",
           "hint": "Phụ âm t ghép với nguyên âm e. Đọc gần như \"tê\" trong tiếng Việt.",
-          "example": "テレビ (tivi)"
+          "example": "テレビ (tivi)",
+          "audio": "/audio/katakana/te.mp3"
         },
         {
           "code": "kata.to",
           "ch": "ト",
           "romaji": "to",
           "hint": "Phụ âm t ghép với nguyên âm o. Đọc gần như \"tô\" trong tiếng Việt.",
-          "example": "トマト (cà chua)"
+          "example": "トマト (cà chua)",
+          "audio": "/audio/katakana/to.mp3"
         }
       ]
     },

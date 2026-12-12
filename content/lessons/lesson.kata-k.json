@@ -14,35 +14,40 @@
           "ch": "カ",
           "romaji": "ka",
           "hint": "Phụ âm k ghép với nguyên âm a. Đọc gần như \"ka\" trong tiếng Việt.",
-          "example": "カメラ (máy ảnh)"
+          "example": "カメラ (máy ảnh)",
+          "audio": "/audio/katakana/ka.mp3"
         },
         {
           "code": "kata.ki",
           "ch": "キ",
           "romaji": "ki",
           "hint": "Phụ âm k ghép với nguyên âm i. Đọc gần như \"ki\" trong tiếng Việt.",
-          "example": "キロ (ki-lô)"
+          "example": "キロ (ki-lô)",
+          "audio": "/audio/katakana/ki.mp3"
         },
         {
           "code": "kata.ku",
           "ch": "ク",
           "romaji": "ku",
           "hint": "Phụ âm k ghép với nguyên âm u. Đọc gần như \"ku\" trong tiếng Việt. Dễ nhầm với タ và ワ.",
-          "example": "クラス (lớp học)"
+          "example": "クラス (lớp học)",
+          "audio": "/audio/katakana/ku.mp3"
         },
         {
           "code": "kata.ke",
           "ch": "ケ",
           "romaji": "ke",
           "hint": "Phụ âm k ghép với nguyên âm e. Đọc gần như \"kê\" trong tiếng Việt.",
-          "example": "ケーキ (bánh kem)"
+          "example": "ケーキ (bánh kem)",
+          "audio": "/audio/katakana/ke.mp3"
         },
         {
           "code": "kata.ko",
           "ch": "コ",
           "romaji": "ko",
           "hint": "Phụ âm k ghép với nguyên âm o. Đọc gần như \"cô\" trong tiếng Việt. Dễ nhầm với ユ.",
-          "example": "コンビニ (cửa hàng tiện lợi)"
+          "example": "コンビニ (cửa hàng tiện lợi)",
+          "audio": "/audio/katakana/ko.mp3"
         }
       ]
     },

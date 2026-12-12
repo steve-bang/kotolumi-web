@@ -105,35 +105,40 @@
           "ch": "が",
           "romaji": "ga",
           "hint": "Là か thêm dấu ゛ (tenten), âm \"ka\" thành \"ga\". Đọc gần như \"ga\" trong tiếng Việt.",
-          "example": "がくせい (học sinh)"
+          "example": "がくせい (học sinh)",
+          "audio": "/audio/hiragana/ga.mp3"
         },
         {
           "code": "hira.gi",
           "ch": "ぎ",
           "romaji": "gi",
           "hint": "Là き thêm dấu ゛ (tenten), âm \"ki\" thành \"gi\". Đọc gần như \"ghi\" trong tiếng Việt.",
-          "example": "ぎんこう (ngân hàng)"
+          "example": "ぎんこう (ngân hàng)",
+          "audio": "/audio/hiragana/gi.mp3"
         },
         {
           "code": "hira.gu",
           "ch": "ぐ",
           "romaji": "gu",
           "hint": "Là く thêm dấu ゛ (tenten), âm \"ku\" thành \"gu\". Đọc gần như \"gu\" trong tiếng Việt.",
-          "example": "かぐ (đồ nội thất)"
+          "example": "かぐ (đồ nội thất)",
+          "audio": "/audio/hiragana/gu.mp3"
         },
         {
           "code": "hira.ge",
           "ch": "げ",
           "romaji": "ge",
           "hint": "Là け thêm dấu ゛ (tenten), âm \"ke\" thành \"ge\". Đọc gần như \"ghê\" trong tiếng Việt.",
-          "example": "げんき (khỏe mạnh)"
+          "example": "げんき (khỏe mạnh)",
+          "audio": "/audio/hiragana/ge.mp3"
         },
         {
           "code": "hira.go",
           "ch": "ご",
           "romaji": "go",
           "hint": "Là こ thêm dấu ゛ (tenten), âm \"ko\" thành \"go\". Đọc gần như \"gô\" trong tiếng Việt.",
-          "example": "ごはん (cơm)"
+          "example": "ごはん (cơm)",
+          "audio": "/audio/hiragana/go.mp3"
         }
       ]
     },

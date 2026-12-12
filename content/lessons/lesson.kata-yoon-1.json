@@ -14,19 +14,22 @@
           "ch": "キャ",
           "romaji": "kya",
           "hint": "キ + ャ nhỏ thành một âm \"kya\", đọc liền một nhịp, gần như \"kia\" đọc nhanh. Không tách thành \"ki-ya\".",
-          "example": "キャベツ (bắp cải)"
+          "example": "キャベツ (bắp cải)",
+          "audio": "/audio/hiragana/kya.mp3"
         },
         {
           "code": "kata.kyu",
           "ch": "キュ",
           "romaji": "kyu",
-          "hint": "キ + ュ nhỏ thành một âm \"kyu\", đọc liền một nhịp, gần như \"kiu\" đọc nhanh. Không tách thành \"ki-yu\"."
+          "hint": "キ + ュ nhỏ thành một âm \"kyu\", đọc liền một nhịp, gần như \"kiu\" đọc nhanh. Không tách thành \"ki-yu\".",
+          "audio": "/audio/hiragana/kyu.mp3"
         },
         {
           "code": "kata.kyo",
           "ch": "キョ",
           "romaji": "kyo",
-          "hint": "キ + ョ nhỏ thành một âm \"kyo\", đọc liền một nhịp, gần như \"kiô\" đọc nhanh. Không tách thành \"ki-yo\"."
+          "hint": "キ + ョ nhỏ thành một âm \"kyo\", đọc liền một nhịp, gần như \"kiô\" đọc nhanh. Không tách thành \"ki-yo\".",
+          "audio": "/audio/hiragana/kyo.mp3"
         }
       ]
     },
@@ -40,21 +43,24 @@
           "ch": "シャ",
           "romaji": "sha",
           "hint": "シ + ャ nhỏ thành một âm \"sha\", đọc liền một nhịp, gần như \"xia\" đọc nhanh. Không tách thành \"shi-ya\".",
-          "example": "シャツ (áo sơ mi)"
+          "example": "シャツ (áo sơ mi)",
+          "audio": "/audio/hiragana/sha.mp3"
         },
         {
           "code": "kata.shu",
           "ch": "シュ",
           "romaji": "shu",
           "hint": "シ + ュ nhỏ thành một âm \"shu\", đọc liền một nhịp, gần như \"xiu\" đọc nhanh. Không tách thành \"shi-yu\".",
-          "example": "シュークリーム (bánh su kem)"
+          "example": "シュークリーム (bánh su kem)",
+          "audio": "/audio/hiragana/shu.mp3"
         },
         {
           "code": "kata.sho",
           "ch": "ショ",
           "romaji": "sho",
           "hint": "シ + ョ nhỏ thành một âm \"sho\", đọc liền một nhịp, gần như \"xiô\" đọc nhanh. Không tách thành \"shi-yo\".",
-          "example": "ショップ (cửa hàng)"
+          "example": "ショップ (cửa hàng)",
+          "audio": "/audio/hiragana/sho.mp3"
         }
       ]
     },

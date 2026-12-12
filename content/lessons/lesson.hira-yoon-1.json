@@ -112,21 +112,24 @@
           "ch": "きゃ",
           "romaji": "kya",
           "hint": "き + ゃ nhỏ thành một âm \"kya\", đọc liền một nhịp, gần như \"kia\" đọc nhanh. Không tách thành \"ki-ya\".",
-          "example": "きゃく (khách)"
+          "example": "きゃく (khách)",
+          "audio": "/audio/hiragana/kya.mp3"
         },
         {
           "code": "hira.kyu",
           "ch": "きゅ",
           "romaji": "kyu",
           "hint": "き + ゅ nhỏ thành một âm \"kyu\", đọc liền một nhịp, gần như \"kiu\" đọc nhanh. Không tách thành \"ki-yu\".",
-          "example": "きゅう (số chín)"
+          "example": "きゅう (số chín)",
+          "audio": "/audio/hiragana/kyu.mp3"
         },
         {
           "code": "hira.kyo",
           "ch": "きょ",
           "romaji": "kyo",
           "hint": "き + ょ nhỏ thành một âm \"kyo\", đọc liền một nhịp, gần như \"kiô\" đọc nhanh. Không tách thành \"ki-yo\".",
-          "example": "きょう (hôm nay)"
+          "example": "きょう (hôm nay)",
+          "audio": "/audio/hiragana/kyo.mp3"
         }
       ]
     },
@@ -140,21 +143,24 @@
           "ch": "しゃ",
           "romaji": "sha",
           "hint": "し + ゃ nhỏ thành một âm \"sha\", đọc liền một nhịp, gần như \"xia\" đọc nhanh. Không tách thành \"shi-ya\".",
-          "example": "しゃしん (bức ảnh)"
+          "example": "しゃしん (bức ảnh)",
+          "audio": "/audio/hiragana/sha.mp3"
         },
         {
           "code": "hira.shu",
           "ch": "しゅ",
           "romaji": "shu",
           "hint": "し + ゅ nhỏ thành một âm \"shu\", đọc liền một nhịp, gần như \"xiu\" đọc nhanh. Không tách thành \"shi-yu\".",
-          "example": "しゅくだい (bài tập về nhà)"
+          "example": "しゅくだい (bài tập về nhà)",
+          "audio": "/audio/hiragana/shu.mp3"
         },
         {
           "code": "hira.sho",
           "ch": "しょ",
           "romaji": "sho",
           "hint": "し + ょ nhỏ thành một âm \"sho\", đọc liền một nhịp, gần như \"xiô\" đọc nhanh. Không tách thành \"shi-yo\".",
-          "example": "しょくじ (bữa ăn)"
+          "example": "しょくじ (bữa ăn)",
+          "audio": "/audio/hiragana/sho.mp3"
         }
       ]
     },

@@ -97,21 +97,24 @@
           "ch": "りゃ",
           "romaji": "rya",
           "hint": "り + ゃ nhỏ thành một âm \"rya\", đọc liền một nhịp, gần như \"ria\" đọc nhanh. Không tách thành \"ri-ya\".",
-          "example": "りゃく (viết tắt)"
+          "example": "りゃく (viết tắt)",
+          "audio": "/audio/hiragana/rya.mp3"
         },
         {
           "code": "hira.ryu",
           "ch": "りゅ",
           "romaji": "ryu",
           "hint": "り + ゅ nhỏ thành một âm \"ryu\", đọc liền một nhịp, gần như \"riu\" đọc nhanh. Không tách thành \"ri-yu\".",
-          "example": "りゅうがく (du học)"
+          "example": "りゅうがく (du học)",
+          "audio": "/audio/hiragana/ryu.mp3"
         },
         {
           "code": "hira.ryo",
           "ch": "りょ",
           "romaji": "ryo",
           "hint": "り + ょ nhỏ thành một âm \"ryo\", đọc liền một nhịp, gần như \"riô\" đọc nhanh. Không tách thành \"ri-yo\".",
-          "example": "りょこう (du lịch)"
+          "example": "りょこう (du lịch)",
+          "audio": "/audio/hiragana/ryo.mp3"
         }
       ]
     },
@@ -125,21 +128,24 @@
           "ch": "ぎゃ",
           "romaji": "gya",
           "hint": "ぎ + ゃ nhỏ thành một âm \"gya\", đọc liền một nhịp, gần như \"ghia\" đọc nhanh. Không tách thành \"gi-ya\".",
-          "example": "ぎゃく (ngược lại)"
+          "example": "ぎゃく (ngược lại)",
+          "audio": "/audio/hiragana/gya.mp3"
         },
         {
           "code": "hira.gyu",
           "ch": "ぎゅ",
           "romaji": "gyu",
           "hint": "ぎ + ゅ nhỏ thành một âm \"gyu\", đọc liền một nhịp, gần như \"ghiu\" đọc nhanh. Không tách thành \"gi-yu\".",
-          "example": "ぎゅうにく (thịt bò)"
+          "example": "ぎゅうにく (thịt bò)",
+          "audio": "/audio/hiragana/gyu.mp3"
         },
         {
           "code": "hira.gyo",
           "ch": "ぎょ",
           "romaji": "gyo",
           "hint": "ぎ + ょ nhỏ thành một âm \"gyo\", đọc liền một nhịp, gần như \"ghiô\" đọc nhanh. Không tách thành \"gi-yo\".",
-          "example": "ぎょうざ (há cảo)"
+          "example": "ぎょうざ (há cảo)",
+          "audio": "/audio/hiragana/gyo.mp3"
         }
       ]
     },

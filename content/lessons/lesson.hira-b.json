@@ -109,35 +109,40 @@
           "ch": "ば",
           "romaji": "ba",
           "hint": "Là は thêm dấu ゛ (tenten), âm \"ha\" thành \"ba\". Đọc gần như \"ba\" trong tiếng Việt.",
-          "example": "ばん (buổi tối)"
+          "example": "ばん (buổi tối)",
+          "audio": "/audio/hiragana/ba.mp3"
         },
         {
           "code": "hira.bi",
           "ch": "び",
           "romaji": "bi",
           "hint": "Là ひ thêm dấu ゛ (tenten), âm \"hi\" thành \"bi\". Đọc gần như \"bi\" trong tiếng Việt.",
-          "example": "かびん (bình hoa)"
+          "example": "かびん (bình hoa)",
+          "audio": "/audio/hiragana/bi.mp3"
         },
         {
           "code": "hira.bu",
           "ch": "ぶ",
           "romaji": "bu",
           "hint": "Là ふ thêm dấu ゛ (tenten), âm \"fu\" thành \"bu\". Đọc gần như \"bu\" trong tiếng Việt.",
-          "example": "ぶた (con lợn)"
+          "example": "ぶた (con lợn)",
+          "audio": "/audio/hiragana/bu.mp3"
         },
         {
           "code": "hira.be",
           "ch": "べ",
           "romaji": "be",
           "hint": "Là へ thêm dấu ゛ (tenten), âm \"he\" thành \"be\". Đọc gần như \"bê\" trong tiếng Việt.",
-          "example": "たべる (ăn)"
+          "example": "たべる (ăn)",
+          "audio": "/audio/hiragana/be.mp3"
         },
         {
           "code": "hira.bo",
           "ch": "ぼ",
           "romaji": "bo",
           "hint": "Là ほ thêm dấu ゛ (tenten), âm \"ho\" thành \"bo\". Đọc gần như \"bô\" trong tiếng Việt.",
-          "example": "ぼうし (cái mũ)"
+          "example": "ぼうし (cái mũ)",
+          "audio": "/audio/hiragana/bo.mp3"
         }
       ]
     },

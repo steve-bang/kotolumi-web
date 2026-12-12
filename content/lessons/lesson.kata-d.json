@@ -14,21 +14,24 @@
           "ch": "ダ",
           "romaji": "da",
           "hint": "Là タ thêm dấu ゛ (tenten), âm \"ta\" thành \"da\". Đọc gần như \"đa\" trong tiếng Việt.",
-          "example": "ダンス (nhảy múa)"
+          "example": "ダンス (nhảy múa)",
+          "audio": "/audio/hiragana/da.mp3"
         },
         {
           "code": "kata.de",
           "ch": "デ",
           "romaji": "de",
           "hint": "Là テ thêm dấu ゛ (tenten), âm \"te\" thành \"de\". Đọc gần như \"đê\" trong tiếng Việt.",
-          "example": "デスク (bàn làm việc)"
+          "example": "デスク (bàn làm việc)",
+          "audio": "/audio/hiragana/de.mp3"
         },
         {
           "code": "kata.do",
           "ch": "ド",
           "romaji": "do",
           "hint": "Là ト thêm dấu ゛ (tenten), âm \"to\" thành \"do\". Đọc gần như \"đô\" trong tiếng Việt.",
-          "example": "ドア (cửa ra vào)"
+          "example": "ドア (cửa ra vào)",
+          "audio": "/audio/hiragana/do.mp3"
         }
       ]
     },

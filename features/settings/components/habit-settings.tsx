@@ -1,8 +1,10 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Switch } from '@/components/ui/switch';
+import { ThemePicker } from './theme-picker';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
@@ -28,9 +30,9 @@ import { updateSessionProfile, useSessionStore } from '@/stores/session.store';
 
 const copy = vi.settings;
 
-const section = 'border-line rounded-[20px] border bg-white';
+const section = 'border-border rounded-[20px] border bg-surface';
 const row =
-  'flex items-center gap-3 border-line px-4 py-3.5 md:px-5 [&:not(:first-child)]:border-t';
+  'flex items-center gap-3 border-border px-4 py-3.5 md:px-5 [&:not(:first-child)]:border-t';
 
 function Row({
   title,
@@ -45,7 +47,7 @@ function Row({
     <div className={row}>
       <div className="min-w-0 flex-1">
         <div className="text-[15px] font-medium">{title}</div>
-        <div className="text-ink-muted mt-0.5 text-xs leading-normal">{hint}</div>
+        <div className="text-muted-foreground mt-0.5 text-xs leading-normal">{hint}</div>
       </div>
       {children}
     </div>
@@ -54,8 +56,8 @@ function Row({
 
 const chip = (on: boolean) =>
   cn(
-    'focus-visible:outline-brand rounded-xl border-2 text-center focus-visible:outline-2',
-    on ? 'border-brand bg-brand-soft font-semibold' : 'border-line bg-white',
+    'focus-visible:outline-focus rounded-xl border-2 text-center focus-visible:outline-2',
+    on ? 'border-border-brand bg-card-selected-bg font-semibold' : 'border-border bg-surface',
   );
 
 export function HabitSettings() {
@@ -139,21 +141,9 @@ function HabitForm({
               router.back();
             }
           }}
-          className="text-ink-muted focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M15 18l-6-6 6-6" />
-          </svg>
+          <Icon name="back" />
         </Link>
         <h1 className="m-0 text-xl font-semibold md:text-[30px] md:leading-tight">{copy.title}</h1>
       </header>
@@ -161,7 +151,7 @@ function HabitForm({
       {support === 'denied' && (
         <div
           role="alert"
-          className="bg-warn-bg text-warn-ink rounded-2xl px-4 py-3 text-[13px] leading-normal"
+          className="bg-warning-bg text-warning rounded-2xl px-4 py-3 text-[13px] leading-normal"
         >
           {copy.blocked}
         </div>
@@ -182,7 +172,7 @@ function HabitForm({
               )}
             >
               <span className="text-[15px]">{copy.goalMinutes(n)}</span>
-              <span className="text-ink-muted text-[11px] font-normal">
+              <span className="text-muted-foreground text-[11px] font-normal">
                 {vi.onboarding.goal.options[n]?.name ?? ''}
               </span>
             </button>
@@ -219,20 +209,20 @@ function HabitForm({
               const minute = parseMinute(e.target.value);
               if (minute !== null) saveHabit({ reminderMinute: minute });
             }}
-            className="border-line focus-visible:outline-brand h-11 rounded-[10px] border bg-white px-3 text-[15px] font-semibold focus-visible:outline-2"
+            className="border-input-border focus-visible:outline-focus bg-input-bg h-11 rounded-[10px] border px-3 text-[15px] font-semibold focus-visible:outline-2"
           />
         </Row>
         <Row title={copy.browser} hint={copy.browserHint}>
           {support === 'granted' ? (
-            <span className="text-brand-deep text-sm font-semibold">{copy.allowed}</span>
+            <span className="text-brand-foreground text-sm font-semibold">{copy.allowed}</span>
           ) : support === 'unsupported' ? (
-            <span className="text-ink-muted text-xs">{copy.unsupported}</span>
+            <span className="text-muted-foreground text-xs">{copy.unsupported}</span>
           ) : (
             <button
               type="button"
               onClick={allow}
               disabled={support === 'denied'}
-              className="border-brand text-brand-deep focus-visible:outline-brand disabled:border-line disabled:text-ink-faint h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
+              className="border-border-brand text-brand-foreground focus-visible:outline-focus disabled:border-border disabled:text-disabled-foreground h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
             >
               {copy.allow}
             </button>
@@ -242,7 +232,7 @@ function HabitForm({
           <button
             type="button"
             onClick={download}
-            className="border-brand text-brand-deep focus-visible:outline-brand h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
+            className="border-border-brand text-brand-foreground focus-visible:outline-focus h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
           >
             {copy.download}
           </button>
@@ -268,16 +258,17 @@ function HabitForm({
           <Switch checked={false} onChange={() => {}} label={copy.email} disabled />
         </Row>
       </section>
+      <ThemePicker />
       <Link
         href={isGuest ? (backupOn ? ROUTES.backup : ROUTES.register) : ROUTES.account}
-        className="border-line focus-visible:outline-brand flex min-h-14 items-center justify-between rounded-2xl border bg-white px-4 text-[15px] font-medium focus-visible:outline-2"
+        className="border-border focus-visible:outline-focus bg-surface flex min-h-14 items-center justify-between rounded-2xl border px-4 text-[15px] font-medium focus-visible:outline-2"
       >
         {isGuest
           ? backupOn
             ? vi.account.settingsLinkGuest
             : vi.account.settingsLinkGuestNoBackup
           : vi.account.settingsLink}
-        <span aria-hidden="true">›</span>
+        <Icon name="chevron" size={16} />
       </Link>
     </main>
   );

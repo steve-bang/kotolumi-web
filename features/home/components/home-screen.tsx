@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
@@ -118,12 +119,12 @@ function HomeContent({
   const goalCard = (
     <section
       aria-label={copy.goalTitle}
-      className="border-line flex flex-col gap-2.5 rounded-2xl border bg-white p-4"
+      className="border-border bg-surface flex flex-col gap-2.5 rounded-2xl border p-4"
     >
       <div className="flex items-baseline justify-between">
         <h2 className="m-0 text-[15px] font-semibold">{copy.goalTitle}</h2>
-        <span className="text-ink-muted text-[13px]">
-          <strong className="text-ink">{minutesToday}</strong> / {goal} phút
+        <span className="text-muted-foreground text-[13px]">
+          <strong className="text-foreground">{minutesToday}</strong> / {goal} phút
         </span>
       </div>
       <ProgressBar value={(minutesToday / goal) * 100} label={copy.goalAria} />
@@ -134,7 +135,7 @@ function HomeContent({
     <main className="mx-auto flex w-full max-w-[640px] flex-col gap-3 p-4 md:mx-0 md:gap-5 md:p-8">
       <header className="flex flex-wrap items-start justify-between gap-2 pt-1">
         <div>
-          <p lang="ja" className="text-brand-strong m-0 text-[13px] font-medium">
+          <p lang="ja" className="text-brand-foreground m-0 text-[13px] font-medium">
             {firstRun ? copy.firstRun : copy.welcomeBack}
           </p>
           <h1 className="m-0 mt-0.5 text-[22px] leading-tight font-semibold md:text-[30px]">
@@ -142,7 +143,7 @@ function HomeContent({
           </h1>
         </div>
         {!firstRun && streak !== null && streak > 0 && (
-          <span className="bg-brand-tint text-brand-deep inline-flex h-8 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap">
+          <span className="bg-achievement-bg text-achievement-text inline-flex h-8 items-center rounded-full px-3 text-xs font-semibold whitespace-nowrap">
             {copy.streak(streak)}
           </span>
         )}
@@ -151,12 +152,12 @@ function HomeContent({
       {showRecap && (
         <section
           aria-label={vi.recap.homeCard}
-          className="bg-brand-soft flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
+          className="bg-card-selected-bg flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
         >
           <span className="text-sm font-semibold">{vi.recap.homeCard}</span>
           <Link
             href={ROUTES.recap}
-            className="border-brand text-brand-deep inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+            className="border-border-brand text-brand-foreground bg-surface inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] px-[18px] text-sm font-semibold"
           >
             {vi.recap.homeCardCta}
           </Link>
@@ -166,12 +167,12 @@ function HomeContent({
       {backupDue !== null && (
         <section
           aria-label={vi.backup.reminderBanner(backupDue)}
-          className="bg-gold-bg text-gold-ink flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-[13px] leading-normal"
+          className="bg-achievement-bg text-achievement-text flex items-center justify-between gap-3 rounded-2xl px-4 py-3 text-[13px] leading-normal"
         >
           <strong className="text-sm">{vi.backup.reminderBanner(backupDue)}</strong>
           <Link
             href={ROUTES.backup}
-            className="border-gold-ink inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] bg-white px-4 text-sm font-semibold"
+            className="border-achievement bg-surface inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] px-4 text-sm font-semibold"
           >
             {vi.backup.reminderCta}
           </Link>
@@ -181,7 +182,7 @@ function HomeContent({
       {showReminder && (
         <section
           aria-label={vi.settings.reminderTitle}
-          className="bg-gold-bg text-gold-ink rounded-2xl px-4 py-3 text-[13px] leading-normal"
+          className="bg-achievement-bg text-achievement-text rounded-2xl px-4 py-3 text-[13px] leading-normal"
         >
           <strong className="text-sm">{vi.settings.reminderTitle}</strong>
           <br />
@@ -197,15 +198,15 @@ function HomeContent({
       {!firstRun && dueNow > 0 && (
         <section
           aria-label={copy.reviewAria}
-          className="bg-danger-bg flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
+          className="bg-subtle flex items-center justify-between gap-3 rounded-2xl px-4 py-3.5"
         >
           <div>
             <div className="text-[15px] font-semibold">{review.title}</div>
-            <div className="text-ink-muted mt-0.5 text-xs">{review.sub}</div>
+            <div className="text-muted-foreground mt-0.5 text-xs">{review.sub}</div>
           </div>
           <Link
             href={ROUTES.review}
-            className="border-brand text-brand-deep inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+            className="border-border-brand text-brand-foreground bg-surface inline-flex h-11 items-center justify-center rounded-[10px] border-[1.5px] px-[18px] text-sm font-semibold"
           >
             {copy.reviewNow}
           </Link>
@@ -215,9 +216,9 @@ function HomeContent({
       {firstRun && (
         <section
           aria-label={copy.reviewAria}
-          className="bg-danger-bg rounded-2xl px-4 py-3.5 text-[13px] leading-normal text-[#4a4043]"
+          className="bg-subtle text-foreground rounded-2xl px-4 py-3.5 text-[13px] leading-normal"
         >
-          <strong className="text-ink text-sm">{copy.nothingToReviewTitle}</strong>
+          <strong className="text-foreground text-sm">{copy.nothingToReviewTitle}</strong>
           <br />
           {copy.nothingToReviewBody}
         </section>
@@ -225,15 +226,15 @@ function HomeContent({
       {realLifeOn && (
         <section
           aria-label={vi.realLife.entryTitle}
-          className="border-line flex flex-wrap items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5"
+          className="border-border bg-surface flex flex-wrap items-center justify-between gap-3 rounded-2xl border px-4 py-3.5"
         >
           <div className="min-w-0 flex-1 basis-40">
             <div className="text-[15px] font-semibold">{vi.realLife.entryTitle}</div>
-            <div className="text-ink-muted mt-0.5 text-xs">{vi.realLife.entryBody}</div>
+            <div className="text-muted-foreground mt-0.5 text-xs">{vi.realLife.entryBody}</div>
           </div>
           <Link
             href={ROUTES.realLife}
-            className="border-brand text-brand-deep inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] bg-white px-[18px] text-sm font-semibold"
+            className="border-border-brand text-brand-foreground bg-surface inline-flex h-11 flex-none items-center justify-center rounded-[10px] border-[1.5px] px-[18px] text-sm font-semibold"
           >
             {vi.realLife.entryCta}
           </Link>
@@ -246,9 +247,9 @@ function HomeContent({
 function NextCard({ next, first = false }: { next: LessonView | null; first?: boolean }) {
   if (!next) {
     return (
-      <section className="border-line flex flex-col gap-2.5 rounded-[20px] border bg-white p-[18px]">
+      <section className="border-border bg-surface flex flex-col gap-2.5 rounded-[20px] border p-[18px]">
         <h2 className="m-0 text-lg font-semibold">{copy.allDone}</h2>
-        <p className="text-ink-muted m-0 text-[13px] leading-normal">{copy.allDoneBody}</p>
+        <p className="text-muted-foreground m-0 text-[13px] leading-normal">{copy.allDoneBody}</p>
         <Link href={ROUTES.practice} className={buttonClass({ className: 'mt-1 h-12' })}>
           {copy.practiceNow}
         </Link>
@@ -265,19 +266,21 @@ function NextCard({ next, first = false }: { next: LessonView | null; first?: bo
   return (
     <section
       aria-label={first ? copy.firstStep : copy.continue}
-      className={`flex flex-col gap-2.5 rounded-[20px] bg-white p-[18px] ${first ? 'border-brand border-2' : 'border-line border'}`}
+      className={`bg-surface flex flex-col gap-2.5 rounded-[20px] p-[18px] ${first ? 'border-border-brand border-2' : 'border-border border'}`}
     >
-      <span className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
+      <span className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
         {first ? copy.firstStep : copy.continue}
       </span>
       <div>
-        <p className="text-ink-muted m-0 text-xs">
-          {`Phase ${vi.roadmap.phaseNumber(phase.number)} › ${vi.roadmap.unitTitle(unit.number, unit.title)}`}
+        <p className="text-muted-foreground m-0 text-xs">
+          {`Phase ${vi.roadmap.phaseNumber(phase.number)}`}
+          <Icon name="chevron" size={12} className="mx-1 inline" />
+          {vi.roadmap.unitTitle(unit.number, unit.title)}
         </p>
         <h2 lang="ja" className="font-jp m-0 mt-1 mb-0.5 text-2xl leading-snug font-bold">
           {entry.title}
         </h2>
-        <p className="text-ink-muted m-0 text-[13px]">
+        <p className="text-muted-foreground m-0 text-[13px]">
           {[entry.summary, vi.lesson.minutes(entry.minutes)].filter(Boolean).join(' · ')}
         </p>
       </div>

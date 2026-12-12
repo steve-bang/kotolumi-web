@@ -20,13 +20,13 @@ export function SituationHeader({ title, subtitle }: { title: string; subtitle: 
       <Link
         href={ROUTES.realLife}
         aria-label={vi.common.back}
-        className="focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+        className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
       >
-        <Icon name="back" size={20} />
+        <Icon name="back" />
       </Link>
       <div>
         <h1 className="m-0 text-xl font-semibold">{title}</h1>
-        <div className="text-ink-muted mt-0.5 text-xs">{subtitle}</div>
+        <div className="text-muted-foreground mt-0.5 text-xs">{subtitle}</div>
       </div>
     </header>
   );
@@ -36,7 +36,9 @@ export function SituationHeader({ title, subtitle }: { title: string; subtitle: 
 export function Prompt({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <>
-      <div className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">{label}</div>
+      <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
+        {label}
+      </div>
       <h2 className="m-0 text-lg leading-[1.4] font-semibold">{children}</h2>
     </>
   );
@@ -44,7 +46,7 @@ export function Prompt({ label, children }: { label: string; children: React.Rea
 
 export function Tip({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="bg-gold-bg text-gold-ink rounded-[14px] px-3.5 py-3 text-[13px] leading-normal">
+    <div className="bg-achievement-bg text-achievement-text rounded-[14px] px-3.5 py-3 text-[13px] leading-normal">
       <strong>{label}</strong> {children}
     </div>
   );

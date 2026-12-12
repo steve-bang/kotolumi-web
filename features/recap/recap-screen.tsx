@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useEffect, useMemo } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -101,10 +102,10 @@ function Bars({ bars }: { bars: RecapModel['bars'] }) {
       {bars.map((b, k) => (
         <div key={b.day} className="flex flex-1 flex-col items-center gap-1.5">
           <div
-            className={cn('w-full rounded-md', b.studied ? 'bg-brand-mid' : 'bg-line')}
+            className={cn('w-full rounded-md', b.studied ? 'bg-progress' : 'bg-progress-track')}
             style={{ height: b.studied ? Math.max(8, (b.minutes / peak) * MAX_BAR) : 6 }}
           />
-          <span className="text-ink-muted text-[11px]">{vi.settings.weekdayNames[k]}</span>
+          <span className="text-muted-foreground text-[11px]">{vi.settings.weekdayNames[k]}</span>
         </div>
       ))}
     </div>
@@ -136,7 +137,7 @@ export function RecapView({
     <main className="mx-auto flex min-h-dvh w-full max-w-[560px] flex-col gap-4 px-5 pt-5 pb-5">
       <header className="flex items-start justify-between gap-3">
         <div>
-          <div className="text-brand-deep text-[11px] font-semibold tracking-[0.08em]">
+          <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
             {copy.kicker(dm(recap.weekStart), dm(recap.weekEnd))}
           </div>
           <h1 className="m-0 mt-1 text-2xl font-bold">{copy.title(recap.activeDays)}</h1>
@@ -144,34 +145,22 @@ export function RecapView({
         <Link
           href={ROUTES.home}
           aria-label={copy.close}
-          className="text-ink-muted focus-visible:outline-brand -mt-1 -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus -mt-1 -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <Icon name="close" />
         </Link>
       </header>
 
       <section
         aria-label={copy.daysAria}
-        className="border-line rounded-[20px] border bg-white p-5"
+        className="border-border bg-surface rounded-[20px] border p-5"
       >
         <div className="mb-4 flex items-baseline justify-between gap-3">
           <div>
             <span className="text-[32px] leading-none font-bold">{recap.activeDays}</span>
-            <span className="text-ink-muted text-sm">{copy.daysOf}</span>
+            <span className="text-muted-foreground text-sm">{copy.daysOf}</span>
           </div>
-          <span className="text-ink-muted text-[13px]">{copy.minutes(recap.minutes)}</span>
+          <span className="text-muted-foreground text-[13px]">{copy.minutes(recap.minutes)}</span>
         </div>
         <Bars bars={recap.bars} />
       </section>
@@ -180,10 +169,10 @@ export function RecapView({
         {stats.map((s) => (
           <div
             key={s.l}
-            className="border-line rounded-[14px] border bg-white px-2 py-3 text-center"
+            className="border-border bg-surface rounded-[14px] border px-2 py-3 text-center"
           >
             <div className="text-xl font-semibold">{s.v}</div>
-            <div className="text-ink-muted mt-0.5 text-[11px]">{s.l}</div>
+            <div className="text-muted-foreground mt-0.5 text-[11px]">{s.l}</div>
           </div>
         ))}
       </div>
@@ -191,7 +180,7 @@ export function RecapView({
       {(mastered || recap.lessons > 0 || attention) && (
         <section
           aria-label={copy.highlightsAria}
-          className="bg-brand-soft flex flex-col gap-2 rounded-2xl px-4 py-3.5 text-sm leading-normal"
+          className="bg-card-selected-bg flex flex-col gap-2 rounded-2xl px-4 py-3.5 text-sm leading-normal"
         >
           {(mastered || recap.lessons > 0) && (
             <div>
@@ -216,15 +205,15 @@ export function RecapView({
 
       <section
         aria-label={copy.goalAria}
-        className="border-line flex items-center justify-between gap-3 rounded-2xl border bg-white px-4 py-3.5"
+        className="border-border bg-surface flex items-center justify-between gap-3 rounded-2xl border px-4 py-3.5"
       >
         <div>
           <div className="text-sm font-semibold">{copy.goalTitle}</div>
-          <div className="text-ink-muted mt-0.5 text-[13px]">{nextGoal}</div>
+          <div className="text-muted-foreground mt-0.5 text-[13px]">{nextGoal}</div>
         </div>
         <Link
           href={ROUTES.settings}
-          className="text-brand-deep focus-visible:outline-brand flex h-11 items-center px-2 text-sm font-semibold focus-visible:outline-2"
+          className="text-brand-foreground focus-visible:outline-focus flex h-11 items-center px-2 text-sm font-semibold focus-visible:outline-2"
         >
           {copy.change}
         </Link>

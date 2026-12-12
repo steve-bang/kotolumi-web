@@ -1,3 +1,4 @@
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { Button, ButtonLink } from '@/components/ui/button';
@@ -11,21 +12,9 @@ function BackBar() {
       <Link
         href={ROUTES.roadmap}
         aria-label={vi.common.back}
-        className="text-ink focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+        className="text-foreground focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
       >
-        <svg
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <path d="M15 5l-7 7 7 7" />
-        </svg>
+        <Icon name="back" />
       </Link>
     </header>
   );
@@ -42,7 +31,7 @@ export function LessonSkeleton() {
       <main className="flex flex-col gap-3.5 p-4">
         <Skeleton className="h-2 w-full" />
         <Skeleton className="mt-1.5 h-6 w-3/5" />
-        <div className="border-line bg-surface flex flex-col gap-2.5 rounded-[20px] border p-4">
+        <div className="border-border bg-surface flex flex-col gap-2.5 rounded-[20px] border p-4">
           <Skeleton className="h-[120px] w-full" />
         </div>
       </main>
@@ -58,25 +47,13 @@ export function LessonLoadError({ error, onRetry }: { error: AppError; onRetry: 
       <main className="flex flex-1 flex-col gap-3.5 px-4 pt-3 pb-4">
         <div className="flex-1" />
         <div role="alert" className="flex flex-col items-center gap-3 text-center">
-          <div className="bg-warn-bg text-warn-ink flex size-20 items-center justify-center rounded-full">
-            <svg
-              width="36"
-              height="36"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5v.1" />
-            </svg>
+          <div className="bg-warning-bg text-warning flex size-20 items-center justify-center rounded-full">
+            <Icon name="offline" size={32} />
           </div>
           <h1 className="m-0 text-[22px] font-semibold">
             {missing ? vi.lesson.notFoundTitle : vi.lesson.loadFailTitle}
           </h1>
-          <p className="text-ink-muted m-0 max-w-[310px] text-sm leading-relaxed">
+          <p className="text-muted-foreground m-0 max-w-[310px] text-sm leading-relaxed">
             {missing ? vi.lesson.notFoundBody : vi.lesson.loadFailBody}
           </p>
         </div>

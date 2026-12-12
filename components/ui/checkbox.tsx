@@ -22,12 +22,12 @@ export function Checkbox({ checked, onChange, children, error }: Props) {
       <span
         aria-hidden="true"
         className={cn(
-          'peer-focus-visible:outline-brand mt-px flex size-[22px] flex-none items-center justify-center rounded-md border-[1.5px] text-white peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2',
-          checked ? 'bg-brand border-brand' : 'border-line-strong bg-white',
-          error && !checked && 'border-danger',
+          'peer-focus-visible:outline-focus text-button-primary-text mt-px flex size-[22px] flex-none items-center justify-center rounded-md border-[1.5px] peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2',
+          checked ? 'bg-primary border-primary' : 'border-input-border bg-surface',
+          error && !checked && 'border-error',
         )}
       >
-        {checked && <Icon name="check" size={14} strokeWidth={3} />}
+        {checked && <Icon name="check" size={16} bold />}
       </span>
       <span>{children}</span>
     </label>

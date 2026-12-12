@@ -1,4 +1,6 @@
 'use client';
+import { PRESSABLE_CARD } from '@/components/ui/pressable';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useEffect, useReducer, useRef, useState } from 'react';
 import { AudioButton } from '@/components/jp/audio-button';
@@ -49,9 +51,9 @@ interface Props {
 type OptionState = 'idle' | 'picked-wrong' | 'answer';
 
 const OPTION_STYLE: Record<OptionState, string> = {
-  idle: 'border-line bg-white',
-  'picked-wrong': 'border-danger bg-danger-bg',
-  answer: 'border-brand-strong bg-success-bg',
+  idle: 'border-border bg-surface enabled:hover:border-border-brand',
+  'picked-wrong': 'border-incorrect bg-error-bg',
+  answer: 'border-correct bg-success-bg',
 };
 
 /** One practice run: ask, show the verdict, move on; wrong answers go back into the review queue. */
@@ -129,44 +131,33 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
     s === 'answer' ? copy.answer : s === 'picked-wrong' ? copy.picked : '';
 
   return (
-    <div className="bg-canvas fixed inset-0 z-20 flex flex-col overflow-y-auto">
+    <div className="bg-background fixed inset-0 z-20 flex flex-col overflow-y-auto">
       <header className="mx-auto flex w-full max-w-[720px] items-center gap-2 py-2 pr-4 pl-2 md:gap-4 md:px-8 md:py-4">
         <Link
           href={ROUTES.practice}
           aria-label={copy.exit}
-          className="text-ink-muted focus-visible:outline-brand flex size-11 flex-none items-center justify-center focus-visible:outline-2"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus flex size-11 flex-none items-center justify-center focus-visible:outline-2"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <Icon name="close" />
         </Link>
         <ProgressBar
           value={(state.index / state.questions.length) * 100}
           label={copy.progressAria}
           className="flex-1"
         />
-        <span className="text-ink-muted min-w-9 text-right text-[13px] md:text-sm">
+        <span className="text-muted-foreground min-w-9 text-right text-[13px] md:text-sm">
           {state.index + 1} / {state.questions.length}
         </span>
       </header>
 
       <main className="mx-auto flex w-full max-w-[720px] flex-1 flex-col gap-4 px-4 py-2 md:px-6 md:pb-8">
         <section
+          key={state.index}
           aria-label={copy.kind[q.mode]}
-          className="md:border-line flex flex-col gap-4 md:items-center md:gap-5 md:rounded-3xl md:border md:bg-white md:p-8"
+          className="animate-step-in md:border-border md:bg-surface flex flex-col gap-4 md:items-center md:gap-5 md:rounded-3xl md:border md:p-8"
         >
           <div className="md:text-center">
-            <div className="text-brand-deep text-[11px] font-semibold tracking-[0.08em] md:text-xs">
+            <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em] md:text-xs">
               {copy.kind[q.mode]}
             </div>
             <h1 className="m-0 mt-1 text-xl font-semibold md:text-[26px]">{copy.prompt[q.mode]}</h1>
@@ -179,13 +170,13 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
                 text={info.ch}
                 audio={info.audio}
                 label={copy.replay}
-                className="bg-brand border-brand size-20 text-white [&_svg]:size-8"
+                className="bg-button-primary-bg border-button-primary-bg text-button-primary-text size-20 [&_svg]:size-8"
               />
             </div>
           ) : (
             <div
               lang="ja"
-              className="font-jp text-brand-deep text-center text-[96px] leading-[1.15]"
+              className="font-jp text-brand-foreground text-center text-[96px] leading-[1.15]"
             >
               {info.ch}
             </div>
@@ -208,7 +199,8 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
                   aria-label={q.mode === 'listen' ? `${o.ch} (${o.romaji})` : o.romaji}
                   onClick={() => pick(code)}
                   className={cn(
-                    'text-ink focus-visible:outline-brand flex min-h-[104px] flex-col items-center justify-center gap-0.5 rounded-2xl border-2 focus-visible:outline-2 focus-visible:outline-offset-2 md:min-h-[120px] md:rounded-[18px]',
+                    PRESSABLE_CARD,
+                    'text-foreground focus-visible:outline-focus flex min-h-[104px] flex-col items-center justify-center gap-0.5 rounded-2xl border-2 focus-visible:outline-2 focus-visible:outline-offset-2 md:min-h-[120px] md:rounded-[18px]',
                     OPTION_STYLE[s],
                   )}
                 >
@@ -221,10 +213,11 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
                   )}
                   <span
                     className={cn(
-                      'min-h-4 text-xs font-semibold',
-                      s === 'answer' ? 'text-success-ink' : 'text-danger-tag',
+                      'flex min-h-4 items-center gap-1 text-xs font-semibold',
+                      s === 'answer' ? 'text-success' : 'text-error',
                     )}
                   >
+                    {tag(s) && <Icon name={s === 'answer' ? 'check' : 'close'} size={12} bold />}
                     {tag(s)}
                   </span>
                 </button>
@@ -237,40 +230,25 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
           {verdict !== null && (
             <div
               className={cn(
-                'flex items-start gap-3 rounded-2xl px-4 py-3.5 md:rounded-[18px] md:px-5.5 md:py-4.5',
-                verdict ? 'bg-success-bg' : 'bg-danger-bg',
+                'animate-scale-in flex items-start gap-3 rounded-2xl px-4 py-3.5 md:rounded-[18px] md:px-5.5 md:py-4.5',
+                verdict ? 'bg-success-bg' : 'bg-error-bg',
               )}
             >
-              <span
-                aria-hidden="true"
-                className={cn(
-                  'flex size-[26px] flex-none items-center justify-center rounded-full text-white',
-                  verdict ? 'bg-brand-strong' : 'bg-danger',
-                )}
-              >
-                <svg
-                  width="14"
-                  height="14"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="3"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                >
-                  <path d={verdict ? 'M5 12l5 5 9-10' : 'M18 6 6 18M6 6l12 12'} />
-                </svg>
-              </span>
+              <Icon
+                name={verdict ? 'success' : 'error'}
+                size={24}
+                className={verdict ? 'text-success' : 'text-error'}
+              />
               <div>
                 <div
                   className={cn(
                     'text-[15px] font-semibold md:text-base',
-                    verdict ? 'text-success-ink' : 'text-danger-tag',
+                    verdict ? 'text-success' : 'text-error',
                   )}
                 >
                   {verdict ? copy.right : copy.wrong(info.ch, info.romaji)}
                 </div>
-                <p className="text-ink-muted mt-[3px] mb-0 text-[13px] leading-normal md:text-sm">
+                <p className="text-muted-foreground mt-[3px] mb-0 text-[13px] leading-normal md:text-sm">
                   {verdict
                     ? copy.rightBody(info.ch, info.romaji)
                     : copy.wrongBody(

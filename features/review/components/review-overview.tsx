@@ -13,25 +13,25 @@ import { cn } from '@/lib/utils/cn';
 
 const copy = vi.review;
 const TAG_STYLE: Record<QueueTag, string> = {
-  due: 'bg-brand-soft text-brand-deep',
-  overdue: 'bg-[#f7f1e5] text-[#7a5a1e]',
-  hard: 'bg-[#f8ecec] text-danger-tag',
+  due: 'bg-card-selected-bg text-brand-foreground',
+  overdue: 'bg-warning-bg text-warning',
+  hard: 'bg-error-bg text-error',
 };
 const PAGE = 6;
 
 export function ReviewStatCards({ stats }: { stats: ReviewStats }) {
   const cards = [
-    { n: stats.due, l: copy.stats.due, bg: 'bg-brand-soft' },
-    { n: stats.overdue, l: copy.stats.overdue, bg: 'bg-[#f7f1e5]' },
-    { n: stats.hard, l: copy.stats.hard, bg: 'bg-danger-bg' },
-    { n: stats.mastered, l: copy.stats.mastered, bg: 'bg-white' },
+    { n: stats.due, l: copy.stats.due, bg: 'bg-card-selected-bg' },
+    { n: stats.overdue, l: copy.stats.overdue, bg: 'bg-warning-bg' },
+    { n: stats.hard, l: copy.stats.hard, bg: 'bg-error-bg' },
+    { n: stats.mastered, l: copy.stats.mastered, bg: 'bg-surface' },
   ];
   return (
     <div className="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4">
       {cards.map((c) => (
-        <div key={c.l} className={cn('border-line rounded-2xl border px-[18px] py-4', c.bg)}>
+        <div key={c.l} className={cn('border-border rounded-2xl border px-[18px] py-4', c.bg)}>
           <div className="text-[28px] leading-[1.1] font-semibold">{c.n}</div>
-          <div className="text-ink-muted mt-1 text-[13px]">{c.l}</div>
+          <div className="text-muted-foreground mt-1 text-[13px]">{c.l}</div>
         </div>
       ))}
     </div>
@@ -57,7 +57,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
   return (
     <section
       aria-label={copy.queueAria}
-      className="border-line min-w-0 flex-1 basis-[360px] rounded-[20px] border bg-white px-6 py-5"
+      className="border-border bg-surface min-w-0 flex-1 basis-[360px] rounded-[20px] border px-6 py-5"
     >
       <div role="group" className="mb-2 flex flex-wrap gap-2">
         {chips.map(({ f, label }) => (
@@ -67,10 +67,10 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
             aria-pressed={filter === f}
             onClick={() => setFilter(f)}
             className={cn(
-              'focus-visible:outline-brand inline-flex h-9 items-center rounded-full px-3.5 text-[13px] focus-visible:outline-2',
+              'focus-visible:outline-focus inline-flex h-9 items-center rounded-full px-3.5 text-[13px] focus-visible:outline-2',
               filter === f
-                ? 'bg-brand-tint text-brand-deep font-semibold'
-                : 'border-line text-ink-muted border',
+                ? 'bg-brand-subtle text-brand-foreground font-semibold'
+                : 'border-border text-muted-foreground border',
             )}
           >
             {label}
@@ -82,10 +82,10 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
           const info = chars[item.code];
           if (!info) return null;
           return (
-            <li key={item.code} className="border-line flex items-center gap-3.5 border-t py-3">
+            <li key={item.code} className="border-border flex items-center gap-3.5 border-t py-3">
               <div
                 lang="ja"
-                className="bg-canvas font-jp flex size-11 flex-none items-center justify-center rounded-xl text-[22px]"
+                className="bg-background font-jp flex size-11 flex-none items-center justify-center rounded-xl text-[22px]"
               >
                 {info.ch}
               </div>
@@ -93,7 +93,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
                 <div className="text-sm font-medium">
                   {copy.itemName(info.ch, info.romaji, info.kind === 'word')}
                 </div>
-                <div className="text-ink-muted text-xs">{info.group}</div>
+                <div className="text-muted-foreground text-xs">{info.group}</div>
               </div>
               <span
                 className={cn(
@@ -107,7 +107,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
           );
         })}
       </ul>
-      <div className="text-ink-muted border-line border-t pt-3 text-xs">
+      <div className="text-muted-foreground border-border border-t pt-3 text-xs">
         {copy.showing(Math.min(PAGE, shown.length), shown.length)}
       </div>
     </section>

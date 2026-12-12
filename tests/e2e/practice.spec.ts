@@ -68,8 +68,8 @@ test('a session scores answers, sends misses back to review and saves the run', 
   const missed = await answerRead(page, true);
   await expect(page.getByRole('status')).toContainText('Chưa đúng. Đáp án là');
   await expect(page.getByRole('status')).toContainText('Chữ này sẽ vào hàng ôn tập');
-  await expect(page.getByText('✓ Đáp án đúng')).toBeVisible();
-  await expect(page.getByText('✗ Bạn chọn')).toBeVisible();
+  await expect(page.getByText('Đáp án đúng', { exact: true })).toBeVisible();
+  await expect(page.getByText('Bạn chọn', { exact: true })).toBeVisible();
   // One answer per question: the options are locked until the learner moves on.
   await expect(
     page.getByRole('group', { name: 'Các đáp án' }).getByRole('button').first(),

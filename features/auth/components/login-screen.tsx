@@ -170,14 +170,14 @@ export function LoginScreen() {
         </Button>
       </form>
 
-      <p className="text-ink-muted m-0 text-center text-sm">
+      <p className="text-muted-foreground m-0 text-center text-sm">
         {copy.login.noAccount}{' '}
         <Link href={ROUTES.register} className={linkClass}>
           {copy.login.register}
         </Link>
       </p>
       <p className="m-0 text-center">
-        <Link href={ROUTES.home} className={`${linkClass} text-ink-muted text-sm`}>
+        <Link href={ROUTES.home} className={`${linkClass} text-muted-foreground text-sm`}>
           {copy.guest}
         </Link>
       </p>

@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
@@ -64,38 +65,26 @@ export function ReadyScreen() {
       <main className="flex flex-1 flex-col gap-4 px-5 pt-5 pb-2">
         <div className="flex flex-col items-center gap-2.5 pt-1 text-center">
           <div className="bg-brand flex size-16 items-center justify-center rounded-full">
-            <svg
-              width="30"
-              height="30"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#fff"
-              strokeWidth="3"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M5 12l5 5 9-10" />
-            </svg>
+            <Icon name="check" size={32} bold className="text-button-primary-text" />
           </div>
           <h1 className="m-0 text-[26px] leading-tight font-bold tracking-[-0.01em]">
             {copy.title}
           </h1>
-          <p lang="ja" className="text-brand-strong m-0 text-sm font-medium">
+          <p lang="ja" className="text-brand-foreground m-0 text-sm font-medium">
             {copy.jp}
           </p>
         </div>
 
         <section
           aria-label={copy.plan}
-          className="border-line rounded-[18px] border bg-white px-4 py-1"
+          className="border-border bg-surface rounded-[18px] border px-4 py-1"
         >
           {plan.map(([k, v], i) => (
             <div
               key={k}
-              className={`flex min-h-12 items-baseline justify-between gap-3 py-3 text-sm ${i ? 'border-line border-t' : ''}`}
+              className={`flex min-h-12 items-baseline justify-between gap-3 py-3 text-sm ${i ? 'border-border border-t' : ''}`}
             >
-              <span className="text-ink-muted">{k}</span>
+              <span className="text-muted-foreground">{k}</span>
               <span className="text-right font-semibold">{v}</span>
             </div>
           ))}
@@ -104,22 +93,22 @@ export function ReadyScreen() {
         {firstLesson && (
           <section
             aria-label={copy.firstLessonAria}
-            className="bg-brand-soft rounded-[18px] px-4 py-3.5"
+            className="bg-card-selected-bg rounded-[18px] px-4 py-3.5"
           >
-            <div className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
+            <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
               {copy.firstLesson(firstLesson.minutes)}
             </div>
             <div lang="ja" className="font-jp mt-1 text-base font-semibold">
               {firstLesson.title}
             </div>
             {firstLesson.summary && (
-              <div className="text-ink-muted mt-0.5 text-[13px]">{firstLesson.summary}</div>
+              <div className="text-muted-foreground mt-0.5 text-[13px]">{firstLesson.summary}</div>
             )}
           </section>
         )}
 
-        <section className="bg-danger-bg rounded-[18px] px-4 py-3.5 text-[13px] leading-relaxed text-[#4a4043]">
-          <strong className="text-ink text-sm">{copy.guestTitle}</strong>
+        <section className="bg-subtle text-foreground rounded-[18px] px-4 py-3.5 text-[13px] leading-relaxed">
+          <strong className="text-foreground text-sm">{copy.guestTitle}</strong>
           <br />
           {copy.guestBody}
         </section>
@@ -140,7 +129,7 @@ export function ReadyScreen() {
             type="button"
             disabled={saving}
             onClick={() => finish(ROUTES.home)}
-            className="text-brand-deep disabled:text-ink-faint focus-visible:outline-brand flex h-11 items-center justify-center text-sm font-semibold focus-visible:outline-2"
+            className="text-brand-foreground disabled:text-disabled-foreground focus-visible:outline-focus flex h-11 items-center justify-center text-sm font-semibold focus-visible:outline-2"
           >
             {copy.seeHome}
           </button>

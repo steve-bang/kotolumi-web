@@ -1,4 +1,5 @@
 'use client';
+import { PRESSABLE_CARD } from '@/components/ui/pressable';
 import { useEffect } from 'react';
 import { AudioButton } from '@/components/jp/audio-button';
 import { glyphSize } from '@/lib/utils/glyph-size';
@@ -32,14 +33,14 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
   }, [autoPronounce, char]);
 
   const pill =
-    'inline-flex h-11 items-center rounded-full text-[13px] focus-visible:outline-2 focus-visible:outline-brand md:border md:px-4';
+    'inline-flex h-11 items-center rounded-full text-[13px] focus-visible:outline-2 focus-visible:outline-focus md:border md:px-4';
 
   return (
-    <div className="flex flex-col gap-3.5 md:gap-5">
+    <div className="animate-step-in flex flex-col gap-3.5 md:gap-5">
       <h1 className="m-0 text-xl font-semibold md:text-2xl">{step.title}</h1>
 
       {step.note && (
-        <p className="bg-brand-soft text-brand-deep m-0 rounded-2xl px-4 py-3 text-[14px] leading-relaxed">
+        <p className="bg-card-selected-bg text-brand-foreground m-0 rounded-2xl px-4 py-3 text-[14px] leading-relaxed">
           <strong>{vi.lesson.noteLabel}: </strong>
           {step.note}
         </p>
@@ -59,9 +60,10 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
             aria-pressed={i === cursor}
             onClick={() => onSelect(i)}
             className={cn(
-              'font-jp text-brand-deep focus-visible:outline-brand h-[60px] min-w-11 flex-1 rounded-[14px] border-2 focus-visible:outline-2 focus-visible:outline-offset-2',
+              PRESSABLE_CARD,
+              'font-jp text-brand-foreground focus-visible:outline-focus h-[60px] min-w-11 flex-1 rounded-[14px] border-2 focus-visible:outline-2 focus-visible:outline-offset-2',
               word ? 'text-base font-semibold' : 'text-[28px]',
-              i === cursor ? 'border-brand bg-brand-tint' : 'border-line bg-white',
+              i === cursor ? 'border-border-brand bg-brand-subtle' : 'border-border bg-surface',
             )}
           >
             {word ? i + 1 : c.ch}
@@ -69,11 +71,12 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
         ))}
       </div>
 
-      <section className="border-line bg-surface flex flex-col items-center gap-2 rounded-3xl border px-4 py-6 md:py-8">
+      <section className="border-border bg-surface flex flex-col items-center gap-2 rounded-3xl border px-4 py-6 md:py-8">
         <div
+          key={char.code}
           lang="ja"
           className={cn(
-            'font-jp text-brand-deep text-center leading-[1.1] [overflow-wrap:anywhere]',
+            'animate-step-in font-jp text-brand-foreground text-center leading-[1.1] [overflow-wrap:anywhere]',
             glyphSize(char.ch, 'hero'),
           )}
         >
@@ -85,13 +88,13 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
         <p
           className={cn(
             'm-0 max-w-[280px] text-center leading-[1.55] md:max-w-[420px]',
-            word ? 'text-ink text-lg font-semibold' : 'text-ink-muted text-sm',
+            word ? 'text-foreground text-lg font-semibold' : 'text-muted-foreground text-sm',
           )}
         >
           {char.hint}
         </p>
         {word && char.example && (
-          <p className="text-ink-muted m-0 max-w-[320px] text-center text-sm leading-[1.55] md:max-w-[460px]">
+          <p className="text-muted-foreground m-0 max-w-[320px] text-center text-sm leading-[1.55] md:max-w-[460px]">
             <span className="sr-only">{vi.lesson.exampleLabel}: </span>
             <span lang="ja" className="font-jp">
               {char.example}
@@ -106,7 +109,7 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
         />
       </section>
 
-      <div className="text-ink-muted flex items-center justify-between gap-2 text-[13px]">
+      <div className="text-muted-foreground flex items-center justify-between gap-2 text-[13px]">
         <div className="flex flex-wrap gap-2">
           <button
             type="button"
@@ -116,8 +119,8 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
             className={cn(
               pill,
               showRomaji
-                ? 'border-brand-light md:bg-brand-soft md:text-brand-deep md:font-semibold'
-                : 'border-line',
+                ? 'border-border-brand md:bg-card-selected-bg md:text-brand-foreground md:font-semibold'
+                : 'border-border',
             )}
           >
             {vi.lesson.romaji(showRomaji)}
@@ -131,8 +134,8 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
               pill,
               'hidden md:inline-flex',
               autoPronounce
-                ? 'border-brand-light bg-brand-soft text-brand-deep font-semibold'
-                : 'border-line',
+                ? 'border-border-brand bg-card-selected-bg text-brand-foreground font-semibold'
+                : 'border-border',
             )}
           >
             {vi.lesson.autoPronounce(autoPronounce)}

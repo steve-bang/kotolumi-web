@@ -1,0 +1,89 @@
+/*
+ * Dark theme (docs/color-system.md). Semantic tokens first, then every component token that points
+ * at a primitive, which would otherwise keep its light colour.
+ */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-canvas: var(--navy-950);
+  --bg-surface: var(--navy-900);
+  --bg-subtle: var(--slate-800);
+  --bg-muted: var(--slate-700);
+  --bg-brand-subtle: var(--teal-dim);
+
+  --text-primary: var(--slate-50);
+  --text-secondary: var(--slate-300);
+  --text-tertiary: var(--slate-400);
+  --text-disabled: var(--slate-500);
+  --text-inverse: var(--slate-900);
+  --text-brand: var(--teal-300);
+
+  --border-default: var(--slate-700);
+  --border-strong: var(--slate-600);
+  --border-brand: var(--teal-400);
+
+  --action-primary: var(--teal-500);
+  --action-primary-hover: var(--teal-400);
+  --action-primary-pressed: var(--teal-600);
+
+  --status-success: var(--green-400);
+  --status-success-bg: var(--green-900);
+  --status-error: var(--red-400);
+  --status-error-bg: var(--red-900);
+  --status-warning: var(--amber-400);
+  --status-warning-bg: var(--amber-900);
+  --status-info: var(--blue-400);
+  --status-info-bg: var(--blue-900);
+
+  --focus-ring: var(--teal-400);
+  --selection-bg: var(--teal-dim);
+  --selection-text: var(--teal-200);
+  --overlay-scrim: rgb(2 6 23 / 0.7);
+  --overlay-shadow: rgb(2 6 23 / 0.5);
+
+  --learning-progress-track: var(--slate-700);
+  --learning-progress-fill: var(--teal-400);
+
+  --button-disabled-bg: var(--slate-700);
+  --button-disabled-text: var(--slate-500);
+
+  --card-selected-bg: var(--teal-dim);
+  --card-selected-border: var(--teal-400);
+
+  --input-border: var(--slate-600);
+  --input-hover-border: var(--slate-500);
+  --input-focus-border: var(--teal-400);
+  --input-error-border: var(--red-400);
+  --input-disabled-bg: var(--slate-800);
+
+  --badge-default-bg: var(--slate-800);
+  --badge-default-text: var(--slate-200);
+  --badge-brand-bg: var(--teal-dim);
+  --badge-brand-text: var(--teal-200);
+  --badge-warning-text: var(--amber-200);
+
+  --nav-text: var(--slate-400);
+  --nav-hover-text: var(--slate-200);
+  --nav-active-icon: var(--teal-400);
+  --nav-active-text: var(--teal-300);
+  --nav-active-bg: var(--teal-dim);
+  --nav-disabled-text: var(--slate-600);
+
+  --lesson-not-started: var(--slate-500);
+  --lesson-current: var(--teal-300);
+  --lesson-completed: var(--green-400);
+  --lesson-locked: var(--slate-500);
+
+  --achievement: var(--amber-400);
+  --achievement-bg: var(--amber-900);
+  --achievement-text: var(--amber-200);
+  --achievement-border: var(--amber-800);
+}
+
+/* The logo is still the green one: give it a light plate so it stays visible. */
+:root[data-theme='dark'] .brand-logo {
+  background-color: var(--slate-50);
+  border-color: var(--slate-50);
+  box-shadow: 0 0 0 5px var(--slate-50);
+  border-radius: 6px;
+}

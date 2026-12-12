@@ -45,7 +45,7 @@ function RoadmapContent({ uid }: { uid: string }) {
             minVisible
             className="flex-1"
           />
-          <span className="text-ink-muted text-xs">
+          <span className="text-muted-foreground text-xs">
             {copy.progressLabel(activeNumber, phases.length)}
           </span>
         </div>

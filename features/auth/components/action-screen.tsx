@@ -51,7 +51,7 @@ function Expired({ verify }: { verify: boolean }) {
         <Icon name="clock" size={32} />
       </Badge>
       <h1 className="m-0 text-center text-2xl font-semibold">{copy.linkExpired.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+      <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
         {verify ? copy.linkExpired.verifyBody : copy.linkExpired.body(minutes)}
       </p>
       <ButtonLink href={verify ? ROUTES.home : ROUTES.forgot} size="lg">
@@ -71,7 +71,7 @@ function Invalid() {
         <Icon name="clock" size={32} />
       </Badge>
       <h1 className="m-0 text-center text-2xl font-semibold">{copy.linkInvalid.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+      <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
         {copy.linkInvalid.body}
       </p>
       <ButtonLink href={ROUTES.forgot} size="lg">
@@ -88,10 +88,10 @@ function Verified() {
   return (
     <AuthFrame centered>
       <Badge>
-        <Icon name="check" size={32} strokeWidth={2.4} />
+        <Icon name="check" size={32} bold />
       </Badge>
       <h1 className="m-0 text-center text-2xl font-semibold">{copy.verified.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+      <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
         {copy.verified.body}
       </p>
       <ButtonLink href={ROUTES.home} size="lg">
@@ -115,10 +115,10 @@ function ResetForm({ code }: { code: string }) {
     return (
       <AuthFrame centered>
         <Badge>
-          <Icon name="check" size={32} strokeWidth={2.4} />
+          <Icon name="check" size={32} bold />
         </Badge>
         <h1 className="m-0 text-center text-2xl font-semibold">{copy.resetDone.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+        <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
           {copy.resetDone.body}
         </p>
         <ButtonLink href={ROUTES.login} size="lg">
@@ -155,7 +155,7 @@ function ResetForm({ code }: { code: string }) {
     <AuthFrame logo>
       <AuthHeading title={copy.reset.title} body={copy.reset.body} />
       {failure && (
-        <p role="alert" className="text-danger-ink m-0 text-sm">
+        <p role="alert" className="text-error m-0 text-sm">
           {failure}
         </p>
       )}

@@ -1,3 +1,5 @@
+import { PRESSABLE_CARD } from '@/components/ui/pressable';
+import { Icon } from '@/components/ui/icon';
 import { buttonClass } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import type { PracticeMode } from '@/lib/practice/questions';
@@ -29,26 +31,6 @@ interface Props {
   onStart: (mode: PracticeMode) => void;
 }
 
-function Lock() {
-  return (
-    <svg
-      width="16"
-      height="16"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-      className="text-ink-faint"
-    >
-      <rect x="5" y="11" width="14" height="9" rx="2" />
-      <path d="M8 11V8a4 4 0 0 1 8 0v3" />
-    </svg>
-  );
-}
-
 function masteryNote(skill: Skill, p: Props): string {
   if (skill.id === 'kana') return copy.mastered(p.mastered, p.learned);
   if (skill.id === 'listen') return copy.listenNote;
@@ -64,7 +46,7 @@ export function PracticeHub(props: Props) {
         <h1 className="m-0 text-[22px] font-semibold md:text-[30px] md:leading-tight">
           {copy.title}
         </h1>
-        <p className="text-ink-muted mt-0.5 mb-0 text-[13px] md:mt-1.5 md:text-sm">
+        <p className="text-muted-foreground mt-0.5 mb-0 text-[13px] md:mt-1.5 md:text-sm">
           <span className="md:hidden">{copy.subtitleMobile}</span>
           <span className="hidden md:inline">{copy.subtitle}</span>
         </p>
@@ -72,21 +54,21 @@ export function PracticeHub(props: Props) {
 
       <section
         aria-label={copy.suggestionAria}
-        className="bg-brand-soft flex flex-col gap-2.5 rounded-[20px] p-4 md:flex-row md:flex-wrap md:items-center md:gap-5 md:rounded-3xl md:px-7 md:py-6"
+        className="bg-card-selected-bg flex flex-col gap-2.5 rounded-[20px] p-4 md:flex-row md:flex-wrap md:items-center md:gap-5 md:rounded-3xl md:px-7 md:py-6"
       >
         <div
           lang="ja"
           aria-hidden="true"
-          className="font-jp text-brand-deep hidden size-[72px] flex-none items-center justify-center rounded-[20px] bg-white text-[40px] md:flex"
+          className="font-jp text-brand-foreground bg-surface hidden size-[72px] flex-none items-center justify-center rounded-[20px] text-[40px] md:flex"
         >
           あ
         </div>
         <div className="min-w-0 md:flex-1 md:basis-[280px]">
-          <span className="text-brand-deep text-[11px] font-semibold tracking-[0.08em] md:text-xs">
+          <span className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em] md:text-xs">
             {copy.suggestion}
           </span>
           <div className="mt-1 text-[17px] font-semibold md:text-xl">{copy.suggestionTitle}</div>
-          <div className="text-ink-muted mt-0.5 text-[13px] md:text-sm">
+          <div className="text-muted-foreground mt-0.5 text-[13px] md:text-sm">
             {copy.suggestionMeta(suggestion.count, suggestion.minutes)}
           </div>
         </div>
@@ -113,39 +95,41 @@ export function PracticeHub(props: Props) {
                     aria-hidden="true"
                     className={cn(
                       'font-jp flex size-10 flex-none items-center justify-center rounded-xl text-[22px] md:size-12 md:rounded-[14px] md:text-2xl',
-                      open ? 'bg-brand-tint text-brand-deep' : 'bg-line text-ink-muted',
+                      open
+                        ? 'bg-brand-subtle text-brand-foreground'
+                        : 'bg-muted text-muted-foreground',
                     )}
                   >
                     {skill.glyph}
                   </span>
                   {!open && (
                     <span className="md:order-last md:ml-auto">
-                      <Lock />
+                      <Icon name="lock" size={16} className="text-tertiary-foreground" />
                     </span>
                   )}
                   <span className="hidden min-w-0 md:order-2 md:block">
                     <span className="block text-base font-semibold">{text.title}</span>
-                    <span className="text-ink-muted mt-0.5 block text-xs">
+                    <span className="text-muted-foreground mt-0.5 block text-xs">
                       {open ? copy.ready : copy.locked}
                     </span>
                   </span>
                 </div>
                 <div className="text-[15px] font-semibold md:hidden">{text.title}</div>
-                <div className="text-ink-muted text-xs leading-snug md:hidden">
+                <div className="text-muted-foreground text-xs leading-snug md:hidden">
                   {masteryNote(skill, props)}
                 </div>
-                <p className="text-ink-muted m-0 hidden min-h-10 text-[13px] leading-normal md:block">
+                <p className="text-muted-foreground m-0 hidden min-h-10 text-[13px] leading-normal md:block">
                   {text.desc}
                 </p>
-                <div className="border-line text-ink-muted hidden border-t pt-2.5 text-xs md:block">
+                <div className="border-border text-muted-foreground hidden border-t pt-2.5 text-xs md:block">
                   {masteryNote(skill, props)}
                 </div>
                 <span
                   className={cn(
                     'hidden h-11 items-center justify-center rounded-[10px] text-sm font-semibold md:flex',
                     open
-                      ? 'bg-brand border-brand border text-white'
-                      : 'text-ink-muted border border-dashed border-[#9aa19b]',
+                      ? 'bg-button-primary-bg border-button-primary-bg text-button-primary-text border'
+                      : 'text-muted-foreground border-tertiary-foreground border border-dashed',
                   )}
                 >
                   {open ? copy.start : copy.notUnlocked}
@@ -153,15 +137,19 @@ export function PracticeHub(props: Props) {
               </>
             );
             const cls = cn(
-              'border-line flex min-h-[116px] flex-col gap-1.5 rounded-2xl border p-3.5 text-left md:min-h-0 md:gap-3 md:rounded-[20px] md:p-5',
-              open ? 'text-ink bg-white' : 'bg-[#f2f1eb]',
+              'border-border flex min-h-[116px] flex-col gap-1.5 rounded-2xl border p-3.5 text-left md:min-h-0 md:gap-3 md:rounded-[20px] md:p-5',
+              open ? 'text-foreground bg-surface' : 'bg-subtle',
             );
             return open ? (
               <button
                 key={skill.id}
                 type="button"
                 onClick={() => onStart(skill.mode!)}
-                className={cn(cls, 'focus-visible:outline-brand focus-visible:outline-2')}
+                className={cn(
+                  cls,
+                  PRESSABLE_CARD,
+                  'hover:border-border-brand focus-visible:outline-focus focus-visible:outline-2',
+                )}
               >
                 {tile}
               </button>

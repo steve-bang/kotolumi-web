@@ -18,9 +18,9 @@ function Stop({
       <span
         className={cn(
           'size-3.5 rounded-full',
-          kind === 'passed' && 'bg-brand',
-          kind === 'current' && 'border-brand box-border border-[3px] bg-white',
-          kind === 'target' && 'bg-line-strong',
+          kind === 'passed' && 'bg-progress',
+          kind === 'current' && 'border-border-brand bg-surface box-border border-[3px]',
+          kind === 'target' && 'bg-border-strong',
         )}
       />
       <span lang={ja ? 'ja' : undefined} className={cn(ja && 'font-jp')}>
@@ -36,16 +36,16 @@ export function StationRoute({ from, target }: { from?: RealLifeWord; target: Re
     <div
       role="img"
       aria-label={copy.routeAria}
-      className="text-ink-muted flex items-center gap-1.5 text-[13px]"
+      className="text-muted-foreground flex items-center gap-1.5 text-[13px]"
     >
       {from && (
         <>
           <Stop kind="passed" label={from.reading} ja />
-          <span className="bg-brand-light mb-5 h-[3px] flex-1" />
+          <span className="bg-progress mb-5 h-[3px] flex-1" />
         </>
       )}
       <Stop kind="current" label={copy.pending} />
-      <span className="bg-line mb-5 h-[3px] flex-1" />
+      <span className="bg-muted mb-5 h-[3px] flex-1" />
       <Stop kind="target" label={target.reading} ja />
     </div>
   );

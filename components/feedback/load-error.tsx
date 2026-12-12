@@ -15,10 +15,10 @@ export function LoadError({
   return (
     <div
       role="alert"
-      className="border-line m-4 flex flex-col items-center gap-3 rounded-2xl border bg-white p-6 text-center"
+      className="border-border bg-surface m-4 flex flex-col items-center gap-3 rounded-2xl border p-6 text-center"
     >
       <h2 className="m-0 text-base font-semibold">{title}</h2>
-      <p className="text-ink-muted m-0 text-sm leading-normal">{vi.errors[error.code]}</p>
+      <p className="text-muted-foreground m-0 text-sm leading-normal">{vi.errors[error.code]}</p>
       <Button onClick={onRetry}>{vi.common.retry}</Button>
     </div>
   );

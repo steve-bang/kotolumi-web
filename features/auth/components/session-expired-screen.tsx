@@ -23,18 +23,18 @@ export function SessionExpiredScreen() {
   };
 
   return (
-    <div className="bg-ink/40 fixed inset-0 z-50 flex items-end justify-center md:items-center">
+    <div className="bg-scrim fixed inset-0 z-50 flex items-end justify-center md:items-center">
       <div
         role="alertdialog"
         aria-modal="true"
         aria-labelledby="expired-title"
         aria-describedby="expired-body"
-        className="bg-canvas flex w-full flex-col gap-3 rounded-t-[28px] p-5 pb-6 md:max-w-[440px] md:rounded-[24px] md:p-6"
+        className="bg-background flex w-full flex-col gap-3 rounded-t-[28px] p-5 pb-6 md:max-w-[440px] md:rounded-[24px] md:p-6"
       >
         <h1 id="expired-title" className="m-0 text-xl font-semibold">
           {copy.title}
         </h1>
-        <p id="expired-body" className="text-ink-muted m-0 text-sm leading-normal">
+        <p id="expired-body" className="text-muted-foreground m-0 text-sm leading-normal">
           {copy.body}
         </p>
         <Button size="lg" disabled={busy} onClick={() => void leave(ROUTES.login)}>

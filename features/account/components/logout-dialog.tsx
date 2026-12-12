@@ -10,6 +10,7 @@ import { useSyncStatus } from '@/stores/sync-status';
 const copy = vi.account.logoutDialog;
 
 interface Props {
+  open: boolean;
   onClose: () => void;
   /** Signs out right away, abandoning whatever has not synced. */
   onForce: () => void;
@@ -19,27 +20,35 @@ interface Props {
 
 /**
  * Warns that signing out now would lose results that have not reached the server yet.
- * Mount it when the learner asks to sign out with unsynced work; unmount it to dismiss.
+ * Opened when the learner asks to sign out with unsynced work.
  */
-export function LogoutDialog({ onClose, onForce, onSynced }: Props) {
+export function LogoutDialog({ open, onClose, onForce, onSynced }: Props) {
   const sync = useSyncStatus();
   const online = useOnline();
   const [waiting, setWaiting] = useState(false);
   // The count the learner saw when asking, so the heading does not fall to 0 while it syncs.
-  const [shown] = useState(sync.pending);
+  const [shown, setShown] = useState(0);
+  const [wasOpen, setWasOpen] = useState(false);
+  if (open !== wasOpen) {
+    setWasOpen(open);
+    if (open) {
+      setShown(sync.pending);
+      setWaiting(false);
+    }
+  }
 
   useEffect(() => {
-    if (waiting && sync.pending === 0 && online) onSynced();
-  }, [waiting, sync.pending, online, onSynced]);
+    if (open && waiting && sync.pending === 0 && online) onSynced();
+  }, [open, waiting, sync.pending, online, onSynced]);
 
   const count = Math.max(sync.pending, shown);
   return (
-    <Dialog open onClose={onClose} label={copy.title(count)}>
-      <span className="bg-warn-bg text-warn-ink mx-auto flex size-[72px] items-center justify-center rounded-full">
+    <Dialog open={open} onClose={onClose} label={copy.title(count)}>
+      <span className="bg-warning-bg text-warning mx-auto flex size-[72px] items-center justify-center rounded-full">
         <Icon name="refresh" size={32} />
       </span>
       <h2 className="m-0 text-center text-xl font-semibold">{copy.title(count)}</h2>
-      <p className="text-ink-muted m-0 text-center text-sm leading-normal">
+      <p className="text-muted-foreground m-0 text-center text-sm leading-normal">
         {copy.body(count, !online)}
       </p>
       <Button size="lg" disabled={waiting} onClick={() => setWaiting(true)}>

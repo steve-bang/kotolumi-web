@@ -1,29 +1,18 @@
+import { Icon, type IconName } from '@/components/ui/icon';
 import Link from 'next/link';
 import { buttonClass } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import type { ReviewSummary } from './review-session';
 
-function Hero({ icon, title, body }: { icon: string; title: string; body: string }) {
+function Hero({ icon, title, body }: { icon: IconName; title: string; body: string }) {
   return (
-    <div className="flex flex-col items-center gap-3 text-center">
-      <div className="bg-brand-tint text-brand-deep flex size-20 items-center justify-center rounded-full">
-        <svg
-          width="36"
-          height="36"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          strokeLinejoin="round"
-          aria-hidden="true"
-        >
-          <path d={icon} />
-        </svg>
+    <div className="animate-fade-slide-up flex flex-col items-center gap-3 text-center">
+      <div className="bg-brand-subtle text-brand-foreground animate-fade-in flex size-20 items-center justify-center rounded-full">
+        <Icon name={icon} size={32} />
       </div>
       <h1 className="m-0 text-[22px] font-semibold">{title}</h1>
-      <p className="text-ink-muted m-0 max-w-[310px] text-sm leading-relaxed">{body}</p>
+      <p className="text-muted-foreground m-0 max-w-[310px] text-sm leading-relaxed">{body}</p>
     </div>
   );
 }
@@ -42,11 +31,7 @@ function Frame({ children }: { children: React.ReactNode }) {
 export function ReviewEmpty({ firstLessonHref }: { firstLessonHref: string }) {
   return (
     <Frame>
-      <Hero
-        icon="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3zM5 17a3 3 0 0 1 3-3h11"
-        title={vi.review.emptyTitle}
-        body={vi.review.emptyBody}
-      />
+      <Hero icon="learn" title={vi.review.emptyTitle} body={vi.review.emptyBody} />
       <div className="h-3" />
       <Link href={firstLessonHref} className={buttonClass({ size: 'lg' })}>
         {vi.review.learnFirst}
@@ -54,9 +39,6 @@ export function ReviewEmpty({ firstLessonHref }: { firstLessonHref: string }) {
     </Frame>
   );
 }
-
-const CHECK = 'M5 12l5 5 9-10';
-const CLOCK = 'M12 7v5l3 2M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0z';
 
 /**
  * Nothing left to review. `justFinished`: the learner just completed a session ("all done");
@@ -86,7 +68,7 @@ export function ReviewDone({
       : copy.notDueNoNext;
   return (
     <Frame>
-      <Hero icon={justFinished ? CHECK : CLOCK} title={title} body={body} />
+      <Hero icon={justFinished ? 'check' : 'clock'} title={title} body={body} />
       {justFinished && summary && (
         <dl className="m-0 grid grid-cols-2 gap-2">
           {[
@@ -95,10 +77,10 @@ export function ReviewDone({
           ].map(([label, value], _i, all) => (
             <div
               key={label}
-              className={`border-line rounded-[14px] border bg-white px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
+              className={`border-border bg-surface rounded-[14px] border px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
             >
               <dd className="m-0 text-lg font-semibold">{value}</dd>
-              <dt className="text-ink-muted mt-0.5 text-[11px]">{label}</dt>
+              <dt className="text-muted-foreground mt-0.5 text-[11px]">{label}</dt>
             </div>
           ))}
         </dl>
@@ -115,7 +97,7 @@ export function ReviewDone({
       {justFinished && (
         <Link
           href={ROUTES.home}
-          className="text-ink-muted focus-visible:outline-brand flex h-10 items-center justify-center text-[13px] focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus flex h-10 items-center justify-center text-[13px] focus-visible:outline-2"
         >
           {copy.toHome}
         </Link>

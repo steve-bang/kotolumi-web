@@ -92,9 +92,9 @@ export function AccountScreen() {
         <Link
           href={ROUTES.settings}
           aria-label={vi.common.back}
-          className="focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2 md:hidden"
+          className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2 md:hidden"
         >
-          <Icon name="back" size={22} />
+          <Icon name="back" />
         </Link>
         <h1 className="m-0 text-xl font-semibold md:text-[30px] md:leading-tight">{copy.title}</h1>
       </header>
@@ -103,25 +103,25 @@ export function AccountScreen() {
 
       <section
         aria-label={copy.title}
-        className="border-line flex items-center gap-3.5 rounded-[20px] border bg-white p-4 md:p-5"
+        className="border-border bg-surface flex items-center gap-3.5 rounded-[20px] border p-4 md:p-5"
       >
         <span
           aria-hidden="true"
-          className="bg-brand-tint text-brand-deep flex size-14 flex-none items-center justify-center rounded-full text-2xl font-semibold"
+          className="bg-brand-subtle text-brand-foreground flex size-14 flex-none items-center justify-center rounded-full text-2xl font-semibold"
         >
           {initialOf(name, account.email)}
         </span>
         <div className="min-w-0 flex-1">
           <div className="truncate text-lg font-semibold">{name || copy.guestName}</div>
-          <div className="text-ink-muted truncate text-[13px]">{account.email}</div>
+          <div className="text-muted-foreground truncate text-[13px]">{account.email}</div>
           {account.emailVerified ? (
-            <span className="bg-brand-tint text-brand-deep mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
+            <span className="bg-brand-subtle text-brand-foreground mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
               {copy.verified}
             </span>
           ) : (
             <Link
               href={ROUTES.verify}
-              className="bg-warn-bg text-warn-ink mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
+              className="bg-warning-bg text-warning mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
             >
               {copy.unverified}
             </Link>
@@ -190,13 +190,12 @@ export function AccountScreen() {
 
       <NameDialog open={dialog === 'name'} onClose={() => setDialog(null)} />
       <PasswordDialog open={dialog === 'password'} onClose={() => setDialog(null)} />
-      {asking && (
-        <LogoutDialog
-          onClose={() => setAsking(false)}
-          onForce={() => void signOut()}
-          onSynced={() => void signOut()}
-        />
-      )}
+      <LogoutDialog
+        open={asking}
+        onClose={() => setAsking(false)}
+        onForce={() => void signOut()}
+        onSynced={() => void signOut()}
+      />
     </main>
   );
 }

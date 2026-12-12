@@ -10,16 +10,16 @@ import { cn } from '@/lib/utils/cn';
 
 const copy = vi.journey;
 
-const card = 'border-line rounded-[20px] border bg-white p-5 md:p-6';
+const card = 'border-border rounded-[20px] border bg-surface p-5 md:p-6';
 
 function Bar({ kana }: { kana?: MasteryBar }) {
   return (
-    <div className="flex h-3 flex-1 overflow-hidden rounded-full bg-[#f2f1eb]" aria-hidden="true">
+    <div className="bg-subtle flex h-3 flex-1 overflow-hidden rounded-full" aria-hidden="true">
       {kana && (
         <>
-          <div className="bg-brand" style={{ width: `${kana.percent.mastered}%` }} />
-          <div className="bg-brand-light" style={{ width: `${kana.percent.learning}%` }} />
-          <div className="bg-[#e8d7a8]" style={{ width: `${kana.percent.review}%` }} />
+          <div className="bg-primary" style={{ width: `${kana.percent.mastered}%` }} />
+          <div className="bg-progress" style={{ width: `${kana.percent.learning}%` }} />
+          <div className="bg-achievement-border" style={{ width: `${kana.percent.review}%` }} />
         </>
       )}
     </div>
@@ -40,25 +40,27 @@ export function MasteryCard({ kana }: { kana: MasteryBar }) {
     { name: copy.skill.listen, note: copy.noData },
   ];
   const legend = [
-    { label: copy.legend.mastered, cls: 'bg-brand' },
-    { label: copy.legend.learning, cls: 'bg-brand-light' },
-    { label: copy.legend.review, cls: 'bg-[#e8d7a8]' },
-    { label: copy.legend.unlearned, cls: 'border border-[#c9cfc9] bg-[#f2f1eb]' },
+    { label: copy.legend.mastered, cls: 'bg-primary' },
+    { label: copy.legend.learning, cls: 'bg-progress' },
+    { label: copy.legend.review, cls: 'bg-achievement-border' },
+    { label: copy.legend.unlearned, cls: 'border border-border-strong bg-subtle' },
   ];
   return (
     <section aria-label={copy.masteryTitle} className={cn(card, 'flex flex-col gap-3.5')}>
       <div>
         <h2 className="m-0 text-lg font-semibold">{copy.masteryTitle}</h2>
-        <p className="text-ink-muted mt-1 mb-0 text-[13px]">{copy.masteryNote}</p>
+        <p className="text-muted-foreground mt-1 mb-0 text-[13px]">{copy.masteryNote}</p>
       </div>
       {rows.map((r) => (
         <div key={r.name} className="flex flex-wrap items-center gap-x-3.5 gap-y-1">
           <div className="w-[84px] flex-none text-sm font-medium">{r.name}</div>
           <Bar kana={r.bar} />
-          <div className="text-ink-muted w-full text-xs sm:w-[140px] sm:text-right">{r.note}</div>
+          <div className="text-muted-foreground w-full text-xs sm:w-[140px] sm:text-right">
+            {r.note}
+          </div>
         </div>
       ))}
-      <div className="text-ink-muted flex flex-wrap gap-4 pt-1 text-xs">
+      <div className="text-muted-foreground flex flex-wrap gap-4 pt-1 text-xs">
         {legend.map((l) => (
           <span key={l.label} className="inline-flex items-center">
             <span
@@ -83,15 +85,17 @@ export function AchievementGrid({ items }: { items: AchievementStatus[] }) {
             key={a.id}
             className={cn(
               'flex flex-col gap-1.5 rounded-2xl border p-3.5',
-              a.unlocked ? 'bg-gold-bg border-[#e8d7a8]' : 'border-line bg-[#f2f1eb]',
+              a.unlocked
+                ? 'bg-achievement-bg border-achievement-border'
+                : 'border-border bg-subtle',
             )}
           >
             <div className="text-sm font-semibold">{copy.achievement[a.id].name}</div>
-            <div className="text-ink-muted text-xs">{copy.achievement[a.id].desc}</div>
+            <div className="text-muted-foreground text-xs">{copy.achievement[a.id].desc}</div>
             <div
               className={cn(
                 'text-[11px] font-semibold',
-                a.unlocked ? 'text-gold-ink' : 'text-ink-muted',
+                a.unlocked ? 'text-achievement-text' : 'text-muted-foreground',
               )}
             >
               {a.unlocked ? copy.unlocked : copy.locked(a.value, a.target)}
@@ -114,13 +118,13 @@ export function StudyCalendar({
     <section aria-label={copy.calendarAria} className={card}>
       <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
         <h2 className="m-0 text-lg font-semibold">{copy.month(month.month, month.year)}</h2>
-        <span className="text-ink-muted text-xs">
+        <span className="text-muted-foreground text-xs">
           {copy.streakLine(streak.current, streak.longest)}
         </span>
       </div>
       <div
         aria-hidden="true"
-        className="text-ink-muted mb-1.5 grid grid-cols-7 gap-1.5 text-center text-[11px]"
+        className="text-muted-foreground mb-1.5 grid grid-cols-7 gap-1.5 text-center text-[11px]"
       >
         {copy.weekdays.map((d) => (
           <span key={d}>{d}</span>
@@ -137,29 +141,29 @@ export function StudyCalendar({
             className={cn(
               'flex aspect-square items-center justify-center rounded-[10px] text-xs',
               c.studied
-                ? 'bg-brand text-white'
+                ? 'bg-button-primary-bg text-button-primary-text'
                 : c.future
-                  ? 'text-ink-muted'
-                  : 'bg-canvas text-ink',
-              c.today ? 'outline-ink font-bold outline-2' : 'font-medium',
+                  ? 'text-muted-foreground'
+                  : 'bg-background text-foreground',
+              c.today ? 'outline-foreground font-bold outline-2' : 'font-medium',
             )}
           >
             {c.day}
           </li>
         ))}
       </ol>
-      <div className="text-ink-muted mt-3 flex gap-4 text-xs">
+      <div className="text-muted-foreground mt-3 flex gap-4 text-xs">
         <span className="inline-flex items-center">
           <span
             aria-hidden="true"
-            className="bg-brand mr-1.5 inline-block size-2.5 rounded-[3px]"
+            className="bg-button-primary-bg mr-1.5 inline-block size-2.5 rounded-[3px]"
           />
           {copy.studied}
         </span>
         <span className="inline-flex items-center">
           <span
             aria-hidden="true"
-            className="outline-ink mr-1.5 inline-block size-2.5 rounded-[3px] outline-2"
+            className="outline-foreground mr-1.5 inline-block size-2.5 rounded-[3px] outline-2"
           />
           {copy.today}
         </span>
@@ -174,7 +178,7 @@ export function KeepProgress() {
   return (
     <section aria-label={copy.keepAria} className={cn(card, 'flex flex-col gap-3')}>
       <h2 className="m-0 text-lg font-semibold">{copy.keepTitle}</h2>
-      <p className="text-ink-muted m-0 text-[13px] leading-relaxed">
+      <p className="text-muted-foreground m-0 text-[13px] leading-relaxed">
         {backupOn ? copy.keepBody : copy.keepBodyNoBackup}
       </p>
       <div className="flex flex-wrap gap-2">
@@ -187,7 +191,7 @@ export function KeepProgress() {
       </div>
       <Link
         href={ROUTES.settings}
-        className="text-brand-deep focus-visible:outline-brand flex h-11 w-fit items-center text-sm font-semibold focus-visible:outline-2"
+        className="text-brand-foreground focus-visible:outline-focus flex h-11 w-fit items-center text-sm font-semibold focus-visible:outline-2"
       >
         {copy.openSettings}
       </Link>

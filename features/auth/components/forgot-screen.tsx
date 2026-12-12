@@ -77,8 +77,8 @@ export function ForgotScreen() {
           <Icon name="mail" size={32} />
         </Badge>
         <h1 className="m-0 text-center text-2xl font-semibold">{copy.forgotSent.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-          {copy.forgotSent.before} <strong className="text-ink">{maskEmail(sentTo)}</strong>
+        <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
+          {copy.forgotSent.before} <strong className="text-foreground">{maskEmail(sentTo)}</strong>
           {copy.forgotSent.after(linkMinutes)}
         </p>
         {failure && <Notice tone="danger">{failure}</Notice>}

@@ -1,4 +1,5 @@
 'use client';
+import { Icon, type IconName } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -26,22 +27,10 @@ export function ComebackScreen() {
   return <ComebackLoader uid={session.uid} timeZone={session.profile.timeZone} />;
 }
 
-function Check({ path }: { path: string }) {
+function Badge({ name }: { name: IconName }) {
   return (
-    <span className="bg-brand-tint text-brand-deep flex size-9 flex-none items-center justify-center rounded-full">
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d={path} />
-      </svg>
+    <span className="bg-brand-subtle text-brand-foreground flex size-9 flex-none items-center justify-center rounded-full">
+      <Icon name={name} />
     </span>
   );
 }
@@ -100,52 +89,40 @@ function ComebackContent({
         <Link
           href={ROUTES.home}
           aria-label={copy.close}
-          className="text-ink-muted focus-visible:outline-brand -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <Icon name="close" />
         </Link>
       </div>
 
       <header className="flex flex-col gap-2 pt-4">
-        <div lang="ja" className="font-jp text-brand-deep text-lg">
+        <div lang="ja" className="font-jp text-brand-foreground text-lg">
           {copy.kicker}
         </div>
         <h1 className="m-0 text-[28px] leading-tight font-bold">{copy.title}</h1>
-        <p className="text-ink-muted m-0 text-[15px] leading-relaxed">
+        <p className="text-muted-foreground m-0 text-[15px] leading-relaxed">
           {away && away > 0 ? copy.away(away) : copy.awayUnknown}
         </p>
       </header>
 
       <section aria-label={copy.keptAria} className="flex flex-col gap-3">
-        <div className="border-line flex items-start gap-3 rounded-2xl border bg-white p-4">
-          <Check path="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-10z" />
+        <div className="border-border bg-surface flex items-start gap-3 rounded-2xl border p-4">
+          <Badge name="streak" />
           <div>
             <strong className="text-[15px]">
               {streak > 0 ? copy.streakKept(streak) : copy.streakNew}
             </strong>
-            <div className="text-ink-muted mt-0.5 text-[13px] leading-normal">
+            <div className="text-muted-foreground mt-0.5 text-[13px] leading-normal">
               {streak > 0 ? copy.streakKeptBody : copy.streakNewBody}
             </div>
           </div>
         </div>
         {due > 0 && (
-          <div className="border-line flex items-start gap-3 rounded-2xl border bg-white p-4">
-            <Check path="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5" />
+          <div className="border-border bg-surface flex items-start gap-3 rounded-2xl border p-4">
+            <Badge name="review" />
             <div>
               <strong className="text-[15px]">{copy.refresh(due)}</strong>
-              <div className="text-ink-muted mt-0.5 text-[13px] leading-normal">
+              <div className="text-muted-foreground mt-0.5 text-[13px] leading-normal">
                 {copy.refreshBody}
               </div>
             </div>

@@ -1,0 +1,58 @@
+/* Layer 3: component mapping. Only references to semantic or primitive tokens. */
+:root {
+  --button-primary-bg: var(--action-primary);
+  --button-primary-hover: var(--action-primary-hover);
+  --button-primary-active: var(--action-primary-pressed);
+  --button-primary-text: var(--slate-0);
+  --button-secondary-bg: var(--bg-surface);
+  --button-danger-bg: var(--status-error);
+  --button-danger-text: var(--slate-0);
+  --button-disabled-bg: var(--slate-200);
+  --button-disabled-text: var(--slate-500);
+
+  --card-bg: var(--bg-surface);
+  --card-border: var(--border-default);
+  --card-selected-bg: var(--teal-50);
+  --card-selected-border: var(--teal-500);
+
+  --input-bg: var(--bg-surface);
+  --input-text: var(--text-primary);
+  --input-placeholder: var(--text-tertiary);
+  --input-border: var(--slate-300);
+  --input-hover-border: var(--slate-400);
+  --input-focus-border: var(--teal-600);
+  --input-error-border: var(--red-600);
+  --input-disabled-bg: var(--slate-100);
+
+  --badge-default-bg: var(--slate-100);
+  --badge-default-text: var(--slate-700);
+  --badge-brand-bg: var(--teal-100);
+  --badge-brand-text: var(--teal-800);
+  --badge-warning-text: var(--amber-800);
+
+  --nav-text: var(--slate-500);
+  --nav-hover-text: var(--slate-800);
+  --nav-active-icon: var(--teal-700);
+  --nav-active-text: var(--teal-800);
+  --nav-active-bg: var(--teal-50);
+  --nav-disabled-text: var(--slate-400);
+
+  --lesson-not-started: var(--slate-400);
+  --lesson-available: var(--teal-500);
+  --lesson-current: var(--teal-700);
+  --lesson-completed: var(--green-600);
+  --lesson-locked: var(--slate-400);
+  --lesson-recommended: var(--amber-500);
+
+  --achievement: var(--amber-700);
+  --achievement-bg: var(--amber-50);
+  --achievement-text: var(--amber-800);
+  --achievement-border: var(--amber-200);
+  --daily-goal: var(--teal-500);
+  --level-progress: var(--teal-500);
+
+  /* The deep teal band on the landing page. */
+  --banner-bg: var(--teal-900);
+  --banner-text: var(--slate-0);
+  --banner-muted: var(--teal-100);
+}

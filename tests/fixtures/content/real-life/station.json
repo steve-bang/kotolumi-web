@@ -74,11 +74,7 @@
       "kind": "station",
       "place": "Ở ga tàu",
       "prompt": "Bạn muốn đến ga とうきょう. Biển nào là ga đó?",
-      "options": [
-        "rl.tokyo",
-        "rl.shinjuku",
-        "rl.ueno"
-      ],
+      "options": ["rl.tokyo", "rl.shinjuku", "rl.ueno"],
       "answer": "rl.tokyo",
       "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
     },
@@ -88,11 +84,7 @@
       "place": "Trên tàu",
       "prompt": "Loa báo ga sắp đến là うえの. Biển nào là ga đó?",
       "from": "rl.shinjuku",
-      "options": [
-        "rl.tokyo",
-        "rl.shinjuku",
-        "rl.ueno"
-      ],
+      "options": ["rl.tokyo", "rl.shinjuku", "rl.ueno"],
       "answer": "rl.ueno",
       "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
     },
@@ -102,11 +94,7 @@
       "place": "Trên tàu",
       "prompt": "Loa báo ga sắp đến là しぶや. Biển nào là ga đó?",
       "from": "rl.shinjuku",
-      "options": [
-        "rl.shibuya",
-        "rl.ikebukuro",
-        "rl.shinjuku"
-      ],
+      "options": ["rl.shibuya", "rl.ikebukuro", "rl.shinjuku"],
       "answer": "rl.shibuya",
       "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
     },
@@ -116,11 +104,7 @@
       "place": "Ga tàu cao tốc",
       "prompt": "Bạn muốn đến ga きょうと. Biển nào là ga đó?",
       "from": "rl.osaka",
-      "options": [
-        "rl.kyoto",
-        "rl.osaka",
-        "rl.tokyo"
-      ],
+      "options": ["rl.kyoto", "rl.osaka", "rl.tokyo"],
       "answer": "rl.kyoto",
       "tip": "Biển ga luôn ghi Hiragana ở trên chữ Hán. Bạn chỉ cần đọc dòng đó."
     }

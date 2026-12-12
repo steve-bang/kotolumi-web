@@ -6,9 +6,9 @@ import { OnbStep } from './onb-step';
 
 const copy = vi.onboarding.scripts;
 const SCRIPTS = [
-  { glyph: 'あ', ...copy.hiragana, tile: 'bg-brand-tint', current: true },
-  { glyph: 'ア', ...copy.katakana, tile: 'bg-danger-bg', current: false },
-  { glyph: '日', ...copy.kanji, tile: 'bg-gold-bg', current: false },
+  { glyph: 'あ', ...copy.hiragana, tile: 'bg-brand-subtle', current: true },
+  { glyph: 'ア', ...copy.katakana, tile: 'bg-error-bg', current: false },
+  { glyph: '日', ...copy.kanji, tile: 'bg-achievement-bg', current: false },
 ];
 
 /** Informational step: the learner only meets Hiragana first. */
@@ -30,8 +30,8 @@ export function ScriptsStep() {
           <li
             key={s.name}
             className={cn(
-              'flex items-center gap-3.5 rounded-[18px] bg-white p-3.5',
-              s.current ? 'border-brand border-2' : 'border-line border',
+              'bg-surface flex items-center gap-3.5 rounded-[18px] p-3.5',
+              s.current ? 'border-border-brand border-2' : 'border-border border',
             )}
           >
             <div
@@ -50,18 +50,22 @@ export function ScriptsStep() {
                 <span
                   className={cn(
                     'rounded-full px-2 py-0.5 text-[11px] font-semibold',
-                    s.current ? 'bg-gold-bg text-gold-ink' : 'text-ink-muted bg-[#f2f1eb]',
+                    s.current
+                      ? 'bg-achievement-bg text-achievement-text'
+                      : 'text-muted-foreground bg-subtle',
                   )}
                 >
                   {s.tag}
                 </span>
               </div>
-              <div className="text-ink-muted mt-[3px] text-[13px] leading-normal">{s.desc}</div>
+              <div className="text-muted-foreground mt-[3px] text-[13px] leading-normal">
+                {s.desc}
+              </div>
             </div>
           </li>
         ))}
       </ol>
-      <p className="bg-brand-soft m-0 rounded-[14px] px-3.5 py-3 text-sm leading-normal">
+      <p className="bg-card-selected-bg m-0 rounded-[14px] px-3.5 py-3 text-sm leading-normal">
         {copy.calloutPre}
         <strong>{copy.hiragana.name}</strong>
         {copy.calloutPost}

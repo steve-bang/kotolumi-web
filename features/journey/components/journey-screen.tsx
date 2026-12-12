@@ -78,15 +78,15 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
           <h1 className="m-0 text-[22px] font-semibold md:text-[30px] md:leading-tight">
             {copy.title}
           </h1>
-          <p className="text-ink-muted mt-1 mb-0 text-[13px] md:mt-1.5 md:text-sm">
+          <p className="text-muted-foreground mt-1 mb-0 text-[13px] md:mt-1.5 md:text-sm">
             {copy.subtitle(model.studyDays)}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <span className="bg-gold-bg text-gold-ink inline-flex h-9 items-center rounded-full px-3.5 text-[13px] font-medium">
+          <span className="bg-achievement-bg text-achievement-text inline-flex h-9 items-center rounded-full px-3.5 text-[13px] font-medium">
             {copy.levelChip(model.level, model.points)}
           </span>
-          <span className="border-line inline-flex h-9 items-center rounded-full border bg-white px-3.5 text-[13px] font-medium">
+          <span className="border-border bg-surface inline-flex h-9 items-center rounded-full border px-3.5 text-[13px] font-medium">
             {copy.toNext(model.toNextLevel, model.level + 1)}
           </span>
         </div>
@@ -99,10 +99,10 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
         {overview.map((o) => (
           <div
             key={o.l}
-            className="border-line rounded-2xl border bg-white px-4 py-3.5 md:px-[18px] md:py-4"
+            className="border-border bg-surface rounded-2xl border px-4 py-3.5 md:px-[18px] md:py-4"
           >
             <div className="text-[22px] leading-[1.1] font-semibold md:text-[26px]">{o.n}</div>
-            <div className="text-ink-muted mt-1 text-[13px]">{o.l}</div>
+            <div className="text-muted-foreground mt-1 text-[13px]">{o.l}</div>
           </div>
         ))}
       </section>

@@ -30,30 +30,33 @@ export function DisplayStep() {
     >
       <section
         aria-label={copy.preview}
-        className="border-line flex flex-col gap-1.5 rounded-[20px] border bg-white p-[18px]"
+        className="border-border bg-surface flex flex-col gap-1.5 rounded-[20px] border p-[18px]"
       >
-        <span className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
+        <span className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
           {copy.previewTag}
         </span>
         <div lang="ja" className="font-jp text-[26px] leading-[2]">
           <ruby>
-            私{display.furigana && <rt className="text-ink-muted text-[11px]">わたし</rt>}
+            私{display.furigana && <rt className="text-muted-foreground text-[11px]">わたし</rt>}
           </ruby>
           は
           <ruby>
-            学生{display.furigana && <rt className="text-ink-muted text-[11px]">がくせい</rt>}
+            学生
+            {display.furigana && <rt className="text-muted-foreground text-[11px]">がくせい</rt>}
           </ruby>
           です。
         </div>
-        {display.romaji && <div className="text-ink-muted text-sm">watashi wa gakusei desu</div>}
+        {display.romaji && (
+          <div className="text-muted-foreground text-sm">watashi wa gakusei desu</div>
+        )}
         <div className="text-sm">{copy.translation}</div>
       </section>
       <ul className="m-0 flex list-none flex-col gap-0.5 p-0">
         {ROWS.map((r) => (
-          <li key={r.key} className="border-line flex min-h-16 items-center gap-3 border-t">
+          <li key={r.key} className="border-border flex min-h-16 items-center gap-3 border-t">
             <div className="min-w-0 flex-1">
               <div className="text-[15px] font-semibold">{r.name}</div>
-              <div className="text-ink-muted mt-0.5 text-xs leading-snug">{r.desc}</div>
+              <div className="text-muted-foreground mt-0.5 text-xs leading-snug">{r.desc}</div>
             </div>
             <Switch
               label={r.name}

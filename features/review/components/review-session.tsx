@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useReducer, useRef, useState } from 'react';
 import { Button } from '@/components/ui/button';
@@ -102,43 +103,33 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
   if (!item || !info) return null;
 
   return (
-    <div className="bg-canvas md:border-line fixed inset-0 z-20 flex flex-col md:static md:z-auto md:gap-[18px] md:rounded-3xl md:border md:bg-white md:p-6">
+    <div className="bg-background md:border-border md:bg-surface fixed inset-0 z-20 flex flex-col md:static md:z-auto md:gap-[18px] md:rounded-3xl md:border md:p-6">
       <h1 className="sr-only md:hidden">{vi.review.sessionTitle}</h1>
       <header className="flex items-center gap-2 py-2 pr-4 pl-2 md:p-0">
         <Link
           href={ROUTES.home}
           aria-label={vi.review.exit}
-          className="text-ink-muted focus-visible:outline-brand flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <Icon name="close" />
         </Link>
         <ProgressBar
           value={(state.done / state.total) * 100}
           label={vi.review.progressAria}
-          className="bg-line md:bg-brand-soft flex-1"
+          className="bg-muted md:bg-card-selected-bg flex-1"
         />
-        <span className="text-ink-muted min-w-9 text-right text-[13px]">
+        <span className="text-muted-foreground min-w-9 text-right text-[13px]">
           {state.done} / {state.total}
         </span>
       </header>
 
       <div className="flex flex-1 flex-col gap-4 px-4 pt-2 pb-4 md:gap-[18px] md:p-0">
         <ReviewCard
+          key={`${state.done}-${info.ch}`}
+          onReveal={() => dispatch({ type: 'reveal' })}
           info={info}
           revealed={state.revealed}
-          className="border-line md:bg-canvas flex-1 rounded-3xl border bg-white px-4 py-6 md:flex-none md:rounded-[20px] md:border-0 md:px-5 md:py-7"
+          className="border-border md:bg-background bg-surface flex-1 rounded-3xl border px-4 py-6 md:flex-none md:rounded-[20px] md:border-0 md:px-5 md:py-7"
         />
         {state.revealed ? (
           <RateButtons item={item} intervalsDays={intervals} onRate={rate} />

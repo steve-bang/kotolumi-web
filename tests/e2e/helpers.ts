@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test';
+import { expect, type Page } from '@playwright/test';
 
 export const LESSON_URL = '/lesson/lesson.hira-k/';
 const FIRESTORE = 'http://127.0.0.1:8080/emulator/v1/projects/demo-kotolumi/databases/(default)';
@@ -59,7 +59,11 @@ export async function answerQuiz(page: Page, count = ANSWERS.length) {
 export async function walkOnboardingToReady(page: Page) {
   await page.goto('/');
   await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
-  for (let i = 0; i < 4; i++) await page.getByRole('link', { name: 'Tiếp tục' }).click();
+  // Wait for each step: clicking again before it renders presses the same link twice.
+  for (const next of ['scripts', 'goal', 'display', 'ready']) {
+    await page.getByRole('link', { name: 'Tiếp tục' }).click();
+    await expect(page).toHaveURL(new RegExp(`/onboarding/${next}/`));
+  }
 }
 
 const DOCS = 'http://127.0.0.1:8080/v1/projects/demo-kotolumi/databases/(default)/documents';

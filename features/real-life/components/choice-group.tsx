@@ -1,3 +1,4 @@
+import { PRESSABLE_CARD } from '@/components/ui/pressable';
 import { cn } from '@/lib/utils/cn';
 
 interface Props {
@@ -26,13 +27,14 @@ export function ChoiceGroup({ label, options, picked, wrong, onPick, tall, textC
             aria-checked={checked}
             onClick={() => onPick(o.code)}
             className={cn(
-              'focus-visible:outline-brand flex items-center justify-center rounded-[14px] border-2 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2',
+              PRESSABLE_CARD,
+              'focus-visible:outline-focus flex items-center justify-center rounded-[14px] border-2 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2',
               tall ? 'min-h-16' : 'min-h-14',
               checked && wrong === o.code
-                ? 'border-danger bg-danger-bg'
+                ? 'border-incorrect bg-error-bg'
                 : checked
-                  ? 'border-brand bg-brand-soft'
-                  : 'border-line bg-white',
+                  ? 'border-border-brand bg-card-selected-bg'
+                  : 'border-border bg-surface',
             )}
           >
             <span lang="ja" className={cn('font-jp', textClass)}>

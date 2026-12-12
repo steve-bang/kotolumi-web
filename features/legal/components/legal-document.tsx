@@ -18,20 +18,20 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
       <header className="flex items-center justify-between gap-3 py-4">
         <Link
           href={ROUTES.root}
-          className="focus-visible:outline-brand flex items-center gap-2.5 focus-visible:outline-2"
+          className="focus-visible:outline-focus flex items-center gap-2.5 focus-visible:outline-2"
         >
           <Image
             src="/brand/mark.png"
             alt=""
             width={32}
             height={26}
-            className="size-8 object-contain"
+            className="brand-logo size-8 object-contain"
           />
           <span className="text-base font-semibold">{vi.onboarding.appName}</span>
         </Link>
         <Link
           href={ROUTES.root}
-          className="text-ink-muted focus-visible:outline-brand inline-flex h-11 items-center text-sm underline focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus inline-flex h-11 items-center text-sm underline focus-visible:outline-2"
         >
           {c.backHome}
         </Link>
@@ -41,7 +41,7 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
         <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:text-4xl">
           {doc.title}
         </h1>
-        <p className="text-ink-muted mt-2 mb-0 text-sm">
+        <p className="text-muted-foreground mt-2 mb-0 text-sm">
           {c.updated(formatLegalDate(LEGAL_EFFECTIVE_DATE))}
         </p>
         {doc.intro.map((p) => (
@@ -49,18 +49,18 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
             {p}
           </p>
         ))}
-        <p className="bg-brand-soft text-ink-muted mt-4 mb-0 rounded-xl px-4 py-3 text-[13px] leading-relaxed">
+        <p className="bg-card-selected-bg text-muted-foreground mt-4 mb-0 rounded-xl px-4 py-3 text-[13px] leading-relaxed">
           {c.draftNote}
         </p>
 
-        <nav aria-label={c.toc} className="border-line mt-8 rounded-2xl border bg-white p-5">
+        <nav aria-label={c.toc} className="border-border bg-surface mt-8 rounded-2xl border p-5">
           <h2 className="m-0 text-sm font-semibold">{c.toc}</h2>
           <ol className="m-0 mt-2 flex list-none flex-col gap-0.5 p-0">
             {doc.sections.map((s) => (
               <li key={s.id}>
                 <a
                   href={`#${s.id}`}
-                  className="text-brand-deep focus-visible:outline-brand inline-flex min-h-9 items-center text-[15px] underline focus-visible:outline-2"
+                  className="text-brand-foreground focus-visible:outline-focus inline-flex min-h-9 items-center text-[15px] underline focus-visible:outline-2"
                 >
                   {s.heading}
                 </a>
@@ -104,7 +104,7 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
             {LEGAL.contactEmail ? (
               <a
                 href={`mailto:${LEGAL.contactEmail}`}
-                className="text-brand-deep focus-visible:outline-brand underline focus-visible:outline-2"
+                className="text-brand-foreground focus-visible:outline-focus underline focus-visible:outline-2"
               >
                 {LEGAL.contactEmail}
               </a>
@@ -115,14 +115,14 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
         </section>
       </main>
 
-      <footer className="border-line flex flex-wrap items-center justify-between gap-x-6 border-t py-4">
+      <footer className="border-border flex flex-wrap items-center justify-between gap-x-6 border-t py-4">
         <Link
           href={other.href}
-          className="text-brand-deep focus-visible:outline-brand inline-flex h-11 items-center text-sm underline focus-visible:outline-2"
+          className="text-brand-foreground focus-visible:outline-focus inline-flex h-11 items-center text-sm underline focus-visible:outline-2"
         >
           {other.label}
         </Link>
-        <span className="text-ink-muted text-sm">{vi.landing.footerNote}</span>
+        <span className="text-muted-foreground text-sm">{vi.landing.footerNote}</span>
       </footer>
     </div>
   );

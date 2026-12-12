@@ -15,7 +15,7 @@ const guest = vi.nav;
 const copy = vi.account.syncCard;
 
 const link =
-  'text-brand-deep focus-visible:outline-brand mt-2.5 inline-flex min-h-8 items-center text-xs font-semibold underline focus-visible:outline-2';
+  'text-brand-foreground focus-visible:outline-focus mt-2.5 inline-flex min-h-8 items-center text-xs font-semibold underline focus-visible:outline-2';
 
 function Card({
   tone,
@@ -23,7 +23,7 @@ function Card({
   body,
   children,
 }: {
-  tone: 'danger' | 'ok' | 'warn';
+  tone: 'info' | 'danger' | 'ok' | 'warn';
   title: string;
   body: string;
   children: React.ReactNode;
@@ -31,13 +31,14 @@ function Card({
   return (
     <div
       className={cn(
-        'rounded-[14px] p-3.5 text-xs leading-normal text-[#4a4043]',
-        tone === 'danger' && 'bg-danger-bg',
+        'text-foreground rounded-[14px] p-3.5 text-xs leading-normal',
+        tone === 'info' && 'bg-subtle',
+        tone === 'danger' && 'bg-error-bg',
         tone === 'ok' && 'bg-success-bg',
-        tone === 'warn' && 'bg-warn-bg',
+        tone === 'warn' && 'bg-warning-bg',
       )}
     >
-      <div className="text-ink mb-0.5 text-[13px] font-semibold">{title}</div>
+      <div className="text-foreground mb-0.5 text-[13px] font-semibold">{title}</div>
       {body}
       <div>{children}</div>
     </div>
@@ -54,7 +55,7 @@ export function AccountCard() {
 
   if (session.account.isGuest) {
     return (
-      <Card tone="danger" title={guest.guestTitle} body={guest.guestBody}>
+      <Card tone="info" title={guest.guestTitle} body={guest.guestBody}>
         <Link href={ROUTES.register} className={link}>
           {copy.createAccount}
         </Link>

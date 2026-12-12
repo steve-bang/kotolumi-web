@@ -29,13 +29,13 @@ function Merged({ data, email }: { data: BackupData; email: string }) {
   return (
     <ModalPage className="items-stretch justify-center md:min-h-0">
       <Badge>
-        <Icon name="check" size={32} strokeWidth={2.4} />
+        <Icon name="check" size={32} bold />
       </Badge>
       <h1 className="m-0 text-center text-2xl font-semibold">{copy.done.title}</h1>
       {summary && (
-        <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+        <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
           {copy.done.bodyBefore(summary.lessons, summary.points, summary.streak)}{' '}
-          <strong className="text-ink">{email}</strong>.
+          <strong className="text-foreground">{email}</strong>.
         </p>
       )}
       <ButtonLink href={ROUTES.home} size="lg">
@@ -95,7 +95,7 @@ function Chooser({
     <ModalPage>
       <header>
         <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-ink-muted mt-1.5 mb-0 text-sm leading-normal">{copy.body}</p>
+        <p className="text-muted-foreground mt-1.5 mb-0 text-sm leading-normal">{copy.body}</p>
       </header>
       <div className="grid grid-cols-2 gap-2.5">
         <StatCard title={copy.device} subtitle={copy.guest} rows={rowsOf(guestSummary)} />

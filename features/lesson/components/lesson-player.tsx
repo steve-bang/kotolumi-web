@@ -96,7 +96,6 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
         ? state.cursor === step.chars.length - 1
         : state.cursor === step.questions.length - 1;
   const lastStep = state.stepIndex === lesson.steps.length - 1;
-  const wrong = question !== undefined && state.picked !== null && state.picked !== question.answer;
 
   const nextLabel =
     step.kind === 'lecture'
@@ -119,7 +118,9 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
         )}
       >
         {step.kind === 'lecture' ? (
-          <LectureStep key={step.label} step={step} />
+          <div key={step.label} className="animate-step-in">
+            <LectureStep step={step} />
+          </div>
         ) : step.kind === 'learn' ? (
           <LearnStep
             step={step}
@@ -145,7 +146,6 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       <LessonFooter
         nextLabel={nextLabel}
         nextDisabled={step.kind === 'quiz' && state.picked === null}
-        nextVariant={wrong ? 'danger' : 'primary'}
         onBack={() => act({ type: 'back' })}
         onNext={() => act({ type: 'next' })}
         onSkip={step.kind === 'lecture' ? () => act({ type: 'next' }) : undefined}

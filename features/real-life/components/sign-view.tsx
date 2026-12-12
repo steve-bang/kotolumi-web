@@ -39,15 +39,15 @@ export function SignView({ situation, words, continueLabel, onContinue }: Props)
               aria-pressed={open}
               onClick={() => setRevealed((r) => new Set(r).add(w.code))}
               className={cn(
-                'focus-visible:outline-brand flex min-h-16 w-full items-center gap-3 rounded-[14px] border-2 px-3.5 py-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-2',
-                open ? 'border-brand bg-brand-soft' : 'border-line bg-white',
+                'focus-visible:outline-focus flex min-h-16 w-full items-center gap-3 rounded-[14px] border-2 px-3.5 py-2.5 text-left focus-visible:outline-2 focus-visible:outline-offset-2',
+                open ? 'border-border-brand bg-card-selected-bg' : 'border-border bg-surface',
               )}
             >
               <span lang="ja" className="font-jp min-w-[84px] text-[26px] leading-tight font-bold">
                 {w.ch}
               </span>
               <span className="flex-1">
-                <span className="text-ink-muted block text-[13px]">
+                <span className="text-muted-foreground block text-[13px]">
                   {open ? `${w.reading} · ${w.romaji}` : copy.sign.revealHint}
                 </span>
                 <span className="mt-px block text-[15px] font-semibold">

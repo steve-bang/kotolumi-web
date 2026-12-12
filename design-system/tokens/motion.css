@@ -1,0 +1,130 @@
+/* Motion System (docs/motion-system.md): the only place for durations, easing and keyframes. */
+:root {
+  /* Duration */
+  --motion-instant: 0ms;
+  --motion-fast: 120ms;
+  --motion-exit: 150ms;
+  --motion-normal: 200ms;
+  --motion-entrance: 250ms;
+  --motion-moderate: 300ms;
+  --motion-slow: 400ms;
+  --motion-slower: 500ms;
+  --motion-emphasis: 700ms;
+  --motion-pulse: 1500ms;
+
+  /* Distance */
+  --motion-distance-sm: 4px;
+  --motion-distance-md: 8px;
+  --motion-distance-lg: 16px;
+
+  /* Scale */
+  --motion-scale-hover: 1.02;
+  --motion-scale-pulse: 1.05;
+  --motion-scale-pressed: 0.98;
+  --motion-scale-card-pressed: 0.99;
+  --motion-scale-enter: 0.96;
+}
+
+/* `static`: emit every variable, also those only read through var(). */
+@theme static {
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --ease-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-emphasized: cubic-bezier(0.2, 0, 0, 1);
+  --ease-linear: linear;
+
+  /* What a bare `transition-*` class uses. */
+  --default-transition-duration: var(--motion-fast);
+  --default-transition-timing-function: var(--ease-standard);
+
+  --animate-fade-in: fade-in var(--motion-normal) var(--ease-enter);
+  --animate-fade-slide-up: fade-slide-up var(--motion-entrance) var(--ease-enter);
+  --animate-sheet-in: sheet-in var(--motion-entrance) var(--ease-enter);
+  --animate-scale-in: scale-in var(--motion-entrance) var(--ease-enter);
+  --animate-step-in: step-in var(--motion-normal) var(--ease-enter);
+  --animate-flip-in: flip-in var(--motion-moderate) var(--ease-standard);
+  --animate-streak-pulse: streak-pulse var(--motion-slow) var(--ease-standard);
+  --animate-skeleton: skeleton var(--motion-pulse) var(--ease-standard) infinite;
+  /* `forwards` keeps the element hidden until it is removed. */
+  --animate-fade-out: fade-out var(--motion-exit) var(--ease-exit) forwards;
+}
+
+/*
+ * Entrances only describe where they start, so no transform stays behind afterwards (a leftover
+ * transform would move `position: fixed` children).
+ */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes fade-slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance-md));
+  }
+}
+
+@keyframes sheet-in {
+  from {
+    opacity: 0;
+    transform: translateY(var(--motion-distance-lg));
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(var(--motion-scale-enter));
+  }
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--motion-distance-md));
+  }
+}
+
+@keyframes flip-in {
+  from {
+    opacity: 0;
+    transform: perspective(800px) rotateY(-90deg);
+  }
+}
+
+@keyframes streak-pulse {
+  50% {
+    transform: scale(var(--motion-scale-pulse));
+  }
+}
+
+@keyframes skeleton {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes fade-out {
+  to {
+    opacity: 0;
+  }
+}
+
+/* <details> that grows open. Browsers without ::details-content simply open at once. */
+.motion-disclosure {
+  interpolate-size: allow-keywords;
+}
+
+.motion-disclosure::details-content {
+  block-size: 0;
+  overflow: hidden;
+  transition:
+    block-size var(--motion-entrance) var(--ease-standard),
+    content-visibility var(--motion-entrance) allow-discrete;
+}
+
+.motion-disclosure[open]::details-content {
+  block-size: auto;
+}

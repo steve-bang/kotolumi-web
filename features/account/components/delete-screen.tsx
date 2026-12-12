@@ -80,12 +80,12 @@ function DeleteContent({ session }: { session: Ready }) {
   return (
     <ModalPage>
       <form onSubmit={submit} noValidate className="flex flex-col gap-4">
-        <span className="bg-danger-bg text-danger mx-auto mt-2 flex size-[72px] items-center justify-center rounded-full">
+        <span className="bg-error-bg text-error mx-auto mt-2 flex size-[72px] items-center justify-center rounded-full">
           <Icon name="alert" size={32} />
         </span>
         <h1 className="m-0 text-center text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-sm">{copy.body}</p>
-        <div className="border-line rounded-2xl border bg-white p-4 text-[13px] leading-relaxed">
+        <p className="text-muted-foreground m-0 text-center text-sm">{copy.body}</p>
+        <div className="border-border bg-surface rounded-2xl border p-4 text-[13px] leading-relaxed">
           <p className="m-0 mb-2 font-semibold">{copy.listTitle}</p>
           <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
             <li>{copy.progress(summary?.lessons ?? 0, summary?.mastered ?? 0)}</li>
@@ -101,7 +101,7 @@ function DeleteContent({ session }: { session: Ready }) {
             disabled={state.status !== 'ready'}
             onClick={() => void downloadFirst()}
           >
-            <Icon name="download" size={18} className="mr-2" />
+            <Icon name="download" className="mr-2" />
             {copy.downloadFirst}
           </Button>
         )}
@@ -118,7 +118,7 @@ function DeleteContent({ session }: { session: Ready }) {
         </Button>
         <Link
           href={ROUTES.account}
-          className="text-brand-deep focus-visible:outline-brand flex h-12 items-center justify-center rounded-xl text-[15px] font-semibold focus-visible:outline-2"
+          className="text-brand-foreground focus-visible:outline-focus flex h-12 items-center justify-center rounded-xl text-[15px] font-semibold focus-visible:outline-2"
         >
           {copy.cancel}
         </Link>

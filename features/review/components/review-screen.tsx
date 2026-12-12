@@ -97,7 +97,7 @@ function ReviewContent({
         <header className="hidden flex-wrap items-end justify-between gap-4 md:flex">
           <div>
             <h1 className="m-0 text-[30px] leading-tight font-semibold">{vi.review.title}</h1>
-            <p className="text-ink-muted mt-1.5 mb-0 text-sm">
+            <p className="text-muted-foreground mt-1.5 mb-0 text-sm">
               {vi.review.dueSummary(queue.length, minutes)}
             </p>
           </div>

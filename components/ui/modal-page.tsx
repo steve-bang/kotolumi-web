@@ -12,10 +12,10 @@ export function ModalPage({
   className?: string;
 }) {
   return (
-    <div className="bg-canvas fixed inset-0 z-40 flex overflow-y-auto md:items-center md:justify-center md:bg-[#939a93] md:p-6">
+    <div className="bg-background md:bg-muted animate-fade-in fixed inset-0 z-40 flex overflow-y-auto md:items-center md:justify-center md:p-6">
       <main
         className={cn(
-          'bg-canvas flex w-full flex-col gap-4 p-5 md:m-auto md:max-w-[440px] md:rounded-[28px] md:p-6',
+          'bg-background flex w-full flex-col gap-4 p-5 md:m-auto md:max-w-[440px] md:rounded-[28px] md:p-6',
           className,
         )}
       >

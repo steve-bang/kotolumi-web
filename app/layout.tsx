@@ -3,6 +3,8 @@ import './globals.css';
 import { vi } from '@/lib/copy/vi';
 import { OG_IMAGE, openGraphDefaults, SITE_ORIGIN } from '@/lib/seo/site';
 import { ToastHost } from '@/components/ui/toast-host';
+import { ThemeSync } from '@/features/theme/theme-sync';
+import { THEME_SCRIPT } from '@/lib/theme/theme';
 
 const { seo } = vi;
 
@@ -23,14 +25,19 @@ export const metadata: Metadata = {
   },
 };
 
-export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#587a62' };
+export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#1ca0b1' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="vi">
+    // The head script sets data-theme before React hydrates.
+    <html lang="vi" suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
+      </head>
       <body className="min-h-dvh antialiased">
         {children}
         <ToastHost />
+        <ThemeSync />
       </body>
     </html>
   );

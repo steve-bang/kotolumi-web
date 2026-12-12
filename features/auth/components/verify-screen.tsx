@@ -59,11 +59,13 @@ export function VerifyScreen() {
         <Icon name="mail" size={32} />
       </Badge>
       <h1 className="m-0 text-center text-2xl font-semibold">{copy.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-        {copy.before} <strong className="text-ink">{maskEmail(email)}</strong>
+      <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
+        {copy.before} <strong className="text-foreground">{maskEmail(email)}</strong>
         {copy.after}
       </p>
-      <p className="text-ink-muted m-0 text-center text-[13px] leading-normal">{copy.note}</p>
+      <p className="text-muted-foreground m-0 text-center text-[13px] leading-normal">
+        {copy.note}
+      </p>
       {message && <Notice tone={message.tone}>{message.text}</Notice>}
       <ButtonLink href={ROUTES.home} size="lg">
         {copy.start}

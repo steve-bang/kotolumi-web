@@ -47,7 +47,9 @@ export function LevelStep() {
           />
         ))}
       </OptionGroup>
-      {placement && <p className="text-ink-muted m-0 text-xs leading-normal">{copy.footnote}</p>}
+      {placement && (
+        <p className="text-muted-foreground m-0 text-xs leading-normal">{copy.footnote}</p>
+      )}
     </OnbStep>
   );
 }

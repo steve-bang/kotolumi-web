@@ -35,8 +35,8 @@ test('wrong answer shows the correct one and the explanation', async ({ page }) 
   await page.goto(LESSON_URL);
   await finishLearnStep(page);
   await page.getByRole('button', { name: /^き/ }).click();
-  await expect(page.getByText('✗ Bạn chọn')).toBeVisible();
-  await expect(page.getByText('✓ Đáp án đúng')).toBeVisible();
+  await expect(page.getByText('Bạn chọn', { exact: true })).toBeVisible();
+  await expect(page.getByText('Đáp án đúng', { exact: true })).toBeVisible();
   await expect(page.getByRole('status')).toContainText('Chưa đúng, không sao!');
   await expect(page.getByRole('button', { name: 'Tiếp tục' })).toBeEnabled();
 });

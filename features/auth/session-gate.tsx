@@ -27,7 +27,7 @@ export function SessionGate({ children }: { children: React.ReactNode }) {
   if (state.status === 'error') {
     return (
       <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-4 p-6 text-center">
-        <p role="alert" className="text-ink-muted">
+        <p role="alert" className="text-muted-foreground">
           {vi.errors[state.error.code]}
         </p>
         <Button onClick={() => void bootstrapSession()}>{vi.common.retry}</Button>

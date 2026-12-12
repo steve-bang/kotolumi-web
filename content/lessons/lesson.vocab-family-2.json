@@ -16,56 +16,64 @@
           "ch": "おとうさん",
           "romaji": "otousan",
           "hint": "Bố (của người khác; khi gọi bố)",
-          "example": "おとうさんは おげんきですか。 (Bố bạn có khỏe không ạ?)"
+          "example": "おとうさんは おげんきですか。 (Bố bạn có khỏe không ạ?)",
+          "audio": "/audio/vocab/otousan.mp3"
         },
         {
           "code": "vocab.okaasan",
           "ch": "おかあさん",
           "romaji": "okaasan",
           "hint": "Mẹ (của người khác; khi gọi mẹ)",
-          "example": "おかあさんの りょうりは おいしいです。 (Món mẹ nấu rất ngon.)"
+          "example": "おかあさんの りょうりは おいしいです。 (Món mẹ nấu rất ngon.)",
+          "audio": "/audio/vocab/okaasan.mp3"
         },
         {
           "code": "vocab.oniisan",
           "ch": "おにいさん",
           "romaji": "oniisan",
           "hint": "Anh trai (của người khác)",
-          "example": "おにいさんは なんさいですか。 (Anh của bạn bao nhiêu tuổi?)"
+          "example": "おにいさんは なんさいですか。 (Anh của bạn bao nhiêu tuổi?)",
+          "audio": "/audio/vocab/oniisan.mp3"
         },
         {
           "code": "vocab.oneesan",
           "ch": "おねえさん",
           "romaji": "oneesan",
           "hint": "Chị gái (của người khác)",
-          "example": "おねえさんは きれいですね。 (Chị của bạn xinh nhỉ.)"
+          "example": "おねえさんは きれいですね。 (Chị của bạn xinh nhỉ.)",
+          "audio": "/audio/vocab/oneesan.mp3"
         },
         {
           "code": "vocab.ojiisan",
           "ch": "おじいさん",
           "romaji": "ojiisan",
           "hint": "Ông",
-          "example": "おじいさんは こうえんに います。 (Ông đang ở công viên.)"
+          "example": "おじいさんは こうえんに います。 (Ông đang ở công viên.)",
+          "audio": "/audio/vocab/ojiisan.mp3"
         },
         {
           "code": "vocab.obaasan",
           "ch": "おばあさん",
           "romaji": "obaasan",
           "hint": "Bà",
-          "example": "おばあさんは やさしいです。 (Bà rất hiền.)"
+          "example": "おばあさんは やさしいです。 (Bà rất hiền.)",
+          "audio": "/audio/vocab/obaasan.mp3"
         },
         {
           "code": "vocab.ojisan",
           "ch": "おじさん",
           "romaji": "ojisan",
           "hint": "Chú, bác",
-          "example": "おじさんは タクシーの うんてんしゅです。 (Chú là tài xế taxi.)"
+          "example": "おじさんは タクシーの うんてんしゅです。 (Chú là tài xế taxi.)",
+          "audio": "/audio/vocab/ojisan.mp3"
         },
         {
           "code": "vocab.obasan",
           "ch": "おばさん",
           "romaji": "obasan",
           "hint": "Cô, dì",
-          "example": "おばさんは ケーキを つくります。 (Dì làm bánh ngọt.)"
+          "example": "おばさんは ケーキを つくります。 (Dì làm bánh ngọt.)",
+          "audio": "/audio/vocab/obasan.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.ojiisan",
-              "ch": "おじいさん"
+              "ch": "おじいさん",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "おじさん"
+              "ch": "おじさん",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.oniisan",
-              "ch": "おにいさん"
+              "ch": "おにいさん",
+              "audio": "/audio/vocab/oniisan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "おねえさん"
+              "ch": "おねえさん",
+              "audio": "/audio/vocab/oneesan.mp3"
             }
           ],
           "answer": "vocab.oneesan",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.ojisan",
-              "ch": "おじさん"
+              "ch": "おじさん",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "おじいさん"
+              "ch": "おじいさん",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "おねえさん"
+              "ch": "おねえさん",
+              "audio": "/audio/vocab/oneesan.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "おかあさん"
+              "ch": "おかあさん",
+              "audio": "/audio/vocab/okaasan.mp3"
             }
           ],
           "answer": "vocab.okaasan",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.obasan",
-              "ch": "Cô, dì"
+              "ch": "Cô, dì",
+              "audio": "/audio/vocab/obasan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "Ông"
+              "ch": "Ông",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "Chú, bác"
+              "ch": "Chú, bác",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "Chị gái (của người khác)"
+              "ch": "Chị gái (của người khác)",
+              "audio": "/audio/vocab/oneesan.mp3"
             }
           ],
           "answer": "vocab.ojisan",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ojiisan",
-              "ch": "Ông"
+              "ch": "Ông",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.obaasan",
-              "ch": "Bà"
+              "ch": "Bà",
+              "audio": "/audio/vocab/obaasan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "Bố (của người khác; khi gọi bố)"
+              "ch": "Bố (của người khác; khi gọi bố)",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.oniisan",
-              "ch": "Anh trai (của người khác)"
+              "ch": "Anh trai (của người khác)",
+              "audio": "/audio/vocab/oniisan.mp3"
             }
           ],
           "answer": "vocab.oniisan",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.ojiisan",
-              "ch": "Ông"
+              "ch": "Ông",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "Chú, bác"
+              "ch": "Chú, bác",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+              "ch": "Mẹ (của người khác; khi gọi mẹ)",
+              "audio": "/audio/vocab/okaasan.mp3"
             },
             {
               "code": "vocab.obaasan",
-              "ch": "Bà"
+              "ch": "Bà",
+              "audio": "/audio/vocab/obaasan.mp3"
             }
           ],
           "answer": "vocab.ojiisan",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.obasan",
-              "ch": "obasan"
+              "ch": "obasan",
+              "audio": "/audio/vocab/obasan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "ojisan"
+              "ch": "ojisan",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "otousan"
+              "ch": "otousan",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "oneesan"
+              "ch": "oneesan",
+              "audio": "/audio/vocab/oneesan.mp3"
             }
           ],
           "answer": "vocab.ojisan",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.ojiisan",
-              "ch": "ojiisan"
+              "ch": "ojiisan",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.obaasan",
-              "ch": "obaasan"
+              "ch": "obaasan",
+              "audio": "/audio/vocab/obaasan.mp3"
             },
             {
               "code": "vocab.oniisan",
-              "ch": "oniisan"
+              "ch": "oniisan",
+              "audio": "/audio/vocab/oniisan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "oneesan"
+              "ch": "oneesan",
+              "audio": "/audio/vocab/oneesan.mp3"
             }
           ],
           "answer": "vocab.oniisan",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.ojisan",
-              "ch": "ojisan"
+              "ch": "ojisan",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "ojiisan"
+              "ch": "ojiisan",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "okaasan"
+              "ch": "okaasan",
+              "audio": "/audio/vocab/okaasan.mp3"
             },
             {
               "code": "vocab.obaasan",
-              "ch": "obaasan"
+              "ch": "obaasan",
+              "audio": "/audio/vocab/obaasan.mp3"
             }
           ],
           "answer": "vocab.ojiisan",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.oniisan",
-              "ch": "oniisan"
+              "ch": "oniisan",
+              "audio": "/audio/vocab/oniisan.mp3"
             },
             {
               "code": "vocab.oneesan",
-              "ch": "oneesan"
+              "ch": "oneesan",
+              "audio": "/audio/vocab/oneesan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "otousan"
+              "ch": "otousan",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "ojiisan"
+              "ch": "ojiisan",
+              "audio": "/audio/vocab/ojiisan.mp3"
             }
           ],
           "answer": "vocab.otousan",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.obaasan",
-              "ch": "おばあさん"
+              "ch": "おばあさん",
+              "audio": "/audio/vocab/obaasan.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "おかあさん"
+              "ch": "おかあさん",
+              "audio": "/audio/vocab/okaasan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "おじいさん"
+              "ch": "おじいさん",
+              "audio": "/audio/vocab/ojiisan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "おとうさん"
+              "ch": "おとうさん",
+              "audio": "/audio/vocab/otousan.mp3"
             }
           ],
           "answer": "vocab.obaasan",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.obaasan",
-              "ch": "おばあさん"
+              "ch": "おばあさん",
+              "audio": "/audio/vocab/obaasan.mp3"
             },
             {
               "code": "vocab.obasan",
-              "ch": "おばさん"
+              "ch": "おばさん",
+              "audio": "/audio/vocab/obasan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "おとうさん"
+              "ch": "おとうさん",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "おじさん"
+              "ch": "おじさん",
+              "audio": "/audio/vocab/ojisan.mp3"
             }
           ],
           "answer": "vocab.obasan",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.okaasan",
-              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+              "ch": "Mẹ (của người khác; khi gọi mẹ)",
+              "audio": "/audio/vocab/okaasan.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "Chú, bác"
+              "ch": "Chú, bác",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "Bố (của người khác; khi gọi bố)"
+              "ch": "Bố (của người khác; khi gọi bố)",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "Ông"
+              "ch": "Ông",
+              "audio": "/audio/vocab/ojiisan.mp3"
             }
           ],
           "answer": "vocab.otousan",

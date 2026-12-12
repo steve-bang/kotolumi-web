@@ -24,7 +24,8 @@
             },
             {
               "code": "vocab.nagai",
-              "ch": "Dài"
+              "ch": "Dài",
+              "audio": "/audio/vocab/nagai.mp3"
             },
             {
               "code": "vocab.kangoshi",
@@ -41,7 +42,8 @@
           "options": [
             {
               "code": "vocab.warui",
-              "ch": "わるい"
+              "ch": "わるい",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.kusuri",
@@ -74,11 +76,13 @@
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "Khó"
+              "ch": "Khó",
+              "audio": "/audio/vocab/muzukashii.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "Rộng"
+              "ch": "Rộng",
+              "audio": "/audio/vocab/hiroi.mp3"
             }
           ],
           "answer": "vocab.muzukashii",
@@ -91,7 +95,8 @@
           "options": [
             {
               "code": "vocab.ii",
-              "ch": "Tốt; được"
+              "ch": "Tốt; được",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.ha",
@@ -99,7 +104,8 @@
             },
             {
               "code": "vocab.yasashii",
-              "ch": "Dễ; hiền"
+              "ch": "Dễ; hiền",
+              "audio": "/audio/vocab/yasashii.mp3"
             },
             {
               "code": "vocab.ashi",
@@ -124,11 +130,13 @@
             },
             {
               "code": "vocab.takai",
-              "ch": "Cao; đắt"
+              "ch": "Cao; đắt",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "Nhỏ, bé"
+              "ch": "Nhỏ, bé",
+              "audio": "/audio/vocab/chiisai.mp3"
             }
           ],
           "answer": "vocab.kami",
@@ -145,7 +153,8 @@
             },
             {
               "code": "vocab.takai",
-              "ch": "たかい"
+              "ch": "たかい",
+              "audio": "/audio/vocab/takai.mp3"
             },
             {
               "code": "vocab.onaka",
@@ -178,7 +187,8 @@
             },
             {
               "code": "vocab.tanoshii",
-              "ch": "tanoshii"
+              "ch": "tanoshii",
+              "audio": "/audio/vocab/tanoshii.mp3"
             }
           ],
           "answer": "vocab.tanoshii",
@@ -191,15 +201,18 @@
           "options": [
             {
               "code": "vocab.omoshiroi",
-              "ch": "Thú vị; buồn cười"
+              "ch": "Thú vị; buồn cười",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "Nhỏ, bé"
+              "ch": "Nhỏ, bé",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.yasashii",
-              "ch": "Dễ; hiền"
+              "ch": "Dễ; hiền",
+              "audio": "/audio/vocab/yasashii.mp3"
             },
             {
               "code": "vocab.itai",
@@ -220,7 +233,8 @@
             },
             {
               "code": "vocab.ii",
-              "ch": "Tốt; được"
+              "ch": "Tốt; được",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.kuchi",
@@ -295,11 +309,13 @@
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "おもしろい"
+              "ch": "おもしろい",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.chiisai",
-              "ch": "ちいさい"
+              "ch": "ちいさい",
+              "audio": "/audio/vocab/chiisai.mp3"
             },
             {
               "code": "vocab.isha",
@@ -399,7 +415,8 @@
             },
             {
               "code": "vocab.semai",
-              "ch": "せまい"
+              "ch": "せまい",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.ashi",
@@ -424,7 +441,8 @@
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "むずかしい"
+              "ch": "むずかしい",
+              "audio": "/audio/vocab/muzukashii.mp3"
             },
             {
               "code": "vocab.yasumi",
@@ -441,11 +459,13 @@
           "options": [
             {
               "code": "vocab.warui",
-              "ch": "Xấu, tệ"
+              "ch": "Xấu, tệ",
+              "audio": "/audio/vocab/warui.mp3"
             },
             {
               "code": "vocab.ii",
-              "ch": "Tốt; được"
+              "ch": "Tốt; được",
+              "audio": "/audio/vocab/ii.mp3"
             },
             {
               "code": "vocab.karada",
@@ -466,7 +486,8 @@
           "options": [
             {
               "code": "vocab.atarashii",
-              "ch": "atarashii"
+              "ch": "atarashii",
+              "audio": "/audio/vocab/atarashii.mp3"
             },
             {
               "code": "vocab.keisatsu",
@@ -503,7 +524,8 @@
             },
             {
               "code": "vocab.takai",
-              "ch": "Cao; đắt"
+              "ch": "Cao; đắt",
+              "audio": "/audio/vocab/takai.mp3"
             }
           ],
           "answer": "vocab.kuchi",

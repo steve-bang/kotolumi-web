@@ -16,49 +16,56 @@
           "ch": "ろく",
           "romaji": "roku",
           "hint": "Số 6",
-          "example": "ろくにん います。 (Có sáu người.)"
+          "example": "ろくにん います。 (Có sáu người.)",
+          "audio": "/audio/vocab/roku.mp3"
         },
         {
           "code": "vocab.nana",
           "ch": "なな",
           "romaji": "nana",
           "hint": "Số 7",
-          "example": "ななにん います。 (Có bảy người.)"
+          "example": "ななにん います。 (Có bảy người.)",
+          "audio": "/audio/vocab/nana.mp3"
         },
         {
           "code": "vocab.hachi",
           "ch": "はち",
           "romaji": "hachi",
           "hint": "Số 8",
-          "example": "はちにん います。 (Có tám người.)"
+          "example": "はちにん います。 (Có tám người.)",
+          "audio": "/audio/vocab/hachi.mp3"
         },
         {
           "code": "vocab.kyuu",
           "ch": "きゅう",
           "romaji": "kyuu",
           "hint": "Số 9",
-          "example": "きゅうさいです。 (Chín tuổi.)"
+          "example": "きゅうさいです。 (Chín tuổi.)",
+          "audio": "/audio/vocab/kyuu.mp3"
         },
         {
           "code": "vocab.juu",
           "ch": "じゅう",
           "romaji": "juu",
           "hint": "Số 10",
-          "example": "じゅうにん います。 (Có mười người.)"
+          "example": "じゅうにん います。 (Có mười người.)",
+          "audio": "/audio/vocab/juu.mp3"
         },
         {
           "code": "vocab.hyaku",
           "ch": "ひゃく",
           "romaji": "hyaku",
           "hint": "Số 100",
-          "example": "ひゃくえんです。 (Một trăm yên.)"
+          "example": "ひゃくえんです。 (Một trăm yên.)",
+          "audio": "/audio/vocab/hyaku.mp3"
         },
         {
           "code": "vocab.sen",
           "ch": "せん",
           "romaji": "sen",
           "hint": "Số 1000",
-          "example": "せんえんです。 (Một nghìn yên.)"
+          "example": "せんえんです。 (Một nghìn yên.)",
+          "audio": "/audio/vocab/sen.mp3"
         }
       ]
     },
@@ -73,19 +80,23 @@
           "options": [
             {
               "code": "vocab.juu",
-              "ch": "じゅう"
+              "ch": "じゅう",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "ろく"
+              "ch": "ろく",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.kyuu",
-              "ch": "きゅう"
+              "ch": "きゅう",
+              "audio": "/audio/vocab/kyuu.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "ひゃく"
+              "ch": "ひゃく",
+              "audio": "/audio/vocab/hyaku.mp3"
             }
           ],
           "answer": "vocab.kyuu",
@@ -98,19 +109,23 @@
           "options": [
             {
               "code": "vocab.hyaku",
-              "ch": "Số 100"
+              "ch": "Số 100",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "Số 8"
+              "ch": "Số 8",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.kyuu",
-              "ch": "Số 9"
+              "ch": "Số 9",
+              "audio": "/audio/vocab/kyuu.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "Số 6"
+              "ch": "Số 6",
+              "audio": "/audio/vocab/roku.mp3"
             }
           ],
           "answer": "vocab.roku",
@@ -123,19 +138,23 @@
           "options": [
             {
               "code": "vocab.kyuu",
-              "ch": "きゅう"
+              "ch": "きゅう",
+              "audio": "/audio/vocab/kyuu.mp3"
             },
             {
               "code": "vocab.nana",
-              "ch": "なな"
+              "ch": "なな",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "せん"
+              "ch": "せん",
+              "audio": "/audio/vocab/sen.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "じゅう"
+              "ch": "じゅう",
+              "audio": "/audio/vocab/juu.mp3"
             }
           ],
           "answer": "vocab.nana",
@@ -148,19 +167,23 @@
           "options": [
             {
               "code": "vocab.juu",
-              "ch": "juu"
+              "ch": "juu",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "sen"
+              "ch": "sen",
+              "audio": "/audio/vocab/sen.mp3"
             },
             {
               "code": "vocab.nana",
-              "ch": "nana"
+              "ch": "nana",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "roku"
+              "ch": "roku",
+              "audio": "/audio/vocab/roku.mp3"
             }
           ],
           "answer": "vocab.roku",
@@ -173,19 +196,23 @@
           "options": [
             {
               "code": "vocab.nana",
-              "ch": "Số 7"
+              "ch": "Số 7",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "Số 8"
+              "ch": "Số 8",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "Số 6"
+              "ch": "Số 6",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "Số 1000"
+              "ch": "Số 1000",
+              "audio": "/audio/vocab/sen.mp3"
             }
           ],
           "answer": "vocab.hachi",
@@ -198,19 +225,23 @@
           "options": [
             {
               "code": "vocab.hyaku",
-              "ch": "hyaku"
+              "ch": "hyaku",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "sen"
+              "ch": "sen",
+              "audio": "/audio/vocab/sen.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "roku"
+              "ch": "roku",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "juu"
+              "ch": "juu",
+              "audio": "/audio/vocab/juu.mp3"
             }
           ],
           "answer": "vocab.juu",
@@ -223,19 +254,23 @@
           "options": [
             {
               "code": "vocab.nana",
-              "ch": "nana"
+              "ch": "nana",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "juu"
+              "ch": "juu",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.kyuu",
-              "ch": "kyuu"
+              "ch": "kyuu",
+              "audio": "/audio/vocab/kyuu.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "sen"
+              "ch": "sen",
+              "audio": "/audio/vocab/sen.mp3"
             }
           ],
           "answer": "vocab.sen",
@@ -248,19 +283,23 @@
           "options": [
             {
               "code": "vocab.roku",
-              "ch": "roku"
+              "ch": "roku",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "sen"
+              "ch": "sen",
+              "audio": "/audio/vocab/sen.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "hachi"
+              "ch": "hachi",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "juu"
+              "ch": "juu",
+              "audio": "/audio/vocab/juu.mp3"
             }
           ],
           "answer": "vocab.hachi",
@@ -273,19 +312,23 @@
           "options": [
             {
               "code": "vocab.hachi",
-              "ch": "はち"
+              "ch": "はち",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "ろく"
+              "ch": "ろく",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "じゅう"
+              "ch": "じゅう",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "ひゃく"
+              "ch": "ひゃく",
+              "audio": "/audio/vocab/hyaku.mp3"
             }
           ],
           "answer": "vocab.hyaku",
@@ -298,19 +341,23 @@
           "options": [
             {
               "code": "vocab.roku",
-              "ch": "Số 6"
+              "ch": "Số 6",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "Số 100"
+              "ch": "Số 100",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "Số 10"
+              "ch": "Số 10",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "Số 1000"
+              "ch": "Số 1000",
+              "audio": "/audio/vocab/sen.mp3"
             }
           ],
           "answer": "vocab.sen",
@@ -323,19 +370,23 @@
           "options": [
             {
               "code": "vocab.nana",
-              "ch": "Số 7"
+              "ch": "Số 7",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "Số 100"
+              "ch": "Số 100",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "Số 1000"
+              "ch": "Số 1000",
+              "audio": "/audio/vocab/sen.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "Số 10"
+              "ch": "Số 10",
+              "audio": "/audio/vocab/juu.mp3"
             }
           ],
           "answer": "vocab.juu",

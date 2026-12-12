@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.asa",
-              "ch": "あさ"
+              "ch": "あさ",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "どようび"
+              "ch": "どようび",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "せんせい"
+              "ch": "せんせい",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "おかあさん"
+              "ch": "おかあさん",
+              "audio": "/audio/vocab/okaasan.mp3"
             }
           ],
           "answer": "vocab.doyoubi",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.mokuyoubi",
-              "ch": "mokuyoubi"
+              "ch": "mokuyoubi",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "yoru"
+              "ch": "yoru",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.watashi",
-              "ch": "watashi"
+              "ch": "watashi",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.kayoubi",
-              "ch": "kayoubi"
+              "ch": "kayoubi",
+              "audio": "/audio/vocab/kayoubi.mp3"
             }
           ],
           "answer": "vocab.mokuyoubi",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.otouto",
-              "ch": "おとうと"
+              "ch": "おとうと",
+              "audio": "/audio/vocab/otouto.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "ひる"
+              "ch": "ひる",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "よる"
+              "ch": "よる",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "おかあさん"
+              "ch": "おかあさん",
+              "audio": "/audio/vocab/okaasan.mp3"
             }
           ],
           "answer": "vocab.hiru",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.kinyoubi",
-              "ch": "Thứ Sáu"
+              "ch": "Thứ Sáu",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "Ngày mai"
+              "ch": "Ngày mai",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.nanyoubi",
-              "ch": "Thứ mấy?"
+              "ch": "Thứ mấy?",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             }
           ],
           "answer": "vocab.kinyoubi",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.mokuyoubi",
-              "ch": "mokuyoubi"
+              "ch": "mokuyoubi",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "anata"
+              "ch": "anata",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.yoru",
-              "ch": "yoru"
+              "ch": "yoru",
+              "audio": "/audio/vocab/yoru.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "ojisan"
+              "ch": "ojisan",
+              "audio": "/audio/vocab/ojisan.mp3"
             }
           ],
           "answer": "vocab.anata",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.ane",
-              "ch": "Chị gái (của mình)"
+              "ch": "Chị gái (của mình)",
+              "audio": "/audio/vocab/ane.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.kazoku",
-              "ch": "Gia đình"
+              "ch": "Gia đình",
+              "audio": "/audio/vocab/kazoku.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "Buổi trưa"
+              "ch": "Buổi trưa",
+              "audio": "/audio/vocab/hiru.mp3"
             }
           ],
           "answer": "vocab.kazoku",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.mokuyoubi",
-              "ch": "Thứ Năm"
+              "ch": "Thứ Năm",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.ima",
-              "ch": "Bây giờ"
+              "ch": "Bây giờ",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "Thứ Hai"
+              "ch": "Thứ Hai",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             }
           ],
           "answer": "vocab.ima",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.asa",
-              "ch": "asa"
+              "ch": "asa",
+              "audio": "/audio/vocab/asa.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "mokuyoubi"
+              "ch": "mokuyoubi",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.ane",
-              "ch": "ane"
+              "ch": "ane",
+              "audio": "/audio/vocab/ane.mp3"
             },
             {
               "code": "vocab.kazoku",
-              "ch": "kazoku"
+              "ch": "kazoku",
+              "audio": "/audio/vocab/kazoku.mp3"
             }
           ],
           "answer": "vocab.kazoku",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.ryoushin",
-              "ch": "Bố mẹ"
+              "ch": "Bố mẹ",
+              "audio": "/audio/vocab/ryoushin.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "Thứ Năm"
+              "ch": "Thứ Năm",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "Bạn (ngôi thứ hai)"
+              "ch": "Bạn (ngôi thứ hai)",
+              "audio": "/audio/vocab/anata.mp3"
             }
           ],
           "answer": "vocab.anata",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.obaasan",
-              "ch": "Bà"
+              "ch": "Bà",
+              "audio": "/audio/vocab/obaasan.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "Người"
+              "ch": "Người",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.okaasan",
-              "ch": "Mẹ (của người khác; khi gọi mẹ)"
+              "ch": "Mẹ (của người khác; khi gọi mẹ)",
+              "audio": "/audio/vocab/okaasan.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "Giáo viên, thầy cô"
+              "ch": "Giáo viên, thầy cô",
+              "audio": "/audio/vocab/sensei.mp3"
             }
           ],
           "answer": "vocab.obaasan",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.ima",
-              "ch": "Bây giờ"
+              "ch": "Bây giờ",
+              "audio": "/audio/vocab/ima.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "Học sinh, sinh viên"
+              "ch": "Học sinh, sinh viên",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "Thứ Năm"
+              "ch": "Thứ Năm",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.kazoku",
-              "ch": "Gia đình"
+              "ch": "Gia đình",
+              "audio": "/audio/vocab/kazoku.mp3"
             }
           ],
           "answer": "vocab.mokuyoubi",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.gakusei",
-              "ch": "gakusei"
+              "ch": "gakusei",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.ane",
-              "ch": "ane"
+              "ch": "ane",
+              "audio": "/audio/vocab/ane.mp3"
             },
             {
               "code": "vocab.ashita",
-              "ch": "ashita"
+              "ch": "ashita",
+              "audio": "/audio/vocab/ashita.mp3"
             },
             {
               "code": "vocab.ima",
-              "ch": "ima"
+              "ch": "ima",
+              "audio": "/audio/vocab/ima.mp3"
             }
           ],
           "answer": "vocab.ima",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.tomodachi",
-              "ch": "ともだち"
+              "ch": "ともだち",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.otousan",
-              "ch": "おとうさん"
+              "ch": "おとうさん",
+              "audio": "/audio/vocab/otousan.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "もくようび"
+              "ch": "もくようび",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.obaasan",
-              "ch": "おばあさん"
+              "ch": "おばあさん",
+              "audio": "/audio/vocab/obaasan.mp3"
             }
           ],
           "answer": "vocab.otousan",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.sensei",
-              "ch": "せんせい"
+              "ch": "せんせい",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.hiru",
-              "ch": "ひる"
+              "ch": "ひる",
+              "audio": "/audio/vocab/hiru.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "あなた"
+              "ch": "あなた",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.ojiisan",
-              "ch": "おじいさん"
+              "ch": "おじいさん",
+              "audio": "/audio/vocab/ojiisan.mp3"
             }
           ],
           "answer": "vocab.sensei",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.ojisan",
-              "ch": "おじさん"
+              "ch": "おじさん",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.haha",
-              "ch": "はは"
+              "ch": "はは",
+              "audio": "/audio/vocab/haha.mp3"
             },
             {
               "code": "vocab.kinou",
-              "ch": "きのう"
+              "ch": "きのう",
+              "audio": "/audio/vocab/kinou.mp3"
             },
             {
               "code": "vocab.kyou",
-              "ch": "きょう"
+              "ch": "きょう",
+              "audio": "/audio/vocab/kyou.mp3"
             }
           ],
           "answer": "vocab.kinou",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.ani",
-              "ch": "あに"
+              "ch": "あに",
+              "audio": "/audio/vocab/ani.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "げつようび"
+              "ch": "げつようび",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.ojisan",
-              "ch": "おじさん"
+              "ch": "おじさん",
+              "audio": "/audio/vocab/ojisan.mp3"
             },
             {
               "code": "vocab.kaishain",
-              "ch": "かいしゃいん"
+              "ch": "かいしゃいん",
+              "audio": "/audio/vocab/kaishain.mp3"
             }
           ],
           "answer": "vocab.ani",

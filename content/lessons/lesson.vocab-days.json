@@ -16,56 +16,64 @@
           "ch": "げつようび",
           "romaji": "getsuyoubi",
           "hint": "Thứ Hai",
-          "example": "げつようびは しごとです。 (Thứ Hai tôi đi làm.)"
+          "example": "げつようびは しごとです。 (Thứ Hai tôi đi làm.)",
+          "audio": "/audio/vocab/getsuyoubi.mp3"
         },
         {
           "code": "vocab.kayoubi",
           "ch": "かようび",
           "romaji": "kayoubi",
           "hint": "Thứ Ba",
-          "example": "かようびに テストが あります。 (Thứ Ba có bài kiểm tra.)"
+          "example": "かようびに テストが あります。 (Thứ Ba có bài kiểm tra.)",
+          "audio": "/audio/vocab/kayoubi.mp3"
         },
         {
           "code": "vocab.suiyoubi",
           "ch": "すいようび",
           "romaji": "suiyoubi",
           "hint": "Thứ Tư",
-          "example": "すいようびは ひまです。 (Thứ Tư tôi rảnh.)"
+          "example": "すいようびは ひまです。 (Thứ Tư tôi rảnh.)",
+          "audio": "/audio/vocab/suiyoubi.mp3"
         },
         {
           "code": "vocab.mokuyoubi",
           "ch": "もくようび",
           "romaji": "mokuyoubi",
           "hint": "Thứ Năm",
-          "example": "もくようびに かいぎが あります。 (Thứ Năm có cuộc họp.)"
+          "example": "もくようびに かいぎが あります。 (Thứ Năm có cuộc họp.)",
+          "audio": "/audio/vocab/mokuyoubi.mp3"
         },
         {
           "code": "vocab.kinyoubi",
           "ch": "きんようび",
           "romaji": "kinyoubi",
           "hint": "Thứ Sáu",
-          "example": "きんようびは いそがしいです。 (Thứ Sáu tôi bận.)"
+          "example": "きんようびは いそがしいです。 (Thứ Sáu tôi bận.)",
+          "audio": "/audio/vocab/kinyoubi.mp3"
         },
         {
           "code": "vocab.doyoubi",
           "ch": "どようび",
           "romaji": "doyoubi",
           "hint": "Thứ Bảy",
-          "example": "どようびは やすみです。 (Thứ Bảy là ngày nghỉ.)"
+          "example": "どようびは やすみです。 (Thứ Bảy là ngày nghỉ.)",
+          "audio": "/audio/vocab/doyoubi.mp3"
         },
         {
           "code": "vocab.nichiyoubi",
           "ch": "にちようび",
           "romaji": "nichiyoubi",
           "hint": "Chủ nhật",
-          "example": "にちようびは いえに います。 (Chủ nhật tôi ở nhà.)"
+          "example": "にちようびは いえに います。 (Chủ nhật tôi ở nhà.)",
+          "audio": "/audio/vocab/nichiyoubi.mp3"
         },
         {
           "code": "vocab.nanyoubi",
           "ch": "なんようび",
           "romaji": "nanyoubi",
           "hint": "Thứ mấy?",
-          "example": "きょうは なんようびですか。 (Hôm nay là thứ mấy?)"
+          "example": "きょうは なんようびですか。 (Hôm nay là thứ mấy?)",
+          "audio": "/audio/vocab/nanyoubi.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.kayoubi",
-              "ch": "kayoubi"
+              "ch": "kayoubi",
+              "audio": "/audio/vocab/kayoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "getsuyoubi"
+              "ch": "getsuyoubi",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "doyoubi"
+              "ch": "doyoubi",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "suiyoubi"
+              "ch": "suiyoubi",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             }
           ],
           "answer": "vocab.suiyoubi",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.getsuyoubi",
-              "ch": "げつようび"
+              "ch": "げつようび",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.nanyoubi",
-              "ch": "なんようび"
+              "ch": "なんようび",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "もくようび"
+              "ch": "もくようび",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "きんようび"
+              "ch": "きんようび",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             }
           ],
           "answer": "vocab.mokuyoubi",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.nanyoubi",
-              "ch": "なんようび"
+              "ch": "なんようび",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             },
             {
               "code": "vocab.nichiyoubi",
-              "ch": "にちようび"
+              "ch": "にちようび",
+              "audio": "/audio/vocab/nichiyoubi.mp3"
             },
             {
               "code": "vocab.kayoubi",
-              "ch": "かようび"
+              "ch": "かようび",
+              "audio": "/audio/vocab/kayoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "きんようび"
+              "ch": "きんようび",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             }
           ],
           "answer": "vocab.nanyoubi",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.suiyoubi",
-              "ch": "すいようび"
+              "ch": "すいようび",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "げつようび"
+              "ch": "げつようび",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "きんようび"
+              "ch": "きんようび",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.kayoubi",
-              "ch": "かようび"
+              "ch": "かようび",
+              "audio": "/audio/vocab/kayoubi.mp3"
             }
           ],
           "answer": "vocab.kayoubi",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.suiyoubi",
-              "ch": "Thứ Tư"
+              "ch": "Thứ Tư",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "Thứ Hai"
+              "ch": "Thứ Hai",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.nanyoubi",
-              "ch": "Thứ mấy?"
+              "ch": "Thứ mấy?",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             }
           ],
           "answer": "vocab.getsuyoubi",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kinyoubi",
-              "ch": "Thứ Sáu"
+              "ch": "Thứ Sáu",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.nichiyoubi",
-              "ch": "Chủ nhật"
+              "ch": "Chủ nhật",
+              "audio": "/audio/vocab/nichiyoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "Thứ Tư"
+              "ch": "Thứ Tư",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "Thứ Hai"
+              "ch": "Thứ Hai",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             }
           ],
           "answer": "vocab.nichiyoubi",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.suiyoubi",
-              "ch": "Thứ Tư"
+              "ch": "Thứ Tư",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "Thứ Sáu"
+              "ch": "Thứ Sáu",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "Thứ Hai"
+              "ch": "Thứ Hai",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "Thứ Bảy"
+              "ch": "Thứ Bảy",
+              "audio": "/audio/vocab/doyoubi.mp3"
             }
           ],
           "answer": "vocab.kinyoubi",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.nanyoubi",
-              "ch": "なんようび"
+              "ch": "なんようび",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "すいようび"
+              "ch": "すいようび",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "どようび"
+              "ch": "どようび",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.kayoubi",
-              "ch": "かようび"
+              "ch": "かようび",
+              "audio": "/audio/vocab/kayoubi.mp3"
             }
           ],
           "answer": "vocab.doyoubi",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kayoubi",
-              "ch": "kayoubi"
+              "ch": "kayoubi",
+              "audio": "/audio/vocab/kayoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "suiyoubi"
+              "ch": "suiyoubi",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             },
             {
               "code": "vocab.nichiyoubi",
-              "ch": "nichiyoubi"
+              "ch": "nichiyoubi",
+              "audio": "/audio/vocab/nichiyoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "kinyoubi"
+              "ch": "kinyoubi",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             }
           ],
           "answer": "vocab.kinyoubi",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.nichiyoubi",
-              "ch": "nichiyoubi"
+              "ch": "nichiyoubi",
+              "audio": "/audio/vocab/nichiyoubi.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "mokuyoubi"
+              "ch": "mokuyoubi",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             },
             {
               "code": "vocab.doyoubi",
-              "ch": "doyoubi"
+              "ch": "doyoubi",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "suiyoubi"
+              "ch": "suiyoubi",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             }
           ],
           "answer": "vocab.nichiyoubi",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.doyoubi",
-              "ch": "doyoubi"
+              "ch": "doyoubi",
+              "audio": "/audio/vocab/doyoubi.mp3"
             },
             {
               "code": "vocab.kinyoubi",
-              "ch": "kinyoubi"
+              "ch": "kinyoubi",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.getsuyoubi",
-              "ch": "getsuyoubi"
+              "ch": "getsuyoubi",
+              "audio": "/audio/vocab/getsuyoubi.mp3"
             },
             {
               "code": "vocab.mokuyoubi",
-              "ch": "mokuyoubi"
+              "ch": "mokuyoubi",
+              "audio": "/audio/vocab/mokuyoubi.mp3"
             }
           ],
           "answer": "vocab.getsuyoubi",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kinyoubi",
-              "ch": "Thứ Sáu"
+              "ch": "Thứ Sáu",
+              "audio": "/audio/vocab/kinyoubi.mp3"
             },
             {
               "code": "vocab.nichiyoubi",
-              "ch": "Chủ nhật"
+              "ch": "Chủ nhật",
+              "audio": "/audio/vocab/nichiyoubi.mp3"
             },
             {
               "code": "vocab.nanyoubi",
-              "ch": "Thứ mấy?"
+              "ch": "Thứ mấy?",
+              "audio": "/audio/vocab/nanyoubi.mp3"
             },
             {
               "code": "vocab.suiyoubi",
-              "ch": "Thứ Tư"
+              "ch": "Thứ Tư",
+              "audio": "/audio/vocab/suiyoubi.mp3"
             }
           ],
           "answer": "vocab.suiyoubi",

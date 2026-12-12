@@ -16,56 +16,64 @@
           "ch": "たべます",
           "romaji": "tabemasu",
           "hint": "Ăn",
-          "example": "さかなを たべます。 (Tôi ăn cá.)"
+          "example": "さかなを たべます。 (Tôi ăn cá.)",
+          "audio": "/audio/vocab/tabemasu.mp3"
         },
         {
           "code": "vocab.nomimasu",
           "ch": "のみます",
           "romaji": "nomimasu",
           "hint": "Uống",
-          "example": "みずを のみます。 (Tôi uống nước.)"
+          "example": "みずを のみます。 (Tôi uống nước.)",
+          "audio": "/audio/vocab/nomimasu.mp3"
         },
         {
           "code": "vocab.mimasu",
           "ch": "みます",
           "romaji": "mimasu",
           "hint": "Xem, nhìn",
-          "example": "テレビを みます。 (Tôi xem tivi.)"
+          "example": "テレビを みます。 (Tôi xem tivi.)",
+          "audio": "/audio/vocab/mimasu.mp3"
         },
         {
           "code": "vocab.kikimasu",
           "ch": "ききます",
           "romaji": "kikimasu",
           "hint": "Nghe; hỏi",
-          "example": "おんがくを ききます。 (Tôi nghe nhạc.)"
+          "example": "おんがくを ききます。 (Tôi nghe nhạc.)",
+          "audio": "/audio/vocab/kikimasu.mp3"
         },
         {
           "code": "vocab.yomimasu",
           "ch": "よみます",
           "romaji": "yomimasu",
           "hint": "Đọc",
-          "example": "しんぶんを よみます。 (Tôi đọc báo.)"
+          "example": "しんぶんを よみます。 (Tôi đọc báo.)",
+          "audio": "/audio/vocab/yomimasu.mp3"
         },
         {
           "code": "vocab.kakimasu",
           "ch": "かきます",
           "romaji": "kakimasu",
           "hint": "Viết",
-          "example": "てがみを かきます。 (Tôi viết thư.)"
+          "example": "てがみを かきます。 (Tôi viết thư.)",
+          "audio": "/audio/vocab/kakimasu.mp3"
         },
         {
           "code": "vocab.ikimasu",
           "ch": "いきます",
           "romaji": "ikimasu",
           "hint": "Đi",
-          "example": "がっこうへ いきます。 (Tôi đến trường.)"
+          "example": "がっこうへ いきます。 (Tôi đến trường.)",
+          "audio": "/audio/vocab/ikimasu.mp3"
         },
         {
           "code": "vocab.kimasu",
           "ch": "きます",
           "romaji": "kimasu",
           "hint": "Đến",
-          "example": "ともだちが きます。 (Bạn tôi đến.)"
+          "example": "ともだちが きます。 (Bạn tôi đến.)",
+          "audio": "/audio/vocab/kimasu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.nomimasu",
-              "ch": "Uống"
+              "ch": "Uống",
+              "audio": "/audio/vocab/nomimasu.mp3"
             },
             {
               "code": "vocab.kimasu",
-              "ch": "Đến"
+              "ch": "Đến",
+              "audio": "/audio/vocab/kimasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "Xem, nhìn"
+              "ch": "Xem, nhìn",
+              "audio": "/audio/vocab/mimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "Đi"
+              "ch": "Đi",
+              "audio": "/audio/vocab/ikimasu.mp3"
             }
           ],
           "answer": "vocab.ikimasu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.kikimasu",
-              "ch": "ききます"
+              "ch": "ききます",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "いきます"
+              "ch": "いきます",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.nomimasu",
-              "ch": "のみます"
+              "ch": "のみます",
+              "audio": "/audio/vocab/nomimasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "みます"
+              "ch": "みます",
+              "audio": "/audio/vocab/mimasu.mp3"
             }
           ],
           "answer": "vocab.kikimasu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.ikimasu",
-              "ch": "ikimasu"
+              "ch": "ikimasu",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.kikimasu",
-              "ch": "kikimasu"
+              "ch": "kikimasu",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.kakimasu",
-              "ch": "kakimasu"
+              "ch": "kakimasu",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.yomimasu",
-              "ch": "yomimasu"
+              "ch": "yomimasu",
+              "audio": "/audio/vocab/yomimasu.mp3"
             }
           ],
           "answer": "vocab.yomimasu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ikimasu",
-              "ch": "Đi"
+              "ch": "Đi",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.tabemasu",
-              "ch": "Ăn"
+              "ch": "Ăn",
+              "audio": "/audio/vocab/tabemasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "Xem, nhìn"
+              "ch": "Xem, nhìn",
+              "audio": "/audio/vocab/mimasu.mp3"
             },
             {
               "code": "vocab.kimasu",
-              "ch": "Đến"
+              "ch": "Đến",
+              "audio": "/audio/vocab/kimasu.mp3"
             }
           ],
           "answer": "vocab.mimasu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kakimasu",
-              "ch": "Viết"
+              "ch": "Viết",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.tabemasu",
-              "ch": "Ăn"
+              "ch": "Ăn",
+              "audio": "/audio/vocab/tabemasu.mp3"
             },
             {
               "code": "vocab.nomimasu",
-              "ch": "Uống"
+              "ch": "Uống",
+              "audio": "/audio/vocab/nomimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "Đi"
+              "ch": "Đi",
+              "audio": "/audio/vocab/ikimasu.mp3"
             }
           ],
           "answer": "vocab.tabemasu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kimasu",
-              "ch": "kimasu"
+              "ch": "kimasu",
+              "audio": "/audio/vocab/kimasu.mp3"
             },
             {
               "code": "vocab.kakimasu",
-              "ch": "kakimasu"
+              "ch": "kakimasu",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "mimasu"
+              "ch": "mimasu",
+              "audio": "/audio/vocab/mimasu.mp3"
             },
             {
               "code": "vocab.kikimasu",
-              "ch": "kikimasu"
+              "ch": "kikimasu",
+              "audio": "/audio/vocab/kikimasu.mp3"
             }
           ],
           "answer": "vocab.mimasu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kikimasu",
-              "ch": "kikimasu"
+              "ch": "kikimasu",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.kakimasu",
-              "ch": "kakimasu"
+              "ch": "kakimasu",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.yomimasu",
-              "ch": "yomimasu"
+              "ch": "yomimasu",
+              "audio": "/audio/vocab/yomimasu.mp3"
             },
             {
               "code": "vocab.tabemasu",
-              "ch": "tabemasu"
+              "ch": "tabemasu",
+              "audio": "/audio/vocab/tabemasu.mp3"
             }
           ],
           "answer": "vocab.tabemasu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kikimasu",
-              "ch": "kikimasu"
+              "ch": "kikimasu",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.kakimasu",
-              "ch": "kakimasu"
+              "ch": "kakimasu",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "ikimasu"
+              "ch": "ikimasu",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "mimasu"
+              "ch": "mimasu",
+              "audio": "/audio/vocab/mimasu.mp3"
             }
           ],
           "answer": "vocab.ikimasu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kikimasu",
-              "ch": "ききます"
+              "ch": "ききます",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "いきます"
+              "ch": "いきます",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.kakimasu",
-              "ch": "かきます"
+              "ch": "かきます",
+              "audio": "/audio/vocab/kakimasu.mp3"
             },
             {
               "code": "vocab.kimasu",
-              "ch": "きます"
+              "ch": "きます",
+              "audio": "/audio/vocab/kimasu.mp3"
             }
           ],
           "answer": "vocab.kakimasu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.yomimasu",
-              "ch": "よみます"
+              "ch": "よみます",
+              "audio": "/audio/vocab/yomimasu.mp3"
             },
             {
               "code": "vocab.kikimasu",
-              "ch": "ききます"
+              "ch": "ききます",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.kimasu",
-              "ch": "きます"
+              "ch": "きます",
+              "audio": "/audio/vocab/kimasu.mp3"
             },
             {
               "code": "vocab.nomimasu",
-              "ch": "のみます"
+              "ch": "のみます",
+              "audio": "/audio/vocab/nomimasu.mp3"
             }
           ],
           "answer": "vocab.kimasu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.yomimasu",
-              "ch": "Đọc"
+              "ch": "Đọc",
+              "audio": "/audio/vocab/yomimasu.mp3"
             },
             {
               "code": "vocab.tabemasu",
-              "ch": "Ăn"
+              "ch": "Ăn",
+              "audio": "/audio/vocab/tabemasu.mp3"
             },
             {
               "code": "vocab.kimasu",
-              "ch": "Đến"
+              "ch": "Đến",
+              "audio": "/audio/vocab/kimasu.mp3"
             },
             {
               "code": "vocab.mimasu",
-              "ch": "Xem, nhìn"
+              "ch": "Xem, nhìn",
+              "audio": "/audio/vocab/mimasu.mp3"
             }
           ],
           "answer": "vocab.yomimasu",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kimasu",
-              "ch": "きます"
+              "ch": "きます",
+              "audio": "/audio/vocab/kimasu.mp3"
             },
             {
               "code": "vocab.kikimasu",
-              "ch": "ききます"
+              "ch": "ききます",
+              "audio": "/audio/vocab/kikimasu.mp3"
             },
             {
               "code": "vocab.ikimasu",
-              "ch": "いきます"
+              "ch": "いきます",
+              "audio": "/audio/vocab/ikimasu.mp3"
             },
             {
               "code": "vocab.nomimasu",
-              "ch": "のみます"
+              "ch": "のみます",
+              "audio": "/audio/vocab/nomimasu.mp3"
             }
           ],
           "answer": "vocab.nomimasu",

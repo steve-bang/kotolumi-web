@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.hai",
-              "ch": "hai"
+              "ch": "hai",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.gochisousama",
-              "ch": "gochisousama"
+              "ch": "gochisousama",
+              "audio": "/audio/vocab/gochisousama.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "gomennasai"
+              "ch": "gomennasai",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "oyasuminasai"
+              "ch": "oyasuminasai",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             }
           ],
           "answer": "vocab.gomennasai",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.nana",
-              "ch": "Số 7"
+              "ch": "Số 7",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "Mong được giúp đỡ"
+              "ch": "Mong được giúp đỡ",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "Tạm biệt"
+              "ch": "Tạm biệt",
+              "audio": "/audio/vocab/sayounara.mp3"
             },
             {
               "code": "vocab.sen",
-              "ch": "Số 1000"
+              "ch": "Số 1000",
+              "audio": "/audio/vocab/sen.mp3"
             }
           ],
           "answer": "vocab.sayounara",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.hai",
-              "ch": "はい"
+              "ch": "はい",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "いいえ"
+              "ch": "いいえ",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "はち"
+              "ch": "はち",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.arigatou",
-              "ch": "ありがとう"
+              "ch": "ありがとう",
+              "audio": "/audio/vocab/arigatou.mp3"
             }
           ],
           "answer": "vocab.hachi",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.yon",
-              "ch": "yon"
+              "ch": "yon",
+              "audio": "/audio/vocab/yon.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "go"
+              "ch": "go",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "sumimasen"
+              "ch": "sumimasen",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "gomennasai"
+              "ch": "gomennasai",
+              "audio": "/audio/vocab/gomennasai.mp3"
             }
           ],
           "answer": "vocab.go",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.hajimemashite",
-              "ch": "はじめまして"
+              "ch": "はじめまして",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "ひゃく"
+              "ch": "ひゃく",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "よろしくおねがいします"
+              "ch": "よろしくおねがいします",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "いただきます"
+              "ch": "いただきます",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             }
           ],
           "answer": "vocab.hajimemashite",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.go",
-              "ch": "Số 5"
+              "ch": "Số 5",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "Số 6"
+              "ch": "Số 6",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "Mong được giúp đỡ"
+              "ch": "Mong được giúp đỡ",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             },
             {
               "code": "vocab.arigatou",
-              "ch": "Cảm ơn (thân mật)"
+              "ch": "Cảm ơn (thân mật)",
+              "audio": "/audio/vocab/arigatou.mp3"
             }
           ],
           "answer": "vocab.go",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.roku",
-              "ch": "ろく"
+              "ch": "ろく",
+              "audio": "/audio/vocab/roku.mp3"
             },
             {
               "code": "vocab.go",
-              "ch": "ご"
+              "ch": "ご",
+              "audio": "/audio/vocab/go.mp3"
             },
             {
               "code": "vocab.konbanwa",
-              "ch": "こんばんは"
+              "ch": "こんばんは",
+              "audio": "/audio/vocab/konbanwa.mp3"
             }
           ],
           "answer": "vocab.roku",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.hai",
-              "ch": "Vâng, dạ"
+              "ch": "Vâng, dạ",
+              "audio": "/audio/vocab/hai.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "Tạm biệt"
+              "ch": "Tạm biệt",
+              "audio": "/audio/vocab/sayounara.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "Số 0"
+              "ch": "Số 0",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "Xin chào (ban ngày)"
+              "ch": "Xin chào (ban ngày)",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             }
           ],
           "answer": "vocab.zero",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.douitashimashite",
-              "ch": "どういたしまして"
+              "ch": "どういたしまして",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "こんにちは"
+              "ch": "こんにちは",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "はち"
+              "ch": "はち",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.yoroshikuonegaishimasu",
-              "ch": "よろしくおねがいします"
+              "ch": "よろしくおねがいします",
+              "audio": "/audio/vocab/yoroshikuonegaishimasu.mp3"
             }
           ],
           "answer": "vocab.yoroshikuonegaishimasu",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.ichi",
-              "ch": "Số 1"
+              "ch": "Số 1",
+              "audio": "/audio/vocab/ichi.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "Chúc ngủ ngon"
+              "ch": "Chúc ngủ ngon",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.douitashimashite",
-              "ch": "Không có gì (đáp lại lời cảm ơn)"
+              "ch": "Không có gì (đáp lại lời cảm ơn)",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.ni",
-              "ch": "Số 2"
+              "ch": "Số 2",
+              "audio": "/audio/vocab/ni.mp3"
             }
           ],
           "answer": "vocab.ichi",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.hajimemashite",
-              "ch": "Rất vui được gặp (lần đầu)"
+              "ch": "Rất vui được gặp (lần đầu)",
+              "audio": "/audio/vocab/hajimemashite.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "Không"
+              "ch": "Không",
+              "audio": "/audio/vocab/iie.mp3"
             },
             {
               "code": "vocab.douitashimashite",
-              "ch": "Không có gì (đáp lại lời cảm ơn)"
+              "ch": "Không có gì (đáp lại lời cảm ơn)",
+              "audio": "/audio/vocab/douitashimashite.mp3"
             },
             {
               "code": "vocab.ohayou",
-              "ch": "Chào buổi sáng (thân mật)"
+              "ch": "Chào buổi sáng (thân mật)",
+              "audio": "/audio/vocab/ohayou.mp3"
             }
           ],
           "answer": "vocab.ohayou",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.nana",
-              "ch": "なな"
+              "ch": "なな",
+              "audio": "/audio/vocab/nana.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.san",
-              "ch": "さん"
+              "ch": "さん",
+              "audio": "/audio/vocab/san.mp3"
             },
             {
               "code": "vocab.ni",
-              "ch": "に"
+              "ch": "に",
+              "audio": "/audio/vocab/ni.mp3"
             }
           ],
           "answer": "vocab.nana",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.ohayou",
-              "ch": "ohayou"
+              "ch": "ohayou",
+              "audio": "/audio/vocab/ohayou.mp3"
             },
             {
               "code": "vocab.hachi",
-              "ch": "hachi"
+              "ch": "hachi",
+              "audio": "/audio/vocab/hachi.mp3"
             },
             {
               "code": "vocab.juu",
-              "ch": "juu"
+              "ch": "juu",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "sayounara"
+              "ch": "sayounara",
+              "audio": "/audio/vocab/sayounara.mp3"
             }
           ],
           "answer": "vocab.sayounara",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.juu",
-              "ch": "Số 10"
+              "ch": "Số 10",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "Xin lỗi (vì lỗi của mình)"
+              "ch": "Xin lỗi (vì lỗi của mình)",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.zero",
-              "ch": "Số 0"
+              "ch": "Số 0",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "Tạm biệt"
+              "ch": "Tạm biệt",
+              "audio": "/audio/vocab/sayounara.mp3"
             }
           ],
           "answer": "vocab.gomennasai",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.juu",
-              "ch": "じゅう"
+              "ch": "じゅう",
+              "audio": "/audio/vocab/juu.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "ごめんなさい"
+              "ch": "ごめんなさい",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.kyuu",
-              "ch": "きゅう"
+              "ch": "きゅう",
+              "audio": "/audio/vocab/kyuu.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "いいえ"
+              "ch": "いいえ",
+              "audio": "/audio/vocab/iie.mp3"
             }
           ],
           "answer": "vocab.iie",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.zero",
-              "ch": "zero"
+              "ch": "zero",
+              "audio": "/audio/vocab/zero.mp3"
             },
             {
               "code": "vocab.hyaku",
-              "ch": "hyaku"
+              "ch": "hyaku",
+              "audio": "/audio/vocab/hyaku.mp3"
             },
             {
               "code": "vocab.itadakimasu",
-              "ch": "itadakimasu"
+              "ch": "itadakimasu",
+              "audio": "/audio/vocab/itadakimasu.mp3"
             },
             {
               "code": "vocab.iie",
-              "ch": "iie"
+              "ch": "iie",
+              "audio": "/audio/vocab/iie.mp3"
             }
           ],
           "answer": "vocab.zero",

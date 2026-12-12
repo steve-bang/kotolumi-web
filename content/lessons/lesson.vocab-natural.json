@@ -16,56 +16,64 @@
           "ch": "てんき",
           "romaji": "tenki",
           "hint": "Thời tiết",
-          "example": "きょうの てんきは いいです。 (Thời tiết hôm nay đẹp.)"
+          "example": "きょうの てんきは いいです。 (Thời tiết hôm nay đẹp.)",
+          "audio": "/audio/vocab/tenki.mp3"
         },
         {
           "code": "vocab.ame",
           "ch": "あめ",
           "romaji": "ame",
           "hint": "Mưa",
-          "example": "あめが ふって います。 (Trời đang mưa.)"
+          "example": "あめが ふって います。 (Trời đang mưa.)",
+          "audio": "/audio/vocab/ame.mp3"
         },
         {
           "code": "vocab.yuki",
           "ch": "ゆき",
           "romaji": "yuki",
           "hint": "Tuyết",
-          "example": "ふゆは ゆきが ふります。 (Mùa đông tuyết rơi.)"
+          "example": "ふゆは ゆきが ふります。 (Mùa đông tuyết rơi.)",
+          "audio": "/audio/vocab/yuki.mp3"
         },
         {
           "code": "vocab.kaze",
           "ch": "かぜ",
           "romaji": "kaze",
           "hint": "Gió",
-          "example": "かぜが つよいです。 (Gió mạnh.)"
+          "example": "かぜが つよいです。 (Gió mạnh.)",
+          "audio": "/audio/vocab/kaze.mp3"
         },
         {
           "code": "vocab.sora",
           "ch": "そら",
           "romaji": "sora",
           "hint": "Bầu trời",
-          "example": "そらが きれいです。 (Bầu trời đẹp.)"
+          "example": "そらが きれいです。 (Bầu trời đẹp.)",
+          "audio": "/audio/vocab/sora.mp3"
         },
         {
           "code": "vocab.yama",
           "ch": "やま",
           "romaji": "yama",
           "hint": "Núi",
-          "example": "やまに のぼります。 (Tôi leo núi.)"
+          "example": "やまに のぼります。 (Tôi leo núi.)",
+          "audio": "/audio/vocab/yama.mp3"
         },
         {
           "code": "vocab.umi",
           "ch": "うみ",
           "romaji": "umi",
           "hint": "Biển",
-          "example": "うみで およぎます。 (Tôi bơi ở biển.)"
+          "example": "うみで およぎます。 (Tôi bơi ở biển.)",
+          "audio": "/audio/vocab/umi.mp3"
         },
         {
           "code": "vocab.kawa",
           "ch": "かわ",
           "romaji": "kawa",
           "hint": "Sông",
-          "example": "かわの そばを あるきます。 (Tôi đi bộ cạnh sông.)"
+          "example": "かわの そばを あるきます。 (Tôi đi bộ cạnh sông.)",
+          "audio": "/audio/vocab/kawa.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.sora",
-              "ch": "Bầu trời"
+              "ch": "Bầu trời",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.umi",
-              "ch": "Biển"
+              "ch": "Biển",
+              "audio": "/audio/vocab/umi.mp3"
             },
             {
               "code": "vocab.yuki",
-              "ch": "Tuyết"
+              "ch": "Tuyết",
+              "audio": "/audio/vocab/yuki.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "Sông"
+              "ch": "Sông",
+              "audio": "/audio/vocab/kawa.mp3"
             }
           ],
           "answer": "vocab.yuki",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.tenki",
-              "ch": "てんき"
+              "ch": "てんき",
+              "audio": "/audio/vocab/tenki.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "かわ"
+              "ch": "かわ",
+              "audio": "/audio/vocab/kawa.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "かぜ"
+              "ch": "かぜ",
+              "audio": "/audio/vocab/kaze.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "やま"
+              "ch": "やま",
+              "audio": "/audio/vocab/yama.mp3"
             }
           ],
           "answer": "vocab.kawa",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.ame",
-              "ch": "ame"
+              "ch": "ame",
+              "audio": "/audio/vocab/ame.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "yama"
+              "ch": "yama",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.yuki",
-              "ch": "yuki"
+              "ch": "yuki",
+              "audio": "/audio/vocab/yuki.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "kaze"
+              "ch": "kaze",
+              "audio": "/audio/vocab/kaze.mp3"
             }
           ],
           "answer": "vocab.yuki",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.yuki",
-              "ch": "yuki"
+              "ch": "yuki",
+              "audio": "/audio/vocab/yuki.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "tenki"
+              "ch": "tenki",
+              "audio": "/audio/vocab/tenki.mp3"
             },
             {
               "code": "vocab.umi",
-              "ch": "umi"
+              "ch": "umi",
+              "audio": "/audio/vocab/umi.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "kawa"
+              "ch": "kawa",
+              "audio": "/audio/vocab/kawa.mp3"
             }
           ],
           "answer": "vocab.umi",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kawa",
-              "ch": "kawa"
+              "ch": "kawa",
+              "audio": "/audio/vocab/kawa.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "tenki"
+              "ch": "tenki",
+              "audio": "/audio/vocab/tenki.mp3"
             },
             {
               "code": "vocab.sora",
-              "ch": "sora"
+              "ch": "sora",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "kaze"
+              "ch": "kaze",
+              "audio": "/audio/vocab/kaze.mp3"
             }
           ],
           "answer": "vocab.tenki",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.umi",
-              "ch": "Biển"
+              "ch": "Biển",
+              "audio": "/audio/vocab/umi.mp3"
             },
             {
               "code": "vocab.yuki",
-              "ch": "Tuyết"
+              "ch": "Tuyết",
+              "audio": "/audio/vocab/yuki.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "Núi"
+              "ch": "Núi",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "Gió"
+              "ch": "Gió",
+              "audio": "/audio/vocab/kaze.mp3"
             }
           ],
           "answer": "vocab.umi",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.sora",
-              "ch": "Bầu trời"
+              "ch": "Bầu trời",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "Sông"
+              "ch": "Sông",
+              "audio": "/audio/vocab/kawa.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "Thời tiết"
+              "ch": "Thời tiết",
+              "audio": "/audio/vocab/tenki.mp3"
             },
             {
               "code": "vocab.yuki",
-              "ch": "Tuyết"
+              "ch": "Tuyết",
+              "audio": "/audio/vocab/yuki.mp3"
             }
           ],
           "answer": "vocab.tenki",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.yuki",
-              "ch": "ゆき"
+              "ch": "ゆき",
+              "audio": "/audio/vocab/yuki.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "かぜ"
+              "ch": "かぜ",
+              "audio": "/audio/vocab/kaze.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "やま"
+              "ch": "やま",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "てんき"
+              "ch": "てんき",
+              "audio": "/audio/vocab/tenki.mp3"
             }
           ],
           "answer": "vocab.yama",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.ame",
-              "ch": "あめ"
+              "ch": "あめ",
+              "audio": "/audio/vocab/ame.mp3"
             },
             {
               "code": "vocab.umi",
-              "ch": "うみ"
+              "ch": "うみ",
+              "audio": "/audio/vocab/umi.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "かわ"
+              "ch": "かわ",
+              "audio": "/audio/vocab/kawa.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "てんき"
+              "ch": "てんき",
+              "audio": "/audio/vocab/tenki.mp3"
             }
           ],
           "answer": "vocab.ame",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.ame",
-              "ch": "Mưa"
+              "ch": "Mưa",
+              "audio": "/audio/vocab/ame.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "Núi"
+              "ch": "Núi",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.sora",
-              "ch": "Bầu trời"
+              "ch": "Bầu trời",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.kawa",
-              "ch": "Sông"
+              "ch": "Sông",
+              "audio": "/audio/vocab/kawa.mp3"
             }
           ],
           "answer": "vocab.sora",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.yama",
-              "ch": "やま"
+              "ch": "やま",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.ame",
-              "ch": "あめ"
+              "ch": "あめ",
+              "audio": "/audio/vocab/ame.mp3"
             },
             {
               "code": "vocab.sora",
-              "ch": "そら"
+              "ch": "そら",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.kaze",
-              "ch": "かぜ"
+              "ch": "かぜ",
+              "audio": "/audio/vocab/kaze.mp3"
             }
           ],
           "answer": "vocab.kaze",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kaze",
-              "ch": "kaze"
+              "ch": "kaze",
+              "audio": "/audio/vocab/kaze.mp3"
             },
             {
               "code": "vocab.yama",
-              "ch": "yama"
+              "ch": "yama",
+              "audio": "/audio/vocab/yama.mp3"
             },
             {
               "code": "vocab.sora",
-              "ch": "sora"
+              "ch": "sora",
+              "audio": "/audio/vocab/sora.mp3"
             },
             {
               "code": "vocab.tenki",
-              "ch": "tenki"
+              "ch": "tenki",
+              "audio": "/audio/vocab/tenki.mp3"
             }
           ],
           "answer": "vocab.sora",

@@ -16,56 +16,64 @@
           "ch": "おはよう",
           "romaji": "ohayou",
           "hint": "Chào buổi sáng (thân mật)",
-          "example": "おはよう、ミンさん。 (Chào buổi sáng, Minh.)"
+          "example": "おはよう、ミンさん。 (Chào buổi sáng, Minh.)",
+          "audio": "/audio/vocab/ohayou.mp3"
         },
         {
           "code": "vocab.konnichiwa",
           "ch": "こんにちは",
           "romaji": "konnichiwa",
           "hint": "Xin chào (ban ngày)",
-          "example": "こんにちは、げんきですか。 (Xin chào, bạn khỏe không?)"
+          "example": "こんにちは、げんきですか。 (Xin chào, bạn khỏe không?)",
+          "audio": "/audio/vocab/konnichiwa.mp3"
         },
         {
           "code": "vocab.konbanwa",
           "ch": "こんばんは",
           "romaji": "konbanwa",
           "hint": "Chào buổi tối",
-          "example": "こんばんは、おげんきですか。 (Chào buổi tối, bạn khỏe không?)"
+          "example": "こんばんは、おげんきですか。 (Chào buổi tối, bạn khỏe không?)",
+          "audio": "/audio/vocab/konbanwa.mp3"
         },
         {
           "code": "vocab.oyasuminasai",
           "ch": "おやすみなさい",
           "romaji": "oyasuminasai",
           "hint": "Chúc ngủ ngon",
-          "example": "おやすみなさい。また あした。 (Chúc ngủ ngon. Mai gặp lại nhé.)"
+          "example": "おやすみなさい。また あした。 (Chúc ngủ ngon. Mai gặp lại nhé.)",
+          "audio": "/audio/vocab/oyasuminasai.mp3"
         },
         {
           "code": "vocab.sayounara",
           "ch": "さようなら",
           "romaji": "sayounara",
           "hint": "Tạm biệt",
-          "example": "せんせい、さようなら。 (Em chào thầy ạ.)"
+          "example": "せんせい、さようなら。 (Em chào thầy ạ.)",
+          "audio": "/audio/vocab/sayounara.mp3"
         },
         {
           "code": "vocab.arigatou",
           "ch": "ありがとう",
           "romaji": "arigatou",
           "hint": "Cảm ơn (thân mật)",
-          "example": "ほんとうに ありがとう。 (Thật sự cảm ơn bạn.)"
+          "example": "ほんとうに ありがとう。 (Thật sự cảm ơn bạn.)",
+          "audio": "/audio/vocab/arigatou.mp3"
         },
         {
           "code": "vocab.sumimasen",
           "ch": "すみません",
           "romaji": "sumimasen",
           "hint": "Xin lỗi; xin phép (khi gọi ai)",
-          "example": "すみません、トイレは どこですか。 (Xin lỗi, nhà vệ sinh ở đâu ạ?)"
+          "example": "すみません、トイレは どこですか。 (Xin lỗi, nhà vệ sinh ở đâu ạ?)",
+          "audio": "/audio/vocab/sumimasen.mp3"
         },
         {
           "code": "vocab.gomennasai",
           "ch": "ごめんなさい",
           "romaji": "gomennasai",
           "hint": "Xin lỗi (vì lỗi của mình)",
-          "example": "おくれて ごめんなさい。 (Xin lỗi vì đến muộn.)"
+          "example": "おくれて ごめんなさい。 (Xin lỗi vì đến muộn.)",
+          "audio": "/audio/vocab/gomennasai.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.konbanwa",
-              "ch": "Chào buổi tối"
+              "ch": "Chào buổi tối",
+              "audio": "/audio/vocab/konbanwa.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "Xin chào (ban ngày)"
+              "ch": "Xin chào (ban ngày)",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "Chúc ngủ ngon"
+              "ch": "Chúc ngủ ngon",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "Xin lỗi; xin phép (khi gọi ai)"
+              "ch": "Xin lỗi; xin phép (khi gọi ai)",
+              "audio": "/audio/vocab/sumimasen.mp3"
             }
           ],
           "answer": "vocab.konbanwa",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.arigatou",
-              "ch": "Cảm ơn (thân mật)"
+              "ch": "Cảm ơn (thân mật)",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "Xin lỗi (vì lỗi của mình)"
+              "ch": "Xin lỗi (vì lỗi của mình)",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.konbanwa",
-              "ch": "Chào buổi tối"
+              "ch": "Chào buổi tối",
+              "audio": "/audio/vocab/konbanwa.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "Xin lỗi; xin phép (khi gọi ai)"
+              "ch": "Xin lỗi; xin phép (khi gọi ai)",
+              "audio": "/audio/vocab/sumimasen.mp3"
             }
           ],
           "answer": "vocab.sumimasen",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.konbanwa",
-              "ch": "konbanwa"
+              "ch": "konbanwa",
+              "audio": "/audio/vocab/konbanwa.mp3"
             },
             {
               "code": "vocab.ohayou",
-              "ch": "ohayou"
+              "ch": "ohayou",
+              "audio": "/audio/vocab/ohayou.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "gomennasai"
+              "ch": "gomennasai",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "sayounara"
+              "ch": "sayounara",
+              "audio": "/audio/vocab/sayounara.mp3"
             }
           ],
           "answer": "vocab.konbanwa",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.konbanwa",
-              "ch": "konbanwa"
+              "ch": "konbanwa",
+              "audio": "/audio/vocab/konbanwa.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "oyasuminasai"
+              "ch": "oyasuminasai",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "sumimasen"
+              "ch": "sumimasen",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.ohayou",
-              "ch": "ohayou"
+              "ch": "ohayou",
+              "audio": "/audio/vocab/ohayou.mp3"
             }
           ],
           "answer": "vocab.ohayou",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.sumimasen",
-              "ch": "sumimasen"
+              "ch": "sumimasen",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.arigatou",
-              "ch": "arigatou"
+              "ch": "arigatou",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "sayounara"
+              "ch": "sayounara",
+              "audio": "/audio/vocab/sayounara.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "gomennasai"
+              "ch": "gomennasai",
+              "audio": "/audio/vocab/gomennasai.mp3"
             }
           ],
           "answer": "vocab.sumimasen",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "ごめんなさい"
+              "ch": "ごめんなさい",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "こんにちは"
+              "ch": "こんにちは",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "さようなら"
+              "ch": "さようなら",
+              "audio": "/audio/vocab/sayounara.mp3"
             }
           ],
           "answer": "vocab.konnichiwa",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.arigatou",
-              "ch": "ありがとう"
+              "ch": "ありがとう",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "すみません"
+              "ch": "すみません",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "こんにちは"
+              "ch": "こんにちは",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             }
           ],
           "answer": "vocab.arigatou",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.arigatou",
-              "ch": "Cảm ơn (thân mật)"
+              "ch": "Cảm ơn (thân mật)",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.ohayou",
-              "ch": "Chào buổi sáng (thân mật)"
+              "ch": "Chào buổi sáng (thân mật)",
+              "audio": "/audio/vocab/ohayou.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "Xin chào (ban ngày)"
+              "ch": "Xin chào (ban ngày)",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "Chúc ngủ ngon"
+              "ch": "Chúc ngủ ngon",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             }
           ],
           "answer": "vocab.ohayou",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.oyasuminasai",
-              "ch": "oyasuminasai"
+              "ch": "oyasuminasai",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "sumimasen"
+              "ch": "sumimasen",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "sayounara"
+              "ch": "sayounara",
+              "audio": "/audio/vocab/sayounara.mp3"
             },
             {
               "code": "vocab.konnichiwa",
-              "ch": "konnichiwa"
+              "ch": "konnichiwa",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             }
           ],
           "answer": "vocab.sayounara",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.konnichiwa",
-              "ch": "こんにちは"
+              "ch": "こんにちは",
+              "audio": "/audio/vocab/konnichiwa.mp3"
             },
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "ごめんなさい"
+              "ch": "ごめんなさい",
+              "audio": "/audio/vocab/gomennasai.mp3"
             },
             {
               "code": "vocab.konbanwa",
-              "ch": "こんばんは"
+              "ch": "こんばんは",
+              "audio": "/audio/vocab/konbanwa.mp3"
             }
           ],
           "answer": "vocab.gomennasai",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.sumimasen",
-              "ch": "Xin lỗi; xin phép (khi gọi ai)"
+              "ch": "Xin lỗi; xin phép (khi gọi ai)",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.sayounara",
-              "ch": "Tạm biệt"
+              "ch": "Tạm biệt",
+              "audio": "/audio/vocab/sayounara.mp3"
             },
             {
               "code": "vocab.arigatou",
-              "ch": "Cảm ơn (thân mật)"
+              "ch": "Cảm ơn (thân mật)",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.gomennasai",
-              "ch": "Xin lỗi (vì lỗi của mình)"
+              "ch": "Xin lỗi (vì lỗi của mình)",
+              "audio": "/audio/vocab/gomennasai.mp3"
             }
           ],
           "answer": "vocab.sayounara",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.oyasuminasai",
-              "ch": "おやすみなさい"
+              "ch": "おやすみなさい",
+              "audio": "/audio/vocab/oyasuminasai.mp3"
             },
             {
               "code": "vocab.arigatou",
-              "ch": "ありがとう"
+              "ch": "ありがとう",
+              "audio": "/audio/vocab/arigatou.mp3"
             },
             {
               "code": "vocab.sumimasen",
-              "ch": "すみません"
+              "ch": "すみません",
+              "audio": "/audio/vocab/sumimasen.mp3"
             },
             {
               "code": "vocab.ohayou",
-              "ch": "おはよう"
+              "ch": "おはよう",
+              "audio": "/audio/vocab/ohayou.mp3"
             }
           ],
           "answer": "vocab.oyasuminasai",

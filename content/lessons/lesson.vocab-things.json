@@ -16,56 +16,64 @@
           "ch": "ほん",
           "romaji": "hon",
           "hint": "Sách",
-          "example": "ほんを よみます。 (Tôi đọc sách.)"
+          "example": "ほんを よみます。 (Tôi đọc sách.)",
+          "audio": "/audio/vocab/hon.mp3"
         },
         {
           "code": "vocab.kaban",
           "ch": "かばん",
           "romaji": "kaban",
           "hint": "Cặp, túi xách",
-          "example": "あたらしい かばんを かいます。 (Tôi mua cặp mới.)"
+          "example": "あたらしい かばんを かいます。 (Tôi mua cặp mới.)",
+          "audio": "/audio/vocab/kaban.mp3"
         },
         {
           "code": "vocab.kasa",
           "ch": "かさ",
           "romaji": "kasa",
           "hint": "Cái ô",
-          "example": "かさを もって いきます。 (Tôi mang ô đi.)"
+          "example": "かさを もって いきます。 (Tôi mang ô đi.)",
+          "audio": "/audio/vocab/kasa.mp3"
         },
         {
           "code": "vocab.tokei",
           "ch": "とけい",
           "romaji": "tokei",
           "hint": "Đồng hồ",
-          "example": "とけいを みます。 (Tôi nhìn đồng hồ.)"
+          "example": "とけいを みます。 (Tôi nhìn đồng hồ.)",
+          "audio": "/audio/vocab/tokei.mp3"
         },
         {
           "code": "vocab.denwa",
           "ch": "でんわ",
           "romaji": "denwa",
           "hint": "Điện thoại",
-          "example": "でんわを かけます。 (Tôi gọi điện thoại.)"
+          "example": "でんわを かけます。 (Tôi gọi điện thoại.)",
+          "audio": "/audio/vocab/denwa.mp3"
         },
         {
           "code": "vocab.kutsu",
           "ch": "くつ",
           "romaji": "kutsu",
           "hint": "Giày",
-          "example": "くつを はきます。 (Tôi đi giày.)"
+          "example": "くつを はきます。 (Tôi đi giày.)",
+          "audio": "/audio/vocab/kutsu.mp3"
         },
         {
           "code": "vocab.megane",
           "ch": "めがね",
           "romaji": "megane",
           "hint": "Kính mắt",
-          "example": "めがねを かけて います。 (Tôi đang đeo kính.)"
+          "example": "めがねを かけて います。 (Tôi đang đeo kính.)",
+          "audio": "/audio/vocab/megane.mp3"
         },
         {
           "code": "vocab.saifu",
           "ch": "さいふ",
           "romaji": "saifu",
           "hint": "Ví tiền",
-          "example": "さいふを わすれました。 (Tôi quên ví.)"
+          "example": "さいふを わすれました。 (Tôi quên ví.)",
+          "audio": "/audio/vocab/saifu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.megane",
-              "ch": "megane"
+              "ch": "megane",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.kaban",
-              "ch": "kaban"
+              "ch": "kaban",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.kasa",
-              "ch": "kasa"
+              "ch": "kasa",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.saifu",
-              "ch": "saifu"
+              "ch": "saifu",
+              "audio": "/audio/vocab/saifu.mp3"
             }
           ],
           "answer": "vocab.kasa",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.kasa",
-              "ch": "kasa"
+              "ch": "kasa",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.denwa",
-              "ch": "denwa"
+              "ch": "denwa",
+              "audio": "/audio/vocab/denwa.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "megane"
+              "ch": "megane",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.tokei",
-              "ch": "tokei"
+              "ch": "tokei",
+              "audio": "/audio/vocab/tokei.mp3"
             }
           ],
           "answer": "vocab.denwa",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.denwa",
-              "ch": "でんわ"
+              "ch": "でんわ",
+              "audio": "/audio/vocab/denwa.mp3"
             },
             {
               "code": "vocab.hon",
-              "ch": "ほん"
+              "ch": "ほん",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.kaban",
-              "ch": "かばん"
+              "ch": "かばん",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.kutsu",
-              "ch": "くつ"
+              "ch": "くつ",
+              "audio": "/audio/vocab/kutsu.mp3"
             }
           ],
           "answer": "vocab.kaban",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kutsu",
-              "ch": "くつ"
+              "ch": "くつ",
+              "audio": "/audio/vocab/kutsu.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "めがね"
+              "ch": "めがね",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.saifu",
-              "ch": "さいふ"
+              "ch": "さいふ",
+              "audio": "/audio/vocab/saifu.mp3"
             },
             {
               "code": "vocab.kasa",
-              "ch": "かさ"
+              "ch": "かさ",
+              "audio": "/audio/vocab/kasa.mp3"
             }
           ],
           "answer": "vocab.saifu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kasa",
-              "ch": "Cái ô"
+              "ch": "Cái ô",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.denwa",
-              "ch": "Điện thoại"
+              "ch": "Điện thoại",
+              "audio": "/audio/vocab/denwa.mp3"
             },
             {
               "code": "vocab.hon",
-              "ch": "Sách"
+              "ch": "Sách",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.saifu",
-              "ch": "Ví tiền"
+              "ch": "Ví tiền",
+              "audio": "/audio/vocab/saifu.mp3"
             }
           ],
           "answer": "vocab.denwa",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kasa",
-              "ch": "kasa"
+              "ch": "kasa",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.kaban",
-              "ch": "kaban"
+              "ch": "kaban",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "megane"
+              "ch": "megane",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.hon",
-              "ch": "hon"
+              "ch": "hon",
+              "audio": "/audio/vocab/hon.mp3"
             }
           ],
           "answer": "vocab.hon",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kaban",
-              "ch": "かばん"
+              "ch": "かばん",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.denwa",
-              "ch": "でんわ"
+              "ch": "でんわ",
+              "audio": "/audio/vocab/denwa.mp3"
             },
             {
               "code": "vocab.kutsu",
-              "ch": "くつ"
+              "ch": "くつ",
+              "audio": "/audio/vocab/kutsu.mp3"
             },
             {
               "code": "vocab.tokei",
-              "ch": "とけい"
+              "ch": "とけい",
+              "audio": "/audio/vocab/tokei.mp3"
             }
           ],
           "answer": "vocab.kutsu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.hon",
-              "ch": "ほん"
+              "ch": "ほん",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.tokei",
-              "ch": "とけい"
+              "ch": "とけい",
+              "audio": "/audio/vocab/tokei.mp3"
             },
             {
               "code": "vocab.saifu",
-              "ch": "さいふ"
+              "ch": "さいふ",
+              "audio": "/audio/vocab/saifu.mp3"
             },
             {
               "code": "vocab.kaban",
-              "ch": "かばん"
+              "ch": "かばん",
+              "audio": "/audio/vocab/kaban.mp3"
             }
           ],
           "answer": "vocab.tokei",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kaban",
-              "ch": "kaban"
+              "ch": "kaban",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.kasa",
-              "ch": "kasa"
+              "ch": "kasa",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "megane"
+              "ch": "megane",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.denwa",
-              "ch": "denwa"
+              "ch": "denwa",
+              "audio": "/audio/vocab/denwa.mp3"
             }
           ],
           "answer": "vocab.megane",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.tokei",
-              "ch": "Đồng hồ"
+              "ch": "Đồng hồ",
+              "audio": "/audio/vocab/tokei.mp3"
             },
             {
               "code": "vocab.kasa",
-              "ch": "Cái ô"
+              "ch": "Cái ô",
+              "audio": "/audio/vocab/kasa.mp3"
             },
             {
               "code": "vocab.hon",
-              "ch": "Sách"
+              "ch": "Sách",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "Kính mắt"
+              "ch": "Kính mắt",
+              "audio": "/audio/vocab/megane.mp3"
             }
           ],
           "answer": "vocab.kasa",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.kaban",
-              "ch": "Cặp, túi xách"
+              "ch": "Cặp, túi xách",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.megane",
-              "ch": "Kính mắt"
+              "ch": "Kính mắt",
+              "audio": "/audio/vocab/megane.mp3"
             },
             {
               "code": "vocab.hon",
-              "ch": "Sách"
+              "ch": "Sách",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.denwa",
-              "ch": "Điện thoại"
+              "ch": "Điện thoại",
+              "audio": "/audio/vocab/denwa.mp3"
             }
           ],
           "answer": "vocab.megane",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.hon",
-              "ch": "Sách"
+              "ch": "Sách",
+              "audio": "/audio/vocab/hon.mp3"
             },
             {
               "code": "vocab.kaban",
-              "ch": "Cặp, túi xách"
+              "ch": "Cặp, túi xách",
+              "audio": "/audio/vocab/kaban.mp3"
             },
             {
               "code": "vocab.saifu",
-              "ch": "Ví tiền"
+              "ch": "Ví tiền",
+              "audio": "/audio/vocab/saifu.mp3"
             },
             {
               "code": "vocab.tokei",
-              "ch": "Đồng hồ"
+              "ch": "Đồng hồ",
+              "audio": "/audio/vocab/tokei.mp3"
             }
           ],
           "answer": "vocab.hon",

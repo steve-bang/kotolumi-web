@@ -16,56 +16,64 @@
           "ch": "かいます",
           "romaji": "kaimasu",
           "hint": "Mua",
-          "example": "パンを かいます。 (Tôi mua bánh mì.)"
+          "example": "パンを かいます。 (Tôi mua bánh mì.)",
+          "audio": "/audio/vocab/kaimasu.mp3"
         },
         {
           "code": "vocab.shimasu",
           "ch": "します",
           "romaji": "shimasu",
           "hint": "Làm",
-          "example": "しゅくだいを します。 (Tôi làm bài tập.)"
+          "example": "しゅくだいを します。 (Tôi làm bài tập.)",
+          "audio": "/audio/vocab/shimasu.mp3"
         },
         {
           "code": "vocab.nemasu",
           "ch": "ねます",
           "romaji": "nemasu",
           "hint": "Ngủ",
-          "example": "じゅうじに ねます。 (Tôi ngủ lúc mười giờ.)"
+          "example": "じゅうじに ねます。 (Tôi ngủ lúc mười giờ.)",
+          "audio": "/audio/vocab/nemasu.mp3"
         },
         {
           "code": "vocab.okimasu",
           "ch": "おきます",
           "romaji": "okimasu",
           "hint": "Thức dậy",
-          "example": "ろくじに おきます。 (Tôi dậy lúc sáu giờ.)"
+          "example": "ろくじに おきます。 (Tôi dậy lúc sáu giờ.)",
+          "audio": "/audio/vocab/okimasu.mp3"
         },
         {
           "code": "vocab.hatarakimasu",
           "ch": "はたらきます",
           "romaji": "hatarakimasu",
           "hint": "Làm việc",
-          "example": "かいしゃで はたらきます。 (Tôi làm việc ở công ty.)"
+          "example": "かいしゃで はたらきます。 (Tôi làm việc ở công ty.)",
+          "audio": "/audio/vocab/hatarakimasu.mp3"
         },
         {
           "code": "vocab.benkyoushimasu",
           "ch": "べんきょうします",
           "romaji": "benkyoushimasu",
           "hint": "Học",
-          "example": "としょかんで べんきょうします。 (Tôi học ở thư viện.)"
+          "example": "としょかんで べんきょうします。 (Tôi học ở thư viện.)",
+          "audio": "/audio/vocab/benkyoushimasu.mp3"
         },
         {
           "code": "vocab.aimasu",
           "ch": "あいます",
           "romaji": "aimasu",
           "hint": "Gặp",
-          "example": "ともだちに あいます。 (Tôi gặp bạn.)"
+          "example": "ともだちに あいます。 (Tôi gặp bạn.)",
+          "audio": "/audio/vocab/aimasu.mp3"
         },
         {
           "code": "vocab.kaerimasu",
           "ch": "かえります",
           "romaji": "kaerimasu",
           "hint": "Về",
-          "example": "いえへ かえります。 (Tôi về nhà.)"
+          "example": "いえへ かえります。 (Tôi về nhà.)",
+          "audio": "/audio/vocab/kaerimasu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.kaerimasu",
-              "ch": "かえります"
+              "ch": "かえります",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.okimasu",
-              "ch": "おきます"
+              "ch": "おきます",
+              "audio": "/audio/vocab/okimasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "はたらきます"
+              "ch": "はたらきます",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             },
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "べんきょうします"
+              "ch": "べんきょうします",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             }
           ],
           "answer": "vocab.kaerimasu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.nemasu",
-              "ch": "nemasu"
+              "ch": "nemasu",
+              "audio": "/audio/vocab/nemasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "hatarakimasu"
+              "ch": "hatarakimasu",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "aimasu"
+              "ch": "aimasu",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.kaimasu",
-              "ch": "kaimasu"
+              "ch": "kaimasu",
+              "audio": "/audio/vocab/kaimasu.mp3"
             }
           ],
           "answer": "vocab.nemasu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.aimasu",
-              "ch": "あいます"
+              "ch": "あいます",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.nemasu",
-              "ch": "ねます"
+              "ch": "ねます",
+              "audio": "/audio/vocab/nemasu.mp3"
             },
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "べんきょうします"
+              "ch": "べんきょうします",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             },
             {
               "code": "vocab.kaerimasu",
-              "ch": "かえります"
+              "ch": "かえります",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             }
           ],
           "answer": "vocab.benkyoushimasu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kaerimasu",
-              "ch": "Về"
+              "ch": "Về",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "Học"
+              "ch": "Học",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "Gặp"
+              "ch": "Gặp",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "Làm việc"
+              "ch": "Làm việc",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             }
           ],
           "answer": "vocab.hatarakimasu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "べんきょうします"
+              "ch": "べんきょうします",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             },
             {
               "code": "vocab.okimasu",
-              "ch": "おきます"
+              "ch": "おきます",
+              "audio": "/audio/vocab/okimasu.mp3"
             },
             {
               "code": "vocab.kaimasu",
-              "ch": "かいます"
+              "ch": "かいます",
+              "audio": "/audio/vocab/kaimasu.mp3"
             },
             {
               "code": "vocab.shimasu",
-              "ch": "します"
+              "ch": "します",
+              "audio": "/audio/vocab/shimasu.mp3"
             }
           ],
           "answer": "vocab.shimasu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.aimasu",
-              "ch": "あいます"
+              "ch": "あいます",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.okimasu",
-              "ch": "おきます"
+              "ch": "おきます",
+              "audio": "/audio/vocab/okimasu.mp3"
             },
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "べんきょうします"
+              "ch": "べんきょうします",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "はたらきます"
+              "ch": "はたらきます",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             }
           ],
           "answer": "vocab.okimasu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kaerimasu",
-              "ch": "Về"
+              "ch": "Về",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.nemasu",
-              "ch": "Ngủ"
+              "ch": "Ngủ",
+              "audio": "/audio/vocab/nemasu.mp3"
             },
             {
               "code": "vocab.okimasu",
-              "ch": "Thức dậy"
+              "ch": "Thức dậy",
+              "audio": "/audio/vocab/okimasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "Gặp"
+              "ch": "Gặp",
+              "audio": "/audio/vocab/aimasu.mp3"
             }
           ],
           "answer": "vocab.aimasu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kaimasu",
-              "ch": "Mua"
+              "ch": "Mua",
+              "audio": "/audio/vocab/kaimasu.mp3"
             },
             {
               "code": "vocab.okimasu",
-              "ch": "Thức dậy"
+              "ch": "Thức dậy",
+              "audio": "/audio/vocab/okimasu.mp3"
             },
             {
               "code": "vocab.kaerimasu",
-              "ch": "Về"
+              "ch": "Về",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.nemasu",
-              "ch": "Ngủ"
+              "ch": "Ngủ",
+              "audio": "/audio/vocab/nemasu.mp3"
             }
           ],
           "answer": "vocab.kaimasu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.nemasu",
-              "ch": "Ngủ"
+              "ch": "Ngủ",
+              "audio": "/audio/vocab/nemasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "Gặp"
+              "ch": "Gặp",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.kaimasu",
-              "ch": "Mua"
+              "ch": "Mua",
+              "audio": "/audio/vocab/kaimasu.mp3"
             },
             {
               "code": "vocab.kaerimasu",
-              "ch": "Về"
+              "ch": "Về",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             }
           ],
           "answer": "vocab.nemasu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.aimasu",
-              "ch": "aimasu"
+              "ch": "aimasu",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.kaimasu",
-              "ch": "kaimasu"
+              "ch": "kaimasu",
+              "audio": "/audio/vocab/kaimasu.mp3"
             },
             {
               "code": "vocab.nemasu",
-              "ch": "nemasu"
+              "ch": "nemasu",
+              "audio": "/audio/vocab/nemasu.mp3"
             },
             {
               "code": "vocab.kaerimasu",
-              "ch": "kaerimasu"
+              "ch": "kaerimasu",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             }
           ],
           "answer": "vocab.kaimasu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.kaerimasu",
-              "ch": "kaerimasu"
+              "ch": "kaerimasu",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "aimasu"
+              "ch": "aimasu",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "hatarakimasu"
+              "ch": "hatarakimasu",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             },
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "benkyoushimasu"
+              "ch": "benkyoushimasu",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             }
           ],
           "answer": "vocab.aimasu",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.benkyoushimasu",
-              "ch": "benkyoushimasu"
+              "ch": "benkyoushimasu",
+              "audio": "/audio/vocab/benkyoushimasu.mp3"
             },
             {
               "code": "vocab.aimasu",
-              "ch": "aimasu"
+              "ch": "aimasu",
+              "audio": "/audio/vocab/aimasu.mp3"
             },
             {
               "code": "vocab.kaerimasu",
-              "ch": "kaerimasu"
+              "ch": "kaerimasu",
+              "audio": "/audio/vocab/kaerimasu.mp3"
             },
             {
               "code": "vocab.hatarakimasu",
-              "ch": "hatarakimasu"
+              "ch": "hatarakimasu",
+              "audio": "/audio/vocab/hatarakimasu.mp3"
             }
           ],
           "answer": "vocab.hatarakimasu",

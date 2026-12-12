@@ -16,28 +16,32 @@
           "ch": "サッカー",
           "romaji": "sakkaa",
           "hint": "Bóng đá",
-          "example": "サッカーを します。 (Tôi chơi bóng đá.)"
+          "example": "サッカーを します。 (Tôi chơi bóng đá.)",
+          "audio": "/audio/vocab/sakkaa.mp3"
         },
         {
           "code": "vocab.koppu",
           "ch": "コップ",
           "romaji": "koppu",
           "hint": "Cái cốc",
-          "example": "コップに みずを いれます。 (Tôi rót nước vào cốc.)"
+          "example": "コップに みずを いれます。 (Tôi rót nước vào cốc.)",
+          "audio": "/audio/vocab/koppu.mp3"
         },
         {
           "code": "vocab.beddo",
           "ch": "ベッド",
           "romaji": "beddo",
           "hint": "Cái giường",
-          "example": "ベッドで ねます。 (Tôi ngủ trên giường.)"
+          "example": "ベッドで ねます。 (Tôi ngủ trên giường.)",
+          "audio": "/audio/vocab/beddo.mp3"
         },
         {
           "code": "vocab.baggu",
           "ch": "バッグ",
           "romaji": "baggu",
           "hint": "Cái túi",
-          "example": "あたらしい バッグです。 (Một chiếc túi mới.)"
+          "example": "あたらしい バッグです。 (Một chiếc túi mới.)",
+          "audio": "/audio/vocab/baggu.mp3"
         }
       ]
     },
@@ -52,19 +56,23 @@
           "options": [
             {
               "code": "vocab.sakkaa",
-              "ch": "Bóng đá"
+              "ch": "Bóng đá",
+              "audio": "/audio/vocab/sakkaa.mp3"
             },
             {
               "code": "vocab.beddo",
-              "ch": "Cái giường"
+              "ch": "Cái giường",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.baggu",
-              "ch": "Cái túi"
+              "ch": "Cái túi",
+              "audio": "/audio/vocab/baggu.mp3"
             },
             {
               "code": "vocab.koppu",
-              "ch": "Cái cốc"
+              "ch": "Cái cốc",
+              "audio": "/audio/vocab/koppu.mp3"
             }
           ],
           "answer": "vocab.sakkaa",
@@ -77,19 +85,23 @@
           "options": [
             {
               "code": "vocab.baggu",
-              "ch": "Cái túi"
+              "ch": "Cái túi",
+              "audio": "/audio/vocab/baggu.mp3"
             },
             {
               "code": "vocab.beddo",
-              "ch": "Cái giường"
+              "ch": "Cái giường",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.koppu",
-              "ch": "Cái cốc"
+              "ch": "Cái cốc",
+              "audio": "/audio/vocab/koppu.mp3"
             },
             {
               "code": "vocab.sakkaa",
-              "ch": "Bóng đá"
+              "ch": "Bóng đá",
+              "audio": "/audio/vocab/sakkaa.mp3"
             }
           ],
           "answer": "vocab.beddo",
@@ -102,19 +114,23 @@
           "options": [
             {
               "code": "vocab.baggu",
-              "ch": "バッグ"
+              "ch": "バッグ",
+              "audio": "/audio/vocab/baggu.mp3"
             },
             {
               "code": "vocab.beddo",
-              "ch": "ベッド"
+              "ch": "ベッド",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.sakkaa",
-              "ch": "サッカー"
+              "ch": "サッカー",
+              "audio": "/audio/vocab/sakkaa.mp3"
             },
             {
               "code": "vocab.koppu",
-              "ch": "コップ"
+              "ch": "コップ",
+              "audio": "/audio/vocab/koppu.mp3"
             }
           ],
           "answer": "vocab.koppu",
@@ -132,11 +148,13 @@
             },
             {
               "code": "vocab.beddo",
-              "ch": "beddo"
+              "ch": "beddo",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.sakkaa",
-              "ch": "sakkaa"
+              "ch": "sakkaa",
+              "audio": "/audio/vocab/sakkaa.mp3"
             },
             {
               "code": "vocab.sakkaa-alt2",
@@ -154,19 +172,23 @@
           "options": [
             {
               "code": "vocab.koppu",
-              "ch": "コップ"
+              "ch": "コップ",
+              "audio": "/audio/vocab/koppu.mp3"
             },
             {
               "code": "vocab.sakkaa",
-              "ch": "サッカー"
+              "ch": "サッカー",
+              "audio": "/audio/vocab/sakkaa.mp3"
             },
             {
               "code": "vocab.beddo",
-              "ch": "ベッド"
+              "ch": "ベッド",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.baggu",
-              "ch": "バッグ"
+              "ch": "バッグ",
+              "audio": "/audio/vocab/baggu.mp3"
             }
           ],
           "answer": "vocab.baggu",
@@ -179,11 +201,13 @@
           "options": [
             {
               "code": "vocab.beddo",
-              "ch": "beddo"
+              "ch": "beddo",
+              "audio": "/audio/vocab/beddo.mp3"
             },
             {
               "code": "vocab.sakkaa",
-              "ch": "sakkaa"
+              "ch": "sakkaa",
+              "audio": "/audio/vocab/sakkaa.mp3"
             },
             {
               "code": "vocab.beddo-alt1",
@@ -192,7 +216,8 @@
             },
             {
               "code": "vocab.baggu",
-              "ch": "baggu"
+              "ch": "baggu",
+              "audio": "/audio/vocab/baggu.mp3"
             }
           ],
           "answer": "vocab.beddo",
@@ -211,35 +236,40 @@
           "ch": "きっぷ",
           "romaji": "kippu",
           "hint": "Vé (tàu, xe)",
-          "example": "きっぷを かいます。 (Tôi mua vé.)"
+          "example": "きっぷを かいます。 (Tôi mua vé.)",
+          "audio": "/audio/vocab/kippu.mp3"
         },
         {
           "code": "vocab.zasshi",
           "ch": "ざっし",
           "romaji": "zasshi",
           "hint": "Tạp chí",
-          "example": "ざっしを よみます。 (Tôi đọc tạp chí.)"
+          "example": "ざっしを よみます。 (Tôi đọc tạp chí.)",
+          "audio": "/audio/vocab/zasshi.mp3"
         },
         {
           "code": "vocab.gakkou",
           "ch": "がっこう",
           "romaji": "gakkou",
           "hint": "Trường học",
-          "example": "がっこうに いきます。 (Tôi đến trường.)"
+          "example": "がっこうに いきます。 (Tôi đến trường.)",
+          "audio": "/audio/vocab/gakkou.mp3"
         },
         {
           "code": "vocab.kitte",
           "ch": "きって",
           "romaji": "kitte",
           "hint": "Con tem",
-          "example": "きってを はります。 (Tôi dán tem.)"
+          "example": "きってを はります。 (Tôi dán tem.)",
+          "audio": "/audio/vocab/kitte.mp3"
         },
         {
           "code": "vocab.nikki",
           "ch": "にっき",
           "romaji": "nikki",
           "hint": "Nhật ký",
-          "example": "まいにち にっきを かきます。 (Mỗi ngày tôi viết nhật ký.)"
+          "example": "まいにち にっきを かきます。 (Mỗi ngày tôi viết nhật ký.)",
+          "audio": "/audio/vocab/nikki.mp3"
         }
       ]
     },
@@ -254,15 +284,18 @@
           "options": [
             {
               "code": "vocab.kitte",
-              "ch": "kitte"
+              "ch": "kitte",
+              "audio": "/audio/vocab/kitte.mp3"
             },
             {
               "code": "vocab.kippu",
-              "ch": "kippu"
+              "ch": "kippu",
+              "audio": "/audio/vocab/kippu.mp3"
             },
             {
               "code": "vocab.nikki",
-              "ch": "nikki"
+              "ch": "nikki",
+              "audio": "/audio/vocab/nikki.mp3"
             },
             {
               "code": "vocab.kippu-alt1",
@@ -280,19 +313,23 @@
           "options": [
             {
               "code": "vocab.kippu",
-              "ch": "Vé (tàu, xe)"
+              "ch": "Vé (tàu, xe)",
+              "audio": "/audio/vocab/kippu.mp3"
             },
             {
               "code": "vocab.nikki",
-              "ch": "Nhật ký"
+              "ch": "Nhật ký",
+              "audio": "/audio/vocab/nikki.mp3"
             },
             {
               "code": "vocab.zasshi",
-              "ch": "Tạp chí"
+              "ch": "Tạp chí",
+              "audio": "/audio/vocab/zasshi.mp3"
             },
             {
               "code": "vocab.gakkou",
-              "ch": "Trường học"
+              "ch": "Trường học",
+              "audio": "/audio/vocab/gakkou.mp3"
             }
           ],
           "answer": "vocab.gakkou",
@@ -305,19 +342,23 @@
           "options": [
             {
               "code": "vocab.zasshi",
-              "ch": "ざっし"
+              "ch": "ざっし",
+              "audio": "/audio/vocab/zasshi.mp3"
             },
             {
               "code": "vocab.nikki",
-              "ch": "にっき"
+              "ch": "にっき",
+              "audio": "/audio/vocab/nikki.mp3"
             },
             {
               "code": "vocab.gakkou",
-              "ch": "がっこう"
+              "ch": "がっこう",
+              "audio": "/audio/vocab/gakkou.mp3"
             },
             {
               "code": "vocab.kitte",
-              "ch": "きって"
+              "ch": "きって",
+              "audio": "/audio/vocab/kitte.mp3"
             }
           ],
           "answer": "vocab.kitte",
@@ -340,11 +381,13 @@
             },
             {
               "code": "vocab.gakkou",
-              "ch": "gakkou"
+              "ch": "gakkou",
+              "audio": "/audio/vocab/gakkou.mp3"
             },
             {
               "code": "vocab.kippu",
-              "ch": "kippu"
+              "ch": "kippu",
+              "audio": "/audio/vocab/kippu.mp3"
             }
           ],
           "answer": "vocab.gakkou",
@@ -357,19 +400,23 @@
           "options": [
             {
               "code": "vocab.nikki",
-              "ch": "Nhật ký"
+              "ch": "Nhật ký",
+              "audio": "/audio/vocab/nikki.mp3"
             },
             {
               "code": "vocab.zasshi",
-              "ch": "Tạp chí"
+              "ch": "Tạp chí",
+              "audio": "/audio/vocab/zasshi.mp3"
             },
             {
               "code": "vocab.kippu",
-              "ch": "Vé (tàu, xe)"
+              "ch": "Vé (tàu, xe)",
+              "audio": "/audio/vocab/kippu.mp3"
             },
             {
               "code": "vocab.gakkou",
-              "ch": "Trường học"
+              "ch": "Trường học",
+              "audio": "/audio/vocab/gakkou.mp3"
             }
           ],
           "answer": "vocab.nikki",
@@ -382,19 +429,23 @@
           "options": [
             {
               "code": "vocab.kitte",
-              "ch": "Con tem"
+              "ch": "Con tem",
+              "audio": "/audio/vocab/kitte.mp3"
             },
             {
               "code": "vocab.kippu",
-              "ch": "Vé (tàu, xe)"
+              "ch": "Vé (tàu, xe)",
+              "audio": "/audio/vocab/kippu.mp3"
             },
             {
               "code": "vocab.nikki",
-              "ch": "Nhật ký"
+              "ch": "Nhật ký",
+              "audio": "/audio/vocab/nikki.mp3"
             },
             {
               "code": "vocab.zasshi",
-              "ch": "Tạp chí"
+              "ch": "Tạp chí",
+              "audio": "/audio/vocab/zasshi.mp3"
             }
           ],
           "answer": "vocab.kippu",
@@ -407,19 +458,23 @@
           "options": [
             {
               "code": "vocab.gakkou",
-              "ch": "がっこう"
+              "ch": "がっこう",
+              "audio": "/audio/vocab/gakkou.mp3"
             },
             {
               "code": "vocab.zasshi",
-              "ch": "ざっし"
+              "ch": "ざっし",
+              "audio": "/audio/vocab/zasshi.mp3"
             },
             {
               "code": "vocab.kippu",
-              "ch": "きっぷ"
+              "ch": "きっぷ",
+              "audio": "/audio/vocab/kippu.mp3"
             },
             {
               "code": "vocab.nikki",
-              "ch": "にっき"
+              "ch": "にっき",
+              "audio": "/audio/vocab/nikki.mp3"
             }
           ],
           "answer": "vocab.zasshi",

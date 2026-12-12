@@ -16,56 +16,64 @@
           "ch": "わたし",
           "romaji": "watashi",
           "hint": "Tôi",
-          "example": "わたしは ミンです。 (Tôi là Minh.)"
+          "example": "わたしは ミンです。 (Tôi là Minh.)",
+          "audio": "/audio/vocab/watashi.mp3"
         },
         {
           "code": "vocab.anata",
           "ch": "あなた",
           "romaji": "anata",
           "hint": "Bạn (ngôi thứ hai)",
-          "example": "あなたは がくせいですか。 (Bạn là học sinh à?)"
+          "example": "あなたは がくせいですか。 (Bạn là học sinh à?)",
+          "audio": "/audio/vocab/anata.mp3"
         },
         {
           "code": "vocab.tomodachi",
           "ch": "ともだち",
           "romaji": "tomodachi",
           "hint": "Bạn bè",
-          "example": "ともだちと サッカーを します。 (Tôi chơi bóng đá với bạn.)"
+          "example": "ともだちと サッカーを します。 (Tôi chơi bóng đá với bạn.)",
+          "audio": "/audio/vocab/tomodachi.mp3"
         },
         {
           "code": "vocab.sensei",
           "ch": "せんせい",
           "romaji": "sensei",
           "hint": "Giáo viên, thầy cô",
-          "example": "せんせいは にほんじんです。 (Thầy là người Nhật.)"
+          "example": "せんせいは にほんじんです。 (Thầy là người Nhật.)",
+          "audio": "/audio/vocab/sensei.mp3"
         },
         {
           "code": "vocab.gakusei",
           "ch": "がくせい",
           "romaji": "gakusei",
           "hint": "Học sinh, sinh viên",
-          "example": "わたしは だいがくの がくせいです。 (Tôi là sinh viên đại học.)"
+          "example": "わたしは だいがくの がくせいです。 (Tôi là sinh viên đại học.)",
+          "audio": "/audio/vocab/gakusei.mp3"
         },
         {
           "code": "vocab.kaishain",
           "ch": "かいしゃいん",
           "romaji": "kaishain",
           "hint": "Nhân viên công ty",
-          "example": "わたしは かいしゃいんです。 (Tôi là nhân viên công ty.)"
+          "example": "わたしは かいしゃいんです。 (Tôi là nhân viên công ty.)",
+          "audio": "/audio/vocab/kaishain.mp3"
         },
         {
           "code": "vocab.hito",
           "ch": "ひと",
           "romaji": "hito",
           "hint": "Người",
-          "example": "あの ひとは だれですか。 (Người kia là ai?)"
+          "example": "あの ひとは だれですか。 (Người kia là ai?)",
+          "audio": "/audio/vocab/hito.mp3"
         },
         {
           "code": "vocab.kodomo",
           "ch": "こども",
           "romaji": "kodomo",
           "hint": "Trẻ em",
-          "example": "こどもは こうえんで あそんで います。 (Trẻ con đang chơi ở công viên.)"
+          "example": "こどもは こうえんで あそんで います。 (Trẻ con đang chơi ở công viên.)",
+          "audio": "/audio/vocab/kodomo.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.kaishain",
-              "ch": "Nhân viên công ty"
+              "ch": "Nhân viên công ty",
+              "audio": "/audio/vocab/kaishain.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "Bạn (ngôi thứ hai)"
+              "ch": "Bạn (ngôi thứ hai)",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.kodomo",
-              "ch": "Trẻ em"
+              "ch": "Trẻ em",
+              "audio": "/audio/vocab/kodomo.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "Người"
+              "ch": "Người",
+              "audio": "/audio/vocab/hito.mp3"
             }
           ],
           "answer": "vocab.hito",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.gakusei",
-              "ch": "gakusei"
+              "ch": "gakusei",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "hito"
+              "ch": "hito",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.tomodachi",
-              "ch": "tomodachi"
+              "ch": "tomodachi",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.kodomo",
-              "ch": "kodomo"
+              "ch": "kodomo",
+              "audio": "/audio/vocab/kodomo.mp3"
             }
           ],
           "answer": "vocab.gakusei",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.tomodachi",
-              "ch": "ともだち"
+              "ch": "ともだち",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "せんせい"
+              "ch": "せんせい",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.watashi",
-              "ch": "わたし"
+              "ch": "わたし",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.kaishain",
-              "ch": "かいしゃいん"
+              "ch": "かいしゃいん",
+              "audio": "/audio/vocab/kaishain.mp3"
             }
           ],
           "answer": "vocab.sensei",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kaishain",
-              "ch": "かいしゃいん"
+              "ch": "かいしゃいん",
+              "audio": "/audio/vocab/kaishain.mp3"
             },
             {
               "code": "vocab.watashi",
-              "ch": "わたし"
+              "ch": "わたし",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "せんせい"
+              "ch": "せんせい",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "ひと"
+              "ch": "ひと",
+              "audio": "/audio/vocab/hito.mp3"
             }
           ],
           "answer": "vocab.kaishain",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.anata",
-              "ch": "anata"
+              "ch": "anata",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "gakusei"
+              "ch": "gakusei",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "hito"
+              "ch": "hito",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.watashi",
-              "ch": "watashi"
+              "ch": "watashi",
+              "audio": "/audio/vocab/watashi.mp3"
             }
           ],
           "answer": "vocab.watashi",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.sensei",
-              "ch": "Giáo viên, thầy cô"
+              "ch": "Giáo viên, thầy cô",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "Học sinh, sinh viên"
+              "ch": "Học sinh, sinh viên",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.tomodachi",
-              "ch": "Bạn bè"
+              "ch": "Bạn bè",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.kaishain",
-              "ch": "Nhân viên công ty"
+              "ch": "Nhân viên công ty",
+              "audio": "/audio/vocab/kaishain.mp3"
             }
           ],
           "answer": "vocab.gakusei",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.gakusei",
-              "ch": "がくせい"
+              "ch": "がくせい",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.tomodachi",
-              "ch": "ともだち"
+              "ch": "ともだち",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "あなた"
+              "ch": "あなた",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.kodomo",
-              "ch": "こども"
+              "ch": "こども",
+              "audio": "/audio/vocab/kodomo.mp3"
             }
           ],
           "answer": "vocab.kodomo",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.tomodachi",
-              "ch": "tomodachi"
+              "ch": "tomodachi",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.kodomo",
-              "ch": "kodomo"
+              "ch": "kodomo",
+              "audio": "/audio/vocab/kodomo.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "hito"
+              "ch": "hito",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "anata"
+              "ch": "anata",
+              "audio": "/audio/vocab/anata.mp3"
             }
           ],
           "answer": "vocab.tomodachi",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.watashi",
-              "ch": "watashi"
+              "ch": "watashi",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "gakusei"
+              "ch": "gakusei",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "hito"
+              "ch": "hito",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "anata"
+              "ch": "anata",
+              "audio": "/audio/vocab/anata.mp3"
             }
           ],
           "answer": "vocab.hito",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.hito",
-              "ch": "Người"
+              "ch": "Người",
+              "audio": "/audio/vocab/hito.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "Học sinh, sinh viên"
+              "ch": "Học sinh, sinh viên",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.tomodachi",
-              "ch": "Bạn bè"
+              "ch": "Bạn bè",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "Giáo viên, thầy cô"
+              "ch": "Giáo viên, thầy cô",
+              "audio": "/audio/vocab/sensei.mp3"
             }
           ],
           "answer": "vocab.tomodachi",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.watashi",
-              "ch": "わたし"
+              "ch": "わたし",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.sensei",
-              "ch": "せんせい"
+              "ch": "せんせい",
+              "audio": "/audio/vocab/sensei.mp3"
             },
             {
               "code": "vocab.tomodachi",
-              "ch": "ともだち"
+              "ch": "ともだち",
+              "audio": "/audio/vocab/tomodachi.mp3"
             },
             {
               "code": "vocab.anata",
-              "ch": "あなた"
+              "ch": "あなた",
+              "audio": "/audio/vocab/anata.mp3"
             }
           ],
           "answer": "vocab.anata",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.anata",
-              "ch": "Bạn (ngôi thứ hai)"
+              "ch": "Bạn (ngôi thứ hai)",
+              "audio": "/audio/vocab/anata.mp3"
             },
             {
               "code": "vocab.watashi",
-              "ch": "Tôi"
+              "ch": "Tôi",
+              "audio": "/audio/vocab/watashi.mp3"
             },
             {
               "code": "vocab.gakusei",
-              "ch": "Học sinh, sinh viên"
+              "ch": "Học sinh, sinh viên",
+              "audio": "/audio/vocab/gakusei.mp3"
             },
             {
               "code": "vocab.hito",
-              "ch": "Người"
+              "ch": "Người",
+              "audio": "/audio/vocab/hito.mp3"
             }
           ],
           "answer": "vocab.watashi",

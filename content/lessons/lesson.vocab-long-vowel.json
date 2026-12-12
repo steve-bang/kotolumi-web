@@ -16,56 +16,64 @@
           "ch": "コーヒー",
           "romaji": "koohii",
           "hint": "Cà phê",
-          "example": "コーヒーを ください。 (Cho tôi cà phê.)"
+          "example": "コーヒーを ください。 (Cho tôi cà phê.)",
+          "audio": "/audio/vocab/koohii.mp3"
         },
         {
           "code": "vocab.keeki",
           "ch": "ケーキ",
           "romaji": "keeki",
           "hint": "Bánh ngọt",
-          "example": "ケーキを たべます。 (Tôi ăn bánh ngọt.)"
+          "example": "ケーキを たべます。 (Tôi ăn bánh ngọt.)",
+          "audio": "/audio/vocab/keeki.mp3"
         },
         {
           "code": "vocab.nooto",
           "ch": "ノート",
           "romaji": "nooto",
           "hint": "Vở ghi chép",
-          "example": "ノートを かいます。 (Tôi mua một quyển vở.)"
+          "example": "ノートを かいます。 (Tôi mua một quyển vở.)",
+          "audio": "/audio/vocab/nooto.mp3"
         },
         {
           "code": "vocab.raamen",
           "ch": "ラーメン",
           "romaji": "raamen",
           "hint": "Mì ramen",
-          "example": "ラーメンが すきです。 (Tôi thích mì ramen.)"
+          "example": "ラーメンが すきです。 (Tôi thích mì ramen.)",
+          "audio": "/audio/vocab/raamen.mp3"
         },
         {
           "code": "vocab.suupaa",
           "ch": "スーパー",
           "romaji": "suupaa",
           "hint": "Siêu thị",
-          "example": "スーパーに いきます。 (Tôi đi siêu thị.)"
+          "example": "スーパーに いきます。 (Tôi đi siêu thị.)",
+          "audio": "/audio/vocab/suupaa.mp3"
         },
         {
           "code": "vocab.takushii",
           "ch": "タクシー",
           "romaji": "takushii",
           "hint": "Taxi",
-          "example": "タクシーで いきます。 (Tôi đi bằng taxi.)"
+          "example": "タクシーで いきます。 (Tôi đi bằng taxi.)",
+          "audio": "/audio/vocab/takushii.mp3"
         },
         {
           "code": "vocab.biiru",
           "ch": "ビール",
           "romaji": "biiru",
           "hint": "Bia",
-          "example": "ビールを のみます。 (Tôi uống bia.)"
+          "example": "ビールを のみます。 (Tôi uống bia.)",
+          "audio": "/audio/vocab/biiru.mp3"
         },
         {
           "code": "vocab.teeburu",
           "ch": "テーブル",
           "romaji": "teeburu",
           "hint": "Cái bàn",
-          "example": "テーブルの うえに あります。 (Nó ở trên bàn.)"
+          "example": "テーブルの うえに あります。 (Nó ở trên bàn.)",
+          "audio": "/audio/vocab/teeburu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.takushii",
-              "ch": "タクシー"
+              "ch": "タクシー",
+              "audio": "/audio/vocab/takushii.mp3"
             },
             {
               "code": "vocab.keeki",
-              "ch": "ケーキ"
+              "ch": "ケーキ",
+              "audio": "/audio/vocab/keeki.mp3"
             },
             {
               "code": "vocab.teeburu",
-              "ch": "テーブル"
+              "ch": "テーブル",
+              "audio": "/audio/vocab/teeburu.mp3"
             },
             {
               "code": "vocab.suupaa",
-              "ch": "スーパー"
+              "ch": "スーパー",
+              "audio": "/audio/vocab/suupaa.mp3"
             }
           ],
           "answer": "vocab.takushii",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.teeburu",
-              "ch": "テーブル"
+              "ch": "テーブル",
+              "audio": "/audio/vocab/teeburu.mp3"
             },
             {
               "code": "vocab.raamen",
-              "ch": "ラーメン"
+              "ch": "ラーメン",
+              "audio": "/audio/vocab/raamen.mp3"
             },
             {
               "code": "vocab.nooto",
-              "ch": "ノート"
+              "ch": "ノート",
+              "audio": "/audio/vocab/nooto.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "コーヒー"
+              "ch": "コーヒー",
+              "audio": "/audio/vocab/koohii.mp3"
             }
           ],
           "answer": "vocab.raamen",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.nooto",
-              "ch": "Vở ghi chép"
+              "ch": "Vở ghi chép",
+              "audio": "/audio/vocab/nooto.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "Cà phê"
+              "ch": "Cà phê",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.suupaa",
-              "ch": "Siêu thị"
+              "ch": "Siêu thị",
+              "audio": "/audio/vocab/suupaa.mp3"
             },
             {
               "code": "vocab.teeburu",
-              "ch": "Cái bàn"
+              "ch": "Cái bàn",
+              "audio": "/audio/vocab/teeburu.mp3"
             }
           ],
           "answer": "vocab.nooto",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.teeburu",
-              "ch": "テーブル"
+              "ch": "テーブル",
+              "audio": "/audio/vocab/teeburu.mp3"
             },
             {
               "code": "vocab.suupaa",
-              "ch": "スーパー"
+              "ch": "スーパー",
+              "audio": "/audio/vocab/suupaa.mp3"
             },
             {
               "code": "vocab.takushii",
-              "ch": "タクシー"
+              "ch": "タクシー",
+              "audio": "/audio/vocab/takushii.mp3"
             },
             {
               "code": "vocab.keeki",
-              "ch": "ケーキ"
+              "ch": "ケーキ",
+              "audio": "/audio/vocab/keeki.mp3"
             }
           ],
           "answer": "vocab.teeburu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.biiru",
-              "ch": "ビール"
+              "ch": "ビール",
+              "audio": "/audio/vocab/biiru.mp3"
             },
             {
               "code": "vocab.keeki",
-              "ch": "ケーキ"
+              "ch": "ケーキ",
+              "audio": "/audio/vocab/keeki.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "コーヒー"
+              "ch": "コーヒー",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.teeburu",
-              "ch": "テーブル"
+              "ch": "テーブル",
+              "audio": "/audio/vocab/teeburu.mp3"
             }
           ],
           "answer": "vocab.keeki",
@@ -205,11 +233,13 @@
           "options": [
             {
               "code": "vocab.nooto",
-              "ch": "nooto"
+              "ch": "nooto",
+              "audio": "/audio/vocab/nooto.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "koohii"
+              "ch": "koohii",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.koohii-alt1",
@@ -232,19 +262,23 @@
           "options": [
             {
               "code": "vocab.koohii",
-              "ch": "Cà phê"
+              "ch": "Cà phê",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.raamen",
-              "ch": "Mì ramen"
+              "ch": "Mì ramen",
+              "audio": "/audio/vocab/raamen.mp3"
             },
             {
               "code": "vocab.teeburu",
-              "ch": "Cái bàn"
+              "ch": "Cái bàn",
+              "audio": "/audio/vocab/teeburu.mp3"
             },
             {
               "code": "vocab.suupaa",
-              "ch": "Siêu thị"
+              "ch": "Siêu thị",
+              "audio": "/audio/vocab/suupaa.mp3"
             }
           ],
           "answer": "vocab.suupaa",
@@ -257,19 +291,23 @@
           "options": [
             {
               "code": "vocab.teeburu",
-              "ch": "Cái bàn"
+              "ch": "Cái bàn",
+              "audio": "/audio/vocab/teeburu.mp3"
             },
             {
               "code": "vocab.biiru",
-              "ch": "Bia"
+              "ch": "Bia",
+              "audio": "/audio/vocab/biiru.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "Cà phê"
+              "ch": "Cà phê",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.keeki",
-              "ch": "Bánh ngọt"
+              "ch": "Bánh ngọt",
+              "audio": "/audio/vocab/keeki.mp3"
             }
           ],
           "answer": "vocab.biiru",
@@ -282,19 +320,23 @@
           "options": [
             {
               "code": "vocab.takushii",
-              "ch": "Taxi"
+              "ch": "Taxi",
+              "audio": "/audio/vocab/takushii.mp3"
             },
             {
               "code": "vocab.biiru",
-              "ch": "Bia"
+              "ch": "Bia",
+              "audio": "/audio/vocab/biiru.mp3"
             },
             {
               "code": "vocab.koohii",
-              "ch": "Cà phê"
+              "ch": "Cà phê",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.teeburu",
-              "ch": "Cái bàn"
+              "ch": "Cái bàn",
+              "audio": "/audio/vocab/teeburu.mp3"
             }
           ],
           "answer": "vocab.koohii",
@@ -312,15 +354,18 @@
             },
             {
               "code": "vocab.koohii",
-              "ch": "koohii"
+              "ch": "koohii",
+              "audio": "/audio/vocab/koohii.mp3"
             },
             {
               "code": "vocab.suupaa",
-              "ch": "suupaa"
+              "ch": "suupaa",
+              "audio": "/audio/vocab/suupaa.mp3"
             },
             {
               "code": "vocab.nooto",
-              "ch": "nooto"
+              "ch": "nooto",
+              "audio": "/audio/vocab/nooto.mp3"
             }
           ],
           "answer": "vocab.nooto",
@@ -339,42 +384,48 @@
           "ch": "おおきい",
           "romaji": "ookii",
           "hint": "To, lớn",
-          "example": "おおきい いえです。 (Một ngôi nhà lớn.)"
+          "example": "おおきい いえです。 (Một ngôi nhà lớn.)",
+          "audio": "/audio/vocab/ookii.mp3"
         },
         {
           "code": "vocab.kouen",
           "ch": "こうえん",
           "romaji": "kouen",
           "hint": "Công viên",
-          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)"
+          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)",
+          "audio": "/audio/vocab/kouen.mp3"
         },
         {
           "code": "vocab.hikouki",
           "ch": "ひこうき",
           "romaji": "hikouki",
           "hint": "Máy bay",
-          "example": "ひこうきで いきます。 (Tôi đi bằng máy bay.)"
+          "example": "ひこうきで いきます。 (Tôi đi bằng máy bay.)",
+          "audio": "/audio/vocab/hikouki.mp3"
         },
         {
           "code": "vocab.eiga",
           "ch": "えいが",
           "romaji": "eiga",
           "hint": "Phim",
-          "example": "えいがを みます。 (Tôi xem phim.)"
+          "example": "えいがを みます。 (Tôi xem phim.)",
+          "audio": "/audio/vocab/eiga.mp3"
         },
         {
           "code": "vocab.kuukou",
           "ch": "くうこう",
           "romaji": "kuukou",
           "hint": "Sân bay",
-          "example": "くうこうに つきました。 (Tôi đã đến sân bay.)"
+          "example": "くうこうに つきました。 (Tôi đã đến sân bay.)",
+          "audio": "/audio/vocab/kuukou.mp3"
         },
         {
           "code": "vocab.toufu",
           "ch": "とうふ",
           "romaji": "toufu",
           "hint": "Đậu phụ",
-          "example": "とうふが すきです。 (Tôi thích đậu phụ.)"
+          "example": "とうふが すきです。 (Tôi thích đậu phụ.)",
+          "audio": "/audio/vocab/toufu.mp3"
         }
       ]
     },
@@ -389,19 +440,23 @@
           "options": [
             {
               "code": "vocab.ookii",
-              "ch": "おおきい"
+              "ch": "おおきい",
+              "audio": "/audio/vocab/ookii.mp3"
             },
             {
               "code": "vocab.kouen",
-              "ch": "こうえん"
+              "ch": "こうえん",
+              "audio": "/audio/vocab/kouen.mp3"
             },
             {
               "code": "vocab.eiga",
-              "ch": "えいが"
+              "ch": "えいが",
+              "audio": "/audio/vocab/eiga.mp3"
             },
             {
               "code": "vocab.kuukou",
-              "ch": "くうこう"
+              "ch": "くうこう",
+              "audio": "/audio/vocab/kuukou.mp3"
             }
           ],
           "answer": "vocab.eiga",
@@ -414,15 +469,18 @@
           "options": [
             {
               "code": "vocab.toufu",
-              "ch": "toufu"
+              "ch": "toufu",
+              "audio": "/audio/vocab/toufu.mp3"
             },
             {
               "code": "vocab.hikouki",
-              "ch": "hikouki"
+              "ch": "hikouki",
+              "audio": "/audio/vocab/hikouki.mp3"
             },
             {
               "code": "vocab.eiga",
-              "ch": "eiga"
+              "ch": "eiga",
+              "audio": "/audio/vocab/eiga.mp3"
             },
             {
               "code": "vocab.hikouki-alt1",
@@ -440,19 +498,23 @@
           "options": [
             {
               "code": "vocab.ookii",
-              "ch": "おおきい"
+              "ch": "おおきい",
+              "audio": "/audio/vocab/ookii.mp3"
             },
             {
               "code": "vocab.hikouki",
-              "ch": "ひこうき"
+              "ch": "ひこうき",
+              "audio": "/audio/vocab/hikouki.mp3"
             },
             {
               "code": "vocab.kouen",
-              "ch": "こうえん"
+              "ch": "こうえん",
+              "audio": "/audio/vocab/kouen.mp3"
             },
             {
               "code": "vocab.eiga",
-              "ch": "えいが"
+              "ch": "えいが",
+              "audio": "/audio/vocab/eiga.mp3"
             }
           ],
           "answer": "vocab.kouen",
@@ -465,19 +527,23 @@
           "options": [
             {
               "code": "vocab.hikouki",
-              "ch": "Máy bay"
+              "ch": "Máy bay",
+              "audio": "/audio/vocab/hikouki.mp3"
             },
             {
               "code": "vocab.toufu",
-              "ch": "Đậu phụ"
+              "ch": "Đậu phụ",
+              "audio": "/audio/vocab/toufu.mp3"
             },
             {
               "code": "vocab.kouen",
-              "ch": "Công viên"
+              "ch": "Công viên",
+              "audio": "/audio/vocab/kouen.mp3"
             },
             {
               "code": "vocab.ookii",
-              "ch": "To, lớn"
+              "ch": "To, lớn",
+              "audio": "/audio/vocab/ookii.mp3"
             }
           ],
           "answer": "vocab.ookii",
@@ -490,19 +556,23 @@
           "options": [
             {
               "code": "vocab.toufu",
-              "ch": "とうふ"
+              "ch": "とうふ",
+              "audio": "/audio/vocab/toufu.mp3"
             },
             {
               "code": "vocab.kuukou",
-              "ch": "くうこう"
+              "ch": "くうこう",
+              "audio": "/audio/vocab/kuukou.mp3"
             },
             {
               "code": "vocab.eiga",
-              "ch": "えいが"
+              "ch": "えいが",
+              "audio": "/audio/vocab/eiga.mp3"
             },
             {
               "code": "vocab.hikouki",
-              "ch": "ひこうき"
+              "ch": "ひこうき",
+              "audio": "/audio/vocab/hikouki.mp3"
             }
           ],
           "answer": "vocab.toufu",
@@ -515,11 +585,13 @@
           "options": [
             {
               "code": "vocab.ookii",
-              "ch": "ookii"
+              "ch": "ookii",
+              "audio": "/audio/vocab/ookii.mp3"
             },
             {
               "code": "vocab.kouen",
-              "ch": "kouen"
+              "ch": "kouen",
+              "audio": "/audio/vocab/kouen.mp3"
             },
             {
               "code": "vocab.ookii-alt1",
@@ -542,19 +614,23 @@
           "options": [
             {
               "code": "vocab.hikouki",
-              "ch": "Máy bay"
+              "ch": "Máy bay",
+              "audio": "/audio/vocab/hikouki.mp3"
             },
             {
               "code": "vocab.kouen",
-              "ch": "Công viên"
+              "ch": "Công viên",
+              "audio": "/audio/vocab/kouen.mp3"
             },
             {
               "code": "vocab.kuukou",
-              "ch": "Sân bay"
+              "ch": "Sân bay",
+              "audio": "/audio/vocab/kuukou.mp3"
             },
             {
               "code": "vocab.ookii",
-              "ch": "To, lớn"
+              "ch": "To, lớn",
+              "audio": "/audio/vocab/ookii.mp3"
             }
           ],
           "answer": "vocab.kuukou",
@@ -567,19 +643,23 @@
           "options": [
             {
               "code": "vocab.kuukou",
-              "ch": "Sân bay"
+              "ch": "Sân bay",
+              "audio": "/audio/vocab/kuukou.mp3"
             },
             {
               "code": "vocab.hikouki",
-              "ch": "Máy bay"
+              "ch": "Máy bay",
+              "audio": "/audio/vocab/hikouki.mp3"
             },
             {
               "code": "vocab.ookii",
-              "ch": "To, lớn"
+              "ch": "To, lớn",
+              "audio": "/audio/vocab/ookii.mp3"
             },
             {
               "code": "vocab.toufu",
-              "ch": "Đậu phụ"
+              "ch": "Đậu phụ",
+              "audio": "/audio/vocab/toufu.mp3"
             }
           ],
           "answer": "vocab.hikouki",

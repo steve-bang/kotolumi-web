@@ -16,56 +16,64 @@
           "ch": "ごはん",
           "romaji": "gohan",
           "hint": "Cơm; bữa ăn",
-          "example": "ごはんを たべます。 (Tôi ăn cơm.)"
+          "example": "ごはんを たべます。 (Tôi ăn cơm.)",
+          "audio": "/audio/vocab/gohan.mp3"
         },
         {
           "code": "vocab.pan",
           "ch": "パン",
           "romaji": "pan",
           "hint": "Bánh mì",
-          "example": "あさは パンを たべます。 (Buổi sáng tôi ăn bánh mì.)"
+          "example": "あさは パンを たべます。 (Buổi sáng tôi ăn bánh mì.)",
+          "audio": "/audio/vocab/pan.mp3"
         },
         {
           "code": "vocab.tamago",
           "ch": "たまご",
           "romaji": "tamago",
           "hint": "Trứng",
-          "example": "たまごを ふたつ ください。 (Cho tôi hai quả trứng.)"
+          "example": "たまごを ふたつ ください。 (Cho tôi hai quả trứng.)",
+          "audio": "/audio/vocab/tamago.mp3"
         },
         {
           "code": "vocab.niku",
           "ch": "にく",
           "romaji": "niku",
           "hint": "Thịt",
-          "example": "にくが すきです。 (Tôi thích thịt.)"
+          "example": "にくが すきです。 (Tôi thích thịt.)",
+          "audio": "/audio/vocab/niku.mp3"
         },
         {
           "code": "vocab.sakana",
           "ch": "さかな",
           "romaji": "sakana",
           "hint": "Cá",
-          "example": "さかなを やきます。 (Tôi nướng cá.)"
+          "example": "さかなを やきます。 (Tôi nướng cá.)",
+          "audio": "/audio/vocab/sakana.mp3"
         },
         {
           "code": "vocab.yasai",
           "ch": "やさい",
           "romaji": "yasai",
           "hint": "Rau",
-          "example": "やさいを たくさん たべます。 (Tôi ăn nhiều rau.)"
+          "example": "やさいを たくさん たべます。 (Tôi ăn nhiều rau.)",
+          "audio": "/audio/vocab/yasai.mp3"
         },
         {
           "code": "vocab.kudamono",
           "ch": "くだもの",
           "romaji": "kudamono",
           "hint": "Trái cây",
-          "example": "くだものは なにが すきですか。 (Bạn thích trái cây nào?)"
+          "example": "くだものは なにが すきですか。 (Bạn thích trái cây nào?)",
+          "audio": "/audio/vocab/kudamono.mp3"
         },
         {
           "code": "vocab.ringo",
           "ch": "りんご",
           "romaji": "ringo",
           "hint": "Quả táo",
-          "example": "りんごを みっつ ください。 (Cho tôi ba quả táo.)"
+          "example": "りんごを みっつ ください。 (Cho tôi ba quả táo.)",
+          "audio": "/audio/vocab/ringo.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.kudamono",
-              "ch": "くだもの"
+              "ch": "くだもの",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.ringo",
-              "ch": "りんご"
+              "ch": "りんご",
+              "audio": "/audio/vocab/ringo.mp3"
             },
             {
               "code": "vocab.yasai",
-              "ch": "やさい"
+              "ch": "やさい",
+              "audio": "/audio/vocab/yasai.mp3"
             },
             {
               "code": "vocab.niku",
-              "ch": "にく"
+              "ch": "にく",
+              "audio": "/audio/vocab/niku.mp3"
             }
           ],
           "answer": "vocab.yasai",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.gohan",
-              "ch": "gohan"
+              "ch": "gohan",
+              "audio": "/audio/vocab/gohan.mp3"
             },
             {
               "code": "vocab.pan",
-              "ch": "pan"
+              "ch": "pan",
+              "audio": "/audio/vocab/pan.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "kudamono"
+              "ch": "kudamono",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.tamago",
-              "ch": "tamago"
+              "ch": "tamago",
+              "audio": "/audio/vocab/tamago.mp3"
             }
           ],
           "answer": "vocab.kudamono",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.gohan",
-              "ch": "Cơm; bữa ăn"
+              "ch": "Cơm; bữa ăn",
+              "audio": "/audio/vocab/gohan.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "Trái cây"
+              "ch": "Trái cây",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.sakana",
-              "ch": "Cá"
+              "ch": "Cá",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.tamago",
-              "ch": "Trứng"
+              "ch": "Trứng",
+              "audio": "/audio/vocab/tamago.mp3"
             }
           ],
           "answer": "vocab.tamago",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.sakana",
-              "ch": "さかな"
+              "ch": "さかな",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.pan",
-              "ch": "パン"
+              "ch": "パン",
+              "audio": "/audio/vocab/pan.mp3"
             },
             {
               "code": "vocab.tamago",
-              "ch": "たまご"
+              "ch": "たまご",
+              "audio": "/audio/vocab/tamago.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "ごはん"
+              "ch": "ごはん",
+              "audio": "/audio/vocab/gohan.mp3"
             }
           ],
           "answer": "vocab.pan",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.tamago",
-              "ch": "Trứng"
+              "ch": "Trứng",
+              "audio": "/audio/vocab/tamago.mp3"
             },
             {
               "code": "vocab.sakana",
-              "ch": "Cá"
+              "ch": "Cá",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "Trái cây"
+              "ch": "Trái cây",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "Cơm; bữa ăn"
+              "ch": "Cơm; bữa ăn",
+              "audio": "/audio/vocab/gohan.mp3"
             }
           ],
           "answer": "vocab.gohan",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.sakana",
-              "ch": "Cá"
+              "ch": "Cá",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.ringo",
-              "ch": "Quả táo"
+              "ch": "Quả táo",
+              "audio": "/audio/vocab/ringo.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "Cơm; bữa ăn"
+              "ch": "Cơm; bữa ăn",
+              "audio": "/audio/vocab/gohan.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "Trái cây"
+              "ch": "Trái cây",
+              "audio": "/audio/vocab/kudamono.mp3"
             }
           ],
           "answer": "vocab.kudamono",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.ringo",
-              "ch": "りんご"
+              "ch": "りんご",
+              "audio": "/audio/vocab/ringo.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "ごはん"
+              "ch": "ごはん",
+              "audio": "/audio/vocab/gohan.mp3"
             },
             {
               "code": "vocab.pan",
-              "ch": "パン"
+              "ch": "パン",
+              "audio": "/audio/vocab/pan.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "くだもの"
+              "ch": "くだもの",
+              "audio": "/audio/vocab/kudamono.mp3"
             }
           ],
           "answer": "vocab.ringo",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.niku",
-              "ch": "niku"
+              "ch": "niku",
+              "audio": "/audio/vocab/niku.mp3"
             },
             {
               "code": "vocab.tamago",
-              "ch": "tamago"
+              "ch": "tamago",
+              "audio": "/audio/vocab/tamago.mp3"
             },
             {
               "code": "vocab.yasai",
-              "ch": "yasai"
+              "ch": "yasai",
+              "audio": "/audio/vocab/yasai.mp3"
             },
             {
               "code": "vocab.sakana",
-              "ch": "sakana"
+              "ch": "sakana",
+              "audio": "/audio/vocab/sakana.mp3"
             }
           ],
           "answer": "vocab.tamago",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.sakana",
-              "ch": "sakana"
+              "ch": "sakana",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "kudamono"
+              "ch": "kudamono",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.yasai",
-              "ch": "yasai"
+              "ch": "yasai",
+              "audio": "/audio/vocab/yasai.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "gohan"
+              "ch": "gohan",
+              "audio": "/audio/vocab/gohan.mp3"
             }
           ],
           "answer": "vocab.gohan",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.sakana",
-              "ch": "sakana"
+              "ch": "sakana",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.pan",
-              "ch": "pan"
+              "ch": "pan",
+              "audio": "/audio/vocab/pan.mp3"
             },
             {
               "code": "vocab.niku",
-              "ch": "niku"
+              "ch": "niku",
+              "audio": "/audio/vocab/niku.mp3"
             },
             {
               "code": "vocab.ringo",
-              "ch": "ringo"
+              "ch": "ringo",
+              "audio": "/audio/vocab/ringo.mp3"
             }
           ],
           "answer": "vocab.sakana",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.niku",
-              "ch": "にく"
+              "ch": "にく",
+              "audio": "/audio/vocab/niku.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "くだもの"
+              "ch": "くだもの",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.tamago",
-              "ch": "たまご"
+              "ch": "たまご",
+              "audio": "/audio/vocab/tamago.mp3"
             },
             {
               "code": "vocab.gohan",
-              "ch": "ごはん"
+              "ch": "ごはん",
+              "audio": "/audio/vocab/gohan.mp3"
             }
           ],
           "answer": "vocab.niku",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.gohan",
-              "ch": "Cơm; bữa ăn"
+              "ch": "Cơm; bữa ăn",
+              "audio": "/audio/vocab/gohan.mp3"
             },
             {
               "code": "vocab.kudamono",
-              "ch": "Trái cây"
+              "ch": "Trái cây",
+              "audio": "/audio/vocab/kudamono.mp3"
             },
             {
               "code": "vocab.sakana",
-              "ch": "Cá"
+              "ch": "Cá",
+              "audio": "/audio/vocab/sakana.mp3"
             },
             {
               "code": "vocab.niku",
-              "ch": "Thịt"
+              "ch": "Thịt",
+              "audio": "/audio/vocab/niku.mp3"
             }
           ],
           "answer": "vocab.sakana",

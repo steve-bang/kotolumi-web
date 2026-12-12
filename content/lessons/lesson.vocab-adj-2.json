@@ -16,56 +16,64 @@
           "ch": "おいしい",
           "romaji": "oishii",
           "hint": "Ngon",
-          "example": "この ラーメンは おいしいです。 (Món ramen này ngon.)"
+          "example": "この ラーメンは おいしいです。 (Món ramen này ngon.)",
+          "audio": "/audio/vocab/oishii.mp3"
         },
         {
           "code": "vocab.muzukashii",
           "ch": "むずかしい",
           "romaji": "muzukashii",
           "hint": "Khó",
-          "example": "にほんごは むずかしいです。 (Tiếng Nhật khó.)"
+          "example": "にほんごは むずかしいです。 (Tiếng Nhật khó.)",
+          "audio": "/audio/vocab/muzukashii.mp3"
         },
         {
           "code": "vocab.yasashii",
           "ch": "やさしい",
           "romaji": "yasashii",
           "hint": "Dễ; hiền",
-          "example": "この もんだいは やさしいです。 (Bài này dễ.)"
+          "example": "この もんだいは やさしいです。 (Bài này dễ.)",
+          "audio": "/audio/vocab/yasashii.mp3"
         },
         {
           "code": "vocab.tanoshii",
           "ch": "たのしい",
           "romaji": "tanoshii",
           "hint": "Vui",
-          "example": "がっこうは たのしいです。 (Trường học vui.)"
+          "example": "がっこうは たのしいです。 (Trường học vui.)",
+          "audio": "/audio/vocab/tanoshii.mp3"
         },
         {
           "code": "vocab.omoshiroi",
           "ch": "おもしろい",
           "romaji": "omoshiroi",
           "hint": "Thú vị; buồn cười",
-          "example": "この えいがは おもしろいです。 (Bộ phim này thú vị.)"
+          "example": "この えいがは おもしろいです。 (Bộ phim này thú vị.)",
+          "audio": "/audio/vocab/omoshiroi.mp3"
         },
         {
           "code": "vocab.isogashii",
           "ch": "いそがしい",
           "romaji": "isogashii",
           "hint": "Bận",
-          "example": "きょうは いそがしいです。 (Hôm nay tôi bận.)"
+          "example": "きょうは いそがしいです。 (Hôm nay tôi bận.)",
+          "audio": "/audio/vocab/isogashii.mp3"
         },
         {
           "code": "vocab.hiroi",
           "ch": "ひろい",
           "romaji": "hiroi",
           "hint": "Rộng",
-          "example": "ひろい こうえんです。 (Một công viên rộng.)"
+          "example": "ひろい こうえんです。 (Một công viên rộng.)",
+          "audio": "/audio/vocab/hiroi.mp3"
         },
         {
           "code": "vocab.semai",
           "ch": "せまい",
           "romaji": "semai",
           "hint": "Chật, hẹp",
-          "example": "せまい へやです。 (Một căn phòng chật.)"
+          "example": "せまい へやです。 (Một căn phòng chật.)",
+          "audio": "/audio/vocab/semai.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.isogashii",
-              "ch": "isogashii"
+              "ch": "isogashii",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.oishii",
-              "ch": "oishii"
+              "ch": "oishii",
+              "audio": "/audio/vocab/oishii.mp3"
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "omoshiroi"
+              "ch": "omoshiroi",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.yasashii",
-              "ch": "yasashii"
+              "ch": "yasashii",
+              "audio": "/audio/vocab/yasashii.mp3"
             }
           ],
           "answer": "vocab.oishii",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.hiroi",
-              "ch": "hiroi"
+              "ch": "hiroi",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "muzukashii"
+              "ch": "muzukashii",
+              "audio": "/audio/vocab/muzukashii.mp3"
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "omoshiroi"
+              "ch": "omoshiroi",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "isogashii"
+              "ch": "isogashii",
+              "audio": "/audio/vocab/isogashii.mp3"
             }
           ],
           "answer": "vocab.hiroi",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.tanoshii",
-              "ch": "Vui"
+              "ch": "Vui",
+              "audio": "/audio/vocab/tanoshii.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "Bận"
+              "ch": "Bận",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.semai",
-              "ch": "Chật, hẹp"
+              "ch": "Chật, hẹp",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.oishii",
-              "ch": "Ngon"
+              "ch": "Ngon",
+              "audio": "/audio/vocab/oishii.mp3"
             }
           ],
           "answer": "vocab.semai",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.muzukashii",
-              "ch": "むずかしい"
+              "ch": "むずかしい",
+              "audio": "/audio/vocab/muzukashii.mp3"
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "おもしろい"
+              "ch": "おもしろい",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "いそがしい"
+              "ch": "いそがしい",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.oishii",
-              "ch": "おいしい"
+              "ch": "おいしい",
+              "audio": "/audio/vocab/oishii.mp3"
             }
           ],
           "answer": "vocab.oishii",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.hiroi",
-              "ch": "ひろい"
+              "ch": "ひろい",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.oishii",
-              "ch": "おいしい"
+              "ch": "おいしい",
+              "audio": "/audio/vocab/oishii.mp3"
             },
             {
               "code": "vocab.yasashii",
-              "ch": "やさしい"
+              "ch": "やさしい",
+              "audio": "/audio/vocab/yasashii.mp3"
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "むずかしい"
+              "ch": "むずかしい",
+              "audio": "/audio/vocab/muzukashii.mp3"
             }
           ],
           "answer": "vocab.hiroi",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.tanoshii",
-              "ch": "Vui"
+              "ch": "Vui",
+              "audio": "/audio/vocab/tanoshii.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "Bận"
+              "ch": "Bận",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.semai",
-              "ch": "Chật, hẹp"
+              "ch": "Chật, hẹp",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "Rộng"
+              "ch": "Rộng",
+              "audio": "/audio/vocab/hiroi.mp3"
             }
           ],
           "answer": "vocab.tanoshii",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.yasashii",
-              "ch": "yasashii"
+              "ch": "yasashii",
+              "audio": "/audio/vocab/yasashii.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "isogashii"
+              "ch": "isogashii",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.semai",
-              "ch": "semai"
+              "ch": "semai",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "hiroi"
+              "ch": "hiroi",
+              "audio": "/audio/vocab/hiroi.mp3"
             }
           ],
           "answer": "vocab.isogashii",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.hiroi",
-              "ch": "hiroi"
+              "ch": "hiroi",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.tanoshii",
-              "ch": "tanoshii"
+              "ch": "tanoshii",
+              "audio": "/audio/vocab/tanoshii.mp3"
             },
             {
               "code": "vocab.semai",
-              "ch": "semai"
+              "ch": "semai",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "muzukashii"
+              "ch": "muzukashii",
+              "audio": "/audio/vocab/muzukashii.mp3"
             }
           ],
           "answer": "vocab.tanoshii",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.isogashii",
-              "ch": "Bận"
+              "ch": "Bận",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.semai",
-              "ch": "Chật, hẹp"
+              "ch": "Chật, hẹp",
+              "audio": "/audio/vocab/semai.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "Rộng"
+              "ch": "Rộng",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.tanoshii",
-              "ch": "Vui"
+              "ch": "Vui",
+              "audio": "/audio/vocab/tanoshii.mp3"
             }
           ],
           "answer": "vocab.isogashii",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.isogashii",
-              "ch": "いそがしい"
+              "ch": "いそがしい",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "むずかしい"
+              "ch": "むずかしい",
+              "audio": "/audio/vocab/muzukashii.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "ひろい"
+              "ch": "ひろい",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.yasashii",
-              "ch": "やさしい"
+              "ch": "やさしい",
+              "audio": "/audio/vocab/yasashii.mp3"
             }
           ],
           "answer": "vocab.yasashii",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.yasashii",
-              "ch": "やさしい"
+              "ch": "やさしい",
+              "audio": "/audio/vocab/yasashii.mp3"
             },
             {
               "code": "vocab.hiroi",
-              "ch": "ひろい"
+              "ch": "ひろい",
+              "audio": "/audio/vocab/hiroi.mp3"
             },
             {
               "code": "vocab.oishii",
-              "ch": "おいしい"
+              "ch": "おいしい",
+              "audio": "/audio/vocab/oishii.mp3"
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "おもしろい"
+              "ch": "おもしろい",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             }
           ],
           "answer": "vocab.omoshiroi",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.tanoshii",
-              "ch": "Vui"
+              "ch": "Vui",
+              "audio": "/audio/vocab/tanoshii.mp3"
             },
             {
               "code": "vocab.omoshiroi",
-              "ch": "Thú vị; buồn cười"
+              "ch": "Thú vị; buồn cười",
+              "audio": "/audio/vocab/omoshiroi.mp3"
             },
             {
               "code": "vocab.isogashii",
-              "ch": "Bận"
+              "ch": "Bận",
+              "audio": "/audio/vocab/isogashii.mp3"
             },
             {
               "code": "vocab.muzukashii",
-              "ch": "Khó"
+              "ch": "Khó",
+              "audio": "/audio/vocab/muzukashii.mp3"
             }
           ],
           "answer": "vocab.muzukashii",

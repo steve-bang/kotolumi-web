@@ -81,9 +81,9 @@ function BackupLoader({ session }: { session: Ready }) {
 
 function Stat({ value, label }: { value: number; label: string }) {
   return (
-    <div className="border-border bg-surface flex flex-col items-center rounded-lg border px-1 py-2 text-center">
+    <div className="border-border bg-surface flex flex-col items-center rounded-lg border px-0 py-2 text-center">
       <span className="text-h5 tabular-nums">{value}</span>
-      <span className="text-muted-foreground text-caption">{label}</span>
+      <span className="text-muted-foreground text-overline font-normal">{label}</span>
     </div>
   );
 }
@@ -284,7 +284,7 @@ function BackupContent({
           </Notice>
           <div className="grid gap-4 md:grid-cols-2 md:items-start">
             <div className="flex flex-col gap-3">
-              <div className="grid grid-cols-4 gap-2">
+              <div className="grid grid-cols-4 gap-1">
                 <Stat value={summary?.lessons ?? 0} label={copy.stats.lessons} />
                 <Stat value={summary?.mastered ?? 0} label={copy.stats.mastered} />
                 <Stat value={summary?.points ?? 0} label={copy.stats.points} />

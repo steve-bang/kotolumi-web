@@ -64,7 +64,7 @@ export function LessonRow({ lesson }: { lesson: LessonView }) {
         <Icon name={p.icon} size={16} />
       </span>
       <span className="min-w-0 flex-1">
-        <span lang="ja" className="font-jp text-body block font-semibold text-balance">
+        <span lang="ja" className="font-jp text-label block text-balance">
           {lesson.entry.title}
         </span>
         <span className="text-muted-foreground text-caption block">{p.meta}</span>

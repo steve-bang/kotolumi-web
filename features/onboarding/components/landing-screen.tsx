@@ -299,7 +299,7 @@ export function LandingScreen() {
             </span>
             <div>
               {/* One <h1> for every width: the suffix only shows on wide screens. */}
-              <h1 className="text-h1 m-0">
+              <h1 className="text-display m-0">
                 {copy.title}
                 <span className="hidden lg:inline">{copy.titleSuffixDesktop}</span>
               </h1>

@@ -19,7 +19,7 @@ function collapse(units: UnitView[]) {
 function Badge({ n, tone }: { n: number; tone: 'active' | 'idle' }) {
   return (
     <div
-      className={`flex flex-none items-center justify-center font-semibold ${tone === 'active' ? 'bg-brand-subtle text-brand-foreground size-10 rounded-xl' : 'text-muted-foreground bg-subtle size-9 rounded-[10px] text-sm'}`}
+      className={`flex flex-none items-center justify-center font-semibold ${tone === 'active' ? 'bg-brand-subtle text-brand-foreground size-10 rounded-lg' : 'text-muted-foreground bg-subtle text-body-sm size-9 rounded-md'}`}
     >
       {copy.phaseNumber(n)}
     </div>
@@ -32,13 +32,13 @@ export function ActivePhase({ view }: { view: PhaseView }) {
   return (
     <section
       aria-label={`Phase ${copy.phaseNumber(phase.number)}`}
-      className="border-border-brand bg-surface flex flex-col gap-3 rounded-[20px] border-[1.5px] p-4"
+      className="border-border-brand bg-surface flex flex-col gap-3 rounded-xl border-[1.5px] p-4"
     >
       <div className="flex items-center gap-3">
         <Badge n={phase.number} tone="active" />
         <div className="min-w-0 flex-1">
-          <h2 className="m-0 text-base font-semibold [overflow-wrap:anywhere]">{phase.title}</h2>
-          <div className="text-muted-foreground mt-0.5 text-xs">
+          <h2 className="text-h5 m-0 [overflow-wrap:anywhere]">{phase.title}</h2>
+          <div className="text-muted-foreground text-caption mt-0.5">
             {total !== null ? copy.inProgress(doneCount, total) : copy.writing}
           </div>
         </div>
@@ -47,13 +47,13 @@ export function ActivePhase({ view }: { view: PhaseView }) {
         g.kind === 'done' ? (
           <div
             key={g.units[0]!.unit.code}
-            className="bg-background flex items-center gap-2.5 rounded-xl px-3 py-2.5 text-[13px]"
+            className="bg-background text-body-sm flex items-center gap-3 rounded-lg px-3 py-2"
           >
             <Icon name="check" size={16} label={vi.common.done} className="text-success" />
             <span className="flex-1">
               {copy.unitsDone(g.units[0]!.unit.number, g.units.at(-1)!.unit.number)}
             </span>
-            <span className="text-muted-foreground text-xs">
+            <span className="text-muted-foreground text-caption">
               {copy.unitsDoneMeta(
                 g.units.reduce((n, u) => n + u.doneCount, 0),
                 g.units.reduce((n, u) => n + u.lessons.length, 0),
@@ -61,11 +61,8 @@ export function ActivePhase({ view }: { view: PhaseView }) {
             </span>
           </div>
         ) : (
-          <div
-            key={g.unit.unit.code}
-            className="border-border overflow-hidden rounded-[14px] border"
-          >
-            <h3 className="bg-card-selected-bg m-0 px-3.5 py-3 text-sm font-semibold">
+          <div key={g.unit.unit.code} className="border-border overflow-hidden rounded-lg border">
+            <h3 className="bg-card-selected-bg text-label m-0 px-4 py-3">
               {copy.unitTitle(g.unit.unit.number, g.unit.unit.title)}
             </h3>
             {g.unit.lessons.map((l) => (
@@ -90,12 +87,12 @@ export function CollapsedPhase({ view }: { view: PhaseView }) {
   return (
     <section
       aria-label={`Phase ${copy.phaseNumber(phase.number)}`}
-      className="border-border bg-surface flex items-center gap-3 rounded-2xl border px-4 py-3.5"
+      className="border-border bg-surface flex items-center gap-3 rounded-xl border px-4 py-3"
     >
       <Badge n={phase.number} tone="idle" />
       <div className="min-w-0 flex-1">
-        <h2 className="m-0 text-sm font-semibold [overflow-wrap:anywhere]">{phase.title}</h2>
-        <div className="text-muted-foreground mt-0.5 text-xs">{meta}</div>
+        <h2 className="text-label m-0 [overflow-wrap:anywhere]">{phase.title}</h2>
+        <div className="text-muted-foreground text-caption mt-0.5">{meta}</div>
       </div>
       <Icon name={done ? 'check' : 'lock'} size={16} className="text-muted-foreground" />
     </section>

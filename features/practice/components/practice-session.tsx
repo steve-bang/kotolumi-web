@@ -132,7 +132,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
 
   return (
     <div className="bg-background fixed inset-0 z-20 flex flex-col overflow-y-auto">
-      <header className="mx-auto flex w-full max-w-[720px] items-center gap-2 py-2 pr-4 pl-2 md:gap-4 md:px-8 md:py-4">
+      <header className="max-w-reading mx-auto flex w-full items-center gap-2 py-2 pr-4 pl-2 sm:px-6 md:gap-4 md:py-4 lg:px-8">
         <Link
           href={ROUTES.practice}
           aria-label={copy.exit}
@@ -145,22 +145,20 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
           label={copy.progressAria}
           className="flex-1"
         />
-        <span className="text-muted-foreground min-w-9 text-right text-[13px] md:text-sm">
+        <span className="text-muted-foreground text-body-sm min-w-9 text-right">
           {state.index + 1} / {state.questions.length}
         </span>
       </header>
 
-      <main className="mx-auto flex w-full max-w-[720px] flex-1 flex-col gap-4 px-4 py-2 md:px-6 md:pb-8">
+      <main className="max-w-reading mx-auto flex w-full flex-1 flex-col gap-4 px-4 py-2 sm:px-6 md:pb-8">
         <section
           key={state.index}
           aria-label={copy.kind[q.mode]}
-          className="animate-step-in md:border-border md:bg-surface flex flex-col gap-4 md:items-center md:gap-5 md:rounded-3xl md:border md:p-8"
+          className="animate-step-in md:border-border md:bg-surface flex flex-col gap-4 md:items-center md:gap-5 md:rounded-xl md:border md:p-8"
         >
           <div className="md:text-center">
-            <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em] md:text-xs">
-              {copy.kind[q.mode]}
-            </div>
-            <h1 className="m-0 mt-1 text-xl font-semibold md:text-[26px]">{copy.prompt[q.mode]}</h1>
+            <div className="text-brand-foreground text-overline">{copy.kind[q.mode]}</div>
+            <h1 className="text-h3 m-0 mt-1">{copy.prompt[q.mode]}</h1>
           </div>
 
           {q.mode === 'listen' ? (
@@ -174,10 +172,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
               />
             </div>
           ) : (
-            <div
-              lang="ja"
-              className="font-jp text-brand-foreground text-center text-[96px] leading-[1.15]"
-            >
+            <div lang="ja" className="font-jp text-brand-foreground text-glyph-focus text-center">
               {info.ch}
             </div>
           )}
@@ -185,7 +180,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
           <div
             role="group"
             aria-label={copy.optionsAria}
-            className="grid w-full grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3"
+            className="grid w-full grid-cols-2 gap-3 md:grid-cols-4 md:gap-3"
           >
             {q.options.map((code) => {
               const o = chars[code];
@@ -200,20 +195,20 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
                   onClick={() => pick(code)}
                   className={cn(
                     PRESSABLE_CARD,
-                    'text-foreground focus-visible:outline-focus flex min-h-[104px] flex-col items-center justify-center gap-0.5 rounded-2xl border-2 focus-visible:outline-2 focus-visible:outline-offset-2 md:min-h-[120px] md:rounded-[18px]',
+                    'text-foreground focus-visible:outline-focus flex min-h-[104px] flex-col items-center justify-center gap-0.5 rounded-xl border-2 focus-visible:outline-2 focus-visible:outline-offset-2 md:min-h-[120px] md:rounded-xl',
                     OPTION_STYLE[s],
                   )}
                 >
                   {q.mode === 'listen' ? (
-                    <span lang="ja" className="font-jp text-5xl leading-[1.1] md:text-[56px]">
+                    <span lang="ja" className="font-jp text-glyph-tile-1">
                       {o.ch}
                     </span>
                   ) : (
-                    <span className="text-[32px] leading-[1.1] font-semibold">{o.romaji}</span>
+                    <span className="text-h2">{o.romaji}</span>
                   )}
                   <span
                     className={cn(
-                      'flex min-h-4 items-center gap-1 text-xs font-semibold',
+                      'text-caption flex min-h-4 items-center gap-1 font-semibold',
                       s === 'answer' ? 'text-success' : 'text-error',
                     )}
                   >
@@ -230,7 +225,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
           {verdict !== null && (
             <div
               className={cn(
-                'animate-scale-in flex items-start gap-3 rounded-2xl px-4 py-3.5 md:rounded-[18px] md:px-5.5 md:py-4.5',
+                'animate-scale-in flex items-start gap-3 rounded-xl px-4 py-3 md:rounded-xl md:px-6 md:py-5',
                 verdict ? 'bg-success-bg' : 'bg-error-bg',
               )}
             >
@@ -241,14 +236,11 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
               />
               <div>
                 <div
-                  className={cn(
-                    'text-[15px] font-semibold md:text-base',
-                    verdict ? 'text-success' : 'text-error',
-                  )}
+                  className={cn('text-body font-semibold', verdict ? 'text-success' : 'text-error')}
                 >
                   {verdict ? copy.right : copy.wrong(info.ch, info.romaji)}
                 </div>
-                <p className="text-muted-foreground mt-[3px] mb-0 text-[13px] leading-normal md:text-sm">
+                <p className="text-muted-foreground text-body-sm mt-1 mb-0">
                   {verdict
                     ? copy.rightBody(info.ch, info.romaji)
                     : copy.wrongBody(
@@ -262,7 +254,7 @@ export function PracticeSession({ uid, timeZone, questions, items, chars, onFini
         </div>
       </main>
 
-      <footer className="mx-auto w-full max-w-[720px] px-4 pt-3 pb-6 md:px-6">
+      <footer className="max-w-reading mx-auto w-full px-4 pt-3 pb-6 md:px-6">
         <Button size="lg" disabled={!answered} onClick={next}>
           {isLast ? copy.finish : copy.next}
         </Button>

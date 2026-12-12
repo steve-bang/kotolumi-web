@@ -41,12 +41,10 @@ function masteryNote(skill: Skill, p: Props): string {
 export function PracticeHub(props: Props) {
   const { suggestion, onStart } = props;
   return (
-    <main className="flex w-full max-w-[1000px] flex-col gap-3 p-4 md:gap-6 md:p-8">
+    <main className="max-w-dashboard flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8">
       <header>
-        <h1 className="m-0 text-[22px] font-semibold md:text-[30px] md:leading-tight">
-          {copy.title}
-        </h1>
-        <p className="text-muted-foreground mt-0.5 mb-0 text-[13px] md:mt-1.5 md:text-sm">
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm mt-0.5 mb-0 md:mt-2">
           <span className="md:hidden">{copy.subtitleMobile}</span>
           <span className="hidden md:inline">{copy.subtitle}</span>
         </p>
@@ -54,36 +52,34 @@ export function PracticeHub(props: Props) {
 
       <section
         aria-label={copy.suggestionAria}
-        className="bg-card-selected-bg flex flex-col gap-2.5 rounded-[20px] p-4 md:flex-row md:flex-wrap md:items-center md:gap-5 md:rounded-3xl md:px-7 md:py-6"
+        className="bg-card-selected-bg flex flex-col gap-3 rounded-xl p-4 md:flex-row md:flex-wrap md:items-center md:gap-5 md:rounded-xl md:px-8 md:py-6"
       >
         <div
           lang="ja"
           aria-hidden="true"
-          className="font-jp text-brand-foreground bg-surface hidden size-[72px] flex-none items-center justify-center rounded-[20px] text-[40px] md:flex"
+          className="font-jp text-brand-foreground bg-surface text-display hidden size-[72px] flex-none items-center justify-center rounded-xl md:flex"
         >
           あ
         </div>
         <div className="min-w-0 md:flex-1 md:basis-[280px]">
-          <span className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em] md:text-xs">
-            {copy.suggestion}
-          </span>
-          <div className="mt-1 text-[17px] font-semibold md:text-xl">{copy.suggestionTitle}</div>
-          <div className="text-muted-foreground mt-0.5 text-[13px] md:text-sm">
+          <span className="text-brand-foreground text-overline">{copy.suggestion}</span>
+          <div className="text-body-lg mt-1 font-semibold">{copy.suggestionTitle}</div>
+          <div className="text-muted-foreground text-body-sm mt-0.5">
             {copy.suggestionMeta(suggestion.count, suggestion.minutes)}
           </div>
         </div>
         <button
           type="button"
           onClick={() => onStart('listen')}
-          className={buttonClass({ size: 'lg', className: 'md:w-auto md:px-7' })}
+          className={buttonClass({ size: 'lg', className: 'md:w-auto md:px-8' })}
         >
           {copy.start}
         </button>
       </section>
 
       <section aria-label={copy.skillsAria} className="flex flex-col gap-3">
-        <h2 className="m-0 mt-1 text-base font-semibold md:text-lg">{copy.skills}</h2>
-        <div className="grid grid-cols-2 gap-2.5 md:grid-cols-[repeat(auto-fill,minmax(280px,1fr))] md:gap-4">
+        <h2 className="text-h5 m-0 mt-1">{copy.skills}</h2>
+        <div className="grid grid-cols-2 gap-3 md:grid-cols-[repeat(auto-fill,minmax(280px,1fr))] md:gap-4">
           {SKILLS.map((skill) => {
             const text = copy.skill[skill.id];
             const open = skill.mode !== null;
@@ -94,7 +90,7 @@ export function PracticeHub(props: Props) {
                     lang="ja"
                     aria-hidden="true"
                     className={cn(
-                      'font-jp flex size-10 flex-none items-center justify-center rounded-xl text-[22px] md:size-12 md:rounded-[14px] md:text-2xl',
+                      'font-jp text-h3 flex size-10 flex-none items-center justify-center rounded-lg md:size-12 md:rounded-lg',
                       open
                         ? 'bg-brand-subtle text-brand-foreground'
                         : 'bg-muted text-muted-foreground',
@@ -108,25 +104,25 @@ export function PracticeHub(props: Props) {
                     </span>
                   )}
                   <span className="hidden min-w-0 md:order-2 md:block">
-                    <span className="block text-base font-semibold">{text.title}</span>
-                    <span className="text-muted-foreground mt-0.5 block text-xs">
+                    <span className="text-body block font-semibold">{text.title}</span>
+                    <span className="text-muted-foreground text-caption mt-0.5 block">
                       {open ? copy.ready : copy.locked}
                     </span>
                   </span>
                 </div>
-                <div className="text-[15px] font-semibold md:hidden">{text.title}</div>
-                <div className="text-muted-foreground text-xs leading-snug md:hidden">
+                <div className="text-body font-semibold md:hidden">{text.title}</div>
+                <div className="text-muted-foreground text-caption md:hidden">
                   {masteryNote(skill, props)}
                 </div>
-                <p className="text-muted-foreground m-0 hidden min-h-10 text-[13px] leading-normal md:block">
+                <p className="text-muted-foreground text-body-sm m-0 hidden min-h-10 md:block">
                   {text.desc}
                 </p>
-                <div className="border-border text-muted-foreground hidden border-t pt-2.5 text-xs md:block">
+                <div className="border-border text-muted-foreground text-caption hidden border-t pt-2 md:block">
                   {masteryNote(skill, props)}
                 </div>
                 <span
                   className={cn(
-                    'hidden h-11 items-center justify-center rounded-[10px] text-sm font-semibold md:flex',
+                    'text-label hidden h-11 items-center justify-center rounded-md md:flex',
                     open
                       ? 'bg-button-primary-bg border-button-primary-bg text-button-primary-text border'
                       : 'text-muted-foreground border-tertiary-foreground border border-dashed',
@@ -137,7 +133,7 @@ export function PracticeHub(props: Props) {
               </>
             );
             const cls = cn(
-              'border-border flex min-h-[116px] flex-col gap-1.5 rounded-2xl border p-3.5 text-left md:min-h-0 md:gap-3 md:rounded-[20px] md:p-5',
+              'border-border flex min-h-[116px] flex-col gap-2 rounded-xl border p-4 text-left md:min-h-0 md:gap-3 md:rounded-xl md:p-5',
               open ? 'text-foreground bg-surface' : 'bg-subtle',
             );
             return open ? (

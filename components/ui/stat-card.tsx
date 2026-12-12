@@ -16,13 +16,13 @@ export function StatCard({
     <section
       aria-label={title}
       className={cn(
-        'min-w-0 rounded-2xl border p-3.5 text-[13px]',
+        'text-body-sm min-w-0 rounded-xl border p-4',
         highlight ? 'border-border-brand bg-card-selected-bg' : 'border-border bg-surface',
       )}
     >
-      <h2 className="m-0 text-[13px] font-semibold">{title}</h2>
-      <p className="text-muted-foreground m-0 mb-2 truncate text-[11px]">{subtitle}</p>
-      <dl className="m-0 flex flex-col gap-1.5">
+      <h2 className="text-label m-0">{title}</h2>
+      <p className="text-muted-foreground text-caption m-0 mb-2 truncate">{subtitle}</p>
+      <dl className="m-0 flex flex-col gap-2">
         {rows.map(([label, value]) => (
           <div key={label} className="flex items-baseline justify-between gap-2">
             <dt className="text-muted-foreground">{label}</dt>

@@ -23,8 +23,8 @@ interface Props {
 export function OnbStep({ step, backHref, title, sub, children, footer }: Props) {
   if (useLeaveIfOnboarded()) return null;
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col md:max-w-[560px]">
-      <header className="flex items-center gap-1.5 px-2 pt-2 pb-1">
+    <div className="max-w-form md:max-w-reading mx-auto flex min-h-dvh w-full flex-col">
+      <header className="flex items-center gap-2 px-2 pt-2 pb-1">
         <Link
           href={backHref}
           aria-label={vi.common.back}
@@ -52,15 +52,15 @@ export function OnbStep({ step, backHref, title, sub, children, footer }: Props)
         </ol>
         <Link
           href={ROUTES.onboarding.ready}
-          className="text-muted-foreground focus-visible:outline-focus flex h-11 items-center px-2.5 text-sm font-medium focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus text-body-sm flex h-11 items-center px-3 font-medium focus-visible:outline-2"
         >
           {vi.common.skip}
         </Link>
       </header>
-      <main className="flex flex-1 flex-col gap-4 px-5 pt-3 pb-2">
+      <main className="flex flex-1 flex-col gap-4 px-4 pt-3 pb-2 sm:px-6">
         <div>
-          <h1 className="m-0 text-[26px] leading-tight font-bold tracking-[-0.01em]">{title}</h1>
-          <p className="text-muted-foreground mt-2 mb-0 text-[15px] leading-normal">{sub}</p>
+          <h1 className="text-h1 m-0">{title}</h1>
+          <p className="text-muted-foreground text-body mt-2 mb-0">{sub}</p>
         </div>
         {children}
       </main>

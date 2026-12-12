@@ -24,7 +24,7 @@ export function Notice({
     <div
       role={tone === 'info' ? 'status' : 'alert'}
       className={cn(
-        'flex items-start gap-2.5 rounded-[14px] border px-3.5 py-3 text-[13px] leading-normal',
+        'text-body-sm flex items-start gap-3 rounded-lg border px-4 py-3',
         t.box,
         className,
       )}

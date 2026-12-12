@@ -13,7 +13,7 @@ export function StepBars({ labels, stepIndex }: { labels: string[]; stepIndex: n
           <li
             key={label}
             className={cn(
-              'flex flex-1 flex-col gap-[5px] text-[10px]',
+              'text-caption flex flex-1 flex-col gap-1',
               current ? 'text-brand-foreground font-semibold' : 'text-muted-foreground font-medium',
             )}
           >

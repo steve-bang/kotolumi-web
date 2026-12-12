@@ -15,7 +15,7 @@ const copy = vi.landing;
 
 /** "Already have an account?": quiet text link (header on desktop, under the buttons on mobile). */
 const loginLink =
-  'text-muted-foreground focus-visible:outline-focus inline-flex h-11 items-center text-sm underline focus-visible:outline-2';
+  'text-muted-foreground focus-visible:outline-focus inline-flex h-11 items-center text-body-sm underline focus-visible:outline-2';
 
 function Check() {
   return (
@@ -29,7 +29,7 @@ function Perks() {
   return (
     <ul className="m-0 flex list-none flex-col gap-2 p-0">
       {copy.perks.map((p) => (
-        <li key={p} className="flex items-center gap-2.5 text-[15px] font-medium">
+        <li key={p} className="text-body flex items-center gap-3 font-medium">
           <Check />
           {p}
         </li>
@@ -42,25 +42,25 @@ function Hero() {
   return (
     <div
       aria-hidden="true"
-      className="bg-card-selected-bg relative h-[184px] overflow-hidden rounded-[28px]"
+      className="bg-card-selected-bg relative h-[184px] overflow-hidden rounded-2xl"
     >
       <Image
         src="/brand/mark.png"
         alt=""
         width={128}
         height={128}
-        className="brand-logo border-border bg-surface absolute top-1/2 left-1/2 size-32 -translate-x-1/2 -translate-y-1/2 rounded-[32px] border object-contain p-6"
+        className="brand-logo border-border bg-surface absolute top-1/2 left-1/2 size-32 -translate-x-1/2 -translate-y-1/2 rounded-3xl border object-contain p-6"
         priority
       />
       <div
         lang="ja"
-        className="font-jp text-muted-foreground bg-error-bg absolute top-[22px] right-7 flex size-14 items-center justify-center rounded-2xl text-[32px]"
+        className="font-jp text-muted-foreground bg-error-bg text-h1 absolute top-[22px] right-7 flex size-14 items-center justify-center rounded-xl"
       >
         ア
       </div>
       <div
         lang="ja"
-        className="font-jp text-achievement-text bg-achievement-bg absolute bottom-[22px] left-7 flex size-14 items-center justify-center rounded-2xl text-[32px]"
+        className="font-jp text-achievement-text bg-achievement-bg text-h1 absolute bottom-[22px] left-7 flex size-14 items-center justify-center rounded-xl"
       >
         日
       </div>
@@ -77,10 +77,10 @@ function RoadmapPreview({ id }: { id?: string }) {
     <section
       id={id}
       aria-label={copy.roadmapTitle}
-      className="border-border bg-surface rounded-3xl border p-6"
+      className="border-border bg-surface rounded-xl border p-6"
     >
-      <h2 className="m-0 text-lg font-semibold">{copy.roadmapTitle}</h2>
-      <p className="text-muted-foreground mt-1 mb-4 text-[13px]">
+      <h2 className="text-h5 m-0">{copy.roadmapTitle}</h2>
+      <p className="text-muted-foreground text-body-sm mt-1 mb-4">
         {copy.roadmapSub(phases.length)}
       </p>
       <ol className="m-0 flex list-none flex-col gap-2 p-0">
@@ -88,13 +88,13 @@ function RoadmapPreview({ id }: { id?: string }) {
           <li
             key={p.code}
             className={cn(
-              'flex items-center gap-3 rounded-xl px-3 py-2.5',
+              'flex items-center gap-3 rounded-lg px-3 py-2',
               i === 0 ? 'bg-card-selected-bg' : 'bg-background',
             )}
           >
             <span
               className={cn(
-                'flex size-8 flex-none items-center justify-center rounded-full text-xs font-semibold',
+                'text-caption flex size-8 flex-none items-center justify-center rounded-full font-semibold',
                 i === 0
                   ? 'bg-button-primary-bg text-button-primary-text'
                   : 'bg-muted text-muted-foreground',
@@ -102,10 +102,10 @@ function RoadmapPreview({ id }: { id?: string }) {
             >
               {vi.roadmap.phaseNumber(p.number)}
             </span>
-            <span className="min-w-0 flex-1 text-sm font-semibold">{p.title}</span>
+            <span className="text-label min-w-0 flex-1">{p.title}</span>
             <span
               className={cn(
-                'rounded-full px-2 py-0.5 text-[11px] font-semibold',
+                'text-overline rounded-full px-2 py-0.5',
                 i === 0
                   ? 'bg-achievement-bg text-achievement-text'
                   : 'bg-muted text-muted-foreground',
@@ -122,35 +122,33 @@ function RoadmapPreview({ id }: { id?: string }) {
 
 const noSubscribe = () => () => {};
 
-const sectionH2 = 'm-0 text-[26px] leading-tight font-bold lg:text-4xl';
+const sectionH2 = 'm-0 text-h2 font-bold';
 
 function HowSection() {
   return (
     <section
       id="how"
       aria-labelledby="how-h"
-      className="border-border bg-surface -mx-5 border-y px-5 py-10 lg:-mx-10 lg:px-10 lg:py-[72px]"
+      className="border-border bg-surface -mx-4 border-y px-4 py-12 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 lg:py-20"
     >
-      <div className="mx-auto flex max-w-[1184px] flex-col gap-5 lg:gap-8">
-        <div className="flex flex-col gap-1.5">
+      <div className="max-w-dashboard mx-auto flex flex-col gap-5 lg:gap-8">
+        <div className="flex flex-col gap-2">
           <h2 id="how-h" className={sectionH2}>
             {copy.howTitle}
           </h2>
-          <p className="text-muted-foreground m-0 text-[15px] leading-relaxed lg:text-[17px]">
-            {copy.howSub}
-          </p>
+          <p className="text-muted-foreground text-body m-0">{copy.howSub}</p>
         </div>
         <ol className="m-0 grid list-none grid-cols-1 gap-4 p-0 lg:grid-cols-3">
           {copy.how.map((h, i) => (
             <li
               key={h.title}
-              className="border-border bg-surface flex flex-col gap-2 rounded-3xl border p-6"
+              className="border-border bg-surface flex flex-col gap-2 rounded-xl border p-6"
             >
-              <span className="text-brand-foreground text-xs font-bold tracking-[0.08em]">
+              <span className="text-brand-foreground text-caption font-bold">
                 {copy.howStep(i + 1)}
               </span>
-              <h3 className="m-0 text-xl font-bold">{h.title}</h3>
-              <p className="text-muted-foreground m-0 text-[15px] leading-relaxed">{h.desc}</p>
+              <h3 className="text-h4 m-0 font-bold">{h.title}</h3>
+              <p className="text-muted-foreground text-body m-0">{h.desc}</p>
             </li>
           ))}
         </ol>
@@ -164,27 +162,27 @@ function FaqSection() {
     <section
       id="faq"
       aria-labelledby="faq-h"
-      className="border-border bg-surface -mx-5 border-t px-5 py-10 lg:-mx-10 lg:px-10 lg:py-[72px]"
+      className="border-border bg-surface -mx-4 border-t px-4 py-12 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 lg:py-20"
     >
-      <div className="mx-auto flex max-w-[820px] flex-col gap-5 lg:gap-7">
+      <div className="max-w-lesson mx-auto flex flex-col gap-5 lg:gap-8">
         <h2 id="faq-h" className={cn(sectionH2, 'lg:text-center')}>
           {copy.faqTitle}
         </h2>
-        <div className="flex flex-col gap-2.5">
+        <div className="flex flex-col gap-3">
           {copy.faq.map((f, i) => (
             <details
               key={f.q}
               open={i === 0}
-              className="motion-disclosure group border-border bg-surface rounded-2xl border px-5"
+              className="motion-disclosure group border-border bg-surface rounded-xl border px-4 sm:px-6"
             >
-              <summary className="focus-visible:outline-focus flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 text-base font-semibold focus-visible:outline-2 [&::-webkit-details-marker]:hidden">
+              <summary className="focus-visible:outline-focus text-body flex min-h-14 cursor-pointer list-none items-center justify-between gap-4 font-semibold focus-visible:outline-2 [&::-webkit-details-marker]:hidden">
                 {f.q}
                 <Icon
                   name="chevronDown"
                   className="text-muted-foreground transition-transform group-open:rotate-180"
                 />
               </summary>
-              <p className="text-muted-foreground mt-0 mb-4 text-[15px] leading-relaxed">{f.a}</p>
+              <p className="text-muted-foreground text-body mt-0 mb-4">{f.a}</p>
             </details>
           ))}
         </div>
@@ -197,20 +195,18 @@ function FinalCta({ returning }: { returning: boolean }) {
   return (
     <section
       aria-labelledby="cta-h"
-      className="bg-banner-bg text-banner-text -mx-5 px-5 py-12 lg:-mx-10 lg:px-10 lg:py-[72px]"
+      className="bg-banner-bg text-banner-text -mx-4 px-4 py-12 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8 lg:py-20"
     >
-      <div className="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-6">
+      <div className="max-w-dashboard mx-auto flex flex-wrap items-center justify-between gap-6">
         <div className="flex flex-col gap-2 lg:max-w-xl">
           <h2 id="cta-h" className={sectionH2}>
             {copy.ctaTitle}
           </h2>
-          <p className="text-banner-muted m-0 text-[15px] leading-relaxed lg:text-[17px]">
-            {copy.ctaSub}
-          </p>
+          <p className="text-banner-muted text-body m-0">{copy.ctaSub}</p>
         </div>
         <Link
           href={returning ? ROUTES.home : ROUTES.onboarding.level}
-          className="text-banner-bg focus-visible:outline-banner-muted bg-banner-text inline-flex h-[54px] w-full items-center justify-center rounded-xl px-7 text-base font-semibold focus-visible:outline-2 lg:w-auto"
+          className="text-banner-bg focus-visible:outline-banner-muted bg-banner-text text-body inline-flex h-12 w-full items-center justify-center rounded-md px-8 font-semibold focus-visible:outline-2 lg:w-auto"
         >
           {returning ? copy.continueLearning : copy.start}
         </Link>
@@ -227,9 +223,9 @@ const FOOTER_LINKS: { href: string; label: string }[] = [
 
 function SiteFooter() {
   return (
-    <footer className="border-border -mx-5 border-t px-5 lg:-mx-10 lg:px-10">
-      <div className="mx-auto flex max-w-[1184px] flex-wrap items-center justify-between gap-x-6 gap-y-1 py-5">
-        <span className="text-muted-foreground text-sm">{copy.footerNote}</span>
+    <footer className="border-border -mx-4 border-t px-4 sm:-mx-6 sm:px-6 lg:-mx-8 lg:px-8">
+      <div className="max-w-dashboard mx-auto flex flex-wrap items-center justify-between gap-x-6 gap-y-1 py-5">
+        <span className="text-muted-foreground text-body-sm">{copy.footerNote}</span>
         <nav aria-label={copy.footerNav}>
           <div className="flex flex-wrap gap-x-5">
             {FOOTER_LINKS.map(({ href, label }) => (
@@ -260,10 +256,10 @@ export function LandingScreen() {
   }, []);
   const returning = hint && confirmed !== false;
   return (
-    <div className="mx-auto flex w-full max-w-[1184px] flex-col px-5 lg:px-10">
+    <div className="max-w-dashboard mx-auto flex w-full flex-col px-4 sm:px-6 lg:px-8">
       <div className="flex min-h-dvh flex-col">
-        <header className="flex items-center justify-between gap-2.5 pt-3 lg:py-6">
-          <div className="flex items-center gap-2.5">
+        <header className="flex items-center justify-between gap-3 pt-3 lg:py-6">
+          <div className="flex items-center gap-3">
             <Image
               src="/brand/mark.png"
               alt=""
@@ -271,7 +267,7 @@ export function LandingScreen() {
               height={29}
               className="brand-logo size-9 object-contain"
             />
-            <span className="text-base font-semibold">{vi.onboarding.appName}</span>
+            <span className="text-body font-semibold">{vi.onboarding.appName}</span>
           </div>
           <nav aria-label="Điều hướng chính" className="hidden items-center gap-5 lg:flex">
             {[
@@ -282,7 +278,7 @@ export function LandingScreen() {
               <a
                 key={href}
                 href={href}
-                className="focus-visible:outline-focus inline-flex h-11 items-center text-[15px] font-medium focus-visible:outline-2"
+                className="focus-visible:outline-focus text-body inline-flex h-11 items-center font-medium focus-visible:outline-2"
               >
                 {label}
               </a>
@@ -298,33 +294,29 @@ export function LandingScreen() {
             <div className="lg:hidden">
               <Hero />
             </div>
-            <span className="bg-brand-subtle text-brand-foreground hidden w-fit rounded-full px-3 py-1.5 text-[13px] font-semibold lg:block">
+            <span className="bg-brand-subtle text-brand-foreground text-label hidden w-fit rounded-full px-3 py-1 lg:block">
               {copy.badge}
             </span>
             <div>
               {/* One <h1> for every width: the suffix only shows on wide screens. */}
-              <h1 className="m-0 text-[30px] leading-tight font-bold tracking-[-0.01em] lg:text-5xl lg:leading-[1.15] lg:tracking-[-0.02em]">
+              <h1 className="text-h1 m-0">
                 {copy.title}
                 <span className="hidden lg:inline">{copy.titleSuffixDesktop}</span>
               </h1>
-              <p className="text-muted-foreground mt-2 mb-0 text-[15px] leading-normal lg:text-lg">
-                {copy.sub}
-              </p>
+              <p className="text-muted-foreground text-body mt-2 mb-0">{copy.sub}</p>
             </div>
             <Perks />
             <div className="hidden gap-3 lg:flex">
               {returning ? (
-                <ButtonLink
-                  href={ROUTES.home}
-                  className="h-[54px] min-w-[200px] rounded-xl text-base"
-                >
+                <ButtonLink size="lg" href={ROUTES.home} className="w-auto min-w-[200px]">
                   {copy.continueLearning}
                 </ButtonLink>
               ) : (
                 <>
                   <ButtonLink
+                    size="lg"
                     href={ROUTES.onboarding.level}
-                    className="h-[54px] min-w-[200px] rounded-xl text-base"
+                    className="w-auto min-w-[200px]"
                   >
                     {copy.start}
                   </ButtonLink>
@@ -333,7 +325,8 @@ export function LandingScreen() {
                     onClick={() => setLevel('some')}
                     className={buttonClass({
                       variant: 'secondary',
-                      className: 'h-[54px] rounded-xl text-base',
+                      size: 'lg',
+                      className: 'w-auto',
                     })}
                   >
                     {copy.knowSome}
@@ -347,20 +340,20 @@ export function LandingScreen() {
           </div>
         </div>
 
-        <footer className="mx-auto flex w-full max-w-[480px] flex-col gap-1 pt-2 pb-4 lg:hidden">
+        <footer className="max-w-form mx-auto flex w-full flex-col gap-1 pt-2 pb-4 lg:hidden">
           {returning ? (
-            <ButtonLink size="lg" href={ROUTES.home} className="h-[54px]">
+            <ButtonLink size="lg" href={ROUTES.home}>
               {copy.continueLearning}
             </ButtonLink>
           ) : (
             <>
-              <ButtonLink size="lg" href={ROUTES.onboarding.level} className="h-[54px]">
+              <ButtonLink size="lg" href={ROUTES.onboarding.level}>
                 {copy.start}
               </ButtonLink>
               <Link
                 href={ROUTES.onboarding.level}
                 onClick={() => setLevel('some')}
-                className="text-brand-foreground flex h-11 items-center justify-center text-sm font-semibold"
+                className="text-brand-foreground text-label flex h-11 items-center justify-center"
               >
                 {copy.knowSome}
               </Link>
@@ -372,7 +365,7 @@ export function LandingScreen() {
         </footer>
       </div>
       <HowSection />
-      <div className="py-10 lg:hidden">
+      <div className="py-12 lg:hidden">
         <RoadmapPreview />
       </div>
       <FaqSection />

@@ -15,7 +15,7 @@ const guest = vi.nav;
 const copy = vi.account.syncCard;
 
 const link =
-  'text-brand-foreground focus-visible:outline-focus mt-2.5 inline-flex min-h-8 items-center text-xs font-semibold underline focus-visible:outline-2';
+  'text-brand-foreground focus-visible:outline-focus mt-3 inline-flex min-h-8 items-center text-caption font-semibold underline focus-visible:outline-2';
 
 function Card({
   tone,
@@ -31,14 +31,14 @@ function Card({
   return (
     <div
       className={cn(
-        'text-foreground rounded-[14px] p-3.5 text-xs leading-normal',
+        'text-foreground text-caption rounded-lg p-4',
         tone === 'info' && 'bg-subtle',
         tone === 'danger' && 'bg-error-bg',
         tone === 'ok' && 'bg-success-bg',
         tone === 'warn' && 'bg-warning-bg',
       )}
     >
-      <div className="text-foreground mb-0.5 text-[13px] font-semibold">{title}</div>
+      <div className="text-foreground text-label mb-0.5">{title}</div>
       {body}
       <div>{children}</div>
     </div>

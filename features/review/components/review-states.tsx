@@ -11,15 +11,15 @@ function Hero({ icon, title, body }: { icon: IconName; title: string; body: stri
       <div className="bg-brand-subtle text-brand-foreground animate-fade-in flex size-20 items-center justify-center rounded-full">
         <Icon name={icon} size={32} />
       </div>
-      <h1 className="m-0 text-[22px] font-semibold">{title}</h1>
-      <p className="text-muted-foreground m-0 max-w-[310px] text-sm leading-relaxed">{body}</p>
+      <h1 className="text-h1 m-0">{title}</h1>
+      <p className="text-muted-foreground text-body-sm m-0 max-w-[310px]">{body}</p>
     </div>
   );
 }
 
 function Frame({ children }: { children: React.ReactNode }) {
   return (
-    <main className="mx-auto flex min-h-[calc(100dvh-72px)] w-full max-w-[480px] flex-col gap-3 px-4 pt-5 pb-4 md:min-h-dvh">
+    <main className="max-w-form mx-auto flex min-h-[calc(100dvh-72px)] w-full flex-col gap-3 px-4 pt-5 pb-4 md:min-h-dvh">
       <div className="flex-1" />
       {children}
       <div className="flex-1" />
@@ -77,10 +77,10 @@ export function ReviewDone({
           ].map(([label, value], _i, all) => (
             <div
               key={label}
-              className={`border-border bg-surface rounded-[14px] border px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
+              className={`border-border bg-surface rounded-lg border px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
             >
-              <dd className="m-0 text-lg font-semibold">{value}</dd>
-              <dt className="text-muted-foreground mt-0.5 text-[11px]">{label}</dt>
+              <dd className="text-h5 m-0">{value}</dd>
+              <dt className="text-muted-foreground text-caption mt-0.5">{label}</dt>
             </div>
           ))}
         </dl>
@@ -97,7 +97,7 @@ export function ReviewDone({
       {justFinished && (
         <Link
           href={ROUTES.home}
-          className="text-muted-foreground focus-visible:outline-focus flex h-10 items-center justify-center text-[13px] focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus text-body-sm flex h-10 items-center justify-center focus-visible:outline-2"
         >
           {copy.toHome}
         </Link>

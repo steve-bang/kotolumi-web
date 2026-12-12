@@ -28,10 +28,10 @@ function ReviewLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
   const { state, retry } = useReviewData(uid);
   if (state.status === 'loading') {
     return (
-      <main aria-busy="true" className="flex max-w-[720px] flex-col gap-3 p-4 md:p-8">
+      <main aria-busy="true" className="max-w-reading flex flex-col gap-3 p-4 sm:p-6 lg:p-8">
         <Skeleton className="h-7 w-1/3" />
-        <Skeleton className="h-24 w-full rounded-2xl" />
-        <Skeleton className="h-64 w-full rounded-[20px]" />
+        <Skeleton className="h-24 w-full rounded-xl" />
+        <Skeleton className="h-64 w-full rounded-xl" />
       </main>
     );
   }
@@ -93,15 +93,15 @@ function ReviewContent({
   return (
     <>
       {/* Overview: tablets and up. On phones the session below fills the screen. */}
-      <main className="flex w-full flex-col gap-6 md:p-8">
+      <main className="flex w-full flex-col gap-6 sm:p-6 lg:p-8">
         <header className="hidden flex-wrap items-end justify-between gap-4 md:flex">
           <div>
-            <h1 className="m-0 text-[30px] leading-tight font-semibold">{vi.review.title}</h1>
-            <p className="text-muted-foreground mt-1.5 mb-0 text-sm">
+            <h1 className="text-h1 m-0">{vi.review.title}</h1>
+            <p className="text-muted-foreground text-body-sm mt-2 mb-0">
               {vi.review.dueSummary(queue.length, minutes)}
             </p>
           </div>
-          <Link href="#review-card" className={buttonClass({ className: 'px-7' })}>
+          <Link href="#review-card" className={buttonClass({ className: 'px-8' })}>
             {vi.review.start}
           </Link>
         </header>

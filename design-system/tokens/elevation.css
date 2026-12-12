@@ -1,0 +1,18 @@
+/*
+ * Elevation (docs/design-foundation.md §5). Level 0 is no shadow. The tints live with the colours
+ * (semantic.css), so the dark theme can soften them.
+ */
+:root {
+  --elevation-1: 0 1px 2px var(--overlay-elevation-1); /* interactive card, switch knob */
+  --elevation-2: 0 2px 8px var(--overlay-elevation-2); /* hovered card, tooltip */
+  --elevation-3: 0 8px 24px var(--overlay-elevation-3); /* dropdown, popover, toast */
+  --elevation-4: 0 16px 40px var(--overlay-elevation-4); /* modal */
+}
+
+@theme inline {
+  --shadow-*: initial;
+  --shadow-1: var(--elevation-1);
+  --shadow-2: var(--elevation-2);
+  --shadow-3: var(--elevation-3);
+  --shadow-4: var(--elevation-4);
+}

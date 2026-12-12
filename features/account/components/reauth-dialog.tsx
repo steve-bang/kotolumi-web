@@ -66,9 +66,9 @@ function ReauthForm({
   };
 
   return (
-    <form onSubmit={(e) => void confirm(e)} noValidate className="flex flex-col gap-3.5">
-      <h2 className="m-0 text-xl font-semibold">{copy.title}</h2>
-      <p className="text-muted-foreground m-0 text-sm leading-normal">
+    <form onSubmit={(e) => void confirm(e)} noValidate className="flex flex-col gap-4">
+      <h2 className="text-h4 m-0">{copy.title}</h2>
+      <p className="text-muted-foreground text-body-sm m-0">
         {withPassword ? copy.body : copy.bodyGoogle}
       </p>
       {withPassword && (

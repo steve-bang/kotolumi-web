@@ -57,7 +57,7 @@ kotolumi-web/
 │  ├─ time/                    local-date.ts
 │  └─ utils/                   hàm nhỏ dùng chung (cn, format, ...)
 ├─ stores/                     Zustand: ui.store.ts, session.store.ts
-├─ design-system/tokens/       token màu: primitives, semantic, components, themes, index (docs/color-system.md)
+├─ design-system/tokens/       token thiết kế: màu, chữ, spacing, radius, elevation, motion (docs/color-system.md, design-foundation.md, motion-system.md)
 ├─ content/                    nguồn nội dung học (JSON)
 │  └─ scripts/  characters/  lessons/  questions/  words/  real-life/
 ├─ public/                     assets/, audio/, icons/ (build sinh thêm content/v{n}/ và manifest.json)

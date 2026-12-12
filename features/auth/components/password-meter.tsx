@@ -12,7 +12,7 @@ function Rule({ met, label }: { met: boolean; label: string }) {
   return (
     <li
       className={cn(
-        'flex items-center gap-2 text-xs',
+        'text-caption flex items-center gap-2',
         met ? 'text-brand-foreground' : 'text-muted-foreground',
       )}
     >
@@ -36,7 +36,7 @@ export function PasswordMeter({ password, minLength }: { password: string; minLe
   const checks = passwordChecks(password, minLength);
   return (
     <div className="flex flex-col gap-2">
-      <div className="flex items-center gap-1.5" role="status">
+      <div className="flex items-center gap-2" role="status">
         {[1, 2, 3].map((i) => (
           <span
             key={i}
@@ -48,7 +48,7 @@ export function PasswordMeter({ password, minLength }: { password: string; minLe
           />
         ))}
         <span
-          className={cn('ml-1.5 min-w-14 text-xs font-semibold whitespace-nowrap', TEXT[level])}
+          className={cn('text-caption ml-2 min-w-14 font-semibold whitespace-nowrap', TEXT[level])}
         >
           {copy.strength[level]}
         </span>

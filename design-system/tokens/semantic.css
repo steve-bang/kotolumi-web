@@ -40,6 +40,10 @@
 
   /* Behind dialogs and under floating elements (1.1.0). */
   --overlay-scrim: rgb(15 23 42 / 0.45);
+  --overlay-elevation-1: rgb(15 23 42 / 0.05);
+  --overlay-elevation-2: rgb(15 23 42 / 0.06);
+  --overlay-elevation-3: rgb(15 23 42 / 0.08);
+  --overlay-elevation-4: rgb(15 23 42 / 0.12);
   --overlay-shadow: rgb(15 23 42 / 0.14);
 
   --learning-progress-track: var(--slate-200);

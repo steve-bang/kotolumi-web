@@ -10,12 +10,12 @@ function SideItem({ item, active }: { item: NavItem; active: NavId }) {
     <NavLink
       item={item}
       active={on}
-      className="flex h-11 items-center gap-3 rounded-[10px] px-3 text-sm"
+      className="text-body-sm flex h-11 items-center gap-3 rounded-md px-3"
       activeClassName="bg-nav-active-bg font-semibold text-nav-active-text [&_svg]:text-nav-active-icon"
       idleClassName="font-medium text-nav-text hover:text-nav-hover-text"
     >
       <span
-        className={cn('h-5 w-[3px] rounded-sm', on ? 'bg-nav-active-icon' : 'bg-transparent')}
+        className={cn('h-5 w-[3px] rounded-full', on ? 'bg-nav-active-icon' : 'bg-transparent')}
       />
       <Icon name={item.icon} />
       <span>{item.long ?? item.label}</span>

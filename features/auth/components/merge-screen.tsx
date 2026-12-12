@@ -31,9 +31,9 @@ function Merged({ data, email }: { data: BackupData; email: string }) {
       <Badge>
         <Icon name="check" size={32} bold />
       </Badge>
-      <h1 className="m-0 text-center text-2xl font-semibold">{copy.done.title}</h1>
+      <h1 className="text-h1 m-0 text-center">{copy.done.title}</h1>
       {summary && (
-        <p className="text-muted-foreground m-0 text-center text-[15px] leading-relaxed">
+        <p className="text-muted-foreground text-body m-0 text-center">
           {copy.done.bodyBefore(summary.lessons, summary.points, summary.streak)}{' '}
           <strong className="text-foreground">{email}</strong>.
         </p>
@@ -94,10 +94,10 @@ function Chooser({
   return (
     <ModalPage>
       <header>
-        <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-muted-foreground mt-1.5 mb-0 text-sm leading-normal">{copy.body}</p>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm mt-2 mb-0">{copy.body}</p>
       </header>
-      <div className="grid grid-cols-2 gap-2.5">
+      <div className="grid grid-cols-2 gap-3">
         <StatCard title={copy.device} subtitle={copy.guest} rows={rowsOf(guestSummary)} />
         <StatCard title={copy.account} subtitle={email} rows={rowsOf(accountSummary)} highlight />
       </div>
@@ -121,7 +121,7 @@ function Chooser({
           description={copy.useDeviceHint}
         />
       </OptionGroup>
-      <Notice tone="warn" className="bg-transparent p-0 text-xs">
+      <Notice tone="warn" className="text-caption bg-transparent p-0">
         {copy.warn}
       </Notice>
       {failure && <Notice tone="danger">{failure}</Notice>}
@@ -152,7 +152,7 @@ export function MergeScreen() {
     return (
       <ModalPage>
         <Skeleton className="h-8 w-2/3" />
-        <Skeleton className="h-28 w-full rounded-2xl" />
+        <Skeleton className="h-28 w-full rounded-xl" />
       </ModalPage>
     );
   if (state.status === 'error')

@@ -47,8 +47,8 @@ export function LogoutDialog({ open, onClose, onForce, onSynced }: Props) {
       <span className="bg-warning-bg text-warning mx-auto flex size-[72px] items-center justify-center rounded-full">
         <Icon name="refresh" size={32} />
       </span>
-      <h2 className="m-0 text-center text-xl font-semibold">{copy.title(count)}</h2>
-      <p className="text-muted-foreground m-0 text-center text-sm leading-normal">
+      <h2 className="text-h4 m-0 text-center">{copy.title(count)}</h2>
+      <p className="text-muted-foreground text-body-sm m-0 text-center">
         {copy.body(count, !online)}
       </p>
       <Button size="lg" disabled={waiting} onClick={() => setWaiting(true)}>

@@ -1,5 +1,7 @@
 # Báo cáo hiện trạng: Typography, Spacing, Radius và Elevation
 
+> **Đã được thay thế** bởi [design-foundation.md](./design-foundation.md). Giữ lại làm hiện trạng trước khi áp dụng.
+
 Ngày khảo sát: 2026-12-12. Đây là ảnh chụp hiện trạng và đề xuất, **chưa phải quy chuẩn**. Số liệu đếm class Tailwind trong các file `.tsx` của `app/`, `components/`, `features/`, chưa đo trên app đang chạy.
 
 **Tóm tắt:** chưa có hệ token. Ngoài hai họ font, cỡ chữ, khoảng cách, bo góc và bóng đổ được viết thẳng trong từng component, nên có nhiều mức gần giống nhau.

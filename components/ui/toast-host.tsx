@@ -28,7 +28,7 @@ function ToastItem({ toast }: { toast: Toast }) {
         if (leaving && e.target === e.currentTarget) dismiss(toast.id);
       }}
       className={cn(
-        'flex items-center gap-2.5 rounded-[14px] border px-3.5 py-3 text-sm leading-snug shadow-[0_6px_18px_var(--overlay-shadow)]',
+        'text-body-sm shadow-3 flex items-center gap-3 rounded-lg border px-4 py-3',
         error
           ? 'bg-error-bg text-error border-error/30'
           : 'border-brand-subtle bg-card-selected-bg text-brand-foreground',

@@ -1,4 +1,6 @@
 'use client';
+import { CARD } from '@/components/ui/card';
+import { cn } from '@/lib/utils/cn';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useState } from 'react';
@@ -83,11 +85,11 @@ function DeleteContent({ session }: { session: Ready }) {
         <span className="bg-error-bg text-error mx-auto mt-2 flex size-[72px] items-center justify-center rounded-full">
           <Icon name="alert" size={32} />
         </span>
-        <h1 className="m-0 text-center text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-muted-foreground m-0 text-center text-sm">{copy.body}</p>
-        <div className="border-border bg-surface rounded-2xl border p-4 text-[13px] leading-relaxed">
+        <h1 className="text-h1 m-0 text-center">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm m-0 text-center">{copy.body}</p>
+        <div className={cn(CARD, 'text-body-sm')}>
           <p className="m-0 mb-2 font-semibold">{copy.listTitle}</p>
-          <ul className="m-0 flex list-none flex-col gap-1.5 p-0">
+          <ul className="m-0 flex list-none flex-col gap-2 p-0">
             <li>{copy.progress(summary?.lessons ?? 0, summary?.mastered ?? 0)}</li>
             <li>{copy.points}</li>
             <li>{copy.profile}</li>
@@ -118,7 +120,7 @@ function DeleteContent({ session }: { session: Ready }) {
         </Button>
         <Link
           href={ROUTES.account}
-          className="text-brand-foreground focus-visible:outline-focus flex h-12 items-center justify-center rounded-xl text-[15px] font-semibold focus-visible:outline-2"
+          className="text-brand-foreground focus-visible:outline-focus text-body flex h-12 items-center justify-center rounded-md font-semibold focus-visible:outline-2"
         >
           {copy.cancel}
         </Link>

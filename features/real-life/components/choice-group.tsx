@@ -28,7 +28,7 @@ export function ChoiceGroup({ label, options, picked, wrong, onPick, tall, textC
             onClick={() => onPick(o.code)}
             className={cn(
               PRESSABLE_CARD,
-              'focus-visible:outline-focus flex items-center justify-center rounded-[14px] border-2 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2',
+              'focus-visible:outline-focus flex items-center justify-center rounded-lg border-2 font-semibold focus-visible:outline-2 focus-visible:outline-offset-2',
               tall ? 'min-h-16' : 'min-h-14',
               checked && wrong === o.code
                 ? 'border-incorrect bg-error-bg'

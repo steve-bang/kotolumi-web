@@ -1,0 +1,136 @@
+/*
+ * Type scale (docs/design-foundation.md §2). A role carries size, line height and weight, so a
+ * screen writes `text-h1`, never a size. Sizes step up at 40rem (tablet) and 64rem (desktop).
+ */
+:root {
+  --type-display-size: 2rem;
+  --type-h1-size: 1.75rem;
+  --type-h2-size: 1.5rem;
+  --type-h3-size: 1.375rem;
+  --type-h4-size: 1.125rem;
+  --type-h5-size: 1.125rem;
+  --type-body-lg-size: 1.0625rem;
+
+  /* Japanese shown as the thing being learned: larger than the text scale, sized to its length. */
+  --type-glyph-hero-1: 96px;
+  --type-glyph-hero-2: 64px;
+  --type-glyph-hero-3: 48px;
+  --type-glyph-hero-4: 36px;
+  --type-glyph-hero-5: 26px;
+  --type-glyph-card-1: 112px;
+  --type-glyph-card-2: 72px;
+  --type-glyph-card-3: 52px;
+  --type-glyph-card-4: 38px;
+  --type-glyph-card-5: 28px;
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --type-display-size: 2.25rem;
+    --type-h1-size: 1.875rem;
+    --type-h2-size: 1.625rem;
+    --type-h4-size: 1.25rem;
+    --type-body-lg-size: 1.125rem;
+  }
+}
+
+@media (min-width: 48rem) {
+  :root {
+    --type-glyph-hero-1: 120px;
+    --type-glyph-hero-2: 80px;
+    --type-glyph-hero-3: 60px;
+    --type-glyph-hero-4: 44px;
+    --type-glyph-hero-5: 36px;
+    --type-glyph-card-1: 96px;
+    --type-glyph-card-2: 64px;
+    --type-glyph-card-3: 48px;
+    --type-glyph-card-4: 34px;
+  }
+}
+
+@media (min-width: 64rem) {
+  :root {
+    --type-display-size: 2.5rem;
+    --type-h1-size: 2rem;
+    --type-h2-size: 1.75rem;
+    --type-h3-size: 1.5rem;
+  }
+}
+
+/* The default Tailwind sizes are switched off. */
+@theme inline {
+  --text-*: initial;
+
+  --text-display: var(--type-display-size);
+  --text-display--line-height: 1.15;
+  --text-display--font-weight: 700;
+  --text-h1: var(--type-h1-size);
+  --text-h1--line-height: 1.2;
+  --text-h1--font-weight: 700;
+  --text-h2: var(--type-h2-size);
+  --text-h2--line-height: 1.25;
+  --text-h2--font-weight: 600;
+  --text-h3: var(--type-h3-size);
+  --text-h3--line-height: 1.3;
+  --text-h3--font-weight: 600;
+  --text-h4: var(--type-h4-size);
+  --text-h4--line-height: 1.35;
+  --text-h4--font-weight: 600;
+  --text-h5: var(--type-h5-size);
+  --text-h5--line-height: 1.4;
+  --text-h5--font-weight: 600;
+  --text-body-lg: var(--type-body-lg-size);
+  --text-body-lg--line-height: 1.6;
+  --text-body: 1rem;
+  --text-body--line-height: 1.6;
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.5;
+  --text-caption: 0.75rem;
+  --text-caption--line-height: 1.5;
+  --text-label: 0.875rem;
+  --text-label--line-height: 1.3;
+  --text-label--font-weight: 600;
+  --text-overline: 0.6875rem;
+  --text-overline--line-height: 1.4;
+  --text-overline--font-weight: 600;
+  --text-overline--letter-spacing: 0.025em;
+
+  --text-glyph-hero-1: var(--type-glyph-hero-1);
+  --text-glyph-hero-1--line-height: 1.15;
+  --text-glyph-hero-2: var(--type-glyph-hero-2);
+  --text-glyph-hero-2--line-height: 1.15;
+  --text-glyph-hero-3: var(--type-glyph-hero-3);
+  --text-glyph-hero-3--line-height: 1.15;
+  --text-glyph-hero-4: var(--type-glyph-hero-4);
+  --text-glyph-hero-4--line-height: 1.15;
+  --text-glyph-hero-5: var(--type-glyph-hero-5);
+  --text-glyph-hero-5--line-height: 1.15;
+  --text-glyph-card-1: var(--type-glyph-card-1);
+  --text-glyph-card-1--line-height: 1.15;
+  --text-glyph-card-2: var(--type-glyph-card-2);
+  --text-glyph-card-2--line-height: 1.15;
+  --text-glyph-card-3: var(--type-glyph-card-3);
+  --text-glyph-card-3--line-height: 1.15;
+  --text-glyph-card-4: var(--type-glyph-card-4);
+  --text-glyph-card-4--line-height: 1.15;
+  --text-glyph-card-5: var(--type-glyph-card-5);
+  --text-glyph-card-5--line-height: 1.15;
+  --text-glyph-tile-1: 3rem;
+  --text-glyph-tile-1--line-height: 1.15;
+  --text-glyph-tile-2: 1.875rem;
+  --text-glyph-tile-2--line-height: 1.15;
+  --text-glyph-tile-3: 1.5rem;
+  --text-glyph-tile-3--line-height: 1.15;
+  --text-glyph-tile-4: 1.25rem;
+  --text-glyph-tile-4--line-height: 1.15;
+  --text-glyph-tile-5: 1.125rem;
+  --text-glyph-tile-5--line-height: 1.15;
+  --text-glyph-chip: 1.75rem;
+  --text-glyph-chip--line-height: 1.15;
+  --text-glyph-focus: 6rem;
+  --text-glyph-focus--line-height: 1.15;
+  --text-glyph-sign: clamp(2.5rem, 14vw, 4rem);
+  --text-glyph-sign--line-height: 1.15;
+  --text-glyph-sign-sm: 2.75rem;
+  --text-glyph-sign-sm--line-height: 1.15;
+}

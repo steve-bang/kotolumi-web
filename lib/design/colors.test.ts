@@ -32,7 +32,7 @@ const COLOR_CLASS =
 
 /** Utilities that share a prefix with colour classes but are not colours. */
 const NOT_A_COLOR =
-  /^(transparent|current|inherit|none|left|center|right|xs|sm|base|lg|[2-9]?xl|dashed|solid|dotted|t|r|b|l|x|y|[trblxy]-\d+|\d+|offset-(\d+)?|box|collapse|wrap|nowrap|balance|pretty|top|bottom|contain|cover|clip|ellipsis)$/;
+  /^(display|h[1-5]|body(-lg|-sm)?|caption|label|overline|glyph-[a-z0-9-]+|transparent|current|inherit|none|left|center|right|xs|sm|base|lg|[2-9]?xl|dashed|solid|dotted|t|r|b|l|x|y|[trblxy]-\d+|\d+|offset-(\d+)?|box|collapse|wrap|nowrap|balance|pretty|top|bottom|contain|cover|clip|ellipsis)$/;
 
 function classStrings(source: string): string[] {
   return [...source.matchAll(/'[^'\n]*'|"[^"\n]*"|`[^`]*`/g)]

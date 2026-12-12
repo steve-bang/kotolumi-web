@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { NavLink } from './nav-link';
 import { NAV_ITEMS, SETTINGS_ITEM, type NavId, type NavItem } from './nav-items';
 
-const rail = 'flex size-14 flex-col items-center justify-center gap-[3px] rounded-xl text-[10px]';
+const rail = 'flex size-14 flex-col items-center justify-center gap-1 rounded-lg text-overline';
 
 function RailItem({ item, active }: { item: NavItem; active: NavId }) {
   return (
@@ -35,7 +35,7 @@ export function RailNav({ active }: { active: NavId }) {
         className="brand-logo h-10 w-10 object-contain"
         priority
       />
-      <ul className="m-0 flex flex-1 list-none flex-col items-center gap-1.5 p-0">
+      <ul className="m-0 flex flex-1 list-none flex-col items-center gap-2 p-0">
         {NAV_ITEMS.map((item) => (
           <li key={item.id}>
             <RailItem item={item} active={active} />

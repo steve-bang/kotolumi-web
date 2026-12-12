@@ -4,6 +4,11 @@
 @import './components.css';
 @import './themes.css';
 @import './motion.css';
+@import './typography.css';
+@import './spacing.css';
+@import './layout.css';
+@import './radius.css';
+@import './elevation.css';
 
 /*
  * Tailwind utilities (`bg-surface`, `text-muted-foreground`, ...). `inline` makes each utility read

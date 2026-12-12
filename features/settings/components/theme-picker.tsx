@@ -10,7 +10,7 @@ export function ThemePicker() {
   const choice = useThemeChoice();
   return (
     <section className="flex flex-col gap-3">
-      <h2 className="m-0 text-base font-semibold">{copy.title}</h2>
+      <h2 className="text-h5 m-0">{copy.title}</h2>
       <OptionGroup label={copy.title}>
         {THEME_CHOICES.map((c) => (
           <OptionCard

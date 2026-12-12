@@ -25,27 +25,27 @@ export function ReviewCard({ info, revealed, onReveal, className }: Props) {
         className,
       )}
     >
-      <div className="text-muted-foreground text-[13px]">
+      <div className="text-muted-foreground text-body-sm">
         {info.kind === 'word' ? vi.review.questionWord : vi.review.question}
       </div>
       <div
         lang="ja"
         className={cn(
-          'font-jp text-brand-foreground text-center leading-[1.15] [overflow-wrap:anywhere]',
+          'font-jp text-brand-foreground text-center [overflow-wrap:anywhere]',
           glyphSize(info.ch, 'card'),
         )}
       >
         {info.ch}
       </div>
-      <div className="bg-muted my-1.5 h-px w-4/5 md:w-full" />
+      <div className="bg-muted my-2 h-px w-4/5 md:w-full" />
       {revealed ? (
         <>
-          <div className="text-[32px] font-semibold md:text-[28px]">{info.romaji}</div>
+          <div className="text-h4">{info.romaji}</div>
           {info.kind === 'word' && info.hint && info.hint !== info.example && (
-            <div className="text-foreground text-lg font-semibold">{info.hint}</div>
+            <div className="text-foreground text-h5">{info.hint}</div>
           )}
           {info.example && (
-            <div lang="ja" className="font-jp text-muted-foreground text-base">
+            <div lang="ja" className="font-jp text-muted-foreground text-body">
               {info.example}
             </div>
           )}

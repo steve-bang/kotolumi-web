@@ -3,8 +3,8 @@ import { glyphSize } from './glyph-size';
 
 describe('glyphSize', () => {
   it('should keep one or two characters at full size', () => {
-    expect(glyphSize('か', 'tile')).toBe('text-5xl');
-    expect(glyphSize('きゃ', 'tile')).toBe('text-5xl');
+    expect(glyphSize('か', 'tile')).toBe('text-glyph-tile-1');
+    expect(glyphSize('きゃ', 'tile')).toBe('text-glyph-tile-1');
   });
 
   it('should shrink as a word gets longer so it never overflows', () => {

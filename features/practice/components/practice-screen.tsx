@@ -37,10 +37,10 @@ function PracticeLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
   const { state, retry } = usePracticeData(uid);
   if (state.status === 'loading') {
     return (
-      <main aria-busy="true" className="flex max-w-[720px] flex-col gap-3 p-4 md:p-8">
+      <main aria-busy="true" className="max-w-reading flex flex-col gap-3 p-4 sm:p-6 lg:p-8">
         <Skeleton className="h-7 w-1/3" />
-        <Skeleton className="h-32 w-full rounded-[20px]" />
-        <Skeleton className="h-48 w-full rounded-2xl" />
+        <Skeleton className="h-32 w-full rounded-xl" />
+        <Skeleton className="h-48 w-full rounded-xl" />
       </main>
     );
   }

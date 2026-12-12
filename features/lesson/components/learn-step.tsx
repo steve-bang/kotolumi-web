@@ -33,14 +33,14 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
   }, [autoPronounce, char]);
 
   const pill =
-    'inline-flex h-11 items-center rounded-full text-[13px] focus-visible:outline-2 focus-visible:outline-focus md:border md:px-4';
+    'inline-flex h-11 items-center rounded-full text-body-sm focus-visible:outline-2 focus-visible:outline-focus md:border md:px-4';
 
   return (
-    <div className="animate-step-in flex flex-col gap-3.5 md:gap-5">
-      <h1 className="m-0 text-xl font-semibold md:text-2xl">{step.title}</h1>
+    <div className="animate-step-in flex flex-col gap-4 md:gap-5">
+      <h1 className="text-h3 m-0">{step.title}</h1>
 
       {step.note && (
-        <p className="bg-card-selected-bg text-brand-foreground m-0 rounded-2xl px-4 py-3 text-[14px] leading-relaxed">
+        <p className="bg-card-selected-bg text-brand-foreground text-body-sm m-0 rounded-xl px-4 py-3">
           <strong>{vi.lesson.noteLabel}: </strong>
           {step.note}
         </p>
@@ -49,7 +49,7 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
       <div
         role="group"
         aria-label={word ? vi.lesson.pickWord : vi.lesson.pickChar}
-        className="flex gap-1.5 md:gap-2"
+        className="flex gap-2 md:gap-2"
       >
         {step.chars.map((c, i) => (
           <button
@@ -61,8 +61,8 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
             onClick={() => onSelect(i)}
             className={cn(
               PRESSABLE_CARD,
-              'font-jp text-brand-foreground focus-visible:outline-focus h-[60px] min-w-11 flex-1 rounded-[14px] border-2 focus-visible:outline-2 focus-visible:outline-offset-2',
-              word ? 'text-base font-semibold' : 'text-[28px]',
+              'font-jp text-brand-foreground focus-visible:outline-focus h-[60px] min-w-11 flex-1 rounded-lg border-2 focus-visible:outline-2 focus-visible:outline-offset-2',
+              word ? 'text-body font-semibold' : 'text-glyph-chip',
               i === cursor ? 'border-border-brand bg-brand-subtle' : 'border-border bg-surface',
             )}
           >
@@ -71,45 +71,38 @@ export function LearnStep({ step, itemKind = 'kana', cursor, furthest, onSelect 
         ))}
       </div>
 
-      <section className="border-border bg-surface flex flex-col items-center gap-2 rounded-3xl border px-4 py-6 md:py-8">
+      <section className="border-border bg-surface flex flex-col items-center gap-2 rounded-xl border px-4 py-6 md:py-8">
         <div
           key={char.code}
           lang="ja"
           className={cn(
-            'animate-step-in font-jp text-brand-foreground text-center leading-[1.1] [overflow-wrap:anywhere]',
+            'animate-step-in font-jp text-brand-foreground text-center [overflow-wrap:anywhere]',
             glyphSize(char.ch, 'hero'),
           )}
         >
           {char.ch}
         </div>
-        <div className="min-h-[33px] text-[22px] font-semibold">
-          {showRomaji ? char.romaji : ''}
-        </div>
+        <div className="text-h4 min-h-[33px]">{showRomaji ? char.romaji : ''}</div>
         <p
           className={cn(
-            'm-0 max-w-[280px] text-center leading-[1.55] md:max-w-[420px]',
-            word ? 'text-foreground text-lg font-semibold' : 'text-muted-foreground text-sm',
+            'md:max-w-form m-0 max-w-[280px] text-center',
+            word ? 'text-foreground text-h5' : 'text-muted-foreground text-body-sm',
           )}
         >
           {char.hint}
         </p>
         {word && char.example && (
-          <p className="text-muted-foreground m-0 max-w-[320px] text-center text-sm leading-[1.55] md:max-w-[460px]">
+          <p className="text-muted-foreground text-body-sm md:max-w-form m-0 max-w-[320px] text-center">
             <span className="sr-only">{vi.lesson.exampleLabel}: </span>
             <span lang="ja" className="font-jp">
               {char.example}
             </span>
           </p>
         )}
-        <AudioButton
-          text={char.ch}
-          audio={char.audio}
-          label={vi.lesson.listen}
-          className="mt-1.5"
-        />
+        <AudioButton text={char.ch} audio={char.audio} label={vi.lesson.listen} className="mt-2" />
       </section>
 
-      <div className="text-muted-foreground flex items-center justify-between gap-2 text-[13px]">
+      <div className="text-muted-foreground text-body-sm flex items-center justify-between gap-2">
         <div className="flex flex-wrap gap-2">
           <button
             type="button"

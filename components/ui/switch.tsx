@@ -28,7 +28,7 @@ export function Switch({ checked, onChange, label, disabled = false }: Props) {
       >
         <span
           className={cn(
-            'bg-button-primary-text size-6 rounded-full shadow-[0_1px_3px_var(--overlay-shadow)] transition-[translate] duration-(--motion-normal)',
+            'bg-button-primary-text shadow-1 size-6 rounded-full transition-[translate] duration-(--motion-normal)',
             checked && 'translate-x-[22px]',
           )}
         />

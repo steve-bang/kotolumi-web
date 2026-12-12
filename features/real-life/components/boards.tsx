@@ -22,14 +22,11 @@ export function SignBoard({ board, word }: { board: Sign['board']; word: RealLif
       role="img"
       aria-label={copy.sign.boardAria(word.ch, copy.sign.tones[board.tone])}
       className={cn(
-        'text-sign-text flex items-center justify-center gap-[18px] rounded-2xl px-5 py-[22px] shadow-[inset_0_0_0_4px_var(--sign-frame)]',
+        'text-sign-text flex items-center justify-center gap-4 rounded-xl px-5 py-6 shadow-[inset_0_0_0_4px_var(--sign-frame)]',
         BOARD_TONE[board.tone],
       )}
     >
-      <span
-        lang="ja"
-        className="font-jp text-[clamp(40px,14vw,64px)] leading-none font-bold tracking-[0.04em]"
-      >
+      <span lang="ja" className="font-jp text-glyph-sign font-bold tracking-[0.04em]">
         {word.ch}
       </span>
       {board.arrow && <Icon name="arrowRight" size={48} bold />}
@@ -51,11 +48,11 @@ export function MenuBoard({
     <div
       role="img"
       aria-label={copy.menu.boardAria}
-      className="border-sign-rule-menu bg-sign-paper-menu text-sign-ink rounded-2xl border px-[18px] py-3"
+      className="border-sign-rule-menu bg-sign-paper-menu text-sign-ink rounded-xl border px-4 py-3"
     >
       <div
         lang="ja"
-        className="font-jp text-sign-title pb-1.5 text-center text-xs tracking-[0.2em]"
+        className="font-jp text-sign-title text-caption pb-2 text-center tracking-[0.2em]"
       >
         {title}
       </div>
@@ -67,10 +64,10 @@ export function MenuBoard({
             i > 0 && 'border-sign-rule border-t border-dashed',
           )}
         >
-          <span lang="ja" className="font-jp text-[22px] font-semibold">
+          <span lang="ja" className="font-jp text-h3">
             {words.get(row.word)?.ch}
           </span>
-          <span className="text-sign-ink-muted text-sm">
+          <span className="text-sign-ink-muted text-body-sm">
             {row.price === 0 ? copy.menu.free : copy.menu.price(row.price)}
           </span>
         </div>
@@ -92,17 +89,17 @@ export function StationSign({ word }: { word: RealLifeWord }) {
     <div
       role="img"
       aria-label={copy.station.signAria(word.meaning)}
-      className="border-sign-rule bg-sign-paper text-sign-ink overflow-hidden rounded-xl border text-center"
+      className="border-sign-rule bg-sign-paper text-sign-ink overflow-hidden rounded-lg border text-center"
     >
       <div className="h-2.5" style={{ background: ACCENT[word.accent ?? 'blue'] }} />
-      <div className="px-2 pt-3.5 pb-3">
-        <div lang="ja" className="font-jp text-sign-ink-muted text-sm tracking-[0.2em]">
+      <div className="px-2 pt-3 pb-3">
+        <div lang="ja" className="font-jp text-sign-ink-muted text-body-sm tracking-[0.2em]">
           {word.reading}
         </div>
-        <div lang="ja" className="font-jp text-[44px] leading-[1.15] font-bold">
+        <div lang="ja" className="font-jp text-glyph-sign-sm font-bold">
           {word.ch}
         </div>
-        <div className="text-sign-ink-muted mt-0.5 text-[13px]">{word.meaning}</div>
+        <div className="text-sign-ink-muted text-body-sm mt-0.5">{word.meaning}</div>
       </div>
     </div>
   );

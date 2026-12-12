@@ -1,4 +1,6 @@
 'use client';
+import { CARD } from '@/components/ui/card';
+import { cn } from '@/lib/utils/cn';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useState } from 'react';
@@ -80,48 +82,45 @@ export function AccountScreen() {
     <Button
       variant="secondary"
       onClick={() => (sync.pending > 0 ? setAsking(true) : void signOut())}
-      className="h-11 px-4 text-sm"
+      className="text-body-sm h-11 px-4"
     >
       {copy.logout}
     </Button>
   );
 
   return (
-    <main className="mx-auto flex max-w-[960px] flex-col gap-4 px-4 pt-3 pb-8 md:px-8 md:pt-8">
+    <main className="max-w-dashboard mx-auto flex flex-col gap-4 px-4 pt-3 pb-8 sm:gap-5 sm:px-6 sm:pt-6 lg:gap-6 lg:px-8 lg:pt-8">
       <header className="flex items-center gap-1">
         <Link
           href={ROUTES.settings}
           aria-label={vi.common.back}
-          className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2 md:hidden"
+          className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-md focus-visible:outline-2 md:hidden"
         >
           <Icon name="back" />
         </Link>
-        <h1 className="m-0 text-xl font-semibold md:text-[30px] md:leading-tight">{copy.title}</h1>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
       </header>
 
       {failure && <Notice tone="danger">{failure}</Notice>}
 
-      <section
-        aria-label={copy.title}
-        className="border-border bg-surface flex items-center gap-3.5 rounded-[20px] border p-4 md:p-5"
-      >
+      <section aria-label={copy.title} className={cn(CARD, 'flex items-center gap-4')}>
         <span
           aria-hidden="true"
-          className="bg-brand-subtle text-brand-foreground flex size-14 flex-none items-center justify-center rounded-full text-2xl font-semibold"
+          className="bg-brand-subtle text-brand-foreground text-h3 flex size-14 flex-none items-center justify-center rounded-full"
         >
           {initialOf(name, account.email)}
         </span>
         <div className="min-w-0 flex-1">
-          <div className="truncate text-lg font-semibold">{name || copy.guestName}</div>
-          <div className="text-muted-foreground truncate text-[13px]">{account.email}</div>
+          <div className="text-h5 truncate">{name || copy.guestName}</div>
+          <div className="text-muted-foreground text-body-sm truncate">{account.email}</div>
           {account.emailVerified ? (
-            <span className="bg-brand-subtle text-brand-foreground mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
+            <span className="bg-brand-subtle text-brand-foreground text-overline mt-2 inline-block rounded-full px-2.5 py-0.5">
               {copy.verified}
             </span>
           ) : (
             <Link
               href={ROUTES.verify}
-              className="bg-warning-bg text-warning mt-1.5 inline-block rounded-full px-2.5 py-0.5 text-[11px] font-semibold"
+              className="bg-warning-bg text-warning text-overline mt-2 inline-block rounded-full px-2.5 py-0.5"
             >
               {copy.unverified}
             </Link>

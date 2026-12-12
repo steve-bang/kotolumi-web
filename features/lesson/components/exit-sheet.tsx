@@ -33,18 +33,18 @@ export function ExitSheet({ open, resumeStep, onKeepLearning, onLeave }: Props) 
         closing ? 'animate-fade-out backdrop:animate-fade-out' : 'backdrop:animate-fade-in',
       )}
     >
-      <div className="bg-surface animate-sheet-in mx-auto flex w-full max-w-[560px] flex-col gap-3 rounded-t-3xl px-5 pt-6 pb-7">
+      <div className="bg-surface animate-sheet-in max-w-reading mx-auto flex w-full flex-col gap-3 rounded-t-2xl px-5 pt-6 pb-8">
         <div className="bg-border-strong h-1 w-11 self-center rounded-full" aria-hidden="true" />
-        <h2 id="exit-title" className="mt-1 mb-0 text-xl font-semibold">
+        <h2 id="exit-title" className="text-h4 mt-1 mb-0">
           {vi.lesson.exitTitle}
         </h2>
-        <p className="text-muted-foreground m-0 text-sm leading-relaxed">
+        <p className="text-muted-foreground text-body-sm m-0">
           {vi.lesson.exitBody(resumeStep.n, resumeStep.label)}
         </p>
         <Button size="lg" onClick={onKeepLearning}>
           {vi.lesson.keepLearning}
         </Button>
-        <Button size="lg" variant="secondary" onClick={onLeave} className="text-[15px]">
+        <Button size="lg" variant="secondary" onClick={onLeave} className="text-body">
           {vi.lesson.leave}
         </Button>
       </div>

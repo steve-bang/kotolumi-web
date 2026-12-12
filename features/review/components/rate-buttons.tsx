@@ -20,10 +20,10 @@ interface Props {
 export function RateButtons({ item, intervalsDays, onRate }: Props) {
   return (
     <div>
-      <div className="text-muted-foreground mb-2.5 text-center text-[13px]">
+      <div className="text-muted-foreground text-body-sm mb-3 text-center">
         {vi.review.ratePrompt}
       </div>
-      <div className="grid grid-cols-4 gap-2 md:gap-2.5">
+      <div className="grid grid-cols-4 gap-2 md:gap-3">
         {GRADES.map((g) => {
           const days = intervalDaysAfter(item, g, intervalsDays);
           return (
@@ -32,12 +32,12 @@ export function RateButtons({ item, intervalsDays, onRate }: Props) {
               type="button"
               onClick={() => onRate(g)}
               className={cn(
-                'text-foreground focus-visible:outline-focus flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-[14px] border-[1.5px] p-1 focus-visible:outline-2 focus-visible:outline-offset-2',
+                'text-foreground focus-visible:outline-focus flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-lg border-[1.5px] p-1 focus-visible:outline-2 focus-visible:outline-offset-2',
                 STYLE[g],
               )}
             >
-              <span className="text-[15px] font-semibold md:text-sm">{vi.review.grade[g]}</span>
-              <span className="text-muted-foreground text-[11px] md:text-xs">
+              <span className="text-label">{vi.review.grade[g]}</span>
+              <span className="text-muted-foreground text-caption">
                 {days === 0 ? vi.review.today : vi.review.days(days)}
               </span>
             </button>

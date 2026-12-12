@@ -15,7 +15,7 @@ export function SyncErrorBanner() {
     <div className="pointer-events-none fixed inset-x-0 top-0 z-50 flex justify-center p-3">
       <div
         role="alert"
-        className="bg-error-bg text-error border-error/30 pointer-events-auto flex w-full max-w-[560px] items-center gap-2.5 rounded-[14px] border py-2 pr-3 pl-3.5 text-sm leading-snug shadow-[0_6px_18px_var(--overlay-shadow)]"
+        className="bg-error-bg text-error border-error/30 text-body-sm max-w-reading shadow-3 pointer-events-auto flex w-full items-center gap-3 rounded-lg border py-2 pr-3 pl-4"
       >
         <Icon name="alert" />
         <span className="flex-1">{vi.syncFailed.message}</span>

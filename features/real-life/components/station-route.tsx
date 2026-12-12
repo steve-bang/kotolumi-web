@@ -36,7 +36,7 @@ export function StationRoute({ from, target }: { from?: RealLifeWord; target: Re
     <div
       role="img"
       aria-label={copy.routeAria}
-      className="text-muted-foreground flex items-center gap-1.5 text-[13px]"
+      className="text-muted-foreground text-body-sm flex items-center gap-2"
     >
       {from && (
         <>

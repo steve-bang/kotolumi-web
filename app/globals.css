@@ -14,6 +14,12 @@ body {
   font-family: var(--font-sans);
 }
 
+@layer base {
+  [lang='ja'] {
+    font-family: var(--font-jp);
+  }
+}
+
 ::selection {
   background: var(--selection-bg);
   color: var(--selection-text);

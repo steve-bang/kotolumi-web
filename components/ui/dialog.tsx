@@ -33,7 +33,7 @@ export function Dialog({ open, onClose, label, children }: Props) {
         if (e.target === ref.current) onClose();
       }}
       className={cn(
-        'bg-background text-foreground backdrop:bg-scrim m-0 mt-auto w-full max-w-none rounded-t-[28px] p-0 md:m-auto md:w-[440px] md:rounded-[24px]',
+        'bg-background text-foreground shadow-4 backdrop:bg-scrim md:w-form m-0 mt-auto w-full max-w-none rounded-t-2xl p-0 md:m-auto md:rounded-2xl',
         closing
           ? 'animate-fade-out backdrop:animate-fade-out'
           : 'animate-sheet-in md:animate-scale-in backdrop:animate-fade-in',

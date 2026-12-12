@@ -38,11 +38,11 @@ export function SituationScreen({ group, situation }: { group: string; situation
 function Loading() {
   return (
     <FocusPage>
-      <div aria-busy="true" className="flex flex-col gap-3.5 pt-2">
+      <div aria-busy="true" className="flex flex-col gap-4 pt-2">
         <Skeleton className="h-8 w-1/2" />
         <Skeleton className="h-6 w-4/5" />
-        <Skeleton className="h-28 w-full rounded-2xl" />
-        <Skeleton className="h-16 w-full rounded-2xl" />
+        <Skeleton className="h-28 w-full rounded-xl" />
+        <Skeleton className="h-16 w-full rounded-xl" />
       </div>
     </FocusPage>
   );
@@ -52,7 +52,7 @@ function Missing() {
   return (
     <FocusPage>
       <div className="flex-1" />
-      <p role="alert" className="m-0 text-center text-lg font-semibold">
+      <p role="alert" className="text-h5 m-0 text-center">
         {copy.situation.notFound}
       </p>
       <ButtonLink size="lg" href={ROUTES.realLife}>

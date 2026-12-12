@@ -29,9 +29,9 @@ export function ReviewStatCards({ stats }: { stats: ReviewStats }) {
   return (
     <div className="grid grid-cols-[repeat(auto-fit,minmax(150px,1fr))] gap-4">
       {cards.map((c) => (
-        <div key={c.l} className={cn('border-border rounded-2xl border px-[18px] py-4', c.bg)}>
-          <div className="text-[28px] leading-[1.1] font-semibold">{c.n}</div>
-          <div className="text-muted-foreground mt-1 text-[13px]">{c.l}</div>
+        <div key={c.l} className={cn('border-border rounded-xl border px-4 py-4', c.bg)}>
+          <div className="text-h2">{c.n}</div>
+          <div className="text-muted-foreground text-body-sm mt-1">{c.l}</div>
         </div>
       ))}
     </div>
@@ -57,7 +57,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
   return (
     <section
       aria-label={copy.queueAria}
-      className="border-border bg-surface min-w-0 flex-1 basis-[360px] rounded-[20px] border px-6 py-5"
+      className="border-border bg-surface min-w-0 flex-1 basis-[360px] rounded-xl border px-6 py-5"
     >
       <div role="group" className="mb-2 flex flex-wrap gap-2">
         {chips.map(({ f, label }) => (
@@ -67,7 +67,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
             aria-pressed={filter === f}
             onClick={() => setFilter(f)}
             className={cn(
-              'focus-visible:outline-focus inline-flex h-9 items-center rounded-full px-3.5 text-[13px] focus-visible:outline-2',
+              'focus-visible:outline-focus text-body-sm inline-flex h-9 items-center rounded-full px-4 focus-visible:outline-2',
               filter === f
                 ? 'bg-brand-subtle text-brand-foreground font-semibold'
                 : 'border-border text-muted-foreground border',
@@ -82,22 +82,22 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
           const info = chars[item.code];
           if (!info) return null;
           return (
-            <li key={item.code} className="border-border flex items-center gap-3.5 border-t py-3">
+            <li key={item.code} className="border-border flex items-center gap-4 border-t py-3">
               <div
                 lang="ja"
-                className="bg-background font-jp flex size-11 flex-none items-center justify-center rounded-xl text-[22px]"
+                className="bg-background font-jp text-h3 flex size-11 flex-none items-center justify-center rounded-lg"
               >
                 {info.ch}
               </div>
               <div className="min-w-0 flex-1">
-                <div className="text-sm font-medium">
+                <div className="text-body-sm font-medium">
                   {copy.itemName(info.ch, info.romaji, info.kind === 'word')}
                 </div>
-                <div className="text-muted-foreground text-xs">{info.group}</div>
+                <div className="text-muted-foreground text-caption">{info.group}</div>
               </div>
               <span
                 className={cn(
-                  'rounded-full px-2.5 py-[3px] text-xs font-semibold whitespace-nowrap',
+                  'text-caption rounded-full px-2.5 py-1 font-semibold whitespace-nowrap',
                   TAG_STYLE[tag],
                 )}
               >
@@ -107,7 +107,7 @@ export function ReviewQueue({ queue, chars }: QueueProps) {
           );
         })}
       </ul>
-      <div className="text-muted-foreground border-border border-t pt-3 text-xs">
+      <div className="text-muted-foreground border-border text-caption border-t pt-3">
         {copy.showing(Math.min(PAGE, shown.length), shown.length)}
       </div>
     </section>

@@ -64,22 +64,17 @@ export function LessonRow({ lesson }: { lesson: LessonView }) {
         <Icon name={p.icon} size={16} />
       </span>
       <span className="min-w-0 flex-1">
-        <span lang="ja" className="font-jp block text-[15px] font-semibold text-balance">
+        <span lang="ja" className="font-jp text-body block font-semibold text-balance">
           {lesson.entry.title}
         </span>
-        <span className="text-muted-foreground block text-[11px]">{p.meta}</span>
+        <span className="text-muted-foreground text-caption block">{p.meta}</span>
       </span>
-      <span
-        className={cn(
-          'rounded-full px-2 py-[3px] text-[11px] font-semibold whitespace-nowrap',
-          p.badgeClass,
-        )}
-      >
+      <span className={cn('text-overline rounded-full px-2 py-1 whitespace-nowrap', p.badgeClass)}>
         {p.badge}
       </span>
     </>
   );
-  const cls = 'border-border flex min-h-11 items-center gap-3 border-t px-3.5 py-3';
+  const cls = 'border-border flex min-h-11 items-center gap-3 border-t px-4 py-3';
   return open ? (
     <Link
       href={ROUTES.lesson(lesson.entry.code)}

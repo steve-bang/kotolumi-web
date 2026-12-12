@@ -36,10 +36,10 @@ export function HubScreen() {
 
 function Page({ children }: { children: React.ReactNode }) {
   return (
-    <main className="mx-auto flex w-full max-w-[640px] flex-col gap-3.5 px-4 pt-3 pb-4 md:px-6 md:pt-10">
+    <main className="max-w-reading mx-auto flex w-full flex-col gap-4 px-4 pt-3 pb-4 sm:px-6 md:pt-10">
       <header>
-        <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-muted-foreground mt-1.5 mb-0 text-sm leading-relaxed">{copy.body}</p>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm mt-2 mb-0">{copy.body}</p>
       </header>
       {children}
     </main>
@@ -51,7 +51,7 @@ function HubSkeleton() {
     <Page>
       <div aria-busy="true" className="flex flex-col gap-3">
         {[0, 1, 2].map((i) => (
-          <Skeleton key={i} className="h-[86px] w-full rounded-[18px]" />
+          <Skeleton key={i} className="h-[86px] w-full rounded-xl" />
         ))}
       </div>
     </Page>
@@ -80,7 +80,7 @@ function HubContent({ uid }: { uid: string }) {
       </ul>
       <section
         aria-label={copy.metAria}
-        className="bg-card-selected-bg rounded-[18px] px-4 py-3.5 text-sm leading-relaxed"
+        className="bg-card-selected-bg text-body-sm rounded-xl px-4 py-3"
       >
         {hub.wordsMet > 0 ? (
           <>
@@ -102,15 +102,15 @@ function GroupCard({ group }: { group: HubGroup }) {
         lang="ja"
         aria-hidden="true"
         className={cn(
-          'font-jp text-brand-foreground flex size-14 flex-none items-center justify-center rounded-2xl text-[26px] font-bold',
+          'font-jp text-brand-foreground text-h3 flex size-14 flex-none items-center justify-center rounded-xl font-bold',
           TILE[group.tone],
         )}
       >
         {group.glyph}
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-base font-semibold">{group.title}</span>
-        <span className="text-muted-foreground mt-0.5 block text-[13px]">{group.blurb}</span>
+        <span className="text-body block font-semibold">{group.title}</span>
+        <span className="text-muted-foreground text-body-sm mt-0.5 block">{group.blurb}</span>
         <span className="bg-progress-track mt-2 block h-1.5 overflow-hidden rounded-full">
           <span
             className="bg-progress block h-full"
@@ -118,7 +118,7 @@ function GroupCard({ group }: { group: HubGroup }) {
           />
         </span>
       </span>
-      <span className="text-muted-foreground flex-none text-right text-xs whitespace-nowrap">
+      <span className="text-muted-foreground text-caption flex-none text-right whitespace-nowrap">
         {lockedUntil !== null
           ? copy.lockedUntil(lockedUntil)
           : copy.progress(group.done, group.total)}
@@ -126,7 +126,7 @@ function GroupCard({ group }: { group: HubGroup }) {
       {lockedUntil !== null && <Icon name="lock" size={16} className="text-muted-foreground" />}
     </>
   );
-  const card = 'border-border flex items-center gap-3.5 rounded-[18px] border bg-surface p-3.5';
+  const card = 'border-border flex items-center gap-4 rounded-xl border bg-surface p-4';
   if (lockedUntil !== null) {
     return (
       <div

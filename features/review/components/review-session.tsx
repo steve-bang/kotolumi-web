@@ -103,7 +103,7 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
   if (!item || !info) return null;
 
   return (
-    <div className="bg-background md:border-border md:bg-surface fixed inset-0 z-20 flex flex-col md:static md:z-auto md:gap-[18px] md:rounded-3xl md:border md:p-6">
+    <div className="bg-background md:border-border md:bg-surface fixed inset-0 z-20 flex flex-col md:static md:z-auto md:gap-4 md:rounded-xl md:border md:p-6">
       <h1 className="sr-only md:hidden">{vi.review.sessionTitle}</h1>
       <header className="flex items-center gap-2 py-2 pr-4 pl-2 md:p-0">
         <Link
@@ -118,18 +118,18 @@ export function ReviewSession({ uid, timeZone, items, chars, onFinish }: Props) 
           label={vi.review.progressAria}
           className="bg-muted md:bg-card-selected-bg flex-1"
         />
-        <span className="text-muted-foreground min-w-9 text-right text-[13px]">
+        <span className="text-muted-foreground text-body-sm min-w-9 text-right">
           {state.done} / {state.total}
         </span>
       </header>
 
-      <div className="flex flex-1 flex-col gap-4 px-4 pt-2 pb-4 md:gap-[18px] md:p-0">
+      <div className="flex flex-1 flex-col gap-4 px-4 pt-2 pb-4 md:gap-4 md:p-0">
         <ReviewCard
           key={`${state.done}-${info.ch}`}
           onReveal={() => dispatch({ type: 'reveal' })}
           info={info}
           revealed={state.revealed}
-          className="border-border md:bg-background bg-surface flex-1 rounded-3xl border px-4 py-6 md:flex-none md:rounded-[20px] md:border-0 md:px-5 md:py-7"
+          className="border-border md:bg-background bg-surface flex-1 rounded-xl border px-4 py-6 md:flex-none md:rounded-xl md:border-0 md:px-5 md:py-8"
         />
         {state.revealed ? (
           <RateButtons item={item} intervalsDays={intervals} onRate={rate} />

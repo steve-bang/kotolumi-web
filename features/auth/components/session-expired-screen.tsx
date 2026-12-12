@@ -29,12 +29,12 @@ export function SessionExpiredScreen() {
         aria-modal="true"
         aria-labelledby="expired-title"
         aria-describedby="expired-body"
-        className="bg-background flex w-full flex-col gap-3 rounded-t-[28px] p-5 pb-6 md:max-w-[440px] md:rounded-[24px] md:p-6"
+        className="bg-background md:max-w-form flex w-full flex-col gap-3 rounded-t-2xl p-5 pb-6 md:rounded-2xl md:p-6"
       >
-        <h1 id="expired-title" className="m-0 text-xl font-semibold">
+        <h1 id="expired-title" className="text-h4 m-0">
           {copy.title}
         </h1>
-        <p id="expired-body" className="text-muted-foreground m-0 text-sm leading-normal">
+        <p id="expired-body" className="text-muted-foreground text-body-sm m-0">
           {copy.body}
         </p>
         <Button size="lg" disabled={busy} onClick={() => void leave(ROUTES.login)}>

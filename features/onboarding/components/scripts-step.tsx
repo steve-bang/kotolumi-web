@@ -25,12 +25,12 @@ export function ScriptsStep() {
         </ButtonLink>
       }
     >
-      <ol className="m-0 flex list-none flex-col gap-2.5 p-0">
+      <ol className="m-0 flex list-none flex-col gap-3 p-0">
         {SCRIPTS.map((s) => (
           <li
             key={s.name}
             className={cn(
-              'bg-surface flex items-center gap-3.5 rounded-[18px] p-3.5',
+              'bg-surface flex items-center gap-4 rounded-xl p-4',
               s.current ? 'border-border-brand border-2' : 'border-border border',
             )}
           >
@@ -38,7 +38,7 @@ export function ScriptsStep() {
               lang="ja"
               aria-hidden="true"
               className={cn(
-                'font-jp flex size-16 flex-none items-center justify-center rounded-[18px] text-4xl font-medium',
+                'font-jp text-glyph-tile-2 flex size-16 flex-none items-center justify-center rounded-xl font-medium',
                 s.tile,
               )}
             >
@@ -46,10 +46,10 @@ export function ScriptsStep() {
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-base font-semibold">{s.name}</span>
+                <span className="text-body font-semibold">{s.name}</span>
                 <span
                   className={cn(
-                    'rounded-full px-2 py-0.5 text-[11px] font-semibold',
+                    'text-overline rounded-full px-2 py-0.5',
                     s.current
                       ? 'bg-achievement-bg text-achievement-text'
                       : 'text-muted-foreground bg-subtle',
@@ -58,14 +58,12 @@ export function ScriptsStep() {
                   {s.tag}
                 </span>
               </div>
-              <div className="text-muted-foreground mt-[3px] text-[13px] leading-normal">
-                {s.desc}
-              </div>
+              <div className="text-muted-foreground text-body-sm mt-1">{s.desc}</div>
             </div>
           </li>
         ))}
       </ol>
-      <p className="bg-card-selected-bg m-0 rounded-[14px] px-3.5 py-3 text-sm leading-normal">
+      <p className="bg-card-selected-bg text-body-sm m-0 rounded-lg px-4 py-3">
         {copy.calloutPre}
         <strong>{copy.hiragana.name}</strong>
         {copy.calloutPost}

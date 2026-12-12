@@ -27,7 +27,7 @@ export function AudioButton({ text, audio, label, className, iconOnly = false }:
       aria-label={iconOnly ? label : undefined}
       className={cn(
         'border-border-brand text-brand-foreground focus-visible:outline-focus bg-surface inline-flex items-center rounded-full border-[1.5px] focus-visible:outline-2 focus-visible:outline-offset-2',
-        iconOnly ? 'size-12 justify-center' : 'h-12 gap-2 px-6 text-sm font-semibold',
+        iconOnly ? 'size-12 justify-center' : 'text-label h-12 gap-2 px-6',
         className,
       )}
     >

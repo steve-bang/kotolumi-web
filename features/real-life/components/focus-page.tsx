@@ -6,10 +6,8 @@ import { ROUTES } from '@/lib/routes';
 /** Full-screen page for one situation, like a lesson: no tab bar, one column. */
 export function FocusPage({ children }: { children: React.ReactNode }) {
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-[560px] flex-col">
-      <main className="flex flex-1 flex-col gap-3.5 px-4 pt-3 pb-4 md:px-6 md:pt-10">
-        {children}
-      </main>
+    <div className="max-w-reading mx-auto flex min-h-dvh w-full flex-col">
+      <main className="flex flex-1 flex-col gap-4 px-4 pt-3 pb-4 sm:px-6 md:pt-10">{children}</main>
     </div>
   );
 }
@@ -20,13 +18,13 @@ export function SituationHeader({ title, subtitle }: { title: string; subtitle: 
       <Link
         href={ROUTES.realLife}
         aria-label={vi.common.back}
-        className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+        className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-md focus-visible:outline-2"
       >
         <Icon name="back" />
       </Link>
       <div>
-        <h1 className="m-0 text-xl font-semibold">{title}</h1>
-        <div className="text-muted-foreground mt-0.5 text-xs">{subtitle}</div>
+        <h1 className="text-h4 m-0">{title}</h1>
+        <div className="text-muted-foreground text-caption mt-0.5">{subtitle}</div>
       </div>
     </header>
   );
@@ -36,17 +34,15 @@ export function SituationHeader({ title, subtitle }: { title: string; subtitle: 
 export function Prompt({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <>
-      <div className="text-brand-foreground text-[11px] font-semibold tracking-[0.08em]">
-        {label}
-      </div>
-      <h2 className="m-0 text-lg leading-[1.4] font-semibold">{children}</h2>
+      <div className="text-brand-foreground text-overline">{label}</div>
+      <h2 className="text-h5 m-0">{children}</h2>
     </>
   );
 }
 
 export function Tip({ label, children }: { label: string; children: React.ReactNode }) {
   return (
-    <div className="bg-achievement-bg text-achievement-text rounded-[14px] px-3.5 py-3 text-[13px] leading-normal">
+    <div className="bg-achievement-bg text-achievement-text text-body-sm rounded-lg px-4 py-3">
       <strong>{label}</strong> {children}
     </div>
   );

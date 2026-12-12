@@ -25,10 +25,13 @@ function JourneyLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
   const { state, retry } = useJourneyData(uid);
   if (state.status === 'loading') {
     return (
-      <main aria-busy="true" className="flex max-w-[1100px] flex-col gap-4 p-4 md:p-8">
+      <main
+        aria-busy="true"
+        className="max-w-dashboard flex flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8"
+      >
         <Skeleton className="h-8 w-1/2" />
-        <Skeleton className="h-20 w-full rounded-2xl" />
-        <Skeleton className="h-56 w-full rounded-[20px]" />
+        <Skeleton className="h-20 w-full rounded-xl" />
+        <Skeleton className="h-56 w-full rounded-xl" />
       </main>
     );
   }
@@ -72,21 +75,19 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
   ];
 
   return (
-    <main className="flex w-full max-w-[1100px] flex-col gap-4 p-4 md:gap-6 md:p-8">
+    <main className="max-w-dashboard flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8">
       <header className="flex flex-wrap items-end justify-between gap-3 md:gap-4">
         <div>
-          <h1 className="m-0 text-[22px] font-semibold md:text-[30px] md:leading-tight">
-            {copy.title}
-          </h1>
-          <p className="text-muted-foreground mt-1 mb-0 text-[13px] md:mt-1.5 md:text-sm">
+          <h1 className="text-h1 m-0">{copy.title}</h1>
+          <p className="text-muted-foreground text-body-sm mt-1 mb-0 md:mt-2">
             {copy.subtitle(model.studyDays)}
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
-          <span className="bg-achievement-bg text-achievement-text inline-flex h-9 items-center rounded-full px-3.5 text-[13px] font-medium">
+          <span className="bg-achievement-bg text-achievement-text text-body-sm inline-flex h-9 items-center rounded-full px-4 font-medium">
             {copy.levelChip(model.level, model.points)}
           </span>
-          <span className="border-border bg-surface inline-flex h-9 items-center rounded-full border px-3.5 text-[13px] font-medium">
+          <span className="border-border bg-surface text-body-sm inline-flex h-9 items-center rounded-full border px-4 font-medium">
             {copy.toNext(model.toNextLevel, model.level + 1)}
           </span>
         </div>
@@ -99,10 +100,10 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
         {overview.map((o) => (
           <div
             key={o.l}
-            className="border-border bg-surface rounded-2xl border px-4 py-3.5 md:px-[18px] md:py-4"
+            className="border-border bg-surface rounded-xl border px-4 py-3 md:px-4 md:py-4"
           >
-            <div className="text-[22px] leading-[1.1] font-semibold md:text-[26px]">{o.n}</div>
-            <div className="text-muted-foreground mt-1 text-[13px]">{o.l}</div>
+            <div className="text-h3">{o.n}</div>
+            <div className="text-muted-foreground text-body-sm mt-1">{o.l}</div>
           </div>
         ))}
       </section>

@@ -20,11 +20,14 @@ function RoadmapContent({ uid }: { uid: string }) {
 
   if (state.status === 'loading') {
     return (
-      <main aria-busy="true" className="flex w-full max-w-[720px] flex-col gap-3 p-4 md:p-8">
+      <main
+        aria-busy="true"
+        className="max-w-reading flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8"
+      >
         <Skeleton className="h-7 w-2/5" />
         <Skeleton className="h-2 w-full" />
-        <Skeleton className="h-64 w-full rounded-[20px]" />
-        <Skeleton className="h-16 w-full rounded-2xl" />
+        <Skeleton className="h-64 w-full rounded-xl" />
+        <Skeleton className="h-16 w-full rounded-xl" />
       </main>
     );
   }
@@ -35,17 +38,17 @@ function RoadmapContent({ uid }: { uid: string }) {
   const activeNumber = phases.find((p) => p.status === 'active')?.phase.number ?? phases.length;
 
   return (
-    <main className="flex w-full max-w-[720px] flex-col gap-3 p-4 md:p-8">
+    <main className="max-w-reading flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8">
       <header>
-        <h1 className="m-0 text-[22px] font-semibold md:text-[30px]">{copy.title}</h1>
-        <div className="mt-2 flex items-center gap-2.5">
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <div className="mt-2 flex items-center gap-3">
           <ProgressBar
             value={overallPercent}
             label={copy.progressAria}
             minVisible
             className="flex-1"
           />
-          <span className="text-muted-foreground text-xs">
+          <span className="text-muted-foreground text-caption">
             {copy.progressLabel(activeNumber, phases.length)}
           </span>
         </div>

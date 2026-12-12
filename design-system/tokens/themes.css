@@ -39,6 +39,10 @@
   --selection-bg: var(--teal-dim);
   --selection-text: var(--teal-200);
   --overlay-scrim: rgb(2 6 23 / 0.7);
+  --overlay-elevation-1: rgb(2 6 23 / 0.2);
+  --overlay-elevation-2: rgb(2 6 23 / 0.25);
+  --overlay-elevation-3: rgb(2 6 23 / 0.32);
+  --overlay-elevation-4: rgb(2 6 23 / 0.4);
   --overlay-shadow: rgb(2 6 23 / 0.5);
 
   --learning-progress-track: var(--slate-700);

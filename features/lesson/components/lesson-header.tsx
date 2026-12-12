@@ -12,22 +12,22 @@ interface Props {
 export function LessonHeader({ lesson, stepIndex, onExit }: Props) {
   const total = lesson.steps.length;
   return (
-    <header className="border-border bg-surface border-b px-2 pt-2 pb-3 md:px-8 md:pt-3 md:pb-4">
-      <div className="mx-auto flex w-full max-w-[820px] flex-col gap-2">
+    <header className="border-border bg-surface border-b px-2 pt-2 pb-3 sm:px-6 md:pt-3 md:pb-4 lg:px-8">
+      <div className="max-w-lesson mx-auto flex w-full flex-col gap-2">
         <div className="flex items-center gap-1">
           <button
             type="button"
             onClick={onExit}
             aria-label={vi.lesson.exit}
-            className="text-muted-foreground hover:text-foreground focus-visible:outline-focus flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+            className="text-muted-foreground hover:text-foreground focus-visible:outline-focus flex size-11 items-center justify-center rounded-md focus-visible:outline-2"
           >
             <Icon name="close" />
           </button>
           <div className="min-w-0 flex-1">
-            <div className="text-muted-foreground text-[11px] md:text-xs">
+            <div className="text-muted-foreground text-caption">
               {lesson.unit} · {vi.lesson.step(stepIndex + 1, total)}
             </div>
-            <div lang="ja" className="font-jp text-[15px] font-semibold md:text-base">
+            <div lang="ja" className="font-jp text-body font-semibold">
               {lesson.title}
             </div>
           </div>
@@ -39,7 +39,7 @@ export function LessonHeader({ lesson, stepIndex, onExit }: Props) {
           {lesson.steps.map((step, i) => (
             <li
               key={i}
-              className="flex flex-1 flex-col gap-1.5"
+              className="flex flex-1 flex-col gap-2"
               aria-current={i === stepIndex ? 'step' : undefined}
             >
               <span
@@ -54,7 +54,7 @@ export function LessonHeader({ lesson, stepIndex, onExit }: Props) {
               />
               <span
                 className={cn(
-                  'hidden text-xs md:block',
+                  'text-caption hidden md:block',
                   i === stepIndex
                     ? 'text-brand-foreground font-semibold'
                     : 'text-muted-foreground font-medium',

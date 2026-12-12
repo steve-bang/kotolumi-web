@@ -33,7 +33,7 @@ export function ShellLayout({ children }: { children: React.ReactNode }) {
       {offline && (
         <p
           role="status"
-          className="bg-gold-bg text-gold-ink m-0 px-4 py-2 text-center text-[13px] leading-snug"
+          className="bg-achievement-bg text-achievement-text text-body-sm m-0 px-4 py-2 text-center"
         >
           {vi.shell.offline}
         </p>

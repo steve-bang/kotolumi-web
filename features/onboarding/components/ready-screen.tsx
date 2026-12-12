@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
@@ -60,42 +61,28 @@ export function ReadyScreen() {
   ] as const;
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col md:max-w-[560px]">
-      <main className="flex flex-1 flex-col gap-4 px-5 pt-5 pb-2">
-        <div className="flex flex-col items-center gap-2.5 pt-1 text-center">
+    <div className="max-w-form md:max-w-reading mx-auto flex min-h-dvh w-full flex-col">
+      <main className="flex flex-1 flex-col gap-4 px-4 pt-5 pb-2 sm:px-6">
+        <div className="flex flex-col items-center gap-3 pt-1 text-center">
           <div className="bg-brand flex size-16 items-center justify-center rounded-full">
-            <svg
-              width="30"
-              height="30"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#fff"
-              strokeWidth="3"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M5 12l5 5 9-10" />
-            </svg>
+            <Icon name="check" size={32} bold className="text-button-primary-text" />
           </div>
-          <h1 className="m-0 text-[26px] leading-tight font-bold tracking-[-0.01em]">
-            {copy.title}
-          </h1>
-          <p lang="ja" className="text-brand-strong m-0 text-sm font-medium">
+          <h1 className="text-h1 m-0">{copy.title}</h1>
+          <p lang="ja" className="text-brand-foreground text-body-sm m-0 font-medium">
             {copy.jp}
           </p>
         </div>
 
         <section
           aria-label={copy.plan}
-          className="border-line rounded-[18px] border bg-white px-4 py-1"
+          className="border-border bg-surface rounded-xl border px-4 py-1"
         >
           {plan.map(([k, v], i) => (
             <div
               key={k}
-              className={`flex min-h-12 items-baseline justify-between gap-3 py-3 text-sm ${i ? 'border-line border-t' : ''}`}
+              className={`text-body-sm flex min-h-12 items-baseline justify-between gap-3 py-3 ${i ? 'border-border border-t' : ''}`}
             >
-              <span className="text-ink-muted">{k}</span>
+              <span className="text-muted-foreground">{k}</span>
               <span className="text-right font-semibold">{v}</span>
             </div>
           ))}
@@ -104,22 +91,22 @@ export function ReadyScreen() {
         {firstLesson && (
           <section
             aria-label={copy.firstLessonAria}
-            className="bg-brand-soft rounded-[18px] px-4 py-3.5"
+            className="bg-card-selected-bg rounded-xl px-4 py-3"
           >
-            <div className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
+            <div className="text-brand-foreground text-overline">
               {copy.firstLesson(firstLesson.minutes)}
             </div>
-            <div lang="ja" className="font-jp mt-1 text-base font-semibold">
+            <div lang="ja" className="font-jp text-body mt-1 font-semibold">
               {firstLesson.title}
             </div>
             {firstLesson.summary && (
-              <div className="text-ink-muted mt-0.5 text-[13px]">{firstLesson.summary}</div>
+              <div className="text-muted-foreground text-body-sm mt-0.5">{firstLesson.summary}</div>
             )}
           </section>
         )}
 
-        <section className="bg-danger-bg rounded-[18px] px-4 py-3.5 text-[13px] leading-relaxed text-[#4a4043]">
-          <strong className="text-ink text-sm">{copy.guestTitle}</strong>
+        <section className="bg-subtle text-foreground text-body-sm rounded-xl px-4 py-3">
+          <strong className="text-foreground text-body-sm">{copy.guestTitle}</strong>
           <br />
           {copy.guestBody}
         </section>
@@ -129,7 +116,7 @@ export function ReadyScreen() {
         {/* Stable while the roadmap loads; without a first lesson there is only Home to offer. */}
         <Button
           size="lg"
-          className="h-[54px]"
+
           disabled={saving || (state.status === 'loading' && !firstLesson)}
           onClick={() => finish(firstLesson ? ROUTES.lesson(firstLesson.code) : ROUTES.home)}
         >
@@ -140,7 +127,7 @@ export function ReadyScreen() {
             type="button"
             disabled={saving}
             onClick={() => finish(ROUTES.home)}
-            className="text-brand-deep disabled:text-ink-faint focus-visible:outline-brand flex h-11 items-center justify-center text-sm font-semibold focus-visible:outline-2"
+            className="text-brand-foreground disabled:text-disabled-foreground focus-visible:outline-focus text-label flex h-11 items-center justify-center focus-visible:outline-2"
           >
             {copy.seeHome}
           </button>

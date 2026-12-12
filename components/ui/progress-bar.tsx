@@ -17,10 +17,10 @@ export function ProgressBar({ value, label, className, minVisible }: Props) {
       aria-valuemin={0}
       aria-valuemax={100}
       aria-label={label}
-      className={cn('bg-brand-soft h-2 overflow-hidden rounded-full', className)}
+      className={cn('bg-progress-track h-2 overflow-hidden rounded-full', className)}
     >
       <div
-        className="bg-brand-mid h-full"
+        className="bg-progress ease-emphasized h-full transition-[width] duration-(--motion-slower)"
         style={{ width: `${v}%`, minWidth: minVisible && v > 0 ? 8 : undefined }}
       />
     </div>

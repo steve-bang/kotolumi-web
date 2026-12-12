@@ -1,4 +1,5 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import { ButtonLink } from '@/components/ui/button';
 import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
@@ -33,31 +34,19 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
   ];
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-[560px] flex-col">
-      <main className="flex flex-1 flex-col gap-4 px-5 pt-8 pb-2">
-        <div className="flex flex-col items-center gap-1.5 text-center">
-          <div className="bg-brand flex size-[72px] items-center justify-center rounded-full">
-            <svg
-              width="34"
-              height="34"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#fff"
-              strokeWidth="3"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
-            >
-              <path d="M5 12l5 5 9-10" />
-            </svg>
+    <div className="max-w-reading mx-auto flex min-h-dvh w-full flex-col">
+      <main className="flex flex-1 flex-col gap-4 px-4 pt-8 pb-2 sm:px-6">
+        <div className="flex flex-col items-center gap-2 text-center">
+          <div className="bg-brand animate-fade-in flex size-[72px] items-center justify-center rounded-full">
+            <Icon name="check" size={32} bold className="text-button-primary-text" />
           </div>
-          <h1 className="mt-2.5 mb-0 text-[26px] font-bold">{vi.lesson.doneTitle}</h1>
-          <p lang="ja" className="font-jp text-ink-muted m-0 text-[15px]">
+          <h1 className="text-h1 mt-3 mb-0">{vi.lesson.doneTitle}</h1>
+          <p lang="ja" className="font-jp text-muted-foreground text-body m-0">
             {lesson.title}
           </p>
           {streak !== null && streak > 0 && (
             <div className="mt-2 flex flex-wrap justify-center gap-2">
-              <span className="bg-brand-tint text-brand-deep rounded-full px-3.5 py-1.5 text-[13px] font-semibold">
+              <span className="bg-achievement-bg text-achievement-text animate-streak-pulse text-label rounded-full px-4 py-1">
                 {vi.lesson.streakDays(streak)}
               </span>
             </div>
@@ -68,27 +57,27 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
           {stats.map((s) => (
             <div
               key={s.l}
-              className="border-line bg-surface rounded-[14px] border px-2 py-3 text-center"
+              className="border-border bg-surface rounded-lg border px-2 py-3 text-center"
             >
-              <dd className="m-0 text-xl font-semibold">{s.v}</dd>
-              <dt className="text-ink-muted mt-0.5 text-xs">{s.l}</dt>
+              <dd className="text-h4 m-0">{s.v}</dd>
+              <dt className="text-muted-foreground text-caption mt-0.5">{s.l}</dt>
             </div>
           ))}
         </dl>
 
         <section
           aria-label={vi.lesson.justLearned}
-          className="border-line bg-surface flex flex-col gap-2.5 rounded-2xl border px-4 py-3.5"
+          className="border-border bg-surface flex flex-col gap-3 rounded-xl border px-4 py-3"
         >
-          <div className="text-sm font-semibold">{vi.lesson.justLearned}</div>
+          <div className="text-label">{vi.lesson.justLearned}</div>
           <div className="flex flex-wrap gap-2">
             {result.learnedChars.map((ch) => (
               <span
                 key={ch}
                 lang="ja"
                 className={cn(
-                  'bg-brand-soft font-jp text-brand-deep flex h-12 items-center justify-center rounded-xl',
-                  word ? 'px-3.5 text-lg' : 'flex-1 text-2xl',
+                  'bg-card-selected-bg font-jp text-brand-foreground flex h-12 items-center justify-center rounded-lg',
+                  word ? 'text-body-lg px-4' : 'text-h3 flex-1',
                 )}
               >
                 {ch}
@@ -96,7 +85,7 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
             ))}
           </div>
           {result.learnedChars.length > 0 && (
-            <p className="text-ink-muted m-0 text-[13px] leading-relaxed">
+            <p className="text-muted-foreground text-body-sm m-0">
               {vi.lesson.queuedForReview(
                 result.learnedChars.length,
                 vi.lesson.waitHours(getConfig(CONFIG.reviewFirstIntervalHours)),
@@ -109,17 +98,17 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
         {next && (
           <section
             aria-label={vi.lesson.nextLesson}
-            className="bg-brand-soft flex items-center gap-3 rounded-2xl px-4 py-3.5"
+            className="bg-card-selected-bg flex items-center gap-3 rounded-xl px-4 py-3"
           >
             <div className="min-w-0 flex-1">
-              <div className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
-                {vi.lesson.nextLesson}
-              </div>
-              <div lang="ja" className="font-jp mt-0.5 text-lg font-bold">
+              <div className="text-brand-foreground text-overline">{vi.lesson.nextLesson}</div>
+              <div lang="ja" className="font-jp text-h5 mt-0.5 font-bold">
                 {next.title}
               </div>
             </div>
-            <span className="text-ink-muted text-xs">{vi.lesson.minutes(next.minutes)}</span>
+            <span className="text-muted-foreground text-caption">
+              {vi.lesson.minutes(next.minutes)}
+            </span>
           </section>
         )}
       </main>
@@ -132,7 +121,7 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
             </ButtonLink>
             <Link
               href={ROUTES.roadmap}
-              className="text-brand-deep flex h-[46px] items-center justify-center text-sm font-semibold"
+              className="text-brand-foreground text-label flex h-11 items-center justify-center"
             >
               {vi.lesson.toRoadmap}
             </Link>
@@ -144,7 +133,7 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
             </ButtonLink>
             <Link
               href={ROUTES.roadmap}
-              className="text-brand-deep flex h-[46px] items-center justify-center text-sm font-semibold"
+              className="text-brand-foreground text-label flex h-11 items-center justify-center"
             >
               {vi.lesson.toRoadmap}
             </Link>

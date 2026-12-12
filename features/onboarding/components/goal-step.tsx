@@ -45,7 +45,7 @@ export function GoalStep() {
           );
         })}
       </OptionGroup>
-      <p className="text-ink-muted m-0 text-[13px] leading-normal">{copy.footnote}</p>
+      <p className="text-muted-foreground text-body-sm m-0">{copy.footnote}</p>
     </OnbStep>
   );
 }

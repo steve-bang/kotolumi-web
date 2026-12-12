@@ -1,10 +1,13 @@
 'use client';
+import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Switch } from '@/components/ui/switch';
+import { ThemePicker } from './theme-picker';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
+import { Button } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
 import { buildIcs } from '@/lib/habit/ics';
 import {
@@ -28,9 +31,9 @@ import { updateSessionProfile, useSessionStore } from '@/stores/session.store';
 
 const copy = vi.settings;
 
-const section = 'border-line rounded-[20px] border bg-white';
+const section = 'border-border rounded-xl border bg-surface';
 const row =
-  'flex items-center gap-3 border-line px-4 py-3.5 md:px-5 [&:not(:first-child)]:border-t';
+  'flex items-center gap-3 border-border px-4 py-3 md:px-5 [&:not(:first-child)]:border-t';
 
 function Row({
   title,
@@ -44,8 +47,8 @@ function Row({
   return (
     <div className={row}>
       <div className="min-w-0 flex-1">
-        <div className="text-[15px] font-medium">{title}</div>
-        <div className="text-ink-muted mt-0.5 text-xs leading-normal">{hint}</div>
+        <div className="text-body font-medium">{title}</div>
+        <div className="text-muted-foreground text-caption mt-0.5">{hint}</div>
       </div>
       {children}
     </div>
@@ -54,8 +57,8 @@ function Row({
 
 const chip = (on: boolean) =>
   cn(
-    'focus-visible:outline-brand rounded-xl border-2 text-center focus-visible:outline-2',
-    on ? 'border-brand bg-brand-soft font-semibold' : 'border-line bg-white',
+    'focus-visible:outline-focus rounded-md border-2 text-center focus-visible:outline-2',
+    on ? 'border-border-brand bg-card-selected-bg font-semibold' : 'border-border bg-surface',
   );
 
 export function HabitSettings() {
@@ -127,7 +130,7 @@ function HabitForm({
   const allow = async () => setSupport(await requestNotificationPermission());
 
   return (
-    <main className="flex w-full max-w-[640px] flex-col gap-5 p-4 pb-8 md:gap-6 md:p-8">
+    <main className="max-w-reading flex w-full flex-col gap-4 p-4 pb-8 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8">
       <header className="flex items-center gap-1 md:block">
         <Link
           href={ROUTES.home}
@@ -139,36 +142,21 @@ function HabitForm({
               router.back();
             }
           }}
-          className="text-ink-muted focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center focus-visible:outline-2 md:hidden"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M15 18l-6-6 6-6" />
-          </svg>
+          <Icon name="back" />
         </Link>
-        <h1 className="m-0 text-xl font-semibold md:text-[30px] md:leading-tight">{copy.title}</h1>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
       </header>
 
       {support === 'denied' && (
-        <div
-          role="alert"
-          className="bg-warn-bg text-warn-ink rounded-2xl px-4 py-3 text-[13px] leading-normal"
-        >
+        <div role="alert" className="bg-warning-bg text-warning text-body-sm rounded-xl px-4 py-3">
           {copy.blocked}
         </div>
       )}
 
       <section className="flex flex-col gap-3">
-        <h2 className="m-0 text-base font-semibold">{copy.goal}</h2>
+        <h2 className="text-h5 m-0">{copy.goal}</h2>
         <div className="grid grid-cols-3 gap-2">
           {goals.map((n) => (
             <button
@@ -181,16 +169,16 @@ function HabitForm({
                 'flex h-16 flex-col justify-center',
               )}
             >
-              <span className="text-[15px]">{copy.goalMinutes(n)}</span>
-              <span className="text-ink-muted text-[11px] font-normal">
+              <span className="text-body">{copy.goalMinutes(n)}</span>
+              <span className="text-muted-foreground text-caption font-normal">
                 {vi.onboarding.goal.options[n]?.name ?? ''}
               </span>
             </button>
           ))}
         </div>
 
-        <h2 className="m-0 mt-2 text-base font-semibold">{copy.weekdays}</h2>
-        <div className="grid grid-cols-7 gap-1.5">
+        <h2 className="text-h5 m-0 mt-2">{copy.weekdays}</h2>
+        <div className="grid grid-cols-7 gap-2">
           {copy.weekdayNames.map((name, d) => {
             const on = habit.studyWeekdays.includes(d);
             return (
@@ -200,7 +188,7 @@ function HabitForm({
                 aria-pressed={on}
                 aria-label={copy.weekdayFull[d]}
                 onClick={() => saveHabit({ studyWeekdays: toggleWeekday(habit.studyWeekdays, d) })}
-                className={cn(chip(on), 'h-11 text-sm')}
+                className={cn(chip(on), 'text-body-sm h-11')}
               >
                 {name}
               </button>
@@ -219,33 +207,24 @@ function HabitForm({
               const minute = parseMinute(e.target.value);
               if (minute !== null) saveHabit({ reminderMinute: minute });
             }}
-            className="border-line focus-visible:outline-brand h-11 rounded-[10px] border bg-white px-3 text-[15px] font-semibold focus-visible:outline-2"
+            className="border-input-border focus-visible:outline-focus bg-input-bg text-body h-11 rounded-md border px-3 font-semibold focus-visible:outline-2"
           />
         </Row>
         <Row title={copy.browser} hint={copy.browserHint}>
           {support === 'granted' ? (
-            <span className="text-brand-deep text-sm font-semibold">{copy.allowed}</span>
+            <span className="text-brand-foreground text-label">{copy.allowed}</span>
           ) : support === 'unsupported' ? (
-            <span className="text-ink-muted text-xs">{copy.unsupported}</span>
+            <span className="text-muted-foreground text-caption">{copy.unsupported}</span>
           ) : (
-            <button
-              type="button"
-              onClick={allow}
-              disabled={support === 'denied'}
-              className="border-brand text-brand-deep focus-visible:outline-brand disabled:border-line disabled:text-ink-faint h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
-            >
+            <Button variant="outline" onClick={allow} disabled={support === 'denied'}>
               {copy.allow}
-            </button>
+            </Button>
           )}
         </Row>
         <Row title={copy.calendar} hint={icsHint ? copy.needWeekday : copy.calendarHint}>
-          <button
-            type="button"
-            onClick={download}
-            className="border-brand text-brand-deep focus-visible:outline-brand h-11 rounded-[10px] border-[1.5px] px-4 text-sm font-semibold focus-visible:outline-2"
-          >
+          <Button variant="outline" onClick={download}>
             {copy.download}
-          </button>
+          </Button>
         </Row>
         <Row title={copy.inApp} hint={copy.inAppHint}>
           <Switch
@@ -268,16 +247,17 @@ function HabitForm({
           <Switch checked={false} onChange={() => {}} label={copy.email} disabled />
         </Row>
       </section>
+      <ThemePicker />
       <Link
         href={isGuest ? (backupOn ? ROUTES.backup : ROUTES.register) : ROUTES.account}
-        className="border-line focus-visible:outline-brand flex min-h-14 items-center justify-between rounded-2xl border bg-white px-4 text-[15px] font-medium focus-visible:outline-2"
+        className="border-border focus-visible:outline-focus bg-surface text-body flex min-h-14 items-center justify-between rounded-xl border px-4 font-medium focus-visible:outline-2"
       >
         {isGuest
           ? backupOn
             ? vi.account.settingsLinkGuest
             : vi.account.settingsLinkGuestNoBackup
           : vi.account.settingsLink}
-        <span aria-hidden="true">›</span>
+        <Icon name="chevron" size={16} />
       </Link>
     </main>
   );

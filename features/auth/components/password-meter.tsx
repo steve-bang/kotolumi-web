@@ -5,20 +5,23 @@ import { cn } from '@/lib/utils/cn';
 
 const copy = vi.auth.register;
 
-const FILL = ['', 'bg-danger', 'bg-brand-mid', 'bg-brand'] as const;
-const TEXT = ['', 'text-danger-ink', 'text-brand-deep', 'text-brand-deep'] as const;
+const FILL = ['', 'bg-error', 'bg-progress', 'bg-success'] as const;
+const TEXT = ['', 'text-error', 'text-brand-foreground', 'text-brand-foreground'] as const;
 
 function Rule({ met, label }: { met: boolean; label: string }) {
   return (
     <li
-      className={cn('flex items-center gap-2 text-xs', met ? 'text-brand-deep' : 'text-ink-muted')}
+      className={cn(
+        'text-caption flex items-center gap-2',
+        met ? 'text-brand-foreground' : 'text-muted-foreground',
+      )}
     >
       {met ? (
-        <Icon name="check" size={14} strokeWidth={2.4} />
+        <Icon name="check" size={16} bold />
       ) : (
         <span
           aria-hidden="true"
-          className="border-ink-faint ml-0.5 size-3 rounded-full border-[1.5px]"
+          className="border-tertiary-foreground ml-0.5 size-3 rounded-full border-[1.5px]"
         />
       )}
       {label}
@@ -33,16 +36,19 @@ export function PasswordMeter({ password, minLength }: { password: string; minLe
   const checks = passwordChecks(password, minLength);
   return (
     <div className="flex flex-col gap-2">
-      <div className="flex items-center gap-1.5" role="status">
+      <div className="flex items-center gap-2" role="status">
         {[1, 2, 3].map((i) => (
           <span
             key={i}
             aria-hidden="true"
-            className={cn('h-1.5 flex-1 rounded-full', i <= level ? FILL[level] : 'bg-line')}
+            className={cn(
+              'h-1.5 flex-1 rounded-full',
+              i <= level ? FILL[level] : 'bg-progress-track',
+            )}
           />
         ))}
         <span
-          className={cn('ml-1.5 min-w-14 text-xs font-semibold whitespace-nowrap', TEXT[level])}
+          className={cn('text-caption ml-2 min-w-14 font-semibold whitespace-nowrap', TEXT[level])}
         >
           {copy.strength[level]}
         </span>

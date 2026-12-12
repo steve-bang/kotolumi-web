@@ -12,7 +12,7 @@ function Logo() {
       alt="Kotolumi"
       width={156}
       height={30}
-      className="h-[30px] w-auto self-start object-contain"
+      className="brand-logo h-[30px] w-auto self-start object-contain"
       priority
     />
   );
@@ -22,26 +22,24 @@ function BrandPanel() {
   return (
     <section
       aria-label="Kotolumi"
-      className="bg-brand-soft hidden flex-1 basis-[440px] flex-col justify-between gap-8 p-14 lg:flex"
+      className="bg-card-selected-bg hidden flex-1 basis-[440px] flex-col justify-between gap-8 p-16 lg:flex"
     >
       <Logo />
       <div className="flex flex-col gap-4">
-        <p lang="ja" className="font-jp text-brand-deep m-0 text-[56px] leading-none font-bold">
+        <p lang="ja" className="font-jp text-brand-foreground text-glyph-tile-1 m-0 font-bold">
           日本語
         </p>
-        <p className="m-0 max-w-[340px] text-[28px] leading-tight font-semibold">
-          {copy.brand.headline}
-        </p>
-        <ul className="m-0 mt-2 flex list-none flex-col gap-2.5 p-0">
+        <p className="text-h2 m-0 max-w-[340px]">{copy.brand.headline}</p>
+        <ul className="m-0 mt-2 flex list-none flex-col gap-3 p-0">
           {copy.brand.perks.map((perk) => (
-            <li key={perk} className="flex items-center gap-2.5 text-[15px] font-medium">
-              <Icon name="check" size={16} strokeWidth={2.6} className="text-brand-deep" />
+            <li key={perk} className="text-body flex items-center gap-3 font-medium">
+              <Icon name="check" size={16} bold className="text-brand-foreground" />
               {perk}
             </li>
           ))}
         </ul>
       </div>
-      <p className="text-ink-muted m-0 text-xs">{copy.brand.footer}</p>
+      <p className="text-muted-foreground text-caption m-0">{copy.brand.footer}</p>
     </section>
   );
 }
@@ -65,14 +63,14 @@ export function AuthFrame({ children, logo, backHref, centered }: Props) {
     <div className="flex min-h-dvh flex-wrap">
       <BrandPanel />
       <main
-        className={`flex min-w-0 flex-1 basis-[360px] justify-center px-5 pt-3 pb-6 md:pt-16 lg:py-0 ${centered ? 'items-center md:pt-0' : 'lg:items-center'}`}
+        className={`flex min-w-0 flex-1 basis-[360px] justify-center px-4 pt-3 pb-6 sm:px-6 md:pt-16 lg:py-0 ${centered ? 'items-center md:pt-0' : 'lg:items-center'}`}
       >
-        <div className="flex w-full max-w-[360px] flex-col gap-3.5">
+        <div className="flex w-full max-w-[360px] flex-col gap-4">
           {backHref && (
             <Link
               href={backHref}
               aria-label={copy.back}
-              className="focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+              className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-md focus-visible:outline-2"
             >
               <Icon name="back" />
             </Link>
@@ -92,8 +90,8 @@ export function AuthFrame({ children, logo, backHref, centered }: Props) {
 export function AuthHeading({ title, body }: { title: string; body?: React.ReactNode }) {
   return (
     <header>
-      <h1 className="m-0 text-2xl leading-tight font-semibold">{title}</h1>
-      {body && <p className="text-ink-muted mt-1.5 mb-0 text-sm leading-normal">{body}</p>}
+      <h1 className="text-h1 m-0">{title}</h1>
+      {body && <p className="text-muted-foreground text-body-sm mt-2 mb-0">{body}</p>}
     </header>
   );
 }
@@ -107,9 +105,9 @@ export function Badge({
   tone?: 'brand' | 'warn' | 'danger';
 }) {
   const colour = {
-    brand: 'bg-brand-tint text-brand-deep',
-    warn: 'bg-warn-bg text-warn-ink',
-    danger: 'bg-danger-bg text-danger',
+    brand: 'bg-brand-subtle text-brand-foreground',
+    warn: 'bg-warning-bg text-warning',
+    danger: 'bg-error-bg text-error',
   }[tone];
   return (
     <span className={`mx-auto flex size-[72px] items-center justify-center rounded-full ${colour}`}>
@@ -119,4 +117,4 @@ export function Badge({
 }
 
 export const linkClass =
-  'text-brand-deep focus-visible:outline-brand inline-flex min-h-11 items-center font-semibold underline focus-visible:outline-2';
+  'text-brand-foreground focus-visible:outline-focus inline-flex min-h-11 items-center font-semibold underline focus-visible:outline-2';

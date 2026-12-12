@@ -1,4 +1,6 @@
 'use client';
+import { CARD } from '@/components/ui/card';
+import { cn } from '@/lib/utils/cn';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
@@ -86,20 +88,20 @@ export function RestorePreview({
 
   return (
     <ModalPage>
-      <h1 className="m-0 text-xl font-semibold">{copy.title}</h1>
-      <div className="border-line flex items-center gap-3 rounded-2xl border bg-white p-3.5">
-        <span className="bg-brand-soft text-brand-deep flex size-10 flex-none items-center justify-center rounded-[10px]">
-          <Icon name="file" size={20} />
+      <h1 className="text-h1 m-0">{copy.title}</h1>
+      <div className={cn(CARD, 'flex items-center gap-3')}>
+        <span className="bg-card-selected-bg text-brand-foreground flex size-10 flex-none items-center justify-center rounded-md">
+          <Icon name="file" />
         </span>
         <div className="min-w-0 flex-1">
-          <div className="text-[13px] font-semibold break-all">{fileName}</div>
-          <div className="text-ink-muted text-xs">{copy.valid}</div>
+          <div className="text-label break-all">{fileName}</div>
+          <div className="text-muted-foreground text-caption">{copy.valid}</div>
         </div>
-        <span className="bg-brand-tint text-brand-deep rounded-full px-2.5 py-0.5 text-[11px] font-semibold">
+        <span className="bg-brand-subtle text-brand-foreground text-overline rounded-full px-2.5 py-0.5">
           {copy.readable}
         </span>
       </div>
-      <div className="grid grid-cols-2 gap-2.5">
+      <div className="grid grid-cols-2 gap-3">
         <StatCard
           title={isAccount ? copy.account : copy.here}
           subtitle={copy.current}
@@ -126,7 +128,7 @@ export function RestorePreview({
           description={copy.mergeBothHint}
         />
       </OptionGroup>
-      <Notice tone="warn" className="bg-transparent p-0 text-xs">
+      <Notice tone="warn" className="text-caption bg-transparent p-0">
         {copy.warn}
       </Notice>
       {failure && <Notice tone="danger">{failure}</Notice>}
@@ -153,23 +155,21 @@ export function RestoreError({
   return (
     <ModalPage>
       <h1 className="sr-only">{copy.title}</h1>
-      <span className="bg-danger-bg text-danger mx-auto mt-6 flex size-[72px] items-center justify-center rounded-full">
+      <span className="bg-error-bg text-error mx-auto mt-6 flex size-[72px] items-center justify-center rounded-full">
         <Icon name="alert" size={32} />
       </span>
-      <h2 className="m-0 text-center text-2xl font-semibold">{errorCopy.title}</h2>
-      <p className="text-ink-muted m-0 text-center text-sm leading-normal">
-        {errorCopy.body[reason]}
-      </p>
-      <div className="border-line rounded-2xl border bg-white p-4 text-[13px] leading-relaxed">
-        <p className="m-0 mb-1.5 font-semibold">{errorCopy.tryTitle}</p>
+      <h2 className="text-h3 m-0 text-center">{errorCopy.title}</h2>
+      <p className="text-muted-foreground text-body-sm m-0 text-center">{errorCopy.body[reason]}</p>
+      <div className={cn(CARD, 'text-body-sm')}>
+        <p className="m-0 mb-2 font-semibold">{errorCopy.tryTitle}</p>
         <ul className="m-0 flex list-none flex-col gap-1 p-0">
           {errorCopy.tips.map((tip) => (
             <li key={tip}>{tip}</li>
           ))}
         </ul>
       </div>
-      <p className="text-brand-deep m-0 flex items-center gap-2 text-[13px] font-medium">
-        <Icon name="check" size={16} strokeWidth={2.4} />
+      <p className="text-brand-foreground text-body-sm m-0 flex items-center gap-2 font-medium">
+        <Icon name="check" size={16} bold />
         {errorCopy.safe}
       </p>
       <Button size="lg" onClick={onPick}>

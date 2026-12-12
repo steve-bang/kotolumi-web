@@ -25,19 +25,19 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
   ];
 
   return (
-    <div className="bg-canvas fixed inset-0 z-20 flex flex-col overflow-y-auto">
-      <main className="mx-auto flex w-full max-w-[560px] flex-1 flex-col gap-[18px] px-5 pt-8 pb-2">
-        <div className="flex flex-col items-center gap-1.5 text-center">
-          <div className="bg-brand-soft border-brand-mid flex size-[120px] flex-col items-center justify-center rounded-full border-[6px]">
-            <span className="text-4xl leading-none font-bold">
+    <div className="bg-background fixed inset-0 z-20 flex flex-col overflow-y-auto">
+      <main className="max-w-reading mx-auto flex w-full flex-1 flex-col gap-4 px-4 pt-8 pb-2 sm:px-6">
+        <div className="flex flex-col items-center gap-2 text-center">
+          <div className="bg-card-selected-bg border-border-brand flex size-[120px] flex-col items-center justify-center rounded-full border-[6px]">
+            <span className="text-display">
               {outcome.correct}/{outcome.total}
             </span>
-            <span className="text-ink-muted mt-0.5 text-xs">{copy.resultOf}</span>
+            <span className="text-muted-foreground text-caption mt-0.5">{copy.resultOf}</span>
           </div>
-          <h1 className="m-0 mt-2.5 text-2xl font-bold">{copy.resultTitle(percent)}</h1>
-          <p className="text-ink-muted m-0 text-sm">{copy.resultBody(percent)}</p>
+          <h1 className="text-h1 m-0 mt-3">{copy.resultTitle(percent)}</h1>
+          <p className="text-muted-foreground text-body-sm m-0">{copy.resultBody(percent)}</p>
           {outcome.points > 0 && (
-            <span className="bg-gold-bg text-gold-ink mt-1.5 rounded-full px-3 py-[5px] text-[13px] font-semibold">
+            <span className="bg-achievement-bg text-achievement-text text-label mt-2 rounded-full px-3 py-1">
               {copy.points(outcome.points)}
             </span>
           )}
@@ -47,10 +47,10 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
           {stats.map((s) => (
             <div
               key={s.l}
-              className="border-line rounded-[14px] border bg-white px-2 py-3 text-center"
+              className="border-border bg-surface rounded-lg border px-2 py-3 text-center"
             >
-              <div className="text-lg font-semibold">{s.v}</div>
-              <div className="text-ink-muted mt-0.5 text-[11px]">{s.l}</div>
+              <div className="text-h5">{s.v}</div>
+              <div className="text-muted-foreground text-caption mt-0.5">{s.l}</div>
             </div>
           ))}
         </div>
@@ -58,23 +58,23 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
         {outcome.missed.length > 0 && (
           <section
             aria-label={copy.missedAria}
-            className="border-line rounded-2xl border bg-white px-4 py-3.5"
+            className="border-border bg-surface rounded-xl border px-4 py-3"
           >
-            <div className="text-sm font-semibold">{copy.missedTitle}</div>
-            <div className="text-ink-muted mt-0.5 mb-2 text-xs">{copy.missedBody}</div>
-            <ul className="m-0 flex list-none flex-wrap gap-2.5 p-0">
+            <div className="text-label">{copy.missedTitle}</div>
+            <div className="text-muted-foreground text-caption mt-0.5 mb-2">{copy.missedBody}</div>
+            <ul className="m-0 flex list-none flex-wrap gap-3 p-0">
               {outcome.missed.map((code) => {
                 const info = chars[code];
                 if (!info) return null;
                 return (
                   <li
                     key={code}
-                    className="bg-danger-bg flex min-w-[110px] flex-1 items-center gap-2.5 rounded-xl px-3 py-2"
+                    className="bg-error-bg flex min-w-[110px] flex-1 items-center gap-3 rounded-lg px-3 py-2"
                   >
-                    <span lang="ja" className="font-jp text-[28px]">
+                    <span lang="ja" className="font-jp text-h2">
                       {info.ch}
                     </span>
-                    <span className="text-ink-muted text-[13px]">{info.romaji}</span>
+                    <span className="text-muted-foreground text-body-sm">{info.romaji}</span>
                   </li>
                 );
               })}
@@ -83,7 +83,7 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
         )}
       </main>
 
-      <footer className="mx-auto flex w-full max-w-[560px] flex-col gap-1 px-4 pt-2 pb-4">
+      <footer className="max-w-reading mx-auto flex w-full flex-col gap-1 px-4 pt-2 pb-4">
         {outcome.missed.length > 0 && (
           <Link href={ROUTES.review} className={buttonClass({ size: 'lg' })}>
             {copy.reviewNow(outcome.missed.length)}
@@ -94,7 +94,7 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
           onClick={onAgain}
           className={
             outcome.missed.length > 0
-              ? 'text-brand-deep focus-visible:outline-brand flex h-[46px] items-center justify-center text-sm font-semibold focus-visible:outline-2'
+              ? 'text-brand-foreground focus-visible:outline-focus text-label flex h-11 items-center justify-center focus-visible:outline-2'
               : buttonClass({ size: 'lg' })
           }
         >
@@ -103,7 +103,7 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
         <button
           type="button"
           onClick={onHub}
-          className="text-ink-muted focus-visible:outline-brand flex h-10 items-center justify-center text-[13px] focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus text-body-sm flex h-10 items-center justify-center focus-visible:outline-2"
         >
           {copy.toHub}
         </button>

@@ -97,7 +97,7 @@ export function RegisterScreen() {
       {!online && <Notice tone="warn">{copy.login.offline}</Notice>}
       {failure && <Notice tone="danger">{failure}</Notice>}
 
-      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-3.5">
+      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField
           label={copy.email}
           type="email"
@@ -135,7 +135,7 @@ export function RegisterScreen() {
               href={ROUTES.terms}
               target="_blank"
               rel="noopener"
-              className="text-brand-deep underline"
+              className="text-brand-foreground underline"
             >
               {copy.register.terms}
             </Link>{' '}
@@ -144,19 +144,19 @@ export function RegisterScreen() {
               href={ROUTES.privacy}
               target="_blank"
               rel="noopener"
-              className="text-brand-deep underline"
+              className="text-brand-foreground underline"
             >
               {copy.register.privacy}
             </Link>
           </Checkbox>
-          {errors.agree && <p className="text-danger-ink m-0 text-xs">{errors.agree}</p>}
+          {errors.agree && <p className="text-error text-caption m-0">{errors.agree}</p>}
         </div>
         <Button type="submit" size="lg" disabled={busy || !online}>
           {busy ? copy.register.submitting : copy.register.submit}
         </Button>
       </form>
 
-      <p className="text-ink-muted m-0 text-center text-sm">
+      <p className="text-muted-foreground text-body-sm m-0 text-center">
         {copy.register.haveAccount}{' '}
         <Link href={ROUTES.login} className={linkClass}>
           {copy.register.login}

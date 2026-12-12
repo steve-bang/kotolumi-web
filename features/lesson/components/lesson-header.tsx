@@ -1,3 +1,4 @@
+import { Icon } from '@/components/ui/icon';
 import { vi } from '@/lib/copy/vi';
 import { cn } from '@/lib/utils/cn';
 import type { Lesson } from '@/lib/content/schema';
@@ -11,33 +12,22 @@ interface Props {
 export function LessonHeader({ lesson, stepIndex, onExit }: Props) {
   const total = lesson.steps.length;
   return (
-    <header className="border-line bg-surface border-b px-2 pt-2 pb-3 md:px-8 md:pt-3 md:pb-4">
-      <div className="mx-auto flex w-full max-w-[820px] flex-col gap-2">
+    <header className="border-border bg-surface border-b px-2 pt-2 pb-3 sm:px-6 md:pt-3 md:pb-4 lg:px-8">
+      <div className="max-w-lesson mx-auto flex w-full flex-col gap-2">
         <div className="flex items-center gap-1">
           <button
             type="button"
             onClick={onExit}
             aria-label={vi.lesson.exit}
-            className="text-ink-muted focus-visible:outline-brand flex size-11 items-center justify-center rounded-xl focus-visible:outline-2"
+            className="text-muted-foreground hover:text-foreground focus-visible:outline-focus flex size-11 items-center justify-center rounded-md focus-visible:outline-2"
           >
-            <svg
-              width="22"
-              height="22"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              aria-hidden="true"
-            >
-              <path d="M6 6l12 12M18 6 6 18" />
-            </svg>
+            <Icon name="close" />
           </button>
           <div className="min-w-0 flex-1">
-            <div className="text-ink-muted text-[11px] md:text-xs">
+            <div className="text-muted-foreground text-caption">
               {lesson.unit} · {vi.lesson.step(stepIndex + 1, total)}
             </div>
-            <div lang="ja" className="font-jp text-[15px] font-semibold md:text-base">
+            <div lang="ja" className="font-jp text-body font-semibold">
               {lesson.title}
             </div>
           </div>
@@ -49,22 +39,36 @@ export function LessonHeader({ lesson, stepIndex, onExit }: Props) {
           {lesson.steps.map((step, i) => (
             <li
               key={i}
-              className="flex flex-1 flex-col gap-1.5"
+              className="flex flex-1 flex-col gap-2"
               aria-current={i === stepIndex ? 'step' : undefined}
             >
               <span
                 className={cn(
-                  'h-[5px] rounded-full md:h-1.5',
-                  i < stepIndex ? 'bg-brand' : i === stepIndex ? 'bg-brand-light' : 'bg-line',
+                  'h-[5px] rounded-full transition-colors duration-(--motion-slower) md:h-1.5',
+                  i < stepIndex
+                    ? 'bg-progress'
+                    : i === stepIndex
+                      ? 'bg-lesson-current'
+                      : 'bg-progress-track',
                 )}
               />
               <span
                 className={cn(
-                  'hidden text-xs md:block',
-                  i === stepIndex ? 'text-brand-deep font-semibold' : 'text-ink-muted font-medium',
+                  'text-caption hidden md:block',
+                  i === stepIndex
+                    ? 'text-brand-foreground font-semibold'
+                    : 'text-muted-foreground font-medium',
                 )}
               >
-                {i < stepIndex ? '✓ ' : ''}
+                {i < stepIndex && (
+                  <Icon
+                    name="check"
+                    size={12}
+                    bold
+                    label={vi.common.done}
+                    className="mr-1 inline"
+                  />
+                )}
                 {step.label}
               </span>
             </li>

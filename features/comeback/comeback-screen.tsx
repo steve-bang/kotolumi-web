@@ -1,4 +1,7 @@
 'use client';
+import { CARD } from '@/components/ui/card';
+import { cn } from '@/lib/utils/cn';
+import { Icon, type IconName } from '@/components/ui/icon';
 import Link from 'next/link';
 import { useEffect, useMemo, useState } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -26,22 +29,10 @@ export function ComebackScreen() {
   return <ComebackLoader uid={session.uid} timeZone={session.profile.timeZone} />;
 }
 
-function Check({ path }: { path: string }) {
+function Badge({ name }: { name: IconName }) {
   return (
-    <span className="bg-brand-tint text-brand-deep flex size-9 flex-none items-center justify-center rounded-full">
-      <svg
-        width="18"
-        height="18"
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-        aria-hidden="true"
-      >
-        <path d={path} />
-      </svg>
+    <span className="bg-brand-subtle text-brand-foreground flex size-9 flex-none items-center justify-center rounded-full">
+      <Icon name={name} />
     </span>
   );
 }
@@ -55,9 +46,9 @@ function ComebackLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
 
   if (state.status === 'loading')
     return (
-      <main aria-busy="true" className="mx-auto flex max-w-[480px] flex-col gap-4 p-5">
+      <main aria-busy="true" className="max-w-form mx-auto flex flex-col gap-4 p-4 sm:p-6">
         <Skeleton className="h-10 w-2/3" />
-        <Skeleton className="h-32 w-full rounded-2xl" />
+        <Skeleton className="h-32 w-full rounded-xl" />
       </main>
     );
   if (state.status === 'error')
@@ -95,59 +86,45 @@ function ComebackContent({
   const next = roadmap.state.status === 'ready' ? roadmap.state.data.next : null;
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col gap-5 px-5 pt-3 pb-5">
+    <main className="max-w-form mx-auto flex min-h-dvh w-full flex-col gap-5 px-4 pt-3 pb-5 sm:px-6">
       <div className="flex justify-end">
         <Link
           href={ROUTES.home}
           aria-label={copy.close}
-          className="text-ink-muted focus-visible:outline-brand -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
+          className="text-muted-foreground hover:text-foreground focus-visible:outline-focus -mr-2 flex size-11 items-center justify-center focus-visible:outline-2"
         >
-          <svg
-            width="22"
-            height="22"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-            aria-hidden="true"
-          >
-            <path d="M18 6 6 18M6 6l12 12" />
-          </svg>
+          <Icon name="close" />
         </Link>
       </div>
 
       <header className="flex flex-col gap-2 pt-4">
-        <div lang="ja" className="font-jp text-brand-deep text-lg">
+        <div lang="ja" className="font-jp text-brand-foreground text-body-lg">
           {copy.kicker}
         </div>
-        <h1 className="m-0 text-[28px] leading-tight font-bold">{copy.title}</h1>
-        <p className="text-ink-muted m-0 text-[15px] leading-relaxed">
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body m-0">
           {away && away > 0 ? copy.away(away) : copy.awayUnknown}
         </p>
       </header>
 
       <section aria-label={copy.keptAria} className="flex flex-col gap-3">
-        <div className="border-line flex items-start gap-3 rounded-2xl border bg-white p-4">
-          <Check path="M12 2c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-6 1-10z" />
+        <div className={cn(CARD, 'flex items-start gap-3')}>
+          <Badge name="streak" />
           <div>
-            <strong className="text-[15px]">
+            <strong className="text-body">
               {streak > 0 ? copy.streakKept(streak) : copy.streakNew}
             </strong>
-            <div className="text-ink-muted mt-0.5 text-[13px] leading-normal">
+            <div className="text-muted-foreground text-body-sm mt-0.5">
               {streak > 0 ? copy.streakKeptBody : copy.streakNewBody}
             </div>
           </div>
         </div>
         {due > 0 && (
-          <div className="border-line flex items-start gap-3 rounded-2xl border bg-white p-4">
-            <Check path="M21 12a9 9 0 1 1-3-6.7M21 4v5h-5" />
+          <div className={cn(CARD, 'flex items-start gap-3')}>
+            <Badge name="review" />
             <div>
-              <strong className="text-[15px]">{copy.refresh(due)}</strong>
-              <div className="text-ink-muted mt-0.5 text-[13px] leading-normal">
-                {copy.refreshBody}
-              </div>
+              <strong className="text-body">{copy.refresh(due)}</strong>
+              <div className="text-muted-foreground text-body-sm mt-0.5">{copy.refreshBody}</div>
             </div>
           </div>
         )}

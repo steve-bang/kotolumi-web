@@ -1,4 +1,5 @@
 'use client';
+import { CARD } from '@/components/ui/card';
 import Link from 'next/link';
 import { Timestamp } from 'firebase/firestore';
 import { useRouter } from 'next/navigation';
@@ -56,10 +57,10 @@ function BackupLoader({ session }: { session: Ready }) {
   const [restored, setRestored] = useState(false);
   if (state.status === 'loading')
     return (
-      <main aria-busy="true" className="mx-auto flex max-w-[960px] flex-col gap-4 p-5">
+      <main aria-busy="true" className="max-w-dashboard mx-auto flex flex-col gap-4 p-4 sm:p-6">
         <Skeleton className="h-8 w-1/2" />
-        <Skeleton className="h-24 w-full rounded-2xl" />
-        <Skeleton className="h-40 w-full rounded-2xl" />
+        <Skeleton className="h-24 w-full rounded-xl" />
+        <Skeleton className="h-40 w-full rounded-xl" />
       </main>
     );
   if (state.status === 'error')
@@ -80,9 +81,9 @@ function BackupLoader({ session }: { session: Ready }) {
 
 function Stat({ value, label }: { value: number; label: string }) {
   return (
-    <div className="border-line flex flex-col items-center rounded-xl border bg-white px-1 py-2.5 text-center">
-      <span className="text-lg font-semibold tabular-nums">{value}</span>
-      <span className="text-ink-muted text-[11px] leading-tight">{label}</span>
+    <div className="border-border bg-surface flex flex-col items-center rounded-lg border px-1 py-2 text-center">
+      <span className="text-h5 tabular-nums">{value}</span>
+      <span className="text-muted-foreground text-caption">{label}</span>
     </div>
   );
 }
@@ -179,24 +180,24 @@ function BackupContent({
   if (view.kind === 'done') {
     return (
       <ModalPage className="justify-center md:min-h-0">
-        <span className="bg-brand-tint text-brand-deep mx-auto flex size-[72px] items-center justify-center rounded-full">
-          <Icon name="check" size={32} strokeWidth={2.4} />
+        <span className="bg-brand-subtle text-brand-foreground mx-auto flex size-[72px] items-center justify-center rounded-full">
+          <Icon name="check" size={32} bold />
         </span>
-        <h1 className="m-0 text-center text-2xl font-semibold">{copy.done.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-sm leading-normal">{copy.done.body}</p>
-        <div className="border-line rounded-2xl border bg-white p-4">
+        <h1 className="text-h1 m-0 text-center">{copy.done.title}</h1>
+        <p className="text-muted-foreground text-body-sm m-0 text-center">{copy.done.body}</p>
+        <div className={CARD}>
           <div className="flex items-center gap-3">
-            <span className="bg-brand-soft text-brand-deep flex size-10 flex-none items-center justify-center rounded-[10px]">
-              <Icon name="file" size={20} />
+            <span className="bg-card-selected-bg text-brand-foreground flex size-10 flex-none items-center justify-center rounded-md">
+              <Icon name="file" />
             </span>
             <div className="min-w-0">
-              <div className="text-sm font-semibold break-all">{view.name}</div>
-              <div className="text-ink-muted text-xs">
+              <div className="text-label break-all">{view.name}</div>
+              <div className="text-muted-foreground text-caption">
                 {copy.done.meta(formatBytes(view.bytes), view.time)}
               </div>
             </div>
           </div>
-          <p className="text-ink-muted border-line m-0 mt-3 border-t pt-3 text-[13px] leading-normal">
+          <p className="text-muted-foreground border-border text-body-sm m-0 mt-3 border-t pt-3">
             {summary && copy.done.includes(summary.lessons, summary.mastered)}
           </p>
         </div>
@@ -242,19 +243,17 @@ function BackupContent({
   const syncAgo = sync.lastSyncedAt ? formatAgo(new Date(sync.lastSyncedAt), new Date(now)) : null;
 
   return (
-    <main className="mx-auto flex max-w-[960px] flex-col gap-4 px-4 pt-3 pb-8 md:px-8 md:pt-8">
+    <main className="max-w-dashboard mx-auto flex flex-col gap-4 px-4 pt-3 pb-8 sm:gap-5 sm:px-6 sm:pt-6 lg:gap-6 lg:px-8 lg:pt-8">
       {input}
       <header className="flex items-center gap-1">
         <Link
           href={synced ? ROUTES.account : ROUTES.settings}
           aria-label={vi.common.back}
-          className="focus-visible:outline-brand -ml-2 flex size-11 items-center justify-center rounded-xl focus-visible:outline-2 md:hidden"
+          className="focus-visible:outline-focus -ml-2 flex size-11 items-center justify-center rounded-md focus-visible:outline-2 md:hidden"
         >
-          <Icon name="back" size={22} />
+          <Icon name="back" />
         </Link>
-        <h1 className="m-0 text-xl font-semibold md:text-[30px] md:leading-tight">
-          {synced ? copy.syncedTitle : copy.title}
-        </h1>
+        <h1 className="text-h1 m-0">{synced ? copy.syncedTitle : copy.title}</h1>
       </header>
 
       {restored && <Notice tone="info">{copy.restoreScreen.done}</Notice>}
@@ -262,25 +261,25 @@ function BackupContent({
 
       {synced ? (
         <>
-          <Notice tone="info" className="py-3.5">
-            <strong className="block text-sm">{copy.autoSync}</strong>
+          <Notice tone="info" className="py-3">
+            <strong className="text-body-sm block">{copy.autoSync}</strong>
             {syncAgo ? copy.autoSyncBody(syncAgo) : null}
           </Notice>
-          <div className="flex max-w-[480px] flex-col gap-3">
+          <div className="max-w-form flex flex-col gap-3">
             <Button size="lg" onClick={() => void make()}>
-              <Icon name="download" size={18} className="mr-2" />
+              <Icon name="download" className="mr-2" />
               {copy.exportJson}
             </Button>
             <Button size="lg" variant="secondary" onClick={pickFile}>
               {copy.restore}
             </Button>
-            <p className="text-ink-muted m-0 text-[13px] leading-normal">{copy.syncedHint}</p>
+            <p className="text-muted-foreground text-body-sm m-0">{copy.syncedHint}</p>
           </div>
         </>
       ) : (
         <>
-          <Notice tone="warn" className="py-3.5">
-            <strong className="block text-sm">{ago ? copy.last(ago) : copy.never}</strong>
+          <Notice tone="warn" className="py-3">
+            <strong className="text-body-sm block">{ago ? copy.last(ago) : copy.never}</strong>
             {copy.warn}
           </Notice>
           <div className="grid gap-4 md:grid-cols-2 md:items-start">
@@ -292,16 +291,16 @@ function BackupContent({
                 <Stat value={summary?.streak ?? 0} label={copy.stats.streak} />
               </div>
               <Button size="lg" onClick={() => void make()}>
-                <Icon name="download" size={18} className="mr-2" />
+                <Icon name="download" className="mr-2" />
                 {copy.download}
               </Button>
               <Button size="lg" variant="secondary" className="md:hidden" onClick={pickFile}>
-                <Icon name="upload" size={18} className="mr-2" />
+                <Icon name="upload" className="mr-2" />
                 {copy.restore}
               </Button>
-              <section className="border-line rounded-[20px] border bg-white p-4">
-                <h2 className="m-0 text-[15px] font-semibold">{copy.remind}</h2>
-                <p className="text-ink-muted mt-0.5 mb-3 text-xs">{copy.remindHint}</p>
+              <section className={CARD}>
+                <h2 className="text-h5 m-0">{copy.remind}</h2>
+                <p className="text-muted-foreground text-caption mt-0.5 mb-3">{copy.remindHint}</p>
                 <div role="group" aria-label={copy.remind} className="grid grid-cols-4 gap-2">
                   {[...remindOptions, 0].map((days) => (
                     <button
@@ -310,10 +309,10 @@ function BackupContent({
                       aria-pressed={remindEvery === days}
                       onClick={() => saveBackupPrefs({ remindEveryDays: days })}
                       className={cn(
-                        'focus-visible:outline-brand h-11 rounded-xl border-2 text-sm focus-visible:outline-2',
+                        'focus-visible:outline-focus text-body-sm h-11 rounded-md border-2 focus-visible:outline-2',
                         remindEvery === days
-                          ? 'border-brand bg-brand-soft font-semibold'
-                          : 'border-line bg-white',
+                          ? 'border-border-brand bg-card-selected-bg font-semibold'
+                          : 'border-border bg-surface',
                       )}
                     >
                       {days === 0 ? copy.remindOff : copy.remindDays(days)}
@@ -321,8 +320,8 @@ function BackupContent({
                   ))}
                 </div>
               </section>
-              <p className="text-ink-muted m-0 flex gap-2 text-xs leading-normal md:hidden">
-                <Icon name="info" size={16} className="mt-px flex-none" />
+              <p className="text-muted-foreground text-caption m-0 flex gap-2 md:hidden">
+                <Icon name="info" size={16} className="mt-px" />
                 {copy.tip}
               </p>
             </div>
@@ -338,16 +337,18 @@ function BackupContent({
                 void readFile(e.dataTransfer.files[0]);
               }}
               className={cn(
-                'hidden flex-col items-center gap-3 rounded-[20px] border-2 border-dashed p-8 text-center md:flex',
-                dragging ? 'border-brand bg-brand-tint' : 'border-brand-light bg-brand-soft',
+                'hidden flex-col items-center gap-3 rounded-xl border-2 border-dashed p-8 text-center md:flex',
+                dragging
+                  ? 'border-border-brand bg-brand-subtle'
+                  : 'border-border-brand bg-card-selected-bg',
               )}
             >
-              <Icon name="upload" size={28} className="text-brand-deep" />
-              <h2 className="m-0 text-[15px] font-semibold">{copy.restore}</h2>
+              <Icon name="upload" size={32} className="text-brand-foreground" />
+              <h2 className="text-h5 m-0">{copy.restore}</h2>
               <Button variant="secondary" onClick={pickFile}>
                 {copy.pickFile}
               </Button>
-              <p className="text-ink-muted m-0 text-xs leading-normal">{copy.tip}</p>
+              <p className="text-muted-foreground text-caption m-0">{copy.tip}</p>
             </section>
           </div>
         </>

@@ -1,5 +1,5 @@
 'use client';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
@@ -11,31 +11,37 @@ function ToastItem({ toast }: { toast: Toast }) {
   const dismiss = useToastStore((s) => s.dismiss);
   const durationMs = useConfig(CONFIG.uiToastDurationMs);
   const sticky = toast.tone === 'error' || !!toast.action;
+  // Removed from the store only once the exit animation has ended.
+  const [leaving, setLeaving] = useState(false);
 
   useEffect(() => {
     if (sticky) return;
-    const timer = setTimeout(() => dismiss(toast.id), durationMs);
+    const timer = setTimeout(() => setLeaving(true), durationMs);
     return () => clearTimeout(timer);
-  }, [sticky, durationMs, dismiss, toast.id]);
+  }, [sticky, durationMs]);
 
   const error = toast.tone === 'error';
   return (
     <div
       role={error ? 'alert' : 'status'}
+      onAnimationEnd={(e) => {
+        if (leaving && e.target === e.currentTarget) dismiss(toast.id);
+      }}
       className={cn(
-        'pointer-events-auto flex items-center gap-2.5 rounded-[14px] border px-3.5 py-3 text-sm leading-snug shadow-[0_6px_18px_rgba(30,40,32,.12)]',
+        'text-body-sm shadow-3 flex items-center gap-3 rounded-lg border px-4 py-3',
         error
-          ? 'bg-danger-bg text-danger-ink border-[#e3bdba]'
-          : 'border-brand-tint bg-brand-soft text-brand-deep',
+          ? 'bg-error-bg text-error border-error/30'
+          : 'border-brand-subtle bg-card-selected-bg text-brand-foreground',
+        leaving ? 'animate-fade-out' : 'animate-fade-slide-up pointer-events-auto',
       )}
     >
-      <Icon name={error ? 'alert' : 'check'} size={18} className="flex-none" />
+      <Icon name={error ? 'alert' : 'check'} />
       <span className="flex-1">{toast.message}</span>
       {toast.action && (
         <button
           type="button"
           onClick={() => {
-            dismiss(toast.id);
+            setLeaving(true);
             toast.action?.run();
           }}
           className="inline-flex min-h-11 items-center font-semibold underline"
@@ -47,7 +53,7 @@ function ToastItem({ toast }: { toast: Toast }) {
         <button
           type="button"
           aria-label={vi.toast.close}
-          onClick={() => dismiss(toast.id)}
+          onClick={() => setLeaving(true)}
           className="-mr-2 inline-flex size-11 flex-none items-center justify-center"
         >
           <Icon name="close" size={16} />

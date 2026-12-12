@@ -6,7 +6,13 @@ export const vi = {
     dismiss: 'Đóng',
   },
   shell: { offline: 'Không có kết nối. Tiến độ lưu trên máy và sẽ đồng bộ khi có mạng.' },
-  common: { retry: 'Thử lại', back: 'Quay lại', continue: 'Tiếp tục', skip: 'Bỏ qua' },
+  common: {
+    retry: 'Thử lại',
+    back: 'Quay lại',
+    continue: 'Tiếp tục',
+    skip: 'Bỏ qua',
+    done: 'Đã xong',
+  },
   nav: {
     main: 'Điều hướng chính',
     guestTitle: 'Bạn đang học với tư cách khách',
@@ -43,9 +49,9 @@ export const vi = {
     finish: 'Hoàn thành',
     questionOf: (label: string, n: number, total: number) =>
       `${label.toUpperCase()} · CÂU ${n} / ${total}`,
-    youPickedRight: '✓ Bạn chọn đúng',
-    youPicked: '✗ Bạn chọn',
-    rightAnswer: '✓ Đáp án đúng',
+    youPickedRight: 'Bạn chọn đúng',
+    youPicked: 'Bạn chọn',
+    rightAnswer: 'Đáp án đúng',
     correctTitle: 'Chính xác!',
     wrongTitle: 'Chưa đúng, không sao!',
     loadFailTitle: 'Không tải được bài học',
@@ -275,8 +281,8 @@ export const vi = {
     unitTitle: (n: number, title: string) => `Unit ${String(n).padStart(2, '0')} – ${title}`,
     unitsDone: (from: number, to: number) =>
       from === to
-        ? `Unit ${String(from).padStart(2, '0')} ✓`
-        : `Unit ${String(from).padStart(2, '0')}–${String(to).padStart(2, '0')} ✓`,
+        ? `Unit ${String(from).padStart(2, '0')}`
+        : `Unit ${String(from).padStart(2, '0')}–${String(to).padStart(2, '0')}`,
     unitsDoneMeta: (done: number, total: number) => `${done} / ${total} bài`,
     lessonMeta: (minutes: number) => `Bài học · ${minutes} phút`,
     needPrev: (n: number) => (n <= 1 ? 'Xong bài trước để mở' : `Xong ${n} bài trước để mở`),
@@ -343,8 +349,8 @@ export const vi = {
     prompt: { listen: 'Bạn nghe thấy chữ nào?', read: 'Chữ này đọc là gì?' },
     replay: 'Phát lại âm thanh',
     optionsAria: 'Các đáp án',
-    picked: '✗ Bạn chọn',
-    answer: '✓ Đáp án đúng',
+    picked: 'Bạn chọn',
+    answer: 'Đáp án đúng',
     right: 'Chính xác!',
     rightBody: (ch: string, romaji: string) => `${ch} đọc là "${romaji}".`,
     wrong: (ch: string, romaji: string) => `Chưa đúng. Đáp án là ${ch} (${romaji}).`,
@@ -428,6 +434,14 @@ export const vi = {
   },
   settings: {
     title: 'Nhắc học và mục tiêu',
+    theme: {
+      title: 'Giao diện',
+      options: {
+        light: { title: 'Sáng', description: 'Nền sáng, dễ đọc ban ngày.' },
+        dark: { title: 'Tối', description: 'Nền tối, đỡ chói khi học buổi tối.' },
+        system: { title: 'Theo hệ thống', description: 'Đổi theo cài đặt của thiết bị.' },
+      },
+    },
     back: 'Quay lại',
     goal: 'Mục tiêu mỗi ngày',
     goalMinutes: (n: number) => `${n} phút`,

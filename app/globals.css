@@ -1,55 +1,28 @@
 @import 'tailwindcss';
 @import '@fontsource-variable/inter';
 @import '@fontsource-variable/noto-sans-jp';
+@import '../design-system/tokens/index.css';
 
-/* Design tokens, extracted from design/canvas. */
 @theme {
-  --color-canvas: #f7f5ef;
-  --color-surface: #ffffff;
-  --color-line: #e7e5dd;
-  --color-line-strong: #d6d4cb;
-  --color-skeleton: #eceae2;
-
-  --color-ink: #333d38;
-  --color-ink-muted: #5f6962;
-  --color-ink-faint: #9aa19b;
-
-  --color-brand: #587a62;
-  --color-brand-deep: #2f4a39;
-  --color-brand-strong: #3f6a4e;
-  --color-brand-mid: #789b83;
-  --color-brand-light: #9bbca5;
-  --color-brand-tint: #dcebdd;
-  --color-brand-soft: #eef4ee;
-
-  --color-success-bg: #eaf2eb;
-  --color-success-ink: #2f5a3e;
-  --color-danger: #a84c48;
-  --color-danger-bg: #f8ecee;
-  --color-danger-ink: #7a2e2a;
-  --color-danger-tag: #8a3a36;
-  --color-warn-bg: #f7ecd8;
-  --color-warn-ink: #7a4e10;
-  --color-gold-bg: #f7f1df;
-  --color-gold-ink: #5e4818;
-
   --font-sans: 'Inter Variable', 'Noto Sans JP Variable', system-ui, sans-serif;
   --font-jp: 'Noto Sans JP Variable', 'Hiragino Sans', 'Yu Gothic', sans-serif;
 }
 
 body {
-  background: var(--color-canvas);
-  color: var(--color-ink);
+  background: var(--bg-canvas);
+  color: var(--text-primary);
   font-family: var(--font-sans);
 }
 
-@media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    transition-duration: 0.01ms !important;
+@layer base {
+  [lang='ja'] {
+    font-family: var(--font-jp);
   }
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-text);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -58,6 +31,7 @@ body {
   *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+    animation-delay: 0ms !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }

@@ -61,7 +61,7 @@ export function PickView({ situation, words, onCorrect }: Props) {
           setWrong(null);
         }}
         tall={!isMenu}
-        textClass={isMenu ? 'text-xl' : 'text-[22px] font-bold'}
+        textClass={isMenu ? 'text-h4' : 'text-h3 font-bold'}
       />
       {wrong && <Notice tone="danger">{copy.situation.wrong}</Notice>}
       {!isMenu && situation.tip && <Tip label={copy.situation.tip}>{situation.tip}</Tip>}

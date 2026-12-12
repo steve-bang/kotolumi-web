@@ -24,18 +24,18 @@ export default function AppError({ error, retry }: { error: unknown; retry: () =
   };
 
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[480px] flex-col gap-3 px-4 pt-5 pb-4">
+    <main className="max-w-form mx-auto flex min-h-dvh w-full flex-col gap-3 px-4 pt-5 pb-4">
       <div className="flex-1" />
       <div className="flex flex-col items-center gap-3 text-center">
-        <div className="bg-danger-bg text-danger flex size-20 items-center justify-center rounded-full">
-          <Icon name="alert" size={36} />
+        <div className="bg-error-bg text-error flex size-20 items-center justify-center rounded-full">
+          <Icon name="alert" size={32} />
         </div>
-        <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-ink-muted m-0 max-w-[320px] text-sm leading-relaxed">{copy.body}</p>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm m-0 max-w-[320px]">{copy.body}</p>
         <button
           type="button"
           onClick={copyCode}
-          className="text-ink-muted focus-visible:outline-brand m-0 min-h-11 max-w-[300px] cursor-pointer border-0 bg-transparent p-0 text-xs leading-normal focus-visible:outline-2"
+          className="text-muted-foreground focus-visible:outline-focus text-caption m-0 min-h-11 max-w-[300px] cursor-pointer border-0 bg-transparent p-0 focus-visible:outline-2"
         >
           {copy.codeHint(code)}
         </button>

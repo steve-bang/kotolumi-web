@@ -2,24 +2,6 @@ import Link from 'next/link';
 import { cn } from '@/lib/utils/cn';
 import type { NavItem } from './nav-items';
 
-export function NavIcon({ d, size }: { d: string; size: number }) {
-  return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.8"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d={d} />
-    </svg>
-  );
-}
-
 interface Props {
   item: NavItem;
   active: boolean;
@@ -44,7 +26,10 @@ export function NavLink({
   const classes = cn(className, active ? activeClassName : idleClassName);
   if (!item.href) {
     return (
-      <span aria-disabled="true" className={cn(classes, 'cursor-not-allowed opacity-50')}>
+      <span
+        aria-disabled="true"
+        className={cn(classes, 'text-nav-disabled-text cursor-not-allowed')}
+      >
         {children}
       </span>
     );
@@ -55,7 +40,7 @@ export function NavLink({
       aria-current={active ? 'page' : undefined}
       className={cn(
         classes,
-        'focus-visible:outline-brand focus-visible:outline-2 focus-visible:outline-offset-[-2px]',
+        'focus-visible:outline-focus focus-visible:outline-2 focus-visible:outline-offset-[-2px]',
       )}
     >
       {children}

@@ -1,6 +1,7 @@
+import { Icon } from '@/components/ui/icon';
 import Image from 'next/image';
 import { cn } from '@/lib/utils/cn';
-import { NavIcon, NavLink } from './nav-link';
+import { NavLink } from './nav-link';
 import { NAV_ITEMS, SETTINGS_ITEM, type NavId, type NavItem } from './nav-items';
 
 function SideItem({ item, active }: { item: NavItem; active: NavId }) {
@@ -9,12 +10,14 @@ function SideItem({ item, active }: { item: NavItem; active: NavId }) {
     <NavLink
       item={item}
       active={on}
-      className="flex h-11 items-center gap-3 rounded-[10px] px-3 text-sm"
-      activeClassName="bg-brand-tint font-semibold text-brand-deep"
-      idleClassName="font-medium text-ink-muted"
+      className="text-body-sm flex h-11 items-center gap-3 rounded-md px-3"
+      activeClassName="bg-nav-active-bg font-semibold text-nav-active-text [&_svg]:text-nav-active-icon"
+      idleClassName="font-medium text-nav-text hover:text-nav-hover-text"
     >
-      <span className={cn('h-5 w-[3px] rounded-sm', on ? 'bg-brand' : 'bg-transparent')} />
-      <NavIcon d={item.icon} size={20} />
+      <span
+        className={cn('h-5 w-[3px] rounded-full', on ? 'bg-nav-active-icon' : 'bg-transparent')}
+      />
+      <Icon name={item.icon} />
       <span>{item.long ?? item.label}</span>
     </NavLink>
   );
@@ -25,7 +28,7 @@ export function Sidebar({ active, account }: { active: NavId; account: React.Rea
   return (
     <nav
       aria-label="Điều hướng chính"
-      className="border-line sticky top-0 hidden h-dvh w-60 flex-none flex-col gap-8 border-r bg-white px-4 py-6 lg:flex"
+      className="border-border bg-surface sticky top-0 hidden h-dvh w-60 flex-none flex-col gap-8 border-r px-4 py-6 lg:flex"
     >
       <div className="px-2">
         <Image
@@ -33,7 +36,7 @@ export function Sidebar({ active, account }: { active: NavId; account: React.Rea
           alt="Kotolumi"
           width={156}
           height={30}
-          className="h-[30px] w-auto"
+          className="brand-logo h-[30px] w-auto"
           priority
         />
       </div>

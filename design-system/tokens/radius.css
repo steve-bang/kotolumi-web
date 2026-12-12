@@ -1,0 +1,14 @@
+/*
+ * Corner radius (docs/design-foundation.md §4). Note the names differ from Tailwind's defaults,
+ * which are switched off. `rounded-full` and `rounded-none` are built in.
+ */
+@theme {
+  --radius-*: initial;
+  --radius-xs: 4px; /* checkbox */
+  --radius-sm: 6px;
+  --radius-md: 8px; /* button, input, tooltip */
+  --radius-lg: 12px; /* dropdown, small box */
+  --radius-xl: 16px; /* card */
+  --radius-2xl: 20px; /* modal, bottom sheet */
+  --radius-3xl: 24px; /* large dialog */
+}

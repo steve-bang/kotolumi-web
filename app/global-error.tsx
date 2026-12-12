@@ -32,8 +32,8 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
       <body
         style={{
           margin: 0,
-          background: '#f7f5ef',
-          color: '#333d38',
+          background: '#f8fafc',
+          color: '#0f172a',
           fontFamily: 'Inter, system-ui, sans-serif',
         }}
       >
@@ -52,14 +52,14 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
           }}
         >
           <h1 style={{ margin: 0, fontSize: 24, fontWeight: 600 }}>{copy.title}</h1>
-          <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: '#5f6962' }}>{copy.body}</p>
-          <p style={{ margin: '0 0 12px', fontSize: 12, color: '#5f6962' }}>
+          <p style={{ margin: 0, fontSize: 14, lineHeight: 1.6, color: '#475569' }}>{copy.body}</p>
+          <p style={{ margin: '0 0 12px', fontSize: 12, color: '#475569' }}>
             {copy.codeHint(errorCode(error))}
           </p>
           <button
             type="button"
             onClick={() => retry()}
-            style={{ ...button, background: '#587a62', color: '#fff', border: 0 }}
+            style={{ ...button, background: '#11727e', color: '#fff', border: 0 }}
           >
             {vi.common.retry}
           </button>
@@ -70,8 +70,8 @@ export default function GlobalError({ error, retry }: { error: unknown; retry: (
             style={{
               ...button,
               background: '#fff',
-              color: '#333d38',
-              border: '1.5px solid #d6d4cb',
+              color: '#0f172a',
+              border: '1.5px solid #cbd5e1',
             }}
           >
             {copy.home}

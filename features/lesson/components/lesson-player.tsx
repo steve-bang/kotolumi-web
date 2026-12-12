@@ -96,7 +96,6 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
         ? state.cursor === step.chars.length - 1
         : state.cursor === step.questions.length - 1;
   const lastStep = state.stepIndex === lesson.steps.length - 1;
-  const wrong = question !== undefined && state.picked !== null && state.picked !== question.answer;
 
   const nextLabel =
     step.kind === 'lecture'
@@ -114,12 +113,14 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       <LessonHeader lesson={lesson} stepIndex={state.stepIndex} onExit={() => setExitOpen(true)} />
       <main
         className={cn(
-          'mx-auto w-full flex-1 overflow-y-auto p-4 md:px-8 md:py-6',
-          step.kind === 'quiz' ? 'max-w-[560px]' : 'max-w-[820px]',
+          'mx-auto w-full flex-1 overflow-y-auto p-4 sm:px-6 sm:py-6 lg:px-8',
+          step.kind === 'quiz' ? 'max-w-reading' : 'max-w-lesson',
         )}
       >
         {step.kind === 'lecture' ? (
-          <LectureStep key={step.label} step={step} />
+          <div key={step.label} className="animate-step-in">
+            <LectureStep step={step} />
+          </div>
         ) : step.kind === 'learn' ? (
           <LearnStep
             step={step}
@@ -145,7 +146,6 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
       <LessonFooter
         nextLabel={nextLabel}
         nextDisabled={step.kind === 'quiz' && state.picked === null}
-        nextVariant={wrong ? 'danger' : 'primary'}
         onBack={() => act({ type: 'back' })}
         onNext={() => act({ type: 'next' })}
         onSkip={step.kind === 'lecture' ? () => act({ type: 'next' }) : undefined}

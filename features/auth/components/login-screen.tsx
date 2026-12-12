@@ -140,7 +140,7 @@ export function LoginScreen() {
       )}
       {problem?.kind === 'unknown' && <Notice tone="danger">{copy.login.unknown}</Notice>}
 
-      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-3.5">
+      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField
           label={copy.email}
           type="email"
@@ -161,7 +161,7 @@ export function LoginScreen() {
           toggleLabels={{ show: copy.showPassword, hide: copy.hidePassword }}
         />
         <div className="flex justify-end">
-          <Link href={ROUTES.forgot} className={`${linkClass} text-sm`}>
+          <Link href={ROUTES.forgot} className={`${linkClass} text-body-sm`}>
             {copy.login.forgot}
           </Link>
         </div>
@@ -170,14 +170,14 @@ export function LoginScreen() {
         </Button>
       </form>
 
-      <p className="text-ink-muted m-0 text-center text-sm">
+      <p className="text-muted-foreground text-body-sm m-0 text-center">
         {copy.login.noAccount}{' '}
         <Link href={ROUTES.register} className={linkClass}>
           {copy.login.register}
         </Link>
       </p>
       <p className="m-0 text-center">
-        <Link href={ROUTES.home} className={`${linkClass} text-ink-muted text-sm`}>
+        <Link href={ROUTES.home} className={`${linkClass} text-muted-foreground text-body-sm`}>
           {copy.guest}
         </Link>
       </p>

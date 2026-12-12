@@ -147,7 +147,10 @@ test('Home shows the lesson in progress and the roadmap follows progress', async
 
   await page.goto('/home/');
   await expect(page.getByText('おかえりなさい')).toBeVisible();
-  await expect(page.getByText('✓ Học')).toBeVisible();
+  const bars = page.getByRole('list', { name: 'Các bước của bài học' });
+  await expect(
+    bars.getByRole('listitem').filter({ has: page.getByRole('img', { name: 'Đã xong' }) }),
+  ).toHaveText('Học');
   await page.getByRole('link', { name: 'Tiếp tục học' }).click();
   await expect(page.getByText(/LUYỆN TẬP · CÂU 1 \/ 3/)).toBeVisible();
 

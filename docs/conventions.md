@@ -57,6 +57,7 @@ kotolumi-web/
 │  ├─ time/                    local-date.ts
 │  └─ utils/                   hàm nhỏ dùng chung (cn, format, ...)
 ├─ stores/                     Zustand: ui.store.ts, session.store.ts
+├─ design-system/tokens/       token thiết kế: màu, chữ, spacing, radius, elevation, motion (docs/color-system.md, design-foundation.md, motion-system.md)
 ├─ content/                    nguồn nội dung học (JSON)
 │  └─ scripts/  characters/  lessons/  questions/  words/  real-life/
 ├─ public/                     assets/, audio/, icons/ (build sinh thêm content/v{n}/ và manifest.json)
@@ -116,7 +117,7 @@ Unit test đặt cạnh file được test (`leitner.ts` và `leitner.test.ts`),
 - **Xử lý lỗi:** hàm repo ném `AppError { code, retryable, cause }`. Lỗi của Firebase đi qua `mapFirebaseError` để thành `AppError` (ví dụ `auth/too-many-requests` thành `RATE_LIMITED`). Giao diện hiển thị theo `code`, dùng thông báo trung tính đã thống nhất, **không để lộ thông điệp thô của Firebase**.
 - **Thời gian:** luôn qua `lib/time/local-date.ts`. Ngày học là ngày theo múi giờ người học. Không dùng `new Date()` rải rác trong logic.
 - **Ghi dữ liệu:** dùng `serverTimestamp()` cho `updatedAt`. Gom nhiều ghi bằng batch. Chỉ dùng transaction khi thật sự cần đọc rồi ghi.
-- **Giao diện:** chỉ dùng Tailwind và token đã định nghĩa, không style inline, không màu ngoài bảng token. Biểu tượng là SVG (thư viện icon thống nhất), không emoji làm biểu tượng. Mọi nút là `button`, liên kết là `a`.
+- **Giao diện:** chỉ dùng Tailwind và token đã định nghĩa, không style inline, không màu ngoài bảng token. Biểu tượng chỉ vẽ qua `Icon` (Lucide, [iconography-system.md](./iconography-system.md)), không emoji hay ký tự làm biểu tượng. Chuyển động dùng token trong [motion-system.md](./motion-system.md). Mọi nút là `button`, liên kết là `a`.
 - **Truy cập:** vùng chạm tối thiểu 44px, focus hiển thị rõ, đúng/sai luôn có biểu tượng và chữ, tôn trọng `prefers-reduced-motion`, hover chỉ trong `@media (hover: hover)`.
 - **Hàm thuần cho thuật toán:** `lib/srs` và `lib/streak` nhận dữ liệu vào và trả dữ liệu ra, không phụ thuộc Firebase hay đồng hồ hệ thống (truyền `now` vào).
 

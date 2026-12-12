@@ -1,4 +1,6 @@
 'use client';
+import { CARD } from '@/components/ui/card';
+import { cn } from '@/lib/utils/cn';
 import { ButtonLink } from '@/components/ui/button';
 import { Switch } from '@/components/ui/switch';
 import { vi } from '@/lib/copy/vi';
@@ -28,32 +30,30 @@ export function DisplayStep() {
         </ButtonLink>
       }
     >
-      <section
-        aria-label={copy.preview}
-        className="border-line flex flex-col gap-1.5 rounded-[20px] border bg-white p-[18px]"
-      >
-        <span className="text-brand-strong text-[11px] font-semibold tracking-[0.08em]">
-          {copy.previewTag}
-        </span>
-        <div lang="ja" className="font-jp text-[26px] leading-[2]">
+      <section aria-label={copy.preview} className={cn(CARD, 'flex flex-col gap-2')}>
+        <span className="text-brand-foreground text-overline">{copy.previewTag}</span>
+        <div lang="ja" className="font-jp text-h3">
           <ruby>
-            私{display.furigana && <rt className="text-ink-muted text-[11px]">わたし</rt>}
+            私{display.furigana && <rt className="text-muted-foreground text-caption">わたし</rt>}
           </ruby>
           は
           <ruby>
-            学生{display.furigana && <rt className="text-ink-muted text-[11px]">がくせい</rt>}
+            学生
+            {display.furigana && <rt className="text-muted-foreground text-caption">がくせい</rt>}
           </ruby>
           です。
         </div>
-        {display.romaji && <div className="text-ink-muted text-sm">watashi wa gakusei desu</div>}
-        <div className="text-sm">{copy.translation}</div>
+        {display.romaji && (
+          <div className="text-muted-foreground text-body-sm">watashi wa gakusei desu</div>
+        )}
+        <div className="text-body-sm">{copy.translation}</div>
       </section>
       <ul className="m-0 flex list-none flex-col gap-0.5 p-0">
         {ROWS.map((r) => (
-          <li key={r.key} className="border-line flex min-h-16 items-center gap-3 border-t">
+          <li key={r.key} className="border-border flex min-h-16 items-center gap-3 border-t">
             <div className="min-w-0 flex-1">
-              <div className="text-[15px] font-semibold">{r.name}</div>
-              <div className="text-ink-muted mt-0.5 text-xs leading-snug">{r.desc}</div>
+              <div className="text-body font-semibold">{r.name}</div>
+              <div className="text-muted-foreground text-caption mt-0.5">{r.desc}</div>
             </div>
             <Switch
               label={r.name}

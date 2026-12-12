@@ -12,11 +12,9 @@ export function Section({
   className?: string;
 }) {
   return (
-    <section className={cn('border-line rounded-[20px] border bg-white px-4 py-2', className)}>
+    <section className={cn('border-border bg-surface rounded-xl border px-4 py-2', className)}>
       {title && (
-        <h2 className="text-ink-muted m-0 pt-2.5 pb-1 text-[11px] font-semibold tracking-[0.08em] uppercase">
-          {title}
-        </h2>
+        <h2 className="text-muted-foreground text-overline m-0 pt-2 pb-1 uppercase">{title}</h2>
       )}
       <div className="flex flex-col">{children}</div>
     </section>
@@ -24,7 +22,7 @@ export function Section({
 }
 
 const rowClass =
-  'border-line focus-visible:outline-brand flex min-h-14 w-full items-center gap-3 py-3 text-left text-[15px] focus-visible:outline-2 [&:not(:first-child)]:border-t';
+  'border-border focus-visible:outline-focus flex min-h-14 w-full items-center gap-3 py-3 text-left text-body focus-visible:outline-2 [&:not(:first-child)]:border-t';
 
 interface RowProps {
   label: string;
@@ -37,9 +35,11 @@ interface RowProps {
 function RowBody({ label, value, tone = 'default', chevron = true }: RowProps) {
   return (
     <>
-      <span className={cn('flex-1 font-medium', tone === 'danger' && 'text-danger')}>{label}</span>
-      {value && <span className="text-ink-muted max-w-[60%] truncate text-[13px]">{value}</span>}
-      {chevron && <Icon name="chevron" size={16} className="text-ink-faint flex-none" />}
+      <span className={cn('flex-1 font-medium', tone === 'danger' && 'text-error')}>{label}</span>
+      {value && (
+        <span className="text-muted-foreground text-body-sm max-w-[60%] truncate">{value}</span>
+      )}
+      {chevron && <Icon name="chevron" size={16} className="text-tertiary-foreground" />}
     </>
   );
 }

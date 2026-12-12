@@ -17,9 +17,9 @@ import { useRealLifeHub } from '../use-real-life-data';
 const copy = vi.realLife;
 
 const TILE: Record<HubGroup['tone'], string> = {
-  brand: 'bg-brand-tint',
-  gold: 'bg-gold-bg',
-  rose: 'bg-danger-bg',
+  brand: 'bg-brand-subtle',
+  gold: 'bg-achievement-bg',
+  rose: 'bg-error-bg',
 };
 
 /** Must be rendered inside <SessionGate>. */
@@ -36,10 +36,10 @@ export function HubScreen() {
 
 function Page({ children }: { children: React.ReactNode }) {
   return (
-    <main className="mx-auto flex w-full max-w-[640px] flex-col gap-3.5 px-4 pt-3 pb-4 md:px-6 md:pt-10">
+    <main className="max-w-reading mx-auto flex w-full flex-col gap-4 px-4 pt-3 pb-4 sm:px-6 md:pt-10">
       <header>
-        <h1 className="m-0 text-2xl font-semibold">{copy.title}</h1>
-        <p className="text-ink-muted mt-1.5 mb-0 text-sm leading-relaxed">{copy.body}</p>
+        <h1 className="text-h1 m-0">{copy.title}</h1>
+        <p className="text-muted-foreground text-body-sm mt-2 mb-0">{copy.body}</p>
       </header>
       {children}
     </main>
@@ -51,7 +51,7 @@ function HubSkeleton() {
     <Page>
       <div aria-busy="true" className="flex flex-col gap-3">
         {[0, 1, 2].map((i) => (
-          <Skeleton key={i} className="h-[86px] w-full rounded-[18px]" />
+          <Skeleton key={i} className="h-[86px] w-full rounded-xl" />
         ))}
       </div>
     </Page>
@@ -80,7 +80,7 @@ function HubContent({ uid }: { uid: string }) {
       </ul>
       <section
         aria-label={copy.metAria}
-        className="bg-brand-soft rounded-[18px] px-4 py-3.5 text-sm leading-relaxed"
+        className="bg-card-selected-bg text-body-sm rounded-xl px-4 py-3"
       >
         {hub.wordsMet > 0 ? (
           <>
@@ -102,31 +102,31 @@ function GroupCard({ group }: { group: HubGroup }) {
         lang="ja"
         aria-hidden="true"
         className={cn(
-          'font-jp text-brand-deep flex size-14 flex-none items-center justify-center rounded-2xl text-[26px] font-bold',
+          'font-jp text-brand-foreground text-h3 flex size-14 flex-none items-center justify-center rounded-xl font-bold',
           TILE[group.tone],
         )}
       >
         {group.glyph}
       </span>
       <span className="min-w-0 flex-1">
-        <span className="block text-base font-semibold">{group.title}</span>
-        <span className="text-ink-muted mt-0.5 block text-[13px]">{group.blurb}</span>
-        <span className="bg-line mt-2 block h-1.5 overflow-hidden rounded-full">
+        <span className="text-body block font-semibold">{group.title}</span>
+        <span className="text-muted-foreground text-body-sm mt-0.5 block">{group.blurb}</span>
+        <span className="bg-progress-track mt-2 block h-1.5 overflow-hidden rounded-full">
           <span
-            className="bg-brand-mid block h-full"
+            className="bg-progress block h-full"
             style={{ width: `${(group.done / group.total) * 100}%` }}
           />
         </span>
       </span>
-      <span className="text-ink-muted flex-none text-right text-xs whitespace-nowrap">
+      <span className="text-muted-foreground text-caption flex-none text-right whitespace-nowrap">
         {lockedUntil !== null
           ? copy.lockedUntil(lockedUntil)
           : copy.progress(group.done, group.total)}
       </span>
-      {lockedUntil !== null && <Icon name="lock" size={16} className="text-ink-muted" />}
+      {lockedUntil !== null && <Icon name="lock" size={16} className="text-muted-foreground" />}
     </>
   );
-  const card = 'border-line flex items-center gap-3.5 rounded-[18px] border bg-white p-3.5';
+  const card = 'border-border flex items-center gap-4 rounded-xl border bg-surface p-4';
   if (lockedUntil !== null) {
     return (
       <div
@@ -142,7 +142,7 @@ function GroupCard({ group }: { group: HubGroup }) {
   return (
     <Link
       href={ROUTES.realLifeSituation(group.code, group.nextSituation)}
-      className={cn(card, 'text-ink focus-visible:outline-brand focus-visible:outline-2')}
+      className={cn(card, 'text-foreground focus-visible:outline-focus focus-visible:outline-2')}
     >
       {body}
     </Link>

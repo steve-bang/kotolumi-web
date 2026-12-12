@@ -1,0 +1,18 @@
+/* Layout sizes (docs/design-foundation.md §3.4): `max-w-form`, `max-w-reading`, ... */
+:root {
+  --layout-sidebar-width: 240px;
+  --layout-header-height: 56px;
+}
+
+@media (min-width: 40rem) {
+  :root {
+    --layout-header-height: 64px;
+  }
+}
+
+@theme {
+  --container-form: 30rem;
+  --container-reading: 42.5rem;
+  --container-lesson: 50rem;
+  --container-dashboard: 75rem;
+}

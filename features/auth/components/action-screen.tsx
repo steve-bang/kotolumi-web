@@ -50,8 +50,8 @@ function Expired({ verify }: { verify: boolean }) {
       <Badge tone="warn">
         <Icon name="clock" size={32} />
       </Badge>
-      <h1 className="m-0 text-center text-2xl font-semibold">{copy.linkExpired.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
+      <h1 className="text-h1 m-0 text-center">{copy.linkExpired.title}</h1>
+      <p className="text-muted-foreground text-body m-0 text-center">
         {verify ? copy.linkExpired.verifyBody : copy.linkExpired.body(minutes)}
       </p>
       <ButtonLink href={verify ? ROUTES.home : ROUTES.forgot} size="lg">
@@ -70,10 +70,8 @@ function Invalid() {
       <Badge tone="warn">
         <Icon name="clock" size={32} />
       </Badge>
-      <h1 className="m-0 text-center text-2xl font-semibold">{copy.linkInvalid.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-        {copy.linkInvalid.body}
-      </p>
+      <h1 className="text-h1 m-0 text-center">{copy.linkInvalid.title}</h1>
+      <p className="text-muted-foreground text-body m-0 text-center">{copy.linkInvalid.body}</p>
       <ButtonLink href={ROUTES.forgot} size="lg">
         {copy.linkExpired.cta}
       </ButtonLink>
@@ -88,12 +86,10 @@ function Verified() {
   return (
     <AuthFrame centered>
       <Badge>
-        <Icon name="check" size={32} strokeWidth={2.4} />
+        <Icon name="check" size={32} bold />
       </Badge>
-      <h1 className="m-0 text-center text-2xl font-semibold">{copy.verified.title}</h1>
-      <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-        {copy.verified.body}
-      </p>
+      <h1 className="text-h1 m-0 text-center">{copy.verified.title}</h1>
+      <p className="text-muted-foreground text-body m-0 text-center">{copy.verified.body}</p>
       <ButtonLink href={ROUTES.home} size="lg">
         {copy.verified.cta}
       </ButtonLink>
@@ -115,12 +111,10 @@ function ResetForm({ code }: { code: string }) {
     return (
       <AuthFrame centered>
         <Badge>
-          <Icon name="check" size={32} strokeWidth={2.4} />
+          <Icon name="check" size={32} bold />
         </Badge>
-        <h1 className="m-0 text-center text-2xl font-semibold">{copy.resetDone.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-          {copy.resetDone.body}
-        </p>
+        <h1 className="text-h1 m-0 text-center">{copy.resetDone.title}</h1>
+        <p className="text-muted-foreground text-body m-0 text-center">{copy.resetDone.body}</p>
         <ButtonLink href={ROUTES.login} size="lg">
           {copy.resetDone.cta}
         </ButtonLink>
@@ -155,11 +149,11 @@ function ResetForm({ code }: { code: string }) {
     <AuthFrame logo>
       <AuthHeading title={copy.reset.title} body={copy.reset.body} />
       {failure && (
-        <p role="alert" className="text-danger-ink m-0 text-sm">
+        <p role="alert" className="text-error text-body-sm m-0">
           {failure}
         </p>
       )}
-      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-3.5">
+      <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField
           label={copy.reset.newPassword}
           type="password"

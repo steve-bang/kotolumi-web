@@ -4,10 +4,10 @@ import type { ItemState } from '@/lib/srs/types';
 import { cn } from '@/lib/utils/cn';
 
 const STYLE: Record<Grade, string> = {
-  again: 'border-[#e7c3c1] bg-[#f8ecec]',
-  hard: 'border-[#e8d7a8] bg-[#f7f1e5]',
-  good: 'border-brand-light bg-brand-soft',
-  easy: 'border-brand-light bg-brand-tint',
+  again: 'border-error/30 bg-error-bg',
+  hard: 'border-achievement-border bg-warning-bg',
+  good: 'border-border-brand bg-card-selected-bg',
+  easy: 'border-border-brand bg-brand-subtle',
 };
 
 interface Props {
@@ -20,8 +20,10 @@ interface Props {
 export function RateButtons({ item, intervalsDays, onRate }: Props) {
   return (
     <div>
-      <div className="text-ink-muted mb-2.5 text-center text-[13px]">{vi.review.ratePrompt}</div>
-      <div className="grid grid-cols-4 gap-2 md:gap-2.5">
+      <div className="text-muted-foreground text-body-sm mb-3 text-center">
+        {vi.review.ratePrompt}
+      </div>
+      <div className="grid grid-cols-4 gap-2 md:gap-3">
         {GRADES.map((g) => {
           const days = intervalDaysAfter(item, g, intervalsDays);
           return (
@@ -30,12 +32,12 @@ export function RateButtons({ item, intervalsDays, onRate }: Props) {
               type="button"
               onClick={() => onRate(g)}
               className={cn(
-                'text-ink focus-visible:outline-brand flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-[14px] border-[1.5px] p-1 focus-visible:outline-2 focus-visible:outline-offset-2',
+                'text-foreground focus-visible:outline-focus flex min-h-16 flex-col items-center justify-center gap-0.5 rounded-lg border-[1.5px] p-1 focus-visible:outline-2 focus-visible:outline-offset-2',
                 STYLE[g],
               )}
             >
-              <span className="text-[15px] font-semibold md:text-sm">{vi.review.grade[g]}</span>
-              <span className="text-ink-muted text-[11px] md:text-xs">
+              <span className="text-label">{vi.review.grade[g]}</span>
+              <span className="text-muted-foreground text-caption">
                 {days === 0 ? vi.review.today : vi.review.days(days)}
               </span>
             </button>

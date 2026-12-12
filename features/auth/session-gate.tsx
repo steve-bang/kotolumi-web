@@ -27,7 +27,7 @@ export function SessionGate({ children }: { children: React.ReactNode }) {
   if (state.status === 'error') {
     return (
       <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center gap-4 p-6 text-center">
-        <p role="alert" className="text-ink-muted">
+        <p role="alert" className="text-muted-foreground">
           {vi.errors[state.error.code]}
         </p>
         <Button onClick={() => void bootstrapSession()}>{vi.common.retry}</Button>
@@ -36,10 +36,10 @@ export function SessionGate({ children }: { children: React.ReactNode }) {
   }
   return (
     <>
-      <main aria-busy="true" className="mx-auto flex min-h-dvh max-w-[560px] flex-col gap-3.5 p-4">
+      <main aria-busy="true" className="max-w-reading mx-auto flex min-h-dvh flex-col gap-4 p-4">
         <Skeleton className="h-2 w-full" />
-        <Skeleton className="mt-1.5 h-6 w-3/5" />
-        <Skeleton className="h-40 w-full rounded-[20px]" />
+        <Skeleton className="mt-2 h-6 w-3/5" />
+        <Skeleton className="h-40 w-full rounded-xl" />
       </main>
       {state.status === 'expired' && <SessionExpiredScreen />}
     </>

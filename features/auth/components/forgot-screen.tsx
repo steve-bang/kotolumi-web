@@ -76,9 +76,9 @@ export function ForgotScreen() {
         <Badge>
           <Icon name="mail" size={32} />
         </Badge>
-        <h1 className="m-0 text-center text-2xl font-semibold">{copy.forgotSent.title}</h1>
-        <p className="text-ink-muted m-0 text-center text-[15px] leading-relaxed">
-          {copy.forgotSent.before} <strong className="text-ink">{maskEmail(sentTo)}</strong>
+        <h1 className="text-h1 m-0 text-center">{copy.forgotSent.title}</h1>
+        <p className="text-muted-foreground text-body m-0 text-center">
+          {copy.forgotSent.before} <strong className="text-foreground">{maskEmail(sentTo)}</strong>
           {copy.forgotSent.after(linkMinutes)}
         </p>
         {failure && <Notice tone="danger">{failure}</Notice>}
@@ -119,7 +119,7 @@ export function ForgotScreen() {
       )}
       {!online && <Notice tone="warn">{copy.login.offline}</Notice>}
       {failure && <Notice tone="danger">{failure}</Notice>}
-      <form onSubmit={submit} noValidate className="flex flex-col gap-3.5">
+      <form onSubmit={submit} noValidate className="flex flex-col gap-4">
         <TextField
           label={copy.email}
           type="email"

@@ -7,38 +7,45 @@ import { cn } from '@/lib/utils/cn';
 interface Props {
   info: CharInfo;
   revealed: boolean;
+  /** Tapping the card shows the answer; the button below does the same for the keyboard. */
+  onReveal: () => void;
   /** Larger on phones (full screen), tighter inside the desktop panel. */
   className?: string;
 }
 
 /** The card: the character, and after "Hiện đáp án" its reading and an example. */
-export function ReviewCard({ info, revealed, className }: Props) {
+export function ReviewCard({ info, revealed, onReveal, className }: Props) {
   return (
     <section
       aria-label={vi.review.cardAria}
-      className={cn('flex flex-col items-center justify-center gap-2 text-center', className)}
+      onClick={revealed ? undefined : onReveal}
+      className={cn(
+        'flex flex-col items-center justify-center gap-2 text-center',
+        revealed ? 'animate-flip-in' : 'animate-step-in cursor-pointer',
+        className,
+      )}
     >
-      <div className="text-ink-muted text-[13px]">
+      <div className="text-muted-foreground text-body-sm">
         {info.kind === 'word' ? vi.review.questionWord : vi.review.question}
       </div>
       <div
         lang="ja"
         className={cn(
-          'font-jp text-brand-deep text-center leading-[1.15] [overflow-wrap:anywhere]',
+          'font-jp text-brand-foreground text-center [overflow-wrap:anywhere]',
           glyphSize(info.ch, 'card'),
         )}
       >
         {info.ch}
       </div>
-      <div className="bg-line my-1.5 h-px w-4/5 md:w-full" />
+      <div className="bg-muted my-2 h-px w-4/5 md:w-full" />
       {revealed ? (
         <>
-          <div className="text-[32px] font-semibold md:text-[28px]">{info.romaji}</div>
+          <div className="text-h4">{info.romaji}</div>
           {info.kind === 'word' && info.hint && info.hint !== info.example && (
-            <div className="text-ink text-lg font-semibold">{info.hint}</div>
+            <div className="text-foreground text-h5">{info.hint}</div>
           )}
           {info.example && (
-            <div lang="ja" className="font-jp text-ink-muted text-base">
+            <div lang="ja" className="font-jp text-muted-foreground text-body">
               {info.example}
             </div>
           )}

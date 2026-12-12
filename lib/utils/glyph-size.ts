@@ -1,19 +1,25 @@
 /** Sizes for Japanese text that may be one character or a whole word, so a word never overflows. */
 const SIZES = {
   hero: [
-    'text-[96px] md:text-[120px]',
-    'text-[64px] md:text-[80px]',
-    'text-[48px] md:text-[60px]',
-    'text-[36px] md:text-[44px]',
-    'text-[26px] md:text-[36px]',
+    'text-glyph-hero-1',
+    'text-glyph-hero-2',
+    'text-glyph-hero-3',
+    'text-glyph-hero-4',
+    'text-glyph-hero-5',
   ],
-  tile: ['text-5xl', 'text-3xl', 'text-2xl', 'text-xl', 'text-lg'],
+  tile: [
+    'text-glyph-tile-1',
+    'text-glyph-tile-2',
+    'text-glyph-tile-3',
+    'text-glyph-tile-4',
+    'text-glyph-tile-5',
+  ],
   card: [
-    'text-[112px] md:text-[96px]',
-    'text-[72px] md:text-[64px]',
-    'text-[52px] md:text-[48px]',
-    'text-[38px] md:text-[34px]',
-    'text-[28px] md:text-[28px]',
+    'text-glyph-card-1',
+    'text-glyph-card-2',
+    'text-glyph-card-3',
+    'text-glyph-card-4',
+    'text-glyph-card-5',
   ],
 } as const;
 

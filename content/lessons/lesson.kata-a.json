@@ -14,35 +14,40 @@
           "ch": "ア",
           "romaji": "a",
           "hint": "Nguyên âm a. Đọc như \"a\" trong tiếng Việt.",
-          "example": "アメリカ (nước Mỹ)"
+          "example": "アメリカ (nước Mỹ)",
+          "audio": "/audio/katakana/a.mp3"
         },
         {
           "code": "kata.i",
           "ch": "イ",
           "romaji": "i",
           "hint": "Nguyên âm i. Đọc như \"i\" trong tiếng Việt, môi kéo ngang nhẹ.",
-          "example": "インド (Ấn Độ)"
+          "example": "インド (Ấn Độ)",
+          "audio": "/audio/katakana/i.mp3"
         },
         {
           "code": "kata.u",
           "ch": "ウ",
           "romaji": "u",
           "hint": "Nguyên âm u. Đọc giống \"u\" nhưng môi không chu tròn, nằm giữa \"u\" và \"ư\". Dễ nhầm với ワ.",
-          "example": "ウイルス (vi-rút)"
+          "example": "ウイルス (vi-rút)",
+          "audio": "/audio/katakana/u.mp3"
         },
         {
           "code": "kata.e",
           "ch": "エ",
           "romaji": "e",
           "hint": "Nguyên âm e. Đọc gần như \"ê\" trong tiếng Việt.",
-          "example": "エアコン (máy điều hòa)"
+          "example": "エアコン (máy điều hòa)",
+          "audio": "/audio/katakana/e.mp3"
         },
         {
           "code": "kata.o",
           "ch": "オ",
           "romaji": "o",
           "hint": "Nguyên âm o. Đọc gần như \"ô\" trong tiếng Việt, môi hơi tròn.",
-          "example": "オレンジ (quả cam)"
+          "example": "オレンジ (quả cam)",
+          "audio": "/audio/katakana/o.mp3"
         }
       ]
     },

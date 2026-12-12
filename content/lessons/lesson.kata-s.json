@@ -14,35 +14,40 @@
           "ch": "サ",
           "romaji": "sa",
           "hint": "Phụ âm s ghép với nguyên âm a. Đọc gần như \"sa\" trong tiếng Việt.",
-          "example": "サラダ (món salad)"
+          "example": "サラダ (món salad)",
+          "audio": "/audio/katakana/sa.mp3"
         },
         {
           "code": "kata.shi",
           "ch": "シ",
           "romaji": "shi",
           "hint": "Đọc là \"shi\", gần như \"xi\" trong tiếng Việt. Không đọc là \"si\". Dễ nhầm với ツ: シ có hai chấm nằm ngang.",
-          "example": "システム (hệ thống)"
+          "example": "システム (hệ thống)",
+          "audio": "/audio/katakana/shi.mp3"
         },
         {
           "code": "kata.su",
           "ch": "ス",
           "romaji": "su",
           "hint": "Phụ âm s ghép với nguyên âm u. Đọc gần \"su\" nhưng môi không chu tròn.",
-          "example": "スイカ (dưa hấu)"
+          "example": "スイカ (dưa hấu)",
+          "audio": "/audio/katakana/su.mp3"
         },
         {
           "code": "kata.se",
           "ch": "セ",
           "romaji": "se",
           "hint": "Phụ âm s ghép với nguyên âm e. Đọc gần như \"xê\" trong tiếng Việt.",
-          "example": "セロリ (cần tây)"
+          "example": "セロリ (cần tây)",
+          "audio": "/audio/katakana/se.mp3"
         },
         {
           "code": "kata.so",
           "ch": "ソ",
           "romaji": "so",
           "hint": "Phụ âm s ghép với nguyên âm o. Đọc gần như \"xô\" trong tiếng Việt. Dễ nhầm với ン: ソ có nét ngắn dựng đứng.",
-          "example": "ソース (nước sốt)"
+          "example": "ソース (nước sốt)",
+          "audio": "/audio/katakana/so.mp3"
         }
       ]
     },

@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.ichigatsu",
-              "ch": "Tháng 1"
+              "ch": "Tháng 1",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "Tháng 2"
+              "ch": "Tháng 2",
+              "audio": "/audio/vocab/nigatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "Ngày mùng 8"
+              "ch": "Ngày mùng 8",
+              "audio": "/audio/vocab/youka.mp3"
             }
           ],
           "answer": "vocab.ichigatsu",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.kotoshi",
-              "ch": "kotoshi"
+              "ch": "kotoshi",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.mikka",
-              "ch": "mikka"
+              "ch": "mikka",
+              "audio": "/audio/vocab/mikka.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "sangatsu"
+              "ch": "sangatsu",
+              "audio": "/audio/vocab/sangatsu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "nanoka"
+              "ch": "nanoka",
+              "audio": "/audio/vocab/nanoka.mp3"
             }
           ],
           "answer": "vocab.sangatsu",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "Tháng 10"
+              "ch": "Tháng 10",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.maishuu",
-              "ch": "Mỗi tuần"
+              "ch": "Mỗi tuần",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "Tháng 9"
+              "ch": "Tháng 9",
+              "audio": "/audio/vocab/kugatsu.mp3"
             }
           ],
           "answer": "vocab.kugatsu",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.raishuu",
-              "ch": "らいしゅう"
+              "ch": "らいしゅう",
+              "audio": "/audio/vocab/raishuu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "くがつ"
+              "ch": "くがつ",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.rokugatsu",
-              "ch": "ろくがつ"
+              "ch": "ろくがつ",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "なのか"
+              "ch": "なのか",
+              "audio": "/audio/vocab/nanoka.mp3"
             }
           ],
           "answer": "vocab.rokugatsu",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.nanoka",
-              "ch": "なのか"
+              "ch": "なのか",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "よっか"
+              "ch": "よっか",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "しちがつ"
+              "ch": "しちがつ",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             }
           ],
           "answer": "vocab.senshuu",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "Ngày mùng 7"
+              "ch": "Ngày mùng 7",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "Ngày mùng 4"
+              "ch": "Ngày mùng 4",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             }
           ],
           "answer": "vocab.juunigatsu",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.rainen",
-              "ch": "rainen"
+              "ch": "rainen",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "tsuitachi"
+              "ch": "tsuitachi",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "nigatsu"
+              "ch": "nigatsu",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.tsuitachi",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.hachigatsu",
-              "ch": "はちがつ"
+              "ch": "はちがつ",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "しちがつ"
+              "ch": "しちがつ",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.rokugatsu",
-              "ch": "ろくがつ"
+              "ch": "ろくがつ",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             }
           ],
           "answer": "vocab.shichigatsu",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.tooka",
-              "ch": "とおか"
+              "ch": "とおか",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "なんがつ"
+              "ch": "なんがつ",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "なのか"
+              "ch": "なのか",
+              "audio": "/audio/vocab/nanoka.mp3"
             }
           ],
           "answer": "vocab.tooka",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.juugatsu",
-              "ch": "じゅうがつ"
+              "ch": "じゅうがつ",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "とおか"
+              "ch": "とおか",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "なんがつ"
+              "ch": "なんがつ",
+              "audio": "/audio/vocab/nangatsu.mp3"
             }
           ],
           "answer": "vocab.juugatsu",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.itsuka",
-              "ch": "Ngày mùng 5"
+              "ch": "Ngày mùng 5",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "Tháng 11"
+              "ch": "Tháng 11",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.maishuu",
-              "ch": "Mỗi tuần"
+              "ch": "Mỗi tuần",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             }
           ],
           "answer": "vocab.maishuu",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.maishuu",
-              "ch": "maishuu"
+              "ch": "maishuu",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.kokonoka",
-              "ch": "kokonoka"
+              "ch": "kokonoka",
+              "audio": "/audio/vocab/kokonoka.mp3"
             },
             {
               "code": "vocab.hachigatsu",
-              "ch": "hachigatsu"
+              "ch": "hachigatsu",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             }
           ],
           "answer": "vocab.hachigatsu",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.muika",
-              "ch": "Ngày mùng 6"
+              "ch": "Ngày mùng 6",
+              "audio": "/audio/vocab/muika.mp3"
             },
             {
               "code": "vocab.kyonen",
-              "ch": "Năm ngoái"
+              "ch": "Năm ngoái",
+              "audio": "/audio/vocab/kyonen.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "Tháng 2"
+              "ch": "Tháng 2",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.nigatsu",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.kokonoka",
-              "ch": "ここのか"
+              "ch": "ここのか",
+              "audio": "/audio/vocab/kokonoka.mp3"
             },
             {
               "code": "vocab.itsuka",
-              "ch": "いつか"
+              "ch": "いつか",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.muika",
-              "ch": "むいか"
+              "ch": "むいか",
+              "audio": "/audio/vocab/muika.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             }
           ],
           "answer": "vocab.itsuka",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.tooka",
-              "ch": "Ngày mùng 10"
+              "ch": "Ngày mùng 10",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "Ngày mùng 8"
+              "ch": "Ngày mùng 8",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "Ngày mùng 1"
+              "ch": "Ngày mùng 1",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             }
           ],
           "answer": "vocab.youka",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.kotoshi",
-              "ch": "ことし"
+              "ch": "ことし",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "くがつ"
+              "ch": "くがつ",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.raishuu",
-              "ch": "らいしゅう"
+              "ch": "らいしゅう",
+              "audio": "/audio/vocab/raishuu.mp3"
             }
           ],
           "answer": "vocab.kotoshi",
@@ -416,19 +480,23 @@
           "options": [
             {
               "code": "vocab.maishuu",
-              "ch": "maishuu"
+              "ch": "maishuu",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "nanoka"
+              "ch": "nanoka",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "tsuitachi"
+              "ch": "tsuitachi",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.rainen",
-              "ch": "rainen"
+              "ch": "rainen",
+              "audio": "/audio/vocab/rainen.mp3"
             }
           ],
           "answer": "vocab.rainen",
@@ -441,19 +509,23 @@
           "options": [
             {
               "code": "vocab.shuumatsu",
-              "ch": "Cuối tuần"
+              "ch": "Cuối tuần",
+              "audio": "/audio/vocab/shuumatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "Tháng mấy?"
+              "ch": "Tháng mấy?",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "Ngày mùng 7"
+              "ch": "Ngày mùng 7",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "Ngày mùng 1"
+              "ch": "Ngày mùng 1",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             }
           ],
           "answer": "vocab.nanoka",
@@ -466,19 +538,23 @@
           "options": [
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "なんがつ"
+              "ch": "なんがつ",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "じゅういちがつ"
+              "ch": "じゅういちがつ",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "にがつ"
+              "ch": "にがつ",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.gogatsu",
@@ -491,19 +567,23 @@
           "options": [
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "Tháng 4"
+              "ch": "Tháng 4",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "Ngày mùng 7"
+              "ch": "Ngày mùng 7",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             }
           ],
           "answer": "vocab.konshuu",

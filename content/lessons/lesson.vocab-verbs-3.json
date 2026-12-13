@@ -16,56 +16,64 @@
           "ch": "あそびます",
           "romaji": "asobimasu",
           "hint": "Chơi",
-          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)"
+          "example": "こうえんで あそびます。 (Tôi chơi ở công viên.)",
+          "audio": "/audio/vocab/asobimasu.mp3"
         },
         {
           "code": "vocab.oyogimasu",
           "ch": "およぎます",
           "romaji": "oyogimasu",
           "hint": "Bơi",
-          "example": "うみで およぎます。 (Tôi bơi ở biển.)"
+          "example": "うみで およぎます。 (Tôi bơi ở biển.)",
+          "audio": "/audio/vocab/oyogimasu.mp3"
         },
         {
           "code": "vocab.utaimasu",
           "ch": "うたいます",
           "romaji": "utaimasu",
           "hint": "Hát",
-          "example": "うたを うたいます。 (Tôi hát một bài hát.)"
+          "example": "うたを うたいます。 (Tôi hát một bài hát.)",
+          "audio": "/audio/vocab/utaimasu.mp3"
         },
         {
           "code": "vocab.hanashimasu",
           "ch": "はなします",
           "romaji": "hanashimasu",
           "hint": "Nói chuyện",
-          "example": "ともだちと はなします。 (Tôi nói chuyện với bạn.)"
+          "example": "ともだちと はなします。 (Tôi nói chuyện với bạn.)",
+          "audio": "/audio/vocab/hanashimasu.mp3"
         },
         {
           "code": "vocab.araimasu",
           "ch": "あらいます",
           "romaji": "araimasu",
           "hint": "Rửa",
-          "example": "くるまを あらいます。 (Tôi rửa xe.)"
+          "example": "くるまを あらいます。 (Tôi rửa xe.)",
+          "audio": "/audio/vocab/araimasu.mp3"
         },
         {
           "code": "vocab.akemasu",
           "ch": "あけます",
           "romaji": "akemasu",
           "hint": "Mở",
-          "example": "ほんを あけます。 (Tôi mở sách ra.)"
+          "example": "ほんを あけます。 (Tôi mở sách ra.)",
+          "audio": "/audio/vocab/akemasu.mp3"
         },
         {
           "code": "vocab.shimemasu",
           "ch": "しめます",
           "romaji": "shimemasu",
           "hint": "Đóng",
-          "example": "みせを しめます。 (Tôi đóng cửa tiệm.)"
+          "example": "みせを しめます。 (Tôi đóng cửa tiệm.)",
+          "audio": "/audio/vocab/shimemasu.mp3"
         },
         {
           "code": "vocab.tsukaimasu",
           "ch": "つかいます",
           "romaji": "tsukaimasu",
           "hint": "Dùng, sử dụng",
-          "example": "じしょを つかいます。 (Tôi dùng từ điển.)"
+          "example": "じしょを つかいます。 (Tôi dùng từ điển.)",
+          "audio": "/audio/vocab/tsukaimasu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.hanashimasu",
-              "ch": "Nói chuyện"
+              "ch": "Nói chuyện",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "Hát"
+              "ch": "Hát",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "Đóng"
+              "ch": "Đóng",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.asobimasu",
-              "ch": "Chơi"
+              "ch": "Chơi",
+              "audio": "/audio/vocab/asobimasu.mp3"
             }
           ],
           "answer": "vocab.hanashimasu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.shimemasu",
-              "ch": "shimemasu"
+              "ch": "shimemasu",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "utaimasu"
+              "ch": "utaimasu",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.hanashimasu",
-              "ch": "hanashimasu"
+              "ch": "hanashimasu",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             },
             {
               "code": "vocab.akemasu",
-              "ch": "akemasu"
+              "ch": "akemasu",
+              "audio": "/audio/vocab/akemasu.mp3"
             }
           ],
           "answer": "vocab.utaimasu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.utaimasu",
-              "ch": "うたいます"
+              "ch": "うたいます",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "しめます"
+              "ch": "しめます",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "つかいます"
+              "ch": "つかいます",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.hanashimasu",
-              "ch": "はなします"
+              "ch": "はなします",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             }
           ],
           "answer": "vocab.shimemasu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.araimasu",
-              "ch": "Rửa"
+              "ch": "Rửa",
+              "audio": "/audio/vocab/araimasu.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "Đóng"
+              "ch": "Đóng",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.akemasu",
-              "ch": "Mở"
+              "ch": "Mở",
+              "audio": "/audio/vocab/akemasu.mp3"
             },
             {
               "code": "vocab.hanashimasu",
-              "ch": "Nói chuyện"
+              "ch": "Nói chuyện",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             }
           ],
           "answer": "vocab.araimasu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.asobimasu",
-              "ch": "asobimasu"
+              "ch": "asobimasu",
+              "audio": "/audio/vocab/asobimasu.mp3"
             },
             {
               "code": "vocab.akemasu",
-              "ch": "akemasu"
+              "ch": "akemasu",
+              "audio": "/audio/vocab/akemasu.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "shimemasu"
+              "ch": "shimemasu",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "oyogimasu"
+              "ch": "oyogimasu",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.akemasu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.hanashimasu",
-              "ch": "はなします"
+              "ch": "はなします",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "うたいます"
+              "ch": "うたいます",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.akemasu",
-              "ch": "あけます"
+              "ch": "あけます",
+              "audio": "/audio/vocab/akemasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "およぎます"
+              "ch": "およぎます",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.utaimasu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.tsukaimasu",
-              "ch": "つかいます"
+              "ch": "つかいます",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.hanashimasu",
-              "ch": "はなします"
+              "ch": "はなします",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             },
             {
               "code": "vocab.asobimasu",
-              "ch": "あそびます"
+              "ch": "あそびます",
+              "audio": "/audio/vocab/asobimasu.mp3"
             },
             {
               "code": "vocab.araimasu",
-              "ch": "あらいます"
+              "ch": "あらいます",
+              "audio": "/audio/vocab/araimasu.mp3"
             }
           ],
           "answer": "vocab.hanashimasu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.asobimasu",
-              "ch": "Chơi"
+              "ch": "Chơi",
+              "audio": "/audio/vocab/asobimasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "Hát"
+              "ch": "Hát",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.araimasu",
-              "ch": "Rửa"
+              "ch": "Rửa",
+              "audio": "/audio/vocab/araimasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "Bơi"
+              "ch": "Bơi",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.asobimasu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.akemasu",
-              "ch": "あけます"
+              "ch": "あけます",
+              "audio": "/audio/vocab/akemasu.mp3"
             },
             {
               "code": "vocab.asobimasu",
-              "ch": "あそびます"
+              "ch": "あそびます",
+              "audio": "/audio/vocab/asobimasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "うたいます"
+              "ch": "うたいます",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "およぎます"
+              "ch": "およぎます",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.asobimasu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.oyogimasu",
-              "ch": "oyogimasu"
+              "ch": "oyogimasu",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             },
             {
               "code": "vocab.hanashimasu",
-              "ch": "hanashimasu"
+              "ch": "hanashimasu",
+              "audio": "/audio/vocab/hanashimasu.mp3"
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "tsukaimasu"
+              "ch": "tsukaimasu",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.araimasu",
-              "ch": "araimasu"
+              "ch": "araimasu",
+              "audio": "/audio/vocab/araimasu.mp3"
             }
           ],
           "answer": "vocab.oyogimasu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.shimemasu",
-              "ch": "Đóng"
+              "ch": "Đóng",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "Dùng, sử dụng"
+              "ch": "Dùng, sử dụng",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.utaimasu",
-              "ch": "Hát"
+              "ch": "Hát",
+              "audio": "/audio/vocab/utaimasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "Bơi"
+              "ch": "Bơi",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.tsukaimasu",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.araimasu",
-              "ch": "Rửa"
+              "ch": "Rửa",
+              "audio": "/audio/vocab/araimasu.mp3"
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "Dùng, sử dụng"
+              "ch": "Dùng, sử dụng",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "Đóng"
+              "ch": "Đóng",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "Bơi"
+              "ch": "Bơi",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             }
           ],
           "answer": "vocab.oyogimasu",

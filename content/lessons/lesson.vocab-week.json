@@ -16,56 +16,64 @@
           "ch": "せんしゅう",
           "romaji": "senshuu",
           "hint": "Tuần trước",
-          "example": "せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)"
+          "example": "せんしゅう えいがを みました。 (Tuần trước tôi đã xem phim.)",
+          "audio": "/audio/vocab/senshuu.mp3"
         },
         {
           "code": "vocab.konshuu",
           "ch": "こんしゅう",
           "romaji": "konshuu",
           "hint": "Tuần này",
-          "example": "こんしゅうは いそがしいです。 (Tuần này tôi bận.)"
+          "example": "こんしゅうは いそがしいです。 (Tuần này tôi bận.)",
+          "audio": "/audio/vocab/konshuu.mp3"
         },
         {
           "code": "vocab.raishuu",
           "ch": "らいしゅう",
           "romaji": "raishuu",
           "hint": "Tuần sau",
-          "example": "らいしゅう しけんが あります。 (Tuần sau có kỳ thi.)"
+          "example": "らいしゅう しけんが あります。 (Tuần sau có kỳ thi.)",
+          "audio": "/audio/vocab/raishuu.mp3"
         },
         {
           "code": "vocab.maishuu",
           "ch": "まいしゅう",
           "romaji": "maishuu",
           "hint": "Mỗi tuần",
-          "example": "まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)"
+          "example": "まいしゅう にちようびに ともだちに あいます。 (Mỗi tuần Chủ nhật tôi gặp bạn.)",
+          "audio": "/audio/vocab/maishuu.mp3"
         },
         {
           "code": "vocab.shuumatsu",
           "ch": "しゅうまつ",
           "romaji": "shuumatsu",
           "hint": "Cuối tuần",
-          "example": "しゅうまつは やすみです。 (Cuối tuần là ngày nghỉ.)"
+          "example": "しゅうまつは やすみです。 (Cuối tuần là ngày nghỉ.)",
+          "audio": "/audio/vocab/shuumatsu.mp3"
         },
         {
           "code": "vocab.kotoshi",
           "ch": "ことし",
           "romaji": "kotoshi",
           "hint": "Năm nay",
-          "example": "ことし にほんへ いきます。 (Năm nay tôi sẽ đi Nhật.)"
+          "example": "ことし にほんへ いきます。 (Năm nay tôi sẽ đi Nhật.)",
+          "audio": "/audio/vocab/kotoshi.mp3"
         },
         {
           "code": "vocab.kyonen",
           "ch": "きょねん",
           "romaji": "kyonen",
           "hint": "Năm ngoái",
-          "example": "きょねん にほんへ いきました。 (Năm ngoái tôi đã đi Nhật.)"
+          "example": "きょねん にほんへ いきました。 (Năm ngoái tôi đã đi Nhật.)",
+          "audio": "/audio/vocab/kyonen.mp3"
         },
         {
           "code": "vocab.rainen",
           "ch": "らいねん",
           "romaji": "rainen",
           "hint": "Năm sau",
-          "example": "らいねん にほんごを べんきょうします。 (Năm sau tôi sẽ học tiếng Nhật.)"
+          "example": "らいねん にほんごを べんきょうします。 (Năm sau tôi sẽ học tiếng Nhật.)",
+          "audio": "/audio/vocab/rainen.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.rainen",
-              "ch": "Năm sau"
+              "ch": "Năm sau",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "Tuần trước"
+              "ch": "Tuần trước",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.shuumatsu",
-              "ch": "Cuối tuần"
+              "ch": "Cuối tuần",
+              "audio": "/audio/vocab/shuumatsu.mp3"
             }
           ],
           "answer": "vocab.rainen",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.shuumatsu",
-              "ch": "Cuối tuần"
+              "ch": "Cuối tuần",
+              "audio": "/audio/vocab/shuumatsu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "Tuần trước"
+              "ch": "Tuần trước",
+              "audio": "/audio/vocab/senshuu.mp3"
             }
           ],
           "answer": "vocab.senshuu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.kotoshi",
-              "ch": "ことし"
+              "ch": "ことし",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.raishuu",
-              "ch": "らいしゅう"
+              "ch": "らいしゅう",
+              "audio": "/audio/vocab/raishuu.mp3"
             },
             {
               "code": "vocab.kyonen",
-              "ch": "きょねん"
+              "ch": "きょねん",
+              "audio": "/audio/vocab/kyonen.mp3"
             },
             {
               "code": "vocab.maishuu",
-              "ch": "まいしゅう"
+              "ch": "まいしゅう",
+              "audio": "/audio/vocab/maishuu.mp3"
             }
           ],
           "answer": "vocab.raishuu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.rainen",
-              "ch": "rainen"
+              "ch": "rainen",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.maishuu",
-              "ch": "maishuu"
+              "ch": "maishuu",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "konshuu"
+              "ch": "konshuu",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "senshuu"
+              "ch": "senshuu",
+              "audio": "/audio/vocab/senshuu.mp3"
             }
           ],
           "answer": "vocab.konshuu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.rainen",
-              "ch": "rainen"
+              "ch": "rainen",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "kotoshi"
+              "ch": "kotoshi",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "konshuu"
+              "ch": "konshuu",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "senshuu"
+              "ch": "senshuu",
+              "audio": "/audio/vocab/senshuu.mp3"
             }
           ],
           "answer": "vocab.kotoshi",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kotoshi",
-              "ch": "kotoshi"
+              "ch": "kotoshi",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.kyonen",
-              "ch": "kyonen"
+              "ch": "kyonen",
+              "audio": "/audio/vocab/kyonen.mp3"
             },
             {
               "code": "vocab.raishuu",
-              "ch": "raishuu"
+              "ch": "raishuu",
+              "audio": "/audio/vocab/raishuu.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "konshuu"
+              "ch": "konshuu",
+              "audio": "/audio/vocab/konshuu.mp3"
             }
           ],
           "answer": "vocab.raishuu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.rainen",
-              "ch": "らいねん"
+              "ch": "らいねん",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.kyonen",
-              "ch": "きょねん"
+              "ch": "きょねん",
+              "audio": "/audio/vocab/kyonen.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "ことし"
+              "ch": "ことし",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             }
           ],
           "answer": "vocab.kyonen",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "Tuần trước"
+              "ch": "Tuần trước",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.maishuu",
-              "ch": "Mỗi tuần"
+              "ch": "Mỗi tuần",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.rainen",
-              "ch": "Năm sau"
+              "ch": "Năm sau",
+              "audio": "/audio/vocab/rainen.mp3"
             }
           ],
           "answer": "vocab.maishuu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.maishuu",
-              "ch": "まいしゅう"
+              "ch": "まいしゅう",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.shuumatsu",
-              "ch": "しゅうまつ"
+              "ch": "しゅうまつ",
+              "audio": "/audio/vocab/shuumatsu.mp3"
             },
             {
               "code": "vocab.raishuu",
-              "ch": "らいしゅう"
+              "ch": "らいしゅう",
+              "audio": "/audio/vocab/raishuu.mp3"
             }
           ],
           "answer": "vocab.maishuu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.shuumatsu",
-              "ch": "Cuối tuần"
+              "ch": "Cuối tuần",
+              "audio": "/audio/vocab/shuumatsu.mp3"
             },
             {
               "code": "vocab.rainen",
-              "ch": "Năm sau"
+              "ch": "Năm sau",
+              "audio": "/audio/vocab/rainen.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             }
           ],
           "answer": "vocab.shuumatsu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.maishuu",
-              "ch": "Mỗi tuần"
+              "ch": "Mỗi tuần",
+              "audio": "/audio/vocab/maishuu.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "Tuần trước"
+              "ch": "Tuần trước",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "Năm nay"
+              "ch": "Năm nay",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             }
           ],
           "answer": "vocab.konshuu",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.konshuu",
-              "ch": "こんしゅう"
+              "ch": "こんしゅう",
+              "audio": "/audio/vocab/konshuu.mp3"
             },
             {
               "code": "vocab.kotoshi",
-              "ch": "ことし"
+              "ch": "ことし",
+              "audio": "/audio/vocab/kotoshi.mp3"
             },
             {
               "code": "vocab.senshuu",
-              "ch": "せんしゅう"
+              "ch": "せんしゅう",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.raishuu",
-              "ch": "らいしゅう"
+              "ch": "らいしゅう",
+              "audio": "/audio/vocab/raishuu.mp3"
             }
           ],
           "answer": "vocab.senshuu",

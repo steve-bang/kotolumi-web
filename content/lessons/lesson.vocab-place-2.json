@@ -16,56 +16,64 @@
           "ch": "としょかん",
           "romaji": "toshokan",
           "hint": "Thư viện",
-          "example": "としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)"
+          "example": "としょかんで ほんを かります。 (Tôi mượn sách ở thư viện.)",
+          "audio": "/audio/vocab/toshokan.mp3"
         },
         {
           "code": "vocab.yuubinkyoku",
           "ch": "ゆうびんきょく",
           "romaji": "yuubinkyoku",
           "hint": "Bưu điện",
-          "example": "ゆうびんきょくで きってを かいます。 (Tôi mua tem ở bưu điện.)"
+          "example": "ゆうびんきょくで きってを かいます。 (Tôi mua tem ở bưu điện.)",
+          "audio": "/audio/vocab/yuubinkyoku.mp3"
         },
         {
           "code": "vocab.kouban",
           "ch": "こうばん",
           "romaji": "kouban",
           "hint": "Đồn cảnh sát nhỏ",
-          "example": "こうばんは えきの まえに あります。 (Đồn cảnh sát ở trước nhà ga.)"
+          "example": "こうばんは えきの まえに あります。 (Đồn cảnh sát ở trước nhà ga.)",
+          "audio": "/audio/vocab/kouban.mp3"
         },
         {
           "code": "vocab.depaato",
           "ch": "デパート",
           "romaji": "depaato",
           "hint": "Trung tâm bách hóa",
-          "example": "デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)"
+          "example": "デパートで ふくを かいます。 (Tôi mua quần áo ở trung tâm bách hóa.)",
+          "audio": "/audio/vocab/depaato.mp3"
         },
         {
           "code": "vocab.konbini",
           "ch": "コンビニ",
           "romaji": "konbini",
           "hint": "Cửa hàng tiện lợi",
-          "example": "コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.)"
+          "example": "コンビニで おべんとうを かいます。 (Tôi mua cơm hộp ở cửa hàng tiện lợi.)",
+          "audio": "/audio/vocab/konbini.mp3"
         },
         {
           "code": "vocab.honya",
           "ch": "ほんや",
           "romaji": "honya",
           "hint": "Hiệu sách",
-          "example": "ほんやで じしょを かいます。 (Tôi mua từ điển ở hiệu sách.)"
+          "example": "ほんやで じしょを かいます。 (Tôi mua từ điển ở hiệu sách.)",
+          "audio": "/audio/vocab/honya.mp3"
         },
         {
           "code": "vocab.hanaya",
           "ch": "はなや",
           "romaji": "hanaya",
           "hint": "Tiệm hoa",
-          "example": "はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.)"
+          "example": "はなやで はなを かいます。 (Tôi mua hoa ở tiệm hoa.)",
+          "audio": "/audio/vocab/hanaya.mp3"
         },
         {
           "code": "vocab.eigakan",
           "ch": "えいがかん",
           "romaji": "eigakan",
           "hint": "Rạp chiếu phim",
-          "example": "えいがかんで えいがを みます。 (Tôi xem phim ở rạp.)"
+          "example": "えいがかんで えいがを みます。 (Tôi xem phim ở rạp.)",
+          "audio": "/audio/vocab/eigakan.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.eigakan",
-              "ch": "Rạp chiếu phim"
+              "ch": "Rạp chiếu phim",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.kouban",
-              "ch": "Đồn cảnh sát nhỏ"
+              "ch": "Đồn cảnh sát nhỏ",
+              "audio": "/audio/vocab/kouban.mp3"
             }
           ],
           "answer": "vocab.konbini",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.kouban",
-              "ch": "kouban"
+              "ch": "kouban",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "yuubinkyoku"
+              "ch": "yuubinkyoku",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.honya",
-              "ch": "honya"
+              "ch": "honya",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "depaato"
+              "ch": "depaato",
+              "audio": "/audio/vocab/depaato.mp3"
             }
           ],
           "answer": "vocab.yuubinkyoku",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.kouban",
-              "ch": "kouban"
+              "ch": "kouban",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "depaato"
+              "ch": "depaato",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "yuubinkyoku"
+              "ch": "yuubinkyoku",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.hanaya",
-              "ch": "hanaya"
+              "ch": "hanaya",
+              "audio": "/audio/vocab/hanaya.mp3"
             }
           ],
           "answer": "vocab.kouban",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kouban",
-              "ch": "こうばん"
+              "ch": "こうばん",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "としょかん"
+              "ch": "としょかん",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.eigakan",
-              "ch": "えいがかん"
+              "ch": "えいがかん",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "ゆうびんきょく"
+              "ch": "ゆうびんきょく",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             }
           ],
           "answer": "vocab.kouban",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.honya",
-              "ch": "Hiệu sách"
+              "ch": "Hiệu sách",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "Trung tâm bách hóa"
+              "ch": "Trung tâm bách hóa",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             }
           ],
           "answer": "vocab.depaato",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "Trung tâm bách hóa"
+              "ch": "Trung tâm bách hóa",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.hanaya",
-              "ch": "Tiệm hoa"
+              "ch": "Tiệm hoa",
+              "audio": "/audio/vocab/hanaya.mp3"
             }
           ],
           "answer": "vocab.toshokan",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.honya",
-              "ch": "honya"
+              "ch": "honya",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "konbini"
+              "ch": "konbini",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.kouban",
-              "ch": "kouban"
+              "ch": "kouban",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.hanaya",
-              "ch": "hanaya"
+              "ch": "hanaya",
+              "audio": "/audio/vocab/hanaya.mp3"
             }
           ],
           "answer": "vocab.honya",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "ゆうびんきょく"
+              "ch": "ゆうびんきょく",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.kouban",
-              "ch": "こうばん"
+              "ch": "こうばん",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "コンビニ"
+              "ch": "コンビニ",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "としょかん"
+              "ch": "としょかん",
+              "audio": "/audio/vocab/toshokan.mp3"
             }
           ],
           "answer": "vocab.toshokan",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.eigakan",
-              "ch": "Rạp chiếu phim"
+              "ch": "Rạp chiếu phim",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "Bưu điện"
+              "ch": "Bưu điện",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "Trung tâm bách hóa"
+              "ch": "Trung tâm bách hóa",
+              "audio": "/audio/vocab/depaato.mp3"
             }
           ],
           "answer": "vocab.yuubinkyoku",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.honya",
-              "ch": "Hiệu sách"
+              "ch": "Hiệu sách",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.hanaya",
-              "ch": "Tiệm hoa"
+              "ch": "Tiệm hoa",
+              "audio": "/audio/vocab/hanaya.mp3"
             },
             {
               "code": "vocab.eigakan",
-              "ch": "Rạp chiếu phim"
+              "ch": "Rạp chiếu phim",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             }
           ],
           "answer": "vocab.eigakan",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.konbini",
-              "ch": "コンビニ"
+              "ch": "コンビニ",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "デパート"
+              "ch": "デパート",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "ゆうびんきょく"
+              "ch": "ゆうびんきょく",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "としょかん"
+              "ch": "としょかん",
+              "audio": "/audio/vocab/toshokan.mp3"
             }
           ],
           "answer": "vocab.depaato",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.hanaya",
-              "ch": "はなや"
+              "ch": "はなや",
+              "audio": "/audio/vocab/hanaya.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "コンビニ"
+              "ch": "コンビニ",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "デパート"
+              "ch": "デパート",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "としょかん"
+              "ch": "としょかん",
+              "audio": "/audio/vocab/toshokan.mp3"
             }
           ],
           "answer": "vocab.hanaya",

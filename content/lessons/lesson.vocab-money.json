@@ -16,56 +16,64 @@
           "ch": "いくら",
           "romaji": "ikura",
           "hint": "Bao nhiêu tiền?",
-          "example": "これは いくらですか。 (Cái này bao nhiêu tiền?)"
+          "example": "これは いくらですか。 (Cái này bao nhiêu tiền?)",
+          "audio": "/audio/vocab/ikura.mp3"
         },
         {
           "code": "vocab.okane",
           "ch": "おかね",
           "romaji": "okane",
           "hint": "Tiền",
-          "example": "おかねが ありません。 (Tôi không có tiền.)"
+          "example": "おかねが ありません。 (Tôi không có tiền.)",
+          "audio": "/audio/vocab/okane.mp3"
         },
         {
           "code": "vocab.en",
           "ch": "えん",
           "romaji": "en",
           "hint": "Yên (tiền Nhật)",
-          "example": "ひゃくえんです。 (100 yên.)"
+          "example": "ひゃくえんです。 (100 yên.)",
+          "audio": "/audio/vocab/en.mp3"
         },
         {
           "code": "vocab.nedan",
           "ch": "ねだん",
           "romaji": "nedan",
           "hint": "Giá tiền",
-          "example": "ねだんは たかいです。 (Giá đắt.)"
+          "example": "ねだんは たかいです。 (Giá đắt.)",
+          "audio": "/audio/vocab/nedan.mp3"
         },
         {
           "code": "vocab.otsuri",
           "ch": "おつり",
           "romaji": "otsuri",
           "hint": "Tiền thối",
-          "example": "おつりを ください。 (Làm ơn cho tôi tiền thối.)"
+          "example": "おつりを ください。 (Làm ơn cho tôi tiền thối.)",
+          "audio": "/audio/vocab/otsuri.mp3"
         },
         {
           "code": "vocab.reji",
           "ch": "レジ",
           "romaji": "reji",
           "hint": "Quầy thanh toán",
-          "example": "レジは あちらです。 (Quầy thanh toán ở đằng kia.)"
+          "example": "レジは あちらです。 (Quầy thanh toán ở đằng kia.)",
+          "audio": "/audio/vocab/reji.mp3"
         },
         {
           "code": "vocab.kaimono",
           "ch": "かいもの",
           "romaji": "kaimono",
           "hint": "Việc mua sắm",
-          "example": "かいものを します。 (Tôi đi mua sắm.)"
+          "example": "かいものを します。 (Tôi đi mua sắm.)",
+          "audio": "/audio/vocab/kaimono.mp3"
         },
         {
           "code": "vocab.fukuro",
           "ch": "ふくろ",
           "romaji": "fukuro",
           "hint": "Cái túi (đựng đồ)",
-          "example": "ふくろを ください。 (Cho tôi một cái túi.)"
+          "example": "ふくろを ください。 (Cho tôi một cái túi.)",
+          "audio": "/audio/vocab/fukuro.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.otsuri",
-              "ch": "Tiền thối"
+              "ch": "Tiền thối",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "Việc mua sắm"
+              "ch": "Việc mua sắm",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.nedan",
-              "ch": "Giá tiền"
+              "ch": "Giá tiền",
+              "audio": "/audio/vocab/nedan.mp3"
             }
           ],
           "answer": "vocab.nedan",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.okane",
-              "ch": "Tiền"
+              "ch": "Tiền",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "Yên (tiền Nhật)"
+              "ch": "Yên (tiền Nhật)",
+              "audio": "/audio/vocab/en.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "Bao nhiêu tiền?"
+              "ch": "Bao nhiêu tiền?",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             }
           ],
           "answer": "vocab.okane",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.fukuro",
-              "ch": "fukuro"
+              "ch": "fukuro",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "en"
+              "ch": "en",
+              "audio": "/audio/vocab/en.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "ikura"
+              "ch": "ikura",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.nedan",
-              "ch": "nedan"
+              "ch": "nedan",
+              "audio": "/audio/vocab/nedan.mp3"
             }
           ],
           "answer": "vocab.ikura",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.ikura",
-              "ch": "いくら"
+              "ch": "いくら",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "えん"
+              "ch": "えん",
+              "audio": "/audio/vocab/en.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "かいもの"
+              "ch": "かいもの",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.otsuri",
-              "ch": "おつり"
+              "ch": "おつり",
+              "audio": "/audio/vocab/otsuri.mp3"
             }
           ],
           "answer": "vocab.kaimono",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.nedan",
-              "ch": "ねだん"
+              "ch": "ねだん",
+              "audio": "/audio/vocab/nedan.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "かいもの"
+              "ch": "かいもの",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "えん"
+              "ch": "えん",
+              "audio": "/audio/vocab/en.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "いくら"
+              "ch": "いくら",
+              "audio": "/audio/vocab/ikura.mp3"
             }
           ],
           "answer": "vocab.ikura",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.otsuri",
-              "ch": "おつり"
+              "ch": "おつり",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "いくら"
+              "ch": "いくら",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "おかね"
+              "ch": "おかね",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "えん"
+              "ch": "えん",
+              "audio": "/audio/vocab/en.mp3"
             }
           ],
           "answer": "vocab.otsuri",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.ikura",
-              "ch": "Bao nhiêu tiền?"
+              "ch": "Bao nhiêu tiền?",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "Tiền"
+              "ch": "Tiền",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "Yên (tiền Nhật)"
+              "ch": "Yên (tiền Nhật)",
+              "audio": "/audio/vocab/en.mp3"
             }
           ],
           "answer": "vocab.fukuro",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.reji",
-              "ch": "reji"
+              "ch": "reji",
+              "audio": "/audio/vocab/reji.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "okane"
+              "ch": "okane",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "fukuro"
+              "ch": "fukuro",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "ikura"
+              "ch": "ikura",
+              "audio": "/audio/vocab/ikura.mp3"
             }
           ],
           "answer": "vocab.reji",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.reji",
-              "ch": "reji"
+              "ch": "reji",
+              "audio": "/audio/vocab/reji.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "kaimono"
+              "ch": "kaimono",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "okane"
+              "ch": "okane",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.nedan",
-              "ch": "nedan"
+              "ch": "nedan",
+              "audio": "/audio/vocab/nedan.mp3"
             }
           ],
           "answer": "vocab.kaimono",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.reji",
-              "ch": "Quầy thanh toán"
+              "ch": "Quầy thanh toán",
+              "audio": "/audio/vocab/reji.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "Việc mua sắm"
+              "ch": "Việc mua sắm",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.nedan",
-              "ch": "Giá tiền"
+              "ch": "Giá tiền",
+              "audio": "/audio/vocab/nedan.mp3"
             }
           ],
           "answer": "vocab.reji",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.otsuri",
-              "ch": "おつり"
+              "ch": "おつり",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.reji",
-              "ch": "レジ"
+              "ch": "レジ",
+              "audio": "/audio/vocab/reji.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "えん"
+              "ch": "えん",
+              "audio": "/audio/vocab/en.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "おかね"
+              "ch": "おかね",
+              "audio": "/audio/vocab/okane.mp3"
             }
           ],
           "answer": "vocab.en",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.ikura",
-              "ch": "ikura"
+              "ch": "ikura",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.otsuri",
-              "ch": "otsuri"
+              "ch": "otsuri",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.nedan",
-              "ch": "nedan"
+              "ch": "nedan",
+              "audio": "/audio/vocab/nedan.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "en"
+              "ch": "en",
+              "audio": "/audio/vocab/en.mp3"
             }
           ],
           "answer": "vocab.nedan",

@@ -16,11 +16,13 @@
           "options": [
             {
               "code": "vocab.honya",
-              "ch": "Hiệu sách"
+              "ch": "Hiệu sách",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.kankoku",
@@ -28,7 +30,8 @@
             },
             {
               "code": "vocab.depaato",
-              "ch": "Trung tâm bách hóa"
+              "ch": "Trung tâm bách hóa",
+              "audio": "/audio/vocab/depaato.mp3"
             }
           ],
           "answer": "vocab.kankoku",
@@ -41,7 +44,8 @@
           "options": [
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.amerika",
@@ -53,7 +57,8 @@
             },
             {
               "code": "vocab.depaato",
-              "ch": "デパート"
+              "ch": "デパート",
+              "audio": "/audio/vocab/depaato.mp3"
             }
           ],
           "answer": "vocab.amerika",
@@ -66,7 +71,8 @@
           "options": [
             {
               "code": "vocab.honya",
-              "ch": "ほんや"
+              "ch": "ほんや",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.nihon",
@@ -74,11 +80,13 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             }
           ],
           "answer": "vocab.tonari",
@@ -95,15 +103,18 @@
             },
             {
               "code": "vocab.depaato",
-              "ch": "デパート"
+              "ch": "デパート",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "ゆうびんきょく"
+              "ch": "ゆうびんきょく",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.honya",
-              "ch": "ほんや"
+              "ch": "ほんや",
+              "audio": "/audio/vocab/honya.mp3"
             }
           ],
           "answer": "vocab.depaato",
@@ -116,7 +127,8 @@
           "options": [
             {
               "code": "vocab.depaato",
-              "ch": "Trung tâm bách hóa"
+              "ch": "Trung tâm bách hóa",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.betonamu",
@@ -128,7 +140,8 @@
             },
             {
               "code": "vocab.hanaya",
-              "ch": "Tiệm hoa"
+              "ch": "Tiệm hoa",
+              "audio": "/audio/vocab/hanaya.mp3"
             }
           ],
           "answer": "vocab.chuugoku",
@@ -145,15 +158,18 @@
             },
             {
               "code": "vocab.kouban",
-              "ch": "こうばん"
+              "ch": "こうばん",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.depaato",
-              "ch": "デパート"
+              "ch": "デパート",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             }
           ],
           "answer": "vocab.massugu",
@@ -166,7 +182,8 @@
           "options": [
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.kado",
@@ -191,7 +208,8 @@
           "options": [
             {
               "code": "vocab.kouban",
-              "ch": "kouban"
+              "ch": "kouban",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.massugu",
@@ -199,11 +217,13 @@
             },
             {
               "code": "vocab.eigakan",
-              "ch": "eigakan"
+              "ch": "eigakan",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             }
           ],
           "answer": "vocab.kouban",
@@ -216,7 +236,8 @@
           "options": [
             {
               "code": "vocab.honya",
-              "ch": "honya"
+              "ch": "honya",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.furansu",
@@ -228,7 +249,8 @@
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "yuubinkyoku"
+              "ch": "yuubinkyoku",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             }
           ],
           "answer": "vocab.furansu",
@@ -241,11 +263,13 @@
           "options": [
             {
               "code": "vocab.chikaku",
-              "ch": "chikaku"
+              "ch": "chikaku",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.kuni",
@@ -266,11 +290,13 @@
           "options": [
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.nihon",
@@ -291,7 +317,8 @@
           "options": [
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "yuubinkyoku"
+              "ch": "yuubinkyoku",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.chuugoku",
@@ -299,7 +326,8 @@
             },
             {
               "code": "vocab.depaato",
-              "ch": "depaato"
+              "ch": "depaato",
+              "audio": "/audio/vocab/depaato.mp3"
             },
             {
               "code": "vocab.amerika",
@@ -320,7 +348,8 @@
             },
             {
               "code": "vocab.eigakan",
-              "ch": "えいがかん"
+              "ch": "えいがかん",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.chuugoku",
@@ -341,7 +370,8 @@
           "options": [
             {
               "code": "vocab.hanaya",
-              "ch": "はなや"
+              "ch": "はなや",
+              "audio": "/audio/vocab/hanaya.mp3"
             },
             {
               "code": "vocab.kankoku",
@@ -366,15 +396,18 @@
           "options": [
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.eigakan",
-              "ch": "えいがかん"
+              "ch": "えいがかん",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.yuubinkyoku",
-              "ch": "ゆうびんきょく"
+              "ch": "ゆうびんきょく",
+              "audio": "/audio/vocab/yuubinkyoku.mp3"
             },
             {
               "code": "vocab.betonamu",
@@ -395,7 +428,8 @@
             },
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.chikai",
@@ -416,11 +450,13 @@
           "options": [
             {
               "code": "vocab.toshokan",
-              "ch": "Thư viện"
+              "ch": "Thư viện",
+              "audio": "/audio/vocab/toshokan.mp3"
             },
             {
               "code": "vocab.kouban",
-              "ch": "Đồn cảnh sát nhỏ"
+              "ch": "Đồn cảnh sát nhỏ",
+              "audio": "/audio/vocab/kouban.mp3"
             },
             {
               "code": "vocab.igirisu",
@@ -445,11 +481,13 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.konbini",
-              "ch": "Cửa hàng tiện lợi"
+              "ch": "Cửa hàng tiện lợi",
+              "audio": "/audio/vocab/konbini.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -470,15 +508,18 @@
             },
             {
               "code": "vocab.honya",
-              "ch": "Hiệu sách"
+              "ch": "Hiệu sách",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.eigakan",
-              "ch": "Rạp chiếu phim"
+              "ch": "Rạp chiếu phim",
+              "audio": "/audio/vocab/eigakan.mp3"
             },
             {
               "code": "vocab.yoko",
-              "ch": "Bên cạnh; chiều ngang"
+              "ch": "Bên cạnh; chiều ngang",
+              "audio": "/audio/vocab/yoko.mp3"
             }
           ],
           "answer": "vocab.yoko",
@@ -491,7 +532,8 @@
           "options": [
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.kankoku",
@@ -499,11 +541,13 @@
             },
             {
               "code": "vocab.honya",
-              "ch": "ほんや"
+              "ch": "ほんや",
+              "audio": "/audio/vocab/honya.mp3"
             },
             {
               "code": "vocab.hanaya",
-              "ch": "はなや"
+              "ch": "はなや",
+              "audio": "/audio/vocab/hanaya.mp3"
             }
           ],
           "answer": "vocab.hanaya",

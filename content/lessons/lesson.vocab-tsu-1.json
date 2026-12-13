@@ -16,35 +16,40 @@
           "ch": "ひとつ",
           "romaji": "hitotsu",
           "hint": "1 cái",
-          "example": "りんごを ひとつ ください。 (Cho tôi một quả táo.)"
+          "example": "りんごを ひとつ ください。 (Cho tôi một quả táo.)",
+          "audio": "/audio/vocab/hitotsu.mp3"
         },
         {
           "code": "vocab.futatsu",
           "ch": "ふたつ",
           "romaji": "futatsu",
           "hint": "2 cái",
-          "example": "コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.)"
+          "example": "コーヒーを ふたつ ください。 (Cho tôi hai ly cà phê.)",
+          "audio": "/audio/vocab/futatsu.mp3"
         },
         {
           "code": "vocab.mittsu",
           "ch": "みっつ",
           "romaji": "mittsu",
           "hint": "3 cái",
-          "example": "ケーキを みっつ ください。 (Cho tôi ba cái bánh.)"
+          "example": "ケーキを みっつ ください。 (Cho tôi ba cái bánh.)",
+          "audio": "/audio/vocab/mittsu.mp3"
         },
         {
           "code": "vocab.yottsu",
           "ch": "よっつ",
           "romaji": "yottsu",
           "hint": "4 cái",
-          "example": "パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)"
+          "example": "パンを よっつ ください。 (Cho tôi bốn cái bánh mì.)",
+          "audio": "/audio/vocab/yottsu.mp3"
         },
         {
           "code": "vocab.itsutsu",
           "ch": "いつつ",
           "romaji": "itsutsu",
           "hint": "5 cái",
-          "example": "いつつ かいます。 (Tôi mua năm cái.)"
+          "example": "いつつ かいます。 (Tôi mua năm cái.)",
+          "audio": "/audio/vocab/itsutsu.mp3"
         }
       ]
     },
@@ -59,19 +64,23 @@
           "options": [
             {
               "code": "vocab.itsutsu",
-              "ch": "5 cái"
+              "ch": "5 cái",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "4 cái"
+              "ch": "4 cái",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             }
           ],
           "answer": "vocab.itsutsu",
@@ -84,19 +93,23 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "5 cái"
+              "ch": "5 cái",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "4 cái"
+              "ch": "4 cái",
+              "audio": "/audio/vocab/yottsu.mp3"
             }
           ],
           "answer": "vocab.yottsu",
@@ -109,19 +122,23 @@
           "options": [
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "よっつ"
+              "ch": "よっつ",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "ふたつ"
+              "ch": "ふたつ",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "ひとつ"
+              "ch": "ひとつ",
+              "audio": "/audio/vocab/hitotsu.mp3"
             }
           ],
           "answer": "vocab.futatsu",
@@ -134,19 +151,23 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "みっつ"
+              "ch": "みっつ",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "よっつ"
+              "ch": "よっつ",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "ひとつ"
+              "ch": "ひとつ",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "ふたつ"
+              "ch": "ふたつ",
+              "audio": "/audio/vocab/futatsu.mp3"
             }
           ],
           "answer": "vocab.yottsu",
@@ -159,19 +180,23 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "2 cái"
+              "ch": "2 cái",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "5 cái"
+              "ch": "5 cái",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             }
           ],
           "answer": "vocab.futatsu",
@@ -184,19 +209,23 @@
           "options": [
             {
               "code": "vocab.hitotsu",
-              "ch": "ひとつ"
+              "ch": "ひとつ",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "ふたつ"
+              "ch": "ふたつ",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "みっつ"
+              "ch": "みっつ",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             }
           ],
           "answer": "vocab.hitotsu",
@@ -209,19 +238,23 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "ふたつ"
+              "ch": "ふたつ",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "よっつ"
+              "ch": "よっつ",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "みっつ"
+              "ch": "みっつ",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             }
           ],
           "answer": "vocab.mittsu",
@@ -234,19 +267,23 @@
           "options": [
             {
               "code": "vocab.yottsu",
-              "ch": "yottsu"
+              "ch": "yottsu",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "hitotsu"
+              "ch": "hitotsu",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "mittsu"
+              "ch": "mittsu",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             }
           ],
           "answer": "vocab.hitotsu",
@@ -259,19 +296,23 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "yottsu"
+              "ch": "yottsu",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "itsutsu"
+              "ch": "itsutsu",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "hitotsu"
+              "ch": "hitotsu",
+              "audio": "/audio/vocab/hitotsu.mp3"
             }
           ],
           "answer": "vocab.itsutsu",
@@ -284,19 +325,23 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "mittsu"
+              "ch": "mittsu",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "yottsu"
+              "ch": "yottsu",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "itsutsu"
+              "ch": "itsutsu",
+              "audio": "/audio/vocab/itsutsu.mp3"
             }
           ],
           "answer": "vocab.mittsu",
@@ -309,19 +354,23 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "2 cái"
+              "ch": "2 cái",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "4 cái"
+              "ch": "4 cái",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             }
           ],
           "answer": "vocab.hitotsu",
@@ -334,19 +383,23 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "mittsu"
+              "ch": "mittsu",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "itsutsu"
+              "ch": "itsutsu",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "hitotsu"
+              "ch": "hitotsu",
+              "audio": "/audio/vocab/hitotsu.mp3"
             }
           ],
           "answer": "vocab.futatsu",

@@ -16,56 +16,64 @@
           "ch": "すし",
           "romaji": "sushi",
           "hint": "Sushi",
-          "example": "すしを たべます。 (Tôi ăn sushi.)"
+          "example": "すしを たべます。 (Tôi ăn sushi.)",
+          "audio": "/audio/vocab/sushi.mp3"
         },
         {
           "code": "vocab.misoshiru",
           "ch": "みそしる",
           "romaji": "misoshiru",
           "hint": "Súp miso",
-          "example": "みそしるを のみます。 (Tôi uống súp miso.)"
+          "example": "みそしるを のみます。 (Tôi uống súp miso.)",
+          "audio": "/audio/vocab/misoshiru.mp3"
         },
         {
           "code": "vocab.onigiri",
           "ch": "おにぎり",
           "romaji": "onigiri",
           "hint": "Cơm nắm",
-          "example": "おにぎりを つくります。 (Tôi làm cơm nắm.)"
+          "example": "おにぎりを つくります。 (Tôi làm cơm nắm.)",
+          "audio": "/audio/vocab/onigiri.mp3"
         },
         {
           "code": "vocab.sashimi",
           "ch": "さしみ",
           "romaji": "sashimi",
           "hint": "Sashimi (cá sống thái lát)",
-          "example": "さしみは さかなです。 (Sashimi là cá.)"
+          "example": "さしみは さかなです。 (Sashimi là cá.)",
+          "audio": "/audio/vocab/sashimi.mp3"
         },
         {
           "code": "vocab.tenpura",
           "ch": "てんぷら",
           "romaji": "tenpura",
           "hint": "Tempura (đồ chiên giòn)",
-          "example": "てんぷらは おいしいです。 (Tempura ngon.)"
+          "example": "てんぷらは おいしいです。 (Tempura ngon.)",
+          "audio": "/audio/vocab/tenpura.mp3"
         },
         {
           "code": "vocab.udon",
           "ch": "うどん",
           "romaji": "udon",
           "hint": "Mì udon",
-          "example": "きょうは うどんです。 (Hôm nay là món udon.)"
+          "example": "きょうは うどんです。 (Hôm nay là món udon.)",
+          "audio": "/audio/vocab/udon.mp3"
         },
         {
           "code": "vocab.soba",
           "ch": "そば",
           "romaji": "soba",
           "hint": "Mì soba",
-          "example": "ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.)"
+          "example": "ひるごはんに そばを たべます。 (Tôi ăn mì soba vào bữa trưa.)",
+          "audio": "/audio/vocab/soba.mp3"
         },
         {
           "code": "vocab.karee",
           "ch": "カレー",
           "romaji": "karee",
           "hint": "Cà ri",
-          "example": "カレーが すきです。 (Tôi thích cà ri.)"
+          "example": "カレーが すきです。 (Tôi thích cà ri.)",
+          "audio": "/audio/vocab/karee.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.tenpura",
-              "ch": "てんぷら"
+              "ch": "てんぷら",
+              "audio": "/audio/vocab/tenpura.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "おにぎり"
+              "ch": "おにぎり",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "みそしる"
+              "ch": "みそしる",
+              "audio": "/audio/vocab/misoshiru.mp3"
             }
           ],
           "answer": "vocab.sashimi",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.sashimi",
-              "ch": "Sashimi (cá sống thái lát)"
+              "ch": "Sashimi (cá sống thái lát)",
+              "audio": "/audio/vocab/sashimi.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "Mì soba"
+              "ch": "Mì soba",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "Sushi"
+              "ch": "Sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             }
           ],
           "answer": "vocab.sashimi",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.sashimi",
-              "ch": "Sashimi (cá sống thái lát)"
+              "ch": "Sashimi (cá sống thái lát)",
+              "audio": "/audio/vocab/sashimi.mp3"
             },
             {
               "code": "vocab.udon",
-              "ch": "Mì udon"
+              "ch": "Mì udon",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "Súp miso"
+              "ch": "Súp miso",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "Sushi"
+              "ch": "Sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             }
           ],
           "answer": "vocab.misoshiru",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.sushi",
-              "ch": "すし"
+              "ch": "すし",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "そば"
+              "ch": "そば",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.udon",
-              "ch": "うどん"
+              "ch": "うどん",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "カレー"
+              "ch": "カレー",
+              "audio": "/audio/vocab/karee.mp3"
             }
           ],
           "answer": "vocab.sushi",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.sushi",
-              "ch": "Sushi"
+              "ch": "Sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "Mì soba"
+              "ch": "Mì soba",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "Cà ri"
+              "ch": "Cà ri",
+              "audio": "/audio/vocab/karee.mp3"
             }
           ],
           "answer": "vocab.karee",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.soba",
-              "ch": "Mì soba"
+              "ch": "Mì soba",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "Súp miso"
+              "ch": "Súp miso",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "Cà ri"
+              "ch": "Cà ri",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "Tempura (đồ chiên giòn)"
+              "ch": "Tempura (đồ chiên giòn)",
+              "audio": "/audio/vocab/tenpura.mp3"
             }
           ],
           "answer": "vocab.tenpura",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "Sushi"
+              "ch": "Sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "Súp miso"
+              "ch": "Súp miso",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "Tempura (đồ chiên giòn)"
+              "ch": "Tempura (đồ chiên giòn)",
+              "audio": "/audio/vocab/tenpura.mp3"
             }
           ],
           "answer": "vocab.sushi",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.misoshiru",
-              "ch": "misoshiru"
+              "ch": "misoshiru",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.udon",
-              "ch": "udon"
+              "ch": "udon",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "tenpura"
+              "ch": "tenpura",
+              "audio": "/audio/vocab/tenpura.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "soba"
+              "ch": "soba",
+              "audio": "/audio/vocab/soba.mp3"
             }
           ],
           "answer": "vocab.udon",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.soba",
-              "ch": "soba"
+              "ch": "soba",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "onigiri"
+              "ch": "onigiri",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "karee"
+              "ch": "karee",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "tenpura"
+              "ch": "tenpura",
+              "audio": "/audio/vocab/tenpura.mp3"
             }
           ],
           "answer": "vocab.onigiri",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.tenpura",
-              "ch": "tenpura"
+              "ch": "tenpura",
+              "audio": "/audio/vocab/tenpura.mp3"
             },
             {
               "code": "vocab.udon",
-              "ch": "udon"
+              "ch": "udon",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "sushi"
+              "ch": "sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "misoshiru"
+              "ch": "misoshiru",
+              "audio": "/audio/vocab/misoshiru.mp3"
             }
           ],
           "answer": "vocab.misoshiru",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.tenpura",
-              "ch": "てんぷら"
+              "ch": "てんぷら",
+              "audio": "/audio/vocab/tenpura.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "おにぎり"
+              "ch": "おにぎり",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "そば"
+              "ch": "そば",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             }
           ],
           "answer": "vocab.onigiri",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.soba",
-              "ch": "そば"
+              "ch": "そば",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "おにぎり"
+              "ch": "おにぎり",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "みそしる"
+              "ch": "みそしる",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             }
           ],
           "answer": "vocab.soba",

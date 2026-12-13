@@ -16,70 +16,80 @@
           "ch": "ついたち",
           "romaji": "tsuitachi",
           "hint": "Ngày mùng 1",
-          "example": "ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.)"
+          "example": "ついたちに ほんを かいます。 (Ngày mùng 1 tôi mua sách.)",
+          "audio": "/audio/vocab/tsuitachi.mp3"
         },
         {
           "code": "vocab.futsuka",
           "ch": "ふつか",
           "romaji": "futsuka",
           "hint": "Ngày mùng 2",
-          "example": "ふつかは やすみです。 (Ngày mùng 2 là ngày nghỉ.)"
+          "example": "ふつかは やすみです。 (Ngày mùng 2 là ngày nghỉ.)",
+          "audio": "/audio/vocab/futsuka.mp3"
         },
         {
           "code": "vocab.mikka",
           "ch": "みっか",
           "romaji": "mikka",
           "hint": "Ngày mùng 3",
-          "example": "みっかに しけんが あります。 (Ngày mùng 3 có kỳ thi.)"
+          "example": "みっかに しけんが あります。 (Ngày mùng 3 có kỳ thi.)",
+          "audio": "/audio/vocab/mikka.mp3"
         },
         {
           "code": "vocab.yokka",
           "ch": "よっか",
           "romaji": "yokka",
           "hint": "Ngày mùng 4",
-          "example": "よっかに ともだちに あいます。 (Ngày mùng 4 tôi gặp bạn.)"
+          "example": "よっかに ともだちに あいます。 (Ngày mùng 4 tôi gặp bạn.)",
+          "audio": "/audio/vocab/yokka.mp3"
         },
         {
           "code": "vocab.itsuka",
           "ch": "いつか",
           "romaji": "itsuka",
           "hint": "Ngày mùng 5",
-          "example": "いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.)"
+          "example": "いつかは にちようびです。 (Ngày mùng 5 là Chủ nhật.)",
+          "audio": "/audio/vocab/itsuka.mp3"
         },
         {
           "code": "vocab.muika",
           "ch": "むいか",
           "romaji": "muika",
           "hint": "Ngày mùng 6",
-          "example": "むいかに がっこうへ いきます。 (Ngày mùng 6 tôi đến trường.)"
+          "example": "むいかに がっこうへ いきます。 (Ngày mùng 6 tôi đến trường.)",
+          "audio": "/audio/vocab/muika.mp3"
         },
         {
           "code": "vocab.nanoka",
           "ch": "なのか",
           "romaji": "nanoka",
           "hint": "Ngày mùng 7",
-          "example": "なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.)"
+          "example": "なのかは げつようびです。 (Ngày mùng 7 là thứ Hai.)",
+          "audio": "/audio/vocab/nanoka.mp3"
         },
         {
           "code": "vocab.youka",
           "ch": "ようか",
           "romaji": "youka",
           "hint": "Ngày mùng 8",
-          "example": "ようかに かえります。 (Ngày mùng 8 tôi về.)"
+          "example": "ようかに かえります。 (Ngày mùng 8 tôi về.)",
+          "audio": "/audio/vocab/youka.mp3"
         },
         {
           "code": "vocab.kokonoka",
           "ch": "ここのか",
           "romaji": "kokonoka",
           "hint": "Ngày mùng 9",
-          "example": "ここのかは あめです。 (Ngày mùng 9 trời mưa.)"
+          "example": "ここのかは あめです。 (Ngày mùng 9 trời mưa.)",
+          "audio": "/audio/vocab/kokonoka.mp3"
         },
         {
           "code": "vocab.tooka",
           "ch": "とおか",
           "romaji": "tooka",
           "hint": "Ngày mùng 10",
-          "example": "とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.)"
+          "example": "とおかに あいましょう。 (Hẹn gặp nhau ngày mùng 10.)",
+          "audio": "/audio/vocab/tooka.mp3"
         }
       ]
     },
@@ -94,19 +104,23 @@
           "options": [
             {
               "code": "vocab.muika",
-              "ch": "muika"
+              "ch": "muika",
+              "audio": "/audio/vocab/muika.mp3"
             },
             {
               "code": "vocab.itsuka",
-              "ch": "itsuka"
+              "ch": "itsuka",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.mikka",
-              "ch": "mikka"
+              "ch": "mikka",
+              "audio": "/audio/vocab/mikka.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "tooka"
+              "ch": "tooka",
+              "audio": "/audio/vocab/tooka.mp3"
             }
           ],
           "answer": "vocab.mikka",
@@ -119,19 +133,23 @@
           "options": [
             {
               "code": "vocab.futsuka",
-              "ch": "Ngày mùng 2"
+              "ch": "Ngày mùng 2",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "Ngày mùng 4"
+              "ch": "Ngày mùng 4",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "Ngày mùng 8"
+              "ch": "Ngày mùng 8",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "Ngày mùng 10"
+              "ch": "Ngày mùng 10",
+              "audio": "/audio/vocab/tooka.mp3"
             }
           ],
           "answer": "vocab.futsuka",
@@ -144,19 +162,23 @@
           "options": [
             {
               "code": "vocab.itsuka",
-              "ch": "Ngày mùng 5"
+              "ch": "Ngày mùng 5",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "Ngày mùng 8"
+              "ch": "Ngày mùng 8",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "Ngày mùng 7"
+              "ch": "Ngày mùng 7",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "Ngày mùng 4"
+              "ch": "Ngày mùng 4",
+              "audio": "/audio/vocab/yokka.mp3"
             }
           ],
           "answer": "vocab.itsuka",
@@ -169,19 +191,23 @@
           "options": [
             {
               "code": "vocab.futsuka",
-              "ch": "ふつか"
+              "ch": "ふつか",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "とおか"
+              "ch": "とおか",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "よっか"
+              "ch": "よっか",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.mikka",
-              "ch": "みっか"
+              "ch": "みっか",
+              "audio": "/audio/vocab/mikka.mp3"
             }
           ],
           "answer": "vocab.tooka",
@@ -194,19 +220,23 @@
           "options": [
             {
               "code": "vocab.itsuka",
-              "ch": "itsuka"
+              "ch": "itsuka",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.kokonoka",
-              "ch": "kokonoka"
+              "ch": "kokonoka",
+              "audio": "/audio/vocab/kokonoka.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "tooka"
+              "ch": "tooka",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "youka"
+              "ch": "youka",
+              "audio": "/audio/vocab/youka.mp3"
             }
           ],
           "answer": "vocab.kokonoka",
@@ -219,19 +249,23 @@
           "options": [
             {
               "code": "vocab.tooka",
-              "ch": "Ngày mùng 10"
+              "ch": "Ngày mùng 10",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.mikka",
-              "ch": "Ngày mùng 3"
+              "ch": "Ngày mùng 3",
+              "audio": "/audio/vocab/mikka.mp3"
             },
             {
               "code": "vocab.futsuka",
-              "ch": "Ngày mùng 2"
+              "ch": "Ngày mùng 2",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "Ngày mùng 8"
+              "ch": "Ngày mùng 8",
+              "audio": "/audio/vocab/youka.mp3"
             }
           ],
           "answer": "vocab.youka",
@@ -244,19 +278,23 @@
           "options": [
             {
               "code": "vocab.mikka",
-              "ch": "みっか"
+              "ch": "みっか",
+              "audio": "/audio/vocab/mikka.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "ついたち"
+              "ch": "ついたち",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.futsuka",
-              "ch": "ふつか"
+              "ch": "ふつか",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.tooka",
-              "ch": "とおか"
+              "ch": "とおか",
+              "audio": "/audio/vocab/tooka.mp3"
             }
           ],
           "answer": "vocab.tsuitachi",
@@ -269,19 +307,23 @@
           "options": [
             {
               "code": "vocab.futsuka",
-              "ch": "Ngày mùng 2"
+              "ch": "Ngày mùng 2",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.mikka",
-              "ch": "Ngày mùng 3"
+              "ch": "Ngày mùng 3",
+              "audio": "/audio/vocab/mikka.mp3"
             },
             {
               "code": "vocab.tsuitachi",
-              "ch": "Ngày mùng 1"
+              "ch": "Ngày mùng 1",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.itsuka",
-              "ch": "Ngày mùng 5"
+              "ch": "Ngày mùng 5",
+              "audio": "/audio/vocab/itsuka.mp3"
             }
           ],
           "answer": "vocab.tsuitachi",
@@ -294,19 +336,23 @@
           "options": [
             {
               "code": "vocab.tooka",
-              "ch": "tooka"
+              "ch": "tooka",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "youka"
+              "ch": "youka",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.itsuka",
-              "ch": "itsuka"
+              "ch": "itsuka",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.muika",
-              "ch": "muika"
+              "ch": "muika",
+              "audio": "/audio/vocab/muika.mp3"
             }
           ],
           "answer": "vocab.muika",
@@ -319,19 +365,23 @@
           "options": [
             {
               "code": "vocab.tsuitachi",
-              "ch": "ついたち"
+              "ch": "ついたち",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.muika",
-              "ch": "むいか"
+              "ch": "むいか",
+              "audio": "/audio/vocab/muika.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "なのか"
+              "ch": "なのか",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "よっか"
+              "ch": "よっか",
+              "audio": "/audio/vocab/yokka.mp3"
             }
           ],
           "answer": "vocab.yokka",
@@ -344,19 +394,23 @@
           "options": [
             {
               "code": "vocab.tooka",
-              "ch": "とおか"
+              "ch": "とおか",
+              "audio": "/audio/vocab/tooka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "ようか"
+              "ch": "ようか",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.nanoka",
-              "ch": "なのか"
+              "ch": "なのか",
+              "audio": "/audio/vocab/nanoka.mp3"
             },
             {
               "code": "vocab.futsuka",
-              "ch": "ふつか"
+              "ch": "ふつか",
+              "audio": "/audio/vocab/futsuka.mp3"
             }
           ],
           "answer": "vocab.nanoka",
@@ -369,19 +423,23 @@
           "options": [
             {
               "code": "vocab.itsuka",
-              "ch": "itsuka"
+              "ch": "itsuka",
+              "audio": "/audio/vocab/itsuka.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "youka"
+              "ch": "youka",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "yokka"
+              "ch": "yokka",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.futsuka",
-              "ch": "futsuka"
+              "ch": "futsuka",
+              "audio": "/audio/vocab/futsuka.mp3"
             }
           ],
           "answer": "vocab.futsuka",

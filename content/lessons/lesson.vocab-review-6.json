@@ -16,11 +16,13 @@
           "options": [
             {
               "code": "vocab.onaka",
-              "ch": "Bụng"
+              "ch": "Bụng",
+              "audio": "/audio/vocab/onaka.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "Cơ thể"
+              "ch": "Cơ thể",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.nagai",
@@ -29,7 +31,8 @@
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "Y tá"
+              "ch": "Y tá",
+              "audio": "/audio/vocab/kangoshi.mp3"
             }
           ],
           "answer": "vocab.kangoshi",
@@ -47,15 +50,18 @@
             },
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.isu",
-              "ch": "いす"
+              "ch": "いす",
+              "audio": "/audio/vocab/isu.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "きょうしつ"
+              "ch": "きょうしつ",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.kyoushitsu",
@@ -68,11 +74,13 @@
           "options": [
             {
               "code": "vocab.kao",
-              "ch": "Khuôn mặt"
+              "ch": "Khuôn mặt",
+              "audio": "/audio/vocab/kao.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "Đau"
+              "ch": "Đau",
+              "audio": "/audio/vocab/itai.mp3"
             },
             {
               "code": "vocab.muzukashii",
@@ -100,7 +108,8 @@
             },
             {
               "code": "vocab.ha",
-              "ch": "Răng"
+              "ch": "Răng",
+              "audio": "/audio/vocab/ha.mp3"
             },
             {
               "code": "vocab.yasashii",
@@ -109,7 +118,8 @@
             },
             {
               "code": "vocab.ashi",
-              "ch": "Chân; bàn chân"
+              "ch": "Chân; bàn chân",
+              "audio": "/audio/vocab/ashi.mp3"
             }
           ],
           "answer": "vocab.ii",
@@ -122,11 +132,13 @@
           "options": [
             {
               "code": "vocab.kami",
-              "ch": "Giấy"
+              "ch": "Giấy",
+              "audio": "/audio/vocab/kami.mp3"
             },
             {
               "code": "vocab.me",
-              "ch": "Mắt"
+              "ch": "Mắt",
+              "audio": "/audio/vocab/me.mp3"
             },
             {
               "code": "vocab.takai",
@@ -149,7 +161,8 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "やすみ"
+              "ch": "やすみ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.takai",
@@ -158,11 +171,13 @@
             },
             {
               "code": "vocab.onaka",
-              "ch": "おなか"
+              "ch": "おなか",
+              "audio": "/audio/vocab/onaka.mp3"
             },
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             }
           ],
           "answer": "vocab.takai",
@@ -175,15 +190,18 @@
           "options": [
             {
               "code": "vocab.shiken",
-              "ch": "shiken"
+              "ch": "shiken",
+              "audio": "/audio/vocab/shiken.mp3"
             },
             {
               "code": "vocab.enpitsu",
-              "ch": "enpitsu"
+              "ch": "enpitsu",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.hana",
-              "ch": "hana"
+              "ch": "hana",
+              "audio": "/audio/vocab/hana.mp3"
             },
             {
               "code": "vocab.tanoshii",
@@ -216,7 +234,8 @@
             },
             {
               "code": "vocab.itai",
-              "ch": "Đau"
+              "ch": "Đau",
+              "audio": "/audio/vocab/itai.mp3"
             }
           ],
           "answer": "vocab.itai",
@@ -229,7 +248,8 @@
           "options": [
             {
               "code": "vocab.hana",
-              "ch": "Mũi"
+              "ch": "Mũi",
+              "audio": "/audio/vocab/hana.mp3"
             },
             {
               "code": "vocab.ii",
@@ -238,11 +258,13 @@
             },
             {
               "code": "vocab.kuchi",
-              "ch": "Miệng"
+              "ch": "Miệng",
+              "audio": "/audio/vocab/kuchi.mp3"
             },
             {
               "code": "vocab.me",
-              "ch": "Mắt"
+              "ch": "Mắt",
+              "audio": "/audio/vocab/me.mp3"
             }
           ],
           "answer": "vocab.hana",
@@ -255,19 +277,23 @@
           "options": [
             {
               "code": "vocab.kuchi",
-              "ch": "くち"
+              "ch": "くち",
+              "audio": "/audio/vocab/kuchi.mp3"
             },
             {
               "code": "vocab.kao",
-              "ch": "かお"
+              "ch": "かお",
+              "audio": "/audio/vocab/kao.mp3"
             },
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "しけん"
+              "ch": "しけん",
+              "audio": "/audio/vocab/shiken.mp3"
             }
           ],
           "answer": "vocab.kusuri",
@@ -280,19 +306,23 @@
           "options": [
             {
               "code": "vocab.jisho",
-              "ch": "jisho"
+              "ch": "jisho",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.me",
-              "ch": "me"
+              "ch": "me",
+              "audio": "/audio/vocab/me.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "te"
+              "ch": "te",
+              "audio": "/audio/vocab/te.mp3"
             },
             {
               "code": "vocab.atama",
-              "ch": "atama"
+              "ch": "atama",
+              "audio": "/audio/vocab/atama.mp3"
             }
           ],
           "answer": "vocab.atama",
@@ -305,7 +335,8 @@
           "options": [
             {
               "code": "vocab.netsu",
-              "ch": "ねつ"
+              "ch": "ねつ",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.omoshiroi",
@@ -319,7 +350,8 @@
             },
             {
               "code": "vocab.isha",
-              "ch": "いしゃ"
+              "ch": "いしゃ",
+              "audio": "/audio/vocab/isha.mp3"
             }
           ],
           "answer": "vocab.omoshiroi",
@@ -332,19 +364,23 @@
           "options": [
             {
               "code": "vocab.nodo",
-              "ch": "のど"
+              "ch": "のど",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.netsu",
-              "ch": "ねつ"
+              "ch": "ねつ",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.hana",
-              "ch": "はな"
+              "ch": "はな",
+              "audio": "/audio/vocab/hana.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "て"
+              "ch": "て",
+              "audio": "/audio/vocab/te.mp3"
             }
           ],
           "answer": "vocab.nodo",
@@ -357,19 +393,23 @@
           "options": [
             {
               "code": "vocab.shigoto",
-              "ch": "しごと"
+              "ch": "しごと",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "のど"
+              "ch": "のど",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.yasumi",
-              "ch": "やすみ"
+              "ch": "やすみ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.mimi",
-              "ch": "みみ"
+              "ch": "みみ",
+              "audio": "/audio/vocab/mimi.mp3"
             }
           ],
           "answer": "vocab.mimi",
@@ -382,19 +422,23 @@
           "options": [
             {
               "code": "vocab.tsukue",
-              "ch": "tsukue"
+              "ch": "tsukue",
+              "audio": "/audio/vocab/tsukue.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "jisho"
+              "ch": "jisho",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "shukudai"
+              "ch": "shukudai",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "kyoushitsu"
+              "ch": "kyoushitsu",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.shukudai",
@@ -407,11 +451,13 @@
           "options": [
             {
               "code": "vocab.shigoto",
-              "ch": "しごと"
+              "ch": "しごと",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.onaka",
-              "ch": "おなか"
+              "ch": "おなか",
+              "audio": "/audio/vocab/onaka.mp3"
             },
             {
               "code": "vocab.semai",
@@ -420,7 +466,8 @@
             },
             {
               "code": "vocab.ashi",
-              "ch": "あし"
+              "ch": "あし",
+              "audio": "/audio/vocab/ashi.mp3"
             }
           ],
           "answer": "vocab.shigoto",
@@ -433,11 +480,13 @@
           "options": [
             {
               "code": "vocab.kao",
-              "ch": "かお"
+              "ch": "かお",
+              "audio": "/audio/vocab/kao.mp3"
             },
             {
               "code": "vocab.senaka",
-              "ch": "せなか"
+              "ch": "せなか",
+              "audio": "/audio/vocab/senaka.mp3"
             },
             {
               "code": "vocab.muzukashii",
@@ -446,7 +495,8 @@
             },
             {
               "code": "vocab.yasumi",
-              "ch": "やすみ"
+              "ch": "やすみ",
+              "audio": "/audio/vocab/yasumi.mp3"
             }
           ],
           "answer": "vocab.yasumi",
@@ -469,11 +519,13 @@
             },
             {
               "code": "vocab.karada",
-              "ch": "Cơ thể"
+              "ch": "Cơ thể",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.meeru",
-              "ch": "Email, thư điện tử"
+              "ch": "Email, thư điện tử",
+              "audio": "/audio/vocab/meeru.mp3"
             }
           ],
           "answer": "vocab.warui",
@@ -491,15 +543,18 @@
             },
             {
               "code": "vocab.keisatsu",
-              "ch": "keisatsu"
+              "ch": "keisatsu",
+              "audio": "/audio/vocab/keisatsu.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "karada"
+              "ch": "karada",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.ha",
-              "ch": "ha"
+              "ch": "ha",
+              "audio": "/audio/vocab/ha.mp3"
             }
           ],
           "answer": "vocab.atarashii",
@@ -512,15 +567,18 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "Ngày nghỉ; kỳ nghỉ"
+              "ch": "Ngày nghỉ; kỳ nghỉ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.atama",
-              "ch": "Đầu"
+              "ch": "Đầu",
+              "audio": "/audio/vocab/atama.mp3"
             },
             {
               "code": "vocab.kuchi",
-              "ch": "Miệng"
+              "ch": "Miệng",
+              "audio": "/audio/vocab/kuchi.mp3"
             },
             {
               "code": "vocab.takai",

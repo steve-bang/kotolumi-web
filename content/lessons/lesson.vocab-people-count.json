@@ -16,56 +16,64 @@
           "ch": "ひとり",
           "romaji": "hitori",
           "hint": "1 người",
-          "example": "ひとりで いきます。 (Tôi đi một mình.)"
+          "example": "ひとりで いきます。 (Tôi đi một mình.)",
+          "audio": "/audio/vocab/hitori.mp3"
         },
         {
           "code": "vocab.futari",
           "ch": "ふたり",
           "romaji": "futari",
           "hint": "2 người",
-          "example": "ふたりで たべます。 (Hai người cùng ăn.)"
+          "example": "ふたりで たべます。 (Hai người cùng ăn.)",
+          "audio": "/audio/vocab/futari.mp3"
         },
         {
           "code": "vocab.sannin",
           "ch": "さんにん",
           "romaji": "sannin",
           "hint": "3 người",
-          "example": "さんにんで あそびます。 (Ba người cùng chơi.)"
+          "example": "さんにんで あそびます。 (Ba người cùng chơi.)",
+          "audio": "/audio/vocab/sannin.mp3"
         },
         {
           "code": "vocab.yonin",
           "ch": "よにん",
           "romaji": "yonin",
           "hint": "4 người",
-          "example": "かぞくは よにんです。 (Gia đình tôi có bốn người.)"
+          "example": "かぞくは よにんです。 (Gia đình tôi có bốn người.)",
+          "audio": "/audio/vocab/yonin.mp3"
         },
         {
           "code": "vocab.gonin",
           "ch": "ごにん",
           "romaji": "gonin",
           "hint": "5 người",
-          "example": "クラスに ごにん います。 (Trong lớp có năm người.)"
+          "example": "クラスに ごにん います。 (Trong lớp có năm người.)",
+          "audio": "/audio/vocab/gonin.mp3"
         },
         {
           "code": "vocab.rokunin",
           "ch": "ろくにん",
           "romaji": "rokunin",
           "hint": "6 người",
-          "example": "ろくにん います。 (Có sáu người.)"
+          "example": "ろくにん います。 (Có sáu người.)",
+          "audio": "/audio/vocab/rokunin.mp3"
         },
         {
           "code": "vocab.nannin",
           "ch": "なんにん",
           "romaji": "nannin",
           "hint": "Mấy người?",
-          "example": "なんにんですか。 (Mấy người vậy?)"
+          "example": "なんにんですか。 (Mấy người vậy?)",
+          "audio": "/audio/vocab/nannin.mp3"
         },
         {
           "code": "vocab.minna",
           "ch": "みんな",
           "romaji": "minna",
           "hint": "Mọi người",
-          "example": "みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)"
+          "example": "みんなで ごはんを たべます。 (Mọi người cùng ăn cơm.)",
+          "audio": "/audio/vocab/minna.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.minna",
-              "ch": "みんな"
+              "ch": "みんな",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "ふたり"
+              "ch": "ふたり",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "さんにん"
+              "ch": "さんにん",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "よにん"
+              "ch": "よにん",
+              "audio": "/audio/vocab/yonin.mp3"
             }
           ],
           "answer": "vocab.sannin",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.yonin",
-              "ch": "よにん"
+              "ch": "よにん",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.rokunin",
-              "ch": "ろくにん"
+              "ch": "ろくにん",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "さんにん"
+              "ch": "さんにん",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "みんな"
+              "ch": "みんな",
+              "audio": "/audio/vocab/minna.mp3"
             }
           ],
           "answer": "vocab.yonin",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "なんにん"
+              "ch": "なんにん",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "よにん"
+              "ch": "よにん",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "ふたり"
+              "ch": "ふたり",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "ひとり"
+              "ch": "ひとり",
+              "audio": "/audio/vocab/hitori.mp3"
             }
           ],
           "answer": "vocab.hitori",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.minna",
-              "ch": "minna"
+              "ch": "minna",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "yonin"
+              "ch": "yonin",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "futari"
+              "ch": "futari",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "hitori"
+              "ch": "hitori",
+              "audio": "/audio/vocab/hitori.mp3"
             }
           ],
           "answer": "vocab.futari",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.hitori",
-              "ch": "1 người"
+              "ch": "1 người",
+              "audio": "/audio/vocab/hitori.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "4 người"
+              "ch": "4 người",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.rokunin",
-              "ch": "6 người"
+              "ch": "6 người",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             }
           ],
           "answer": "vocab.hitori",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.rokunin",
-              "ch": "6 người"
+              "ch": "6 người",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "4 người"
+              "ch": "4 người",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "1 người"
+              "ch": "1 người",
+              "audio": "/audio/vocab/hitori.mp3"
             }
           ],
           "answer": "vocab.yonin",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "2 người"
+              "ch": "2 người",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "1 người"
+              "ch": "1 người",
+              "audio": "/audio/vocab/hitori.mp3"
             }
           ],
           "answer": "vocab.futari",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "4 người"
+              "ch": "4 người",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "2 người"
+              "ch": "2 người",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.gonin",
-              "ch": "5 người"
+              "ch": "5 người",
+              "audio": "/audio/vocab/gonin.mp3"
             }
           ],
           "answer": "vocab.gonin",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "nannin"
+              "ch": "nannin",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "sannin"
+              "ch": "sannin",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "hitori"
+              "ch": "hitori",
+              "audio": "/audio/vocab/hitori.mp3"
             },
             {
               "code": "vocab.rokunin",
-              "ch": "rokunin"
+              "ch": "rokunin",
+              "audio": "/audio/vocab/rokunin.mp3"
             }
           ],
           "answer": "vocab.sannin",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.rokunin",
-              "ch": "6 người"
+              "ch": "6 người",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "3 người"
+              "ch": "3 người",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             }
           ],
           "answer": "vocab.minna",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "なんにん"
+              "ch": "なんにん",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "みんな"
+              "ch": "みんな",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "さんにん"
+              "ch": "さんにん",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.hitori",
-              "ch": "ひとり"
+              "ch": "ひとり",
+              "audio": "/audio/vocab/hitori.mp3"
             }
           ],
           "answer": "vocab.nannin",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.hitori",
-              "ch": "hitori"
+              "ch": "hitori",
+              "audio": "/audio/vocab/hitori.mp3"
             },
             {
               "code": "vocab.gonin",
-              "ch": "gonin"
+              "ch": "gonin",
+              "audio": "/audio/vocab/gonin.mp3"
             },
             {
               "code": "vocab.rokunin",
-              "ch": "rokunin"
+              "ch": "rokunin",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.sannin",
-              "ch": "sannin"
+              "ch": "sannin",
+              "audio": "/audio/vocab/sannin.mp3"
             }
           ],
           "answer": "vocab.rokunin",

@@ -24,7 +24,8 @@
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.mada",
@@ -41,7 +42,8 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.taihen",
@@ -49,7 +51,8 @@
             },
             {
               "code": "vocab.hairimasu",
-              "ch": "hairimasu"
+              "ch": "hairimasu",
+              "audio": "/audio/vocab/hairimasu.mp3"
             },
             {
               "code": "vocab.onnanoko",
@@ -66,11 +69,13 @@
           "options": [
             {
               "code": "vocab.sashimi",
-              "ch": "sashimi"
+              "ch": "sashimi",
+              "audio": "/audio/vocab/sashimi.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "juuichigatsu"
+              "ch": "juuichigatsu",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.undou",
@@ -91,11 +96,13 @@
           "options": [
             {
               "code": "vocab.machimasu",
-              "ch": "まちます"
+              "ch": "まちます",
+              "audio": "/audio/vocab/machimasu.mp3"
             },
             {
               "code": "vocab.araimasu",
-              "ch": "あらいます"
+              "ch": "あらいます",
+              "audio": "/audio/vocab/araimasu.mp3"
             },
             {
               "code": "vocab.totemo",
@@ -128,7 +135,8 @@
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "Dùng, sử dụng"
+              "ch": "Dùng, sử dụng",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             }
           ],
           "answer": "vocab.tori",
@@ -141,19 +149,23 @@
           "options": [
             {
               "code": "vocab.yattsu",
-              "ch": "やっつ"
+              "ch": "やっつ",
+              "audio": "/audio/vocab/yattsu.mp3"
             },
             {
               "code": "vocab.yokka",
-              "ch": "よっか"
+              "ch": "よっか",
+              "audio": "/audio/vocab/yokka.mp3"
             },
             {
               "code": "vocab.shimemasu",
-              "ch": "しめます"
+              "ch": "しめます",
+              "audio": "/audio/vocab/shimemasu.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "フォーク"
+              "ch": "フォーク",
+              "audio": "/audio/vocab/fooku.mp3"
             }
           ],
           "answer": "vocab.yattsu",
@@ -166,11 +178,13 @@
           "options": [
             {
               "code": "vocab.yattsu",
-              "ch": "8 cái"
+              "ch": "8 cái",
+              "audio": "/audio/vocab/yattsu.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.betonamu",
@@ -178,7 +192,8 @@
             },
             {
               "code": "vocab.imasu",
-              "ch": "Có; ở (người, động vật)"
+              "ch": "Có; ở (người, động vật)",
+              "audio": "/audio/vocab/imasu.mp3"
             }
           ],
           "answer": "vocab.imasu",
@@ -195,11 +210,13 @@
             },
             {
               "code": "vocab.karee",
-              "ch": "Cà ri"
+              "ch": "Cà ri",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.ikutsu",
-              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)",
+              "audio": "/audio/vocab/ikutsu.mp3"
             },
             {
               "code": "vocab.daijoubu",
@@ -224,11 +241,13 @@
             },
             {
               "code": "vocab.oshiemasu",
-              "ch": "oshiemasu"
+              "ch": "oshiemasu",
+              "audio": "/audio/vocab/oshiemasu.mp3"
             },
             {
               "code": "vocab.kyonen",
-              "ch": "kyonen"
+              "ch": "kyonen",
+              "audio": "/audio/vocab/kyonen.mp3"
             }
           ],
           "answer": "vocab.kyonen",
@@ -241,19 +260,23 @@
           "options": [
             {
               "code": "vocab.tsuitachi",
-              "ch": "Ngày mùng 1"
+              "ch": "Ngày mùng 1",
+              "audio": "/audio/vocab/tsuitachi.mp3"
             },
             {
               "code": "vocab.tsukurimasu",
-              "ch": "Làm, nấu"
+              "ch": "Làm, nấu",
+              "audio": "/audio/vocab/tsukurimasu.mp3"
             },
             {
               "code": "vocab.ikutsu",
-              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)"
+              "ch": "Mấy cái?; bao nhiêu tuổi (trẻ nhỏ)",
+              "audio": "/audio/vocab/ikutsu.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             }
           ],
           "answer": "vocab.minna",
@@ -270,11 +293,13 @@
             },
             {
               "code": "vocab.satou",
-              "ch": "Đường"
+              "ch": "Đường",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.tsukaimasu",
-              "ch": "Dùng, sử dụng"
+              "ch": "Dùng, sử dụng",
+              "audio": "/audio/vocab/tsukaimasu.mp3"
             },
             {
               "code": "vocab.doko",
@@ -295,11 +320,13 @@
             },
             {
               "code": "vocab.rokunin",
-              "ch": "ろくにん"
+              "ch": "ろくにん",
+              "audio": "/audio/vocab/rokunin.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "さんがつ"
+              "ch": "さんがつ",
+              "audio": "/audio/vocab/sangatsu.mp3"
             },
             {
               "code": "vocab.heta",
@@ -316,7 +343,8 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.zannen",
@@ -324,11 +352,13 @@
             },
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.konshuu",
-              "ch": "Tuần này"
+              "ch": "Tuần này",
+              "audio": "/audio/vocab/konshuu.mp3"
             }
           ],
           "answer": "vocab.chikaku",
@@ -345,15 +375,18 @@
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.arukimasu",
-              "ch": "あるきます"
+              "ch": "あるきます",
+              "audio": "/audio/vocab/arukimasu.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             }
           ],
           "answer": "vocab.arukimasu",
@@ -370,7 +403,8 @@
             },
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.uta",
@@ -399,7 +433,8 @@
             },
             {
               "code": "vocab.oyogimasu",
-              "ch": "およぎます"
+              "ch": "およぎます",
+              "audio": "/audio/vocab/oyogimasu.mp3"
             },
             {
               "code": "vocab.gitaa",
@@ -416,7 +451,8 @@
           "options": [
             {
               "code": "vocab.futsuka",
-              "ch": "ふつか"
+              "ch": "ふつか",
+              "audio": "/audio/vocab/futsuka.mp3"
             },
             {
               "code": "vocab.yuumei",
@@ -428,7 +464,8 @@
             },
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.onnanoko",
@@ -441,7 +478,8 @@
           "options": [
             {
               "code": "vocab.supuun",
-              "ch": "supuun"
+              "ch": "supuun",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.shashin",
@@ -449,11 +487,13 @@
             },
             {
               "code": "vocab.senshuu",
-              "ch": "senshuu"
+              "ch": "senshuu",
+              "audio": "/audio/vocab/senshuu.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "obentou"
+              "ch": "obentou",
+              "audio": "/audio/vocab/obentou.mp3"
             }
           ],
           "answer": "vocab.shashin",
@@ -470,15 +510,18 @@
             },
             {
               "code": "vocab.akemasu",
-              "ch": "あけます"
+              "ch": "あけます",
+              "audio": "/audio/vocab/akemasu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "ひとつ"
+              "ch": "ひとつ",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.hachigatsu",
-              "ch": "はちがつ"
+              "ch": "はちがつ",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             }
           ],
           "answer": "vocab.hachigatsu",
@@ -491,11 +534,13 @@
           "options": [
             {
               "code": "vocab.machimasu",
-              "ch": "まちます"
+              "ch": "まちます",
+              "audio": "/audio/vocab/machimasu.mp3"
             },
             {
               "code": "vocab.youka",
-              "ch": "ようか"
+              "ch": "ようか",
+              "audio": "/audio/vocab/youka.mp3"
             },
             {
               "code": "vocab.ryouri",

@@ -16,28 +16,32 @@
           "ch": "となり",
           "romaji": "tonari",
           "hint": "Bên cạnh (sát nhau)",
-          "example": "ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+          "example": "ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)",
+          "audio": "/audio/vocab/tonari.mp3"
         },
         {
           "code": "vocab.yoko",
           "ch": "よこ",
           "romaji": "yoko",
           "hint": "Bên cạnh; chiều ngang",
-          "example": "つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)"
+          "example": "つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)",
+          "audio": "/audio/vocab/yoko.mp3"
         },
         {
           "code": "vocab.aida",
           "ch": "あいだ",
           "romaji": "aida",
           "hint": "Giữa",
-          "example": "ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)"
+          "example": "ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)",
+          "audio": "/audio/vocab/aida.mp3"
         },
         {
           "code": "vocab.chikaku",
           "ch": "ちかく",
           "romaji": "chikaku",
           "hint": "Gần đây",
-          "example": "ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+          "example": "ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)",
+          "audio": "/audio/vocab/chikaku.mp3"
         },
         {
           "code": "vocab.tooi",
@@ -80,11 +84,13 @@
           "options": [
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -109,7 +115,8 @@
             },
             {
               "code": "vocab.yoko",
-              "ch": "yoko"
+              "ch": "yoko",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -117,7 +124,8 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "tonari"
+              "ch": "tonari",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.yoko",
@@ -130,7 +138,8 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "Bên cạnh; chiều ngang"
+              "ch": "Bên cạnh; chiều ngang",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.massugu",
@@ -138,7 +147,8 @@
             },
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -167,7 +177,8 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.tonari",
@@ -184,7 +195,8 @@
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -209,11 +221,13 @@
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "chikaku"
+              "ch": "chikaku",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.tooi",
@@ -230,11 +244,13 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "よこ"
+              "ch": "よこ",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.massugu",
@@ -255,11 +271,13 @@
           "options": [
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.chikai",
@@ -280,7 +298,8 @@
           "options": [
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.kado",
@@ -292,7 +311,8 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.tooi",
@@ -305,7 +325,8 @@
           "options": [
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.massugu",
@@ -313,11 +334,13 @@
             },
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             }
           ],
           "answer": "vocab.chikaku",
@@ -330,7 +353,8 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "Bên cạnh; chiều ngang"
+              "ch": "Bên cạnh; chiều ngang",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.chikai",
@@ -338,7 +362,8 @@
             },
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.kado",
@@ -363,11 +388,13 @@
             },
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             }
           ],
           "answer": "vocab.massugu",

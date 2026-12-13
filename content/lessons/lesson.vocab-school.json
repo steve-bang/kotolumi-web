@@ -16,56 +16,64 @@
           "ch": "きょうしつ",
           "romaji": "kyoushitsu",
           "hint": "Lớp học",
-          "example": "きょうしつは ひろいです。 (Lớp học rộng.)"
+          "example": "きょうしつは ひろいです。 (Lớp học rộng.)",
+          "audio": "/audio/vocab/kyoushitsu.mp3"
         },
         {
           "code": "vocab.shukudai",
           "ch": "しゅくだい",
           "romaji": "shukudai",
           "hint": "Bài tập về nhà",
-          "example": "しゅくだいを します。 (Tôi làm bài tập về nhà.)"
+          "example": "しゅくだいを します。 (Tôi làm bài tập về nhà.)",
+          "audio": "/audio/vocab/shukudai.mp3"
         },
         {
           "code": "vocab.shiken",
           "ch": "しけん",
           "romaji": "shiken",
           "hint": "Kỳ thi",
-          "example": "あした しけんが あります。 (Ngày mai có kỳ thi.)"
+          "example": "あした しけんが あります。 (Ngày mai có kỳ thi.)",
+          "audio": "/audio/vocab/shiken.mp3"
         },
         {
           "code": "vocab.tsukue",
           "ch": "つくえ",
           "romaji": "tsukue",
           "hint": "Bàn học, bàn làm việc",
-          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)"
+          "example": "つくえの うえに ほんが あります。 (Trên bàn có quyển sách.)",
+          "audio": "/audio/vocab/tsukue.mp3"
         },
         {
           "code": "vocab.isu",
           "ch": "いす",
           "romaji": "isu",
           "hint": "Cái ghế",
-          "example": "いすに すわります。 (Tôi ngồi lên ghế.)"
+          "example": "いすに すわります。 (Tôi ngồi lên ghế.)",
+          "audio": "/audio/vocab/isu.mp3"
         },
         {
           "code": "vocab.enpitsu",
           "ch": "えんぴつ",
           "romaji": "enpitsu",
           "hint": "Bút chì",
-          "example": "えんぴつで かきます。 (Tôi viết bằng bút chì.)"
+          "example": "えんぴつで かきます。 (Tôi viết bằng bút chì.)",
+          "audio": "/audio/vocab/enpitsu.mp3"
         },
         {
           "code": "vocab.kami",
           "ch": "かみ",
           "romaji": "kami",
           "hint": "Giấy",
-          "example": "かみに かきます。 (Tôi viết lên giấy.)"
+          "example": "かみに かきます。 (Tôi viết lên giấy.)",
+          "audio": "/audio/vocab/kami.mp3"
         },
         {
           "code": "vocab.jisho",
           "ch": "じしょ",
           "romaji": "jisho",
           "hint": "Từ điển",
-          "example": "じしょを かいます。 (Tôi mua từ điển.)"
+          "example": "じしょを かいます。 (Tôi mua từ điển.)",
+          "audio": "/audio/vocab/jisho.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.shukudai",
-              "ch": "しゅくだい"
+              "ch": "しゅくだい",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.enpitsu",
-              "ch": "えんぴつ"
+              "ch": "えんぴつ",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "じしょ"
+              "ch": "じしょ",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "きょうしつ"
+              "ch": "きょうしつ",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.kyoushitsu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.jisho",
-              "ch": "Từ điển"
+              "ch": "Từ điển",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "Bài tập về nhà"
+              "ch": "Bài tập về nhà",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.enpitsu",
-              "ch": "Bút chì"
+              "ch": "Bút chì",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "Lớp học"
+              "ch": "Lớp học",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.jisho",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.kyoushitsu",
-              "ch": "kyoushitsu"
+              "ch": "kyoushitsu",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "shukudai"
+              "ch": "shukudai",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.tsukue",
-              "ch": "tsukue"
+              "ch": "tsukue",
+              "audio": "/audio/vocab/tsukue.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "shiken"
+              "ch": "shiken",
+              "audio": "/audio/vocab/shiken.mp3"
             }
           ],
           "answer": "vocab.tsukue",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kyoushitsu",
-              "ch": "きょうしつ"
+              "ch": "きょうしつ",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             },
             {
               "code": "vocab.tsukue",
-              "ch": "つくえ"
+              "ch": "つくえ",
+              "audio": "/audio/vocab/tsukue.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "しけん"
+              "ch": "しけん",
+              "audio": "/audio/vocab/shiken.mp3"
             },
             {
               "code": "vocab.kami",
-              "ch": "かみ"
+              "ch": "かみ",
+              "audio": "/audio/vocab/kami.mp3"
             }
           ],
           "answer": "vocab.shiken",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.jisho",
-              "ch": "jisho"
+              "ch": "jisho",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "shukudai"
+              "ch": "shukudai",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.tsukue",
-              "ch": "tsukue"
+              "ch": "tsukue",
+              "audio": "/audio/vocab/tsukue.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "kyoushitsu"
+              "ch": "kyoushitsu",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.kyoushitsu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kami",
-              "ch": "Giấy"
+              "ch": "Giấy",
+              "audio": "/audio/vocab/kami.mp3"
             },
             {
               "code": "vocab.isu",
-              "ch": "Cái ghế"
+              "ch": "Cái ghế",
+              "audio": "/audio/vocab/isu.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "Bài tập về nhà"
+              "ch": "Bài tập về nhà",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.enpitsu",
-              "ch": "Bút chì"
+              "ch": "Bút chì",
+              "audio": "/audio/vocab/enpitsu.mp3"
             }
           ],
           "answer": "vocab.shukudai",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.enpitsu",
-              "ch": "Bút chì"
+              "ch": "Bút chì",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "Từ điển"
+              "ch": "Từ điển",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.tsukue",
-              "ch": "Bàn học, bàn làm việc"
+              "ch": "Bàn học, bàn làm việc",
+              "audio": "/audio/vocab/tsukue.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "Lớp học"
+              "ch": "Lớp học",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             }
           ],
           "answer": "vocab.enpitsu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.isu",
-              "ch": "いす"
+              "ch": "いす",
+              "audio": "/audio/vocab/isu.mp3"
             },
             {
               "code": "vocab.enpitsu",
-              "ch": "えんぴつ"
+              "ch": "えんぴつ",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "じしょ"
+              "ch": "じしょ",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "しけん"
+              "ch": "しけん",
+              "audio": "/audio/vocab/shiken.mp3"
             }
           ],
           "answer": "vocab.isu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.enpitsu",
-              "ch": "enpitsu"
+              "ch": "enpitsu",
+              "audio": "/audio/vocab/enpitsu.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "shiken"
+              "ch": "shiken",
+              "audio": "/audio/vocab/shiken.mp3"
             },
             {
               "code": "vocab.kyoushitsu",
-              "ch": "kyoushitsu"
+              "ch": "kyoushitsu",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             },
             {
               "code": "vocab.shukudai",
-              "ch": "shukudai"
+              "ch": "shukudai",
+              "audio": "/audio/vocab/shukudai.mp3"
             }
           ],
           "answer": "vocab.enpitsu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.shukudai",
-              "ch": "しゅくだい"
+              "ch": "しゅくだい",
+              "audio": "/audio/vocab/shukudai.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "しけん"
+              "ch": "しけん",
+              "audio": "/audio/vocab/shiken.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "じしょ"
+              "ch": "じしょ",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.kami",
-              "ch": "かみ"
+              "ch": "かみ",
+              "audio": "/audio/vocab/kami.mp3"
             }
           ],
           "answer": "vocab.kami",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.kyoushitsu",
-              "ch": "kyoushitsu"
+              "ch": "kyoushitsu",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "jisho"
+              "ch": "jisho",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.shiken",
-              "ch": "shiken"
+              "ch": "shiken",
+              "audio": "/audio/vocab/shiken.mp3"
             },
             {
               "code": "vocab.kami",
-              "ch": "kami"
+              "ch": "kami",
+              "audio": "/audio/vocab/kami.mp3"
             }
           ],
           "answer": "vocab.kami",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kyoushitsu",
-              "ch": "Lớp học"
+              "ch": "Lớp học",
+              "audio": "/audio/vocab/kyoushitsu.mp3"
             },
             {
               "code": "vocab.jisho",
-              "ch": "Từ điển"
+              "ch": "Từ điển",
+              "audio": "/audio/vocab/jisho.mp3"
             },
             {
               "code": "vocab.isu",
-              "ch": "Cái ghế"
+              "ch": "Cái ghế",
+              "audio": "/audio/vocab/isu.mp3"
             },
             {
               "code": "vocab.tsukue",
-              "ch": "Bàn học, bàn làm việc"
+              "ch": "Bàn học, bàn làm việc",
+              "audio": "/audio/vocab/tsukue.mp3"
             }
           ],
           "answer": "vocab.tsukue",

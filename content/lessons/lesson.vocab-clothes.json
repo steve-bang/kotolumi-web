@@ -16,56 +16,64 @@
           "ch": "ふく",
           "romaji": "fuku",
           "hint": "Quần áo",
-          "example": "ふくを かいます。 (Tôi mua quần áo.)"
+          "example": "ふくを かいます。 (Tôi mua quần áo.)",
+          "audio": "/audio/vocab/fuku.mp3"
         },
         {
           "code": "vocab.shatsu",
           "ch": "シャツ",
           "romaji": "shatsu",
           "hint": "Áo sơ mi",
-          "example": "しろい シャツです。 (Một chiếc áo sơ mi trắng.)"
+          "example": "しろい シャツです。 (Một chiếc áo sơ mi trắng.)",
+          "audio": "/audio/vocab/shatsu.mp3"
         },
         {
           "code": "vocab.boushi",
           "ch": "ぼうし",
           "romaji": "boushi",
           "hint": "Mũ, nón",
-          "example": "ぼうしを かぶります。 (Tôi đội mũ.)"
+          "example": "ぼうしを かぶります。 (Tôi đội mũ.)",
+          "audio": "/audio/vocab/boushi.mp3"
         },
         {
           "code": "vocab.kutsushita",
           "ch": "くつした",
           "romaji": "kutsushita",
           "hint": "Tất, vớ",
-          "example": "くつしたは どこですか。 (Tất ở đâu?)"
+          "example": "くつしたは どこですか。 (Tất ở đâu?)",
+          "audio": "/audio/vocab/kutsushita.mp3"
         },
         {
           "code": "vocab.zubon",
           "ch": "ズボン",
           "romaji": "zubon",
           "hint": "Quần dài",
-          "example": "くろい ズボンです。 (Chiếc quần dài màu đen.)"
+          "example": "くろい ズボンです。 (Chiếc quần dài màu đen.)",
+          "audio": "/audio/vocab/zubon.mp3"
         },
         {
           "code": "vocab.sukaato",
           "ch": "スカート",
           "romaji": "sukaato",
           "hint": "Váy",
-          "example": "あかい スカートです。 (Chiếc váy đỏ.)"
+          "example": "あかい スカートです。 (Chiếc váy đỏ.)",
+          "audio": "/audio/vocab/sukaato.mp3"
         },
         {
           "code": "vocab.kooto",
           "ch": "コート",
           "romaji": "kooto",
           "hint": "Áo khoác",
-          "example": "ながい コートです。 (Chiếc áo khoác dài.)"
+          "example": "ながい コートです。 (Chiếc áo khoác dài.)",
+          "audio": "/audio/vocab/kooto.mp3"
         },
         {
           "code": "vocab.tebukuro",
           "ch": "てぶくろ",
           "romaji": "tebukuro",
           "hint": "Găng tay",
-          "example": "てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)"
+          "example": "てぶくろは ふゆに つかいます。 (Găng tay dùng vào mùa đông.)",
+          "audio": "/audio/vocab/tebukuro.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.zubon",
-              "ch": "Quần dài"
+              "ch": "Quần dài",
+              "audio": "/audio/vocab/zubon.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "Tất, vớ"
+              "ch": "Tất, vớ",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.sukaato",
-              "ch": "Váy"
+              "ch": "Váy",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             }
           ],
           "answer": "vocab.kutsushita",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.fuku",
-              "ch": "Quần áo"
+              "ch": "Quần áo",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "Găng tay"
+              "ch": "Găng tay",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "Tất, vớ"
+              "ch": "Tất, vớ",
+              "audio": "/audio/vocab/kutsushita.mp3"
             }
           ],
           "answer": "vocab.shatsu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.zubon",
-              "ch": "ズボン"
+              "ch": "ズボン",
+              "audio": "/audio/vocab/zubon.mp3"
             },
             {
               "code": "vocab.fuku",
-              "ch": "ふく"
+              "ch": "ふく",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "シャツ"
+              "ch": "シャツ",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "ぼうし"
+              "ch": "ぼうし",
+              "audio": "/audio/vocab/boushi.mp3"
             }
           ],
           "answer": "vocab.boushi",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kooto",
-              "ch": "kooto"
+              "ch": "kooto",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "kutsushita"
+              "ch": "kutsushita",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.fuku",
-              "ch": "fuku"
+              "ch": "fuku",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.sukaato",
-              "ch": "sukaato"
+              "ch": "sukaato",
+              "audio": "/audio/vocab/sukaato.mp3"
             }
           ],
           "answer": "vocab.fuku",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.fuku",
-              "ch": "fuku"
+              "ch": "fuku",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "kutsushita"
+              "ch": "kutsushita",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "boushi"
+              "ch": "boushi",
+              "audio": "/audio/vocab/boushi.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "shatsu"
+              "ch": "shatsu",
+              "audio": "/audio/vocab/shatsu.mp3"
             }
           ],
           "answer": "vocab.kutsushita",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.fuku",
-              "ch": "fuku"
+              "ch": "fuku",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.sukaato",
-              "ch": "sukaato"
+              "ch": "sukaato",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "boushi"
+              "ch": "boushi",
+              "audio": "/audio/vocab/boushi.mp3"
             },
             {
               "code": "vocab.kooto",
-              "ch": "kooto"
+              "ch": "kooto",
+              "audio": "/audio/vocab/kooto.mp3"
             }
           ],
           "answer": "vocab.kooto",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kutsushita",
-              "ch": "Tất, vớ"
+              "ch": "Tất, vớ",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.sukaato",
-              "ch": "Váy"
+              "ch": "Váy",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.zubon",
-              "ch": "Quần dài"
+              "ch": "Quần dài",
+              "audio": "/audio/vocab/zubon.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             }
           ],
           "answer": "vocab.sukaato",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.shatsu",
-              "ch": "シャツ"
+              "ch": "シャツ",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.fuku",
-              "ch": "ふく"
+              "ch": "ふく",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "ぼうし"
+              "ch": "ぼうし",
+              "audio": "/audio/vocab/boushi.mp3"
             },
             {
               "code": "vocab.zubon",
-              "ch": "ズボン"
+              "ch": "ズボン",
+              "audio": "/audio/vocab/zubon.mp3"
             }
           ],
           "answer": "vocab.fuku",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.sukaato",
-              "ch": "スカート"
+              "ch": "スカート",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.kooto",
-              "ch": "コート"
+              "ch": "コート",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "てぶくろ"
+              "ch": "てぶくろ",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "くつした"
+              "ch": "くつした",
+              "audio": "/audio/vocab/kutsushita.mp3"
             }
           ],
           "answer": "vocab.kooto",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.sukaato",
-              "ch": "sukaato"
+              "ch": "sukaato",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "kutsushita"
+              "ch": "kutsushita",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.kooto",
-              "ch": "kooto"
+              "ch": "kooto",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.zubon",
-              "ch": "zubon"
+              "ch": "zubon",
+              "audio": "/audio/vocab/zubon.mp3"
             }
           ],
           "answer": "vocab.sukaato",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.kooto",
-              "ch": "コート"
+              "ch": "コート",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "シャツ"
+              "ch": "シャツ",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.fuku",
-              "ch": "ふく"
+              "ch": "ふく",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.zubon",
-              "ch": "ズボン"
+              "ch": "ズボン",
+              "audio": "/audio/vocab/zubon.mp3"
             }
           ],
           "answer": "vocab.zubon",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kutsushita",
-              "ch": "Tất, vớ"
+              "ch": "Tất, vớ",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "Găng tay"
+              "ch": "Găng tay",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.zubon",
-              "ch": "Quần dài"
+              "ch": "Quần dài",
+              "audio": "/audio/vocab/zubon.mp3"
             }
           ],
           "answer": "vocab.tebukuro",

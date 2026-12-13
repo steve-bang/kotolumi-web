@@ -16,56 +16,64 @@
           "ch": "いっさい",
           "romaji": "issai",
           "hint": "1 tuổi",
-          "example": "いもうとは いっさいです。 (Em gái tôi 1 tuổi.)"
+          "example": "いもうとは いっさいです。 (Em gái tôi 1 tuổi.)",
+          "audio": "/audio/vocab/issai.mp3"
         },
         {
           "code": "vocab.sansai",
           "ch": "さんさい",
           "romaji": "sansai",
           "hint": "3 tuổi",
-          "example": "さんさいの こどもです。 (Một đứa trẻ ba tuổi.)"
+          "example": "さんさいの こどもです。 (Một đứa trẻ ba tuổi.)",
+          "audio": "/audio/vocab/sansai.mp3"
         },
         {
           "code": "vocab.gosai",
           "ch": "ごさい",
           "romaji": "gosai",
           "hint": "5 tuổi",
-          "example": "おとうとは ごさいです。 (Em trai tôi 5 tuổi.)"
+          "example": "おとうとは ごさいです。 (Em trai tôi 5 tuổi.)",
+          "audio": "/audio/vocab/gosai.mp3"
         },
         {
           "code": "vocab.hassai",
           "ch": "はっさい",
           "romaji": "hassai",
           "hint": "8 tuổi",
-          "example": "いとこは はっさいです。 (Em họ tôi 8 tuổi.)"
+          "example": "いとこは はっさいです。 (Em họ tôi 8 tuổi.)",
+          "audio": "/audio/vocab/hassai.mp3"
         },
         {
           "code": "vocab.jussai",
           "ch": "じゅっさい",
           "romaji": "jussai",
           "hint": "10 tuổi",
-          "example": "いぬは じゅっさいです。 (Con chó 10 tuổi.)"
+          "example": "いぬは じゅっさいです。 (Con chó 10 tuổi.)",
+          "audio": "/audio/vocab/jussai.mp3"
         },
         {
           "code": "vocab.hatachi",
           "ch": "はたち",
           "romaji": "hatachi",
           "hint": "20 tuổi",
-          "example": "あねは はたちです。 (Chị tôi 20 tuổi.)"
+          "example": "あねは はたちです。 (Chị tôi 20 tuổi.)",
+          "audio": "/audio/vocab/hatachi.mp3"
         },
         {
           "code": "vocab.nansai",
           "ch": "なんさい",
           "romaji": "nansai",
           "hint": "Mấy tuổi?",
-          "example": "なんさいですか。 (Bạn bao nhiêu tuổi?)"
+          "example": "なんさいですか。 (Bạn bao nhiêu tuổi?)",
+          "audio": "/audio/vocab/nansai.mp3"
         },
         {
           "code": "vocab.oikutsu",
           "ch": "おいくつ",
           "romaji": "oikutsu",
           "hint": "Bao nhiêu tuổi (lịch sự)",
-          "example": "おいくつですか。 (Bạn bao nhiêu tuổi ạ?)"
+          "example": "おいくつですか。 (Bạn bao nhiêu tuổi ạ?)",
+          "audio": "/audio/vocab/oikutsu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.hassai",
-              "ch": "8 tuổi"
+              "ch": "8 tuổi",
+              "audio": "/audio/vocab/hassai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "3 tuổi"
+              "ch": "3 tuổi",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "20 tuổi"
+              "ch": "20 tuổi",
+              "audio": "/audio/vocab/hatachi.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "Bao nhiêu tuổi (lịch sự)"
+              "ch": "Bao nhiêu tuổi (lịch sự)",
+              "audio": "/audio/vocab/oikutsu.mp3"
             }
           ],
           "answer": "vocab.hassai",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.gosai",
-              "ch": "ごさい"
+              "ch": "ごさい",
+              "audio": "/audio/vocab/gosai.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "さんさい"
+              "ch": "さんさい",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.hassai",
-              "ch": "はっさい"
+              "ch": "はっさい",
+              "audio": "/audio/vocab/hassai.mp3"
             }
           ],
           "answer": "vocab.gosai",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.jussai",
-              "ch": "じゅっさい"
+              "ch": "じゅっさい",
+              "audio": "/audio/vocab/jussai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "なんさい"
+              "ch": "なんさい",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "おいくつ"
+              "ch": "おいくつ",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "はたち"
+              "ch": "はたち",
+              "audio": "/audio/vocab/hatachi.mp3"
             }
           ],
           "answer": "vocab.nansai",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.hatachi",
-              "ch": "hatachi"
+              "ch": "hatachi",
+              "audio": "/audio/vocab/hatachi.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "oikutsu"
+              "ch": "oikutsu",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "nansai"
+              "ch": "nansai",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "sansai"
+              "ch": "sansai",
+              "audio": "/audio/vocab/sansai.mp3"
             }
           ],
           "answer": "vocab.hatachi",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.sansai",
-              "ch": "3 tuổi"
+              "ch": "3 tuổi",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "Bao nhiêu tuổi (lịch sự)"
+              "ch": "Bao nhiêu tuổi (lịch sự)",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.hassai",
-              "ch": "8 tuổi"
+              "ch": "8 tuổi",
+              "audio": "/audio/vocab/hassai.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "10 tuổi"
+              "ch": "10 tuổi",
+              "audio": "/audio/vocab/jussai.mp3"
             }
           ],
           "answer": "vocab.oikutsu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.nansai",
-              "ch": "nansai"
+              "ch": "nansai",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "sansai"
+              "ch": "sansai",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "hatachi"
+              "ch": "hatachi",
+              "audio": "/audio/vocab/hatachi.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "oikutsu"
+              "ch": "oikutsu",
+              "audio": "/audio/vocab/oikutsu.mp3"
             }
           ],
           "answer": "vocab.sansai",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.nansai",
-              "ch": "nansai"
+              "ch": "nansai",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "issai"
+              "ch": "issai",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "sansai"
+              "ch": "sansai",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.gosai",
-              "ch": "gosai"
+              "ch": "gosai",
+              "audio": "/audio/vocab/gosai.mp3"
             }
           ],
           "answer": "vocab.gosai",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "1 tuổi"
+              "ch": "1 tuổi",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "Mấy tuổi?"
+              "ch": "Mấy tuổi?",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.gosai",
-              "ch": "5 tuổi"
+              "ch": "5 tuổi",
+              "audio": "/audio/vocab/gosai.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "10 tuổi"
+              "ch": "10 tuổi",
+              "audio": "/audio/vocab/jussai.mp3"
             }
           ],
           "answer": "vocab.issai",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.gosai",
-              "ch": "5 tuổi"
+              "ch": "5 tuổi",
+              "audio": "/audio/vocab/gosai.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "1 tuổi"
+              "ch": "1 tuổi",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "10 tuổi"
+              "ch": "10 tuổi",
+              "audio": "/audio/vocab/jussai.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "20 tuổi"
+              "ch": "20 tuổi",
+              "audio": "/audio/vocab/hatachi.mp3"
             }
           ],
           "answer": "vocab.jussai",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.nansai",
-              "ch": "なんさい"
+              "ch": "なんさい",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "おいくつ"
+              "ch": "おいくつ",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.gosai",
-              "ch": "ごさい"
+              "ch": "ごさい",
+              "audio": "/audio/vocab/gosai.mp3"
             }
           ],
           "answer": "vocab.issai",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.gosai",
-              "ch": "5 tuổi"
+              "ch": "5 tuổi",
+              "audio": "/audio/vocab/gosai.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "10 tuổi"
+              "ch": "10 tuổi",
+              "audio": "/audio/vocab/jussai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "Mấy tuổi?"
+              "ch": "Mấy tuổi?",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.sansai",
-              "ch": "3 tuổi"
+              "ch": "3 tuổi",
+              "audio": "/audio/vocab/sansai.mp3"
             }
           ],
           "answer": "vocab.sansai",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.hatachi",
-              "ch": "はたち"
+              "ch": "はたち",
+              "audio": "/audio/vocab/hatachi.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "じゅっさい"
+              "ch": "じゅっさい",
+              "audio": "/audio/vocab/jussai.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "おいくつ"
+              "ch": "おいくつ",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.hassai",
-              "ch": "はっさい"
+              "ch": "はっさい",
+              "audio": "/audio/vocab/hassai.mp3"
             }
           ],
           "answer": "vocab.hassai",

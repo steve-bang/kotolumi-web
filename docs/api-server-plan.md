@@ -1,4 +1,4 @@
-# Kotolumi – Kế hoạch chuyển sang API server (Next.js)
+# BoostJuku – Kế hoạch chuyển sang API server (Next.js)
 
 Trạng thái: **Đề xuất, chưa triển khai** (2026-12-11). Thay đổi này đảo nguyên tắc "client-first" trong [tech-stack.md](./tech-stack.md): trình duyệt hiện đọc và ghi Firestore trực tiếp, kế hoạch này đưa mọi truy cập dữ liệu qua API của Next.js. Mô hình dữ liệu giữ nguyên ([firebase-architecture.md](./firebase-architecture.md)).
 

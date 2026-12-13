@@ -1,6 +1,6 @@
 # Iconography System v1.0
 
-Nguồn chuẩn cho icon của Kotolumi. Mã nguồn: [`components/ui/icon.tsx`](../components/ui/icon.tsx). Test chặn: `lib/design/icons.test.ts`.
+Nguồn chuẩn cho icon của BoostJuku. Mã nguồn: [`components/ui/icon.tsx`](../components/ui/icon.tsx). Test chặn: `lib/design/icons.test.ts`.
 
 ## Quy định
 

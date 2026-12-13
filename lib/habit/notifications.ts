@@ -18,5 +18,5 @@ export async function requestNotificationPermission(): Promise<NotificationSuppo
 
 export function showNotification(title: string, body: string): void {
   if (notificationSupport() !== 'granted') return;
-  new Notification(title, { body, icon: '/brand/mark.png' });
+  new Notification(title, { body, icon: '/icon-192.png' });
 }

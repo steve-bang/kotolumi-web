@@ -1,6 +1,6 @@
 'use client';
+import { BrandLogo } from '@/components/ui/brand-logo';
 import { Icon } from '@/components/ui/icon';
-import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import { ButtonLink, buttonClass } from '@/components/ui/button';
@@ -44,14 +44,9 @@ function Hero() {
       aria-hidden="true"
       className="bg-card-selected-bg relative h-[184px] overflow-hidden rounded-2xl"
     >
-      <Image
-        src="/brand/mark.png"
-        alt=""
-        width={128}
-        height={128}
-        className="brand-logo border-border bg-surface absolute top-1/2 left-1/2 size-32 -translate-x-1/2 -translate-y-1/2 rounded-3xl border object-contain p-6"
-        priority
-      />
+      <div className="border-border bg-surface absolute top-1/2 left-1/2 flex size-32 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-3xl border p-6">
+        <BrandLogo variant="mark" alt="" className="size-full object-contain" priority />
+      </div>
       <div
         lang="ja"
         className="font-jp text-muted-foreground bg-error-bg text-h1 absolute top-[22px] right-7 flex size-14 items-center justify-center rounded-xl"
@@ -260,13 +255,7 @@ export function LandingScreen() {
       <div className="flex min-h-dvh flex-col">
         <header className="flex items-center justify-between gap-3 pt-3 lg:py-6">
           <div className="flex items-center gap-3">
-            <Image
-              src="/brand/mark.png"
-              alt=""
-              width={36}
-              height={29}
-              className="brand-logo size-9 object-contain"
-            />
+            <BrandLogo variant="mark" alt="" className="size-9 object-contain" />
             <span className="text-body font-semibold">{vi.onboarding.appName}</span>
           </div>
           <nav aria-label="Điều hướng chính" className="hidden items-center gap-5 lg:flex">

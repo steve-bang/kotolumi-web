@@ -6,12 +6,12 @@
 const clean = (v: string | undefined) => (v ?? '').trim();
 
 export const LEGAL = {
-  operator: clean(process.env.NEXT_PUBLIC_OPERATOR_NAME) || 'Đội ngũ Kotolumi',
+  operator: clean(process.env.NEXT_PUBLIC_OPERATOR_NAME) || 'Đội ngũ BoostJuku',
   contactEmail: clean(process.env.NEXT_PUBLIC_CONTACT_EMAIL),
 } as const;
 
 /** Date the current text took effect (ISO). Change it, and the date shown, whenever the text changes. */
-export const LEGAL_EFFECTIVE_DATE = '2026-12-11';
+export const LEGAL_EFFECTIVE_DATE = '2026-12-13';
 
 /** "11/12/2026" for an ISO date. */
 export function formatLegalDate(iso: string): string {

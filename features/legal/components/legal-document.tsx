@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { BrandLogo } from '@/components/ui/brand-logo';
 import Link from 'next/link';
 import { legalCommon, type LegalDoc } from '@/lib/copy/legal';
 import { vi } from '@/lib/copy/vi';
@@ -20,13 +20,7 @@ export function LegalDocument({ doc, current }: { doc: LegalDoc; current: 'terms
           href={ROUTES.root}
           className="focus-visible:outline-focus flex items-center gap-3 focus-visible:outline-2"
         >
-          <Image
-            src="/brand/mark.png"
-            alt=""
-            width={32}
-            height={26}
-            className="brand-logo size-8 object-contain"
-          />
+          <BrandLogo variant="mark" alt="" className="size-8 object-contain" />
           <span className="text-body font-semibold">{vi.onboarding.appName}</span>
         </Link>
         <Link

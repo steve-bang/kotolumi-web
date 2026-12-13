@@ -1,4 +1,4 @@
-# Kotolumi – Color System Specification
+# BoostJuku – Color System Specification
 
 Phiên bản **1.2.0**. Đây là nguồn chuẩn cho mọi quyết định về màu: thiết kế UI, frontend và Claude Code.
 

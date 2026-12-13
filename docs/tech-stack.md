@@ -1,4 +1,4 @@
-# Kotolumi – Stack và kiến trúc triển khai (MVP)
+# BoostJuku – Stack và kiến trúc triển khai (MVP)
 
 Bản tóm tắt bằng Markdown. Bản đầy đủ nằm trong Docs của Claude. Mô hình dữ liệu và rules xem [firebase-architecture.md](./firebase-architecture.md). Quy ước xem [conventions.md](./conventions.md).
 

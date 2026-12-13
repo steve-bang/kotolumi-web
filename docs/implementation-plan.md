@@ -1,4 +1,4 @@
-# Kotolumi – Kế hoạch implement end to end (MVP)
+# BoostJuku – Kế hoạch implement end to end (MVP)
 
 Bản tóm tắt bằng Markdown. Bản đầy đủ nằm trong Docs của Claude. Quy ước và cấu trúc thư mục nằm ở [conventions.md](./conventions.md).
 

@@ -6,7 +6,9 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Project
 
-Kotolumi is a free Japanese-learning web app (zero to JLPT N5) for Vietnamese speakers. UI text and most docs are in Vietnamese. It is a Next.js static export (`output: 'export'`) on Firebase Hosting with no server: the browser talks to Firebase Auth, Firestore and Remote Config directly. `docs/api-server-plan.md` proposes changing that but is **not implemented**.
+BoostJuku is a free Japanese-learning web app (zero to JLPT N5) for Vietnamese speakers. UI text and most docs are in Vietnamese. It is a Next.js static export (`output: 'export'`) on Firebase Hosting with no server: the browser talks to Firebase Auth, Firestore and Remote Config directly. `docs/api-server-plan.md` proposes changing that but is **not implemented**.
+
+The product was renamed from Kotolumi to BoostJuku. Lowercase `kotolumi` identifiers (Firebase project ids, `localStorage` keys, the backup file's app id) are kept on purpose: renaming them would lose stored data or reject old backups. Logo assets come from `design/generators/logo.py`; render them with `BrandLogo` (`components/ui/brand-logo.tsx`).
 
 ## Commands
 

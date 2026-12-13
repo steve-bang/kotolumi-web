@@ -79,16 +79,16 @@ export const vi = {
   },
   legalLinks: { terms: 'Điều khoản', privacy: 'Chính sách quyền riêng tư' },
   seo: {
-    name: 'Kotolumi',
-    titleDefault: 'Kotolumi – Học tiếng Nhật miễn phí từ số 0 đến N5',
-    titleTemplate: '%s · Kotolumi',
+    name: 'BoostJuku',
+    titleDefault: 'BoostJuku – Học tiếng Nhật miễn phí từ số 0 đến N5',
+    titleTemplate: '%s · BoostJuku',
     description:
       'Học tiếng Nhật miễn phí từ Hiragana đến N5, dành cho người Việt tự học. Học ngay, không cần đăng ký.',
     courseName: 'Tiếng Nhật từ số 0 đến N5',
     courseDescription:
       'Lộ trình tự học tiếng Nhật miễn phí cho người Việt: Hiragana, Katakana, từ vựng nền tảng, mỗi ngày 15–20 phút.',
-    ogAlt: 'Kotolumi: học tiếng Nhật miễn phí từ số 0 đến N5',
-    shortName: 'Kotolumi',
+    ogAlt: 'BoostJuku: học tiếng Nhật miễn phí từ số 0 đến N5',
+    shortName: 'BoostJuku',
     notFoundTitle: 'Không tìm thấy trang',
   },
   landing: {
@@ -126,7 +126,7 @@ export const vi = {
       },
       {
         title: 'Ôn đúng lúc',
-        desc: 'Kotolumi nhắc bạn ôn lại những mục sắp quên theo lịch ngắt quãng, nên nhớ lâu mà không phải học dồn.',
+        desc: 'BoostJuku nhắc bạn ôn lại những mục sắp quên theo lịch ngắt quãng, nên nhớ lâu mà không phải học dồn.',
       },
     ],
     roadmapHeading: 'Lộ trình từ Hiragana đến N5',
@@ -134,7 +134,7 @@ export const vi = {
     faqTitle: 'Câu hỏi thường gặp',
     faq: [
       {
-        q: 'Kotolumi có thật sự miễn phí không?',
+        q: 'BoostJuku có thật sự miễn phí không?',
         a: 'Có. Toàn bộ bài học miễn phí và không có quảng cáo.',
       },
       {
@@ -147,17 +147,17 @@ export const vi = {
       },
       {
         q: 'Có học được trên điện thoại không?',
-        a: 'Có. Kotolumi chạy ngay trên trình duyệt và được thiết kế cho cả điện thoại, máy tính bảng lẫn máy tính.',
+        a: 'Có. BoostJuku chạy ngay trên trình duyệt và được thiết kế cho cả điện thoại, máy tính bảng lẫn máy tính.',
       },
     ],
     ctaTitle: 'Sẵn sàng bắt đầu chưa?',
     ctaSub: 'Chỉ cần vài phút hôm nay là xong bài đầu tiên. Không cần đăng ký.',
-    footerNote: '© 2026 Kotolumi · Học tiếng Nhật miễn phí cho người Việt',
+    footerNote: '© 2026 BoostJuku · Học tiếng Nhật miễn phí cho người Việt',
     footerNav: 'Liên kết cuối trang',
     login: 'Đăng nhập',
   },
   onboarding: {
-    appName: 'Kotolumi',
+    appName: 'BoostJuku',
     stepOf: (n: number, total: number) => `Bước ${n} trên ${total}`,
     level: {
       title: 'Bạn đang ở đâu trên hành trình?',
@@ -245,7 +245,7 @@ export const vi = {
     welcomeBack: 'おかえりなさい',
     welcomeBackTitle: 'Chào mừng bạn quay lại',
     firstRun: 'ようこそ',
-    firstRunTitle: 'Chào mừng bạn đến Kotolumi',
+    firstRunTitle: 'Chào mừng bạn đến BoostJuku',
     streak: (n: number) => `${n} ngày liên tiếp`,
     goalTitle: 'Mục tiêu hôm nay',
     goalProgress: (done: number, goal: number) => `${done} / ${goal} phút`,
@@ -469,7 +469,7 @@ export const vi = {
     protectHint: (n: number) => `Tự dùng khi bạn lỡ một ngày, tối đa ${n} lần mỗi tuần`,
     email: 'Nhắc qua email',
     emailHint: 'Cần đăng nhập và xác minh email. Tính năng này sẽ mở cùng tài khoản.',
-    icsTitle: 'Học tiếng Nhật cùng Kotolumi',
+    icsTitle: 'Học tiếng Nhật cùng BoostJuku',
     icsBody: 'Đến giờ học rồi. Mỗi ngày một chút là đủ.',
     notifyTitle: 'Đến giờ học tiếng Nhật rồi',
     notifyBody: (minutes: number) =>
@@ -859,12 +859,12 @@ export const vi = {
     restoreError: {
       title: 'Không đọc được tệp này',
       body: {
-        NOT_BACKUP: 'Tệp không phải bản sao lưu của Kotolumi, hoặc đã bị chỉnh sửa.',
-        NOT_JSON: 'Tệp không phải bản sao lưu của Kotolumi, hoặc đã bị chỉnh sửa.',
-        TAMPERED: 'Tệp không phải bản sao lưu của Kotolumi, hoặc đã bị chỉnh sửa.',
-        INVALID_DATA: 'Tệp không phải bản sao lưu của Kotolumi, hoặc đã bị chỉnh sửa.',
-        NEWER_VERSION: 'Tệp này được tạo từ phiên bản Kotolumi mới hơn bản bạn đang dùng.',
-        TOO_LARGE: 'Tệp quá lớn để là một bản sao lưu của Kotolumi.',
+        NOT_BACKUP: 'Tệp không phải bản sao lưu của BoostJuku, hoặc đã bị chỉnh sửa.',
+        NOT_JSON: 'Tệp không phải bản sao lưu của BoostJuku, hoặc đã bị chỉnh sửa.',
+        TAMPERED: 'Tệp không phải bản sao lưu của BoostJuku, hoặc đã bị chỉnh sửa.',
+        INVALID_DATA: 'Tệp không phải bản sao lưu của BoostJuku, hoặc đã bị chỉnh sửa.',
+        NEWER_VERSION: 'Tệp này được tạo từ phiên bản BoostJuku mới hơn bản bạn đang dùng.',
+        TOO_LARGE: 'Tệp quá lớn để là một bản sao lưu của BoostJuku.',
       },
       tryTitle: 'Bạn có thể thử:',
       tips: [

@@ -1,5 +1,5 @@
+import { BrandLogo } from '@/components/ui/brand-logo';
 import { Icon } from '@/components/ui/icon';
-import Image from 'next/image';
 import { cn } from '@/lib/utils/cn';
 import { NavLink } from './nav-link';
 import { NAV_ITEMS, SETTINGS_ITEM, type NavId, type NavItem } from './nav-items';
@@ -31,14 +31,7 @@ export function Sidebar({ active, account }: { active: NavId; account: React.Rea
       className="border-border bg-surface sticky top-0 hidden h-dvh w-60 flex-none flex-col gap-8 border-r px-4 py-6 lg:flex"
     >
       <div className="px-2">
-        <Image
-          src="/brand/lockup.png"
-          alt="Kotolumi"
-          width={156}
-          height={30}
-          className="brand-logo h-[30px] w-auto"
-          priority
-        />
+        <BrandLogo variant="lockup" className="h-[30px] w-auto" priority />
       </div>
       <ul className="m-0 flex flex-1 list-none flex-col gap-1 p-0">
         {NAV_ITEMS.map((item) => (

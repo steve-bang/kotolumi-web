@@ -1,6 +1,6 @@
 # Motion & Animation System v1.0
 
-Nguồn chuẩn cho chuyển động của Kotolumi. Token và keyframe: [`design-system/tokens/motion.css`](../design-system/tokens/motion.css). Test chặn: `lib/design/motion.test.ts`.
+Nguồn chuẩn cho chuyển động của BoostJuku. Token và keyframe: [`design-system/tokens/motion.css`](../design-system/tokens/motion.css). Test chặn: `lib/design/motion.test.ts`.
 
 ## Nguyên tắc
 

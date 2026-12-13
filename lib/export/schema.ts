@@ -3,6 +3,7 @@ import { displaySchema, habitSchema, LEVELS } from '@/lib/repo/schemas';
 
 /** Bump when the shape changes incompatibly; older files then need a converter. */
 export const BACKUP_SCHEMA_VERSION = 1;
+// Written inside backup files. Keeps the old product name so earlier backups still import.
 export const BACKUP_APP_ID = 'kotolumi';
 
 const iso = z.iso.datetime({ offset: true });

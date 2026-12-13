@@ -63,10 +63,10 @@ describe('backup file', () => {
   });
 
   it('should name the file after the day', () => {
-    expect(backupFileName('2026-12-10')).toBe('kotolumi-2026-12-10.json');
+    expect(backupFileName('2026-12-10')).toBe('boostjuku-2026-12-10.json');
   });
 
-  it('should refuse text that is not JSON or not a Kotolumi file', async () => {
+  it('should refuse text that is not JSON or not a BoostJuku file', async () => {
     expect(await parseBackup('hello')).toEqual({ ok: false, reason: 'NOT_JSON' });
     expect(await parseBackup('{"a":1}')).toEqual({ ok: false, reason: 'NOT_BACKUP' });
     expect(await parseBackup('[]')).toEqual({ ok: false, reason: 'NOT_BACKUP' });
@@ -95,7 +95,7 @@ describe('backup file', () => {
     expect((await parseBackup(JSON.stringify(forged))).ok).toBe(false);
   });
 
-  it('should refuse a header with a Kotolumi id but a broken body as tampered', async () => {
+  it('should refuse a header with a BoostJuku id but a broken body as tampered', async () => {
     expect(await parseBackup('{"app":"kotolumi","schemaVersion":"x"}')).toEqual({
       ok: false,
       reason: 'TAMPERED',

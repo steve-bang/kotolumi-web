@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { ErrorDetails } from '@/components/feedback/error-details';
 import { Button } from '@/components/ui/button';
 import { Notice } from '@/components/ui/notice';
 import { TextField } from '@/components/ui/text-field';
@@ -17,6 +18,7 @@ import {
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
+import { collectErrorReport } from '@/lib/errors/collect-error-report';
 import type { AppError } from '@/lib/errors/app-error';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useCountdown } from '@/lib/hooks/use-countdown';
@@ -30,7 +32,10 @@ import { GoogleButton, OrDivider } from './google-button';
 const copy = vi.auth;
 const MIN = 60_000;
 
-type Problem = { kind: 'wrong' } | { kind: 'google-fail' | 'google-conflict' | 'unknown' } | null;
+type Problem =
+  | { kind: 'wrong' | 'google-conflict' }
+  | { kind: 'google-fail' | 'unknown'; report: string }
+  | null;
 
 export function LoginScreen() {
   const router = useRouter();
@@ -73,12 +78,16 @@ export function LoginScreen() {
       applyLock(lockNow(lock, Date.now(), maxAttempts, lockMinutes * MIN));
       setProblem(null);
     } else if (via === 'google') {
-      setProblem({ kind: e.code === 'AUTH_PROVIDER_CONFLICT' ? 'google-conflict' : 'google-fail' });
+      setProblem(
+        e.code === 'AUTH_PROVIDER_CONFLICT'
+          ? { kind: 'google-conflict' }
+          : { kind: 'google-fail', report: collectErrorReport(e, 'google-sign-in') },
+      );
     } else if (e.code === 'AUTH_INVALID') {
       applyLock(recordFailure(lock, Date.now(), maxAttempts, lockMinutes * MIN));
       setProblem({ kind: 'wrong' });
     } else {
-      setProblem({ kind: 'unknown' });
+      setProblem({ kind: 'unknown', report: collectErrorReport(e, 'password-sign-in') });
     }
   };
 
@@ -134,11 +143,17 @@ export function LoginScreen() {
       {!locked && problem?.kind === 'wrong' && (
         <Notice tone="danger">{copy.login.wrong(left)}</Notice>
       )}
-      {problem?.kind === 'google-fail' && <Notice tone="danger">{copy.login.googleFail}</Notice>}
+      {(problem?.kind === 'google-fail' || problem?.kind === 'unknown') && (
+        <Notice
+          tone="danger"
+          details={<ErrorDetails key={problem.report} report={problem.report} />}
+        >
+          {problem.kind === 'google-fail' ? copy.login.googleFail : copy.login.unknown}
+        </Notice>
+      )}
       {problem?.kind === 'google-conflict' && (
         <Notice tone="danger">{copy.login.googleConflict}</Notice>
       )}
-      {problem?.kind === 'unknown' && <Notice tone="danger">{copy.login.unknown}</Notice>}
 
       <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField

@@ -586,6 +586,14 @@ export const vi = {
     learnFirst: 'Học bài đầu tiên',
     loadFail: 'Không tải được phần ôn tập',
   },
+  errorDetails: {
+    show: 'Xem chi tiết lỗi',
+    hide: 'Ẩn chi tiết lỗi',
+    label: 'Chi tiết lỗi',
+    copy: 'Sao chép lỗi',
+    copied: 'Đã sao chép chi tiết lỗi.',
+    copyFailed: 'Không sao chép tự động được. Nội dung đã được chọn, hãy sao chép thủ công.',
+  },
   auth: {
     google: 'Tiếp tục với Google',
     or: 'hoặc',

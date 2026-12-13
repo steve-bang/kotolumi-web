@@ -14,6 +14,7 @@ import {
   CircleCheck,
   CircleX,
   Clock,
+  Copy,
   Download,
   Eye,
   EyeOff,
@@ -72,6 +73,7 @@ const ICONS = {
   file: File,
   download: Download,
   upload: Upload,
+  copy: Copy,
 } as const;
 
 export type IconName = keyof typeof ICONS;

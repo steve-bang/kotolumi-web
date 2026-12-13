@@ -38,6 +38,12 @@ export function getFirebaseAuth(): Auth {
   return auth;
 }
 
+/** Public project settings, to tell a developer which Firebase setup a failure came from. */
+export function authTarget(): { projectId?: string; authDomain?: string } {
+  const { projectId, authDomain } = getFirebaseAuth().app.options;
+  return { projectId, authDomain };
+}
+
 /** The uid Firebase restored from this device, or null. Never signs anyone in (unlike ensureUser). */
 export async function peekSignedInUid(): Promise<string | null> {
   const a = getFirebaseAuth();

@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
+import { ErrorDetails } from '@/components/feedback/error-details';
 import { Button } from '@/components/ui/button';
 import { Checkbox } from '@/components/ui/checkbox';
 import { Notice } from '@/components/ui/notice';
@@ -11,6 +12,7 @@ import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import { sendResetEmail } from '@/lib/firebase/auth';
+import { collectErrorReport } from '@/lib/errors/collect-error-report';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
@@ -34,7 +36,7 @@ export function RegisterScreen() {
   const [agreed, setAgreed] = useState(false);
   const [errors, setErrors] = useState<{ email?: string; password?: string; agree?: string }>({});
   const [exists, setExists] = useState(false);
-  const [failure, setFailure] = useState<string | null>(null);
+  const [failure, setFailure] = useState<{ message: string; report: string } | null>(null);
   const [busy, setBusy] = useState(false);
 
   const signedIn = session.status === 'ready' && !session.account.isGuest;
@@ -67,7 +69,7 @@ export function RegisterScreen() {
         setExists(true);
         sendResetEmail(address).catch(() => undefined);
       } else {
-        setFailure(vi.errors[e2.code]);
+        setFailure({ message: vi.errors[e2.code], report: collectErrorReport(e2, 'register') });
       }
     } finally {
       setBusy(false);
@@ -83,7 +85,10 @@ export function RegisterScreen() {
       router.replace(outcome === 'needs-merge' ? ROUTES.merge : ROUTES.home);
     } catch (err) {
       const e2 = mapFirebaseError(err);
-      if (e2.code !== 'AUTH_CANCELLED') setFailure(copy.login.googleFail);
+      if (e2.code !== 'AUTH_CANCELLED') {
+        const report = collectErrorReport(e2, 'google-sign-in');
+        setFailure({ message: copy.login.googleFail, report });
+      }
     } finally {
       setBusy(false);
     }
@@ -95,7 +100,14 @@ export function RegisterScreen() {
       <GoogleButton onClick={() => void google()} disabled={busy || !online} />
       <OrDivider />
       {!online && <Notice tone="warn">{copy.login.offline}</Notice>}
-      {failure && <Notice tone="danger">{failure}</Notice>}
+      {failure && (
+        <Notice
+          tone="danger"
+          details={<ErrorDetails key={failure.report} report={failure.report} />}
+        >
+          {failure.message}
+        </Notice>
+      )}
 
       <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField

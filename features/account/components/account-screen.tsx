@@ -4,11 +4,13 @@ import { cn } from '@/lib/utils/cn';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useState } from 'react';
+import { ErrorDetails } from '@/components/feedback/error-details';
 import { Button } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Notice } from '@/components/ui/notice';
 import { initialOf } from '@/lib/account/credentials';
 import { vi } from '@/lib/copy/vi';
+import { collectErrorReport } from '@/lib/errors/collect-error-report';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { linkGoogleAccount } from '@/lib/firebase/auth';
 import { useNow } from '@/lib/hooks/use-now';
@@ -33,7 +35,7 @@ export function AccountScreen() {
   const now = useNow();
   const [dialog, setDialog] = useState<'name' | 'password' | null>(null);
   const [asking, setAsking] = useState(false);
-  const [failure, setFailure] = useState<string | null>(null);
+  const [failure, setFailure] = useState<{ message: string; report?: string } | null>(null);
 
   const backupOn = useConfig(CONFIG.featureBackup);
   const guest = session.status === 'ready' && session.account.isGuest;
@@ -48,7 +50,7 @@ export function AccountScreen() {
       router.replace(ROUTES.login);
     } catch (err) {
       setAsking(false);
-      setFailure(vi.errors[mapFirebaseError(err).code]);
+      setFailure({ message: vi.errors[mapFirebaseError(err).code] });
     }
   }, [router]);
 
@@ -62,8 +64,11 @@ export function AccountScreen() {
       await linkGoogleAccount();
       await refreshAccount();
     } catch (err) {
-      const code = mapFirebaseError(err).code;
-      if (code !== 'AUTH_CANCELLED') setFailure(copy.googleFail);
+      const error = mapFirebaseError(err);
+      if (error.code !== 'AUTH_CANCELLED') {
+        const report = collectErrorReport(error, 'google-link');
+        setFailure({ message: copy.googleFail, report });
+      }
     }
   };
 
@@ -101,7 +106,14 @@ export function AccountScreen() {
         <h1 className="text-h1 m-0">{copy.title}</h1>
       </header>
 
-      {failure && <Notice tone="danger">{failure}</Notice>}
+      {failure && (
+        <Notice
+          tone="danger"
+          details={failure.report && <ErrorDetails key={failure.report} report={failure.report} />}
+        >
+          {failure.message}
+        </Notice>
+      )}
 
       <section aria-label={copy.title} className={cn(CARD, 'flex items-center gap-4')}>
         <span

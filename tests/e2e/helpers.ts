@@ -224,3 +224,21 @@ export async function setRules(source?: string) {
   });
   if (!res.ok) throw new Error(`setRules failed: ${res.status}`);
 }
+
+/** Runs the Auth emulator's fake Google popup: pick an existing account, or create a new one. */
+export async function googlePopup(page: Page, click: () => Promise<void>, existing: boolean) {
+  const [popup] = await Promise.all([page.waitForEvent('popup'), click()]);
+  await popup.waitForLoadState();
+  if (existing) {
+    // The emulator lists the accounts it already knows; the first one is the Google account.
+    await popup.locator('main li, ul li').first().click();
+  } else {
+    await popup.getByText(/Add new account/i).click();
+    await popup.getByText(/Auto-generate user information/i).click();
+    // Depending on the emulator version the form submits itself or waits for the button.
+    await popup
+      .getByRole('button', { name: /Sign in with Google/i })
+      .click({ timeout: 3000 })
+      .catch(() => {});
+  }
+}

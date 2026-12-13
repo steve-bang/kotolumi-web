@@ -65,6 +65,7 @@ Icon không tự co trong flex (`flex-none` có sẵn). Đổi cỡ icon không 
 | `eye`, `eyeOff` | `Eye`, `EyeOff` | Hiện, ẩn mật khẩu |
 | `mail`, `file` | `Mail`, `File` | Email, tệp |
 | `download`, `upload` | `Download`, `Upload` | Tải xuống, tải lên |
+| `copy` | `Copy` | Sao chép |
 
 ## Màu
 

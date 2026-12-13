@@ -18,7 +18,7 @@ import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import type { AppError } from '@/lib/errors/app-error';
-import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { firebaseErrorCode, mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useCountdown } from '@/lib/hooks/use-countdown';
 import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
@@ -30,7 +30,10 @@ import { GoogleButton, OrDivider } from './google-button';
 const copy = vi.auth;
 const MIN = 60_000;
 
-type Problem = { kind: 'wrong' } | { kind: 'google-fail' | 'google-conflict' | 'unknown' } | null;
+type Problem =
+  | { kind: 'wrong' | 'google-conflict' | 'unknown' }
+  | { kind: 'google-fail'; code: string | null }
+  | null;
 
 export function LoginScreen() {
   const router = useRouter();
@@ -73,7 +76,13 @@ export function LoginScreen() {
       applyLock(lockNow(lock, Date.now(), maxAttempts, lockMinutes * MIN));
       setProblem(null);
     } else if (via === 'google') {
-      setProblem({ kind: e.code === 'AUTH_PROVIDER_CONFLICT' ? 'google-conflict' : 'google-fail' });
+      // An email already registered with a password is the same situation as a provider conflict.
+      const conflict = e.code === 'AUTH_PROVIDER_CONFLICT' || e.code === 'AUTH_EMAIL_EXISTS';
+      setProblem(
+        conflict
+          ? { kind: 'google-conflict' }
+          : { kind: 'google-fail', code: firebaseErrorCode(e) },
+      );
     } else if (e.code === 'AUTH_INVALID') {
       applyLock(recordFailure(lock, Date.now(), maxAttempts, lockMinutes * MIN));
       setProblem({ kind: 'wrong' });
@@ -134,7 +143,14 @@ export function LoginScreen() {
       {!locked && problem?.kind === 'wrong' && (
         <Notice tone="danger">{copy.login.wrong(left)}</Notice>
       )}
-      {problem?.kind === 'google-fail' && <Notice tone="danger">{copy.login.googleFail}</Notice>}
+      {problem?.kind === 'google-fail' && (
+        <Notice tone="danger">
+          {copy.login.googleFail}
+          {problem.code && (
+            <span className="text-caption mt-1 block">{copy.login.errorCode(problem.code)}</span>
+          )}
+        </Notice>
+      )}
       {problem?.kind === 'google-conflict' && (
         <Notice tone="danger">{copy.login.googleConflict}</Notice>
       )}

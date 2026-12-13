@@ -34,3 +34,9 @@ export function mapFirebaseError(e: unknown): AppError {
   const hit = MAP[key];
   return hit ? new AppError(hit.code, hit.retryable, e) : new AppError('UNKNOWN', false, e);
 }
+
+/** The raw Firebase code ("auth/unauthorized-domain"), for support messages. Never the raw text. */
+export function firebaseErrorCode(e: AppError): string | null {
+  const raw = (e.cause as { code?: unknown } | null | undefined)?.code;
+  return typeof raw === 'string' ? raw : null;
+}

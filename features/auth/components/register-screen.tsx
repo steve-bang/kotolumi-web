@@ -11,7 +11,7 @@ import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
 import { sendResetEmail } from '@/lib/firebase/auth';
-import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { firebaseErrorCode, mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
 import { register, signInGoogle } from '@/stores/session-actions';
@@ -83,7 +83,14 @@ export function RegisterScreen() {
       router.replace(outcome === 'needs-merge' ? ROUTES.merge : ROUTES.home);
     } catch (err) {
       const e2 = mapFirebaseError(err);
-      if (e2.code !== 'AUTH_CANCELLED') setFailure(copy.login.googleFail);
+      const code = firebaseErrorCode(e2);
+      if (e2.code === 'AUTH_PROVIDER_CONFLICT' || e2.code === 'AUTH_EMAIL_EXISTS') {
+        setFailure(copy.login.googleConflict);
+      } else if (e2.code !== 'AUTH_CANCELLED') {
+        setFailure(
+          [copy.login.googleFail, code && copy.login.errorCode(code)].filter(Boolean).join(' '),
+        );
+      }
     } finally {
       setBusy(false);
     }

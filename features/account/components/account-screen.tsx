@@ -9,7 +9,7 @@ import { Icon } from '@/components/ui/icon';
 import { Notice } from '@/components/ui/notice';
 import { initialOf } from '@/lib/account/credentials';
 import { vi } from '@/lib/copy/vi';
-import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { firebaseErrorCode, mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { linkGoogleAccount } from '@/lib/firebase/auth';
 import { useNow } from '@/lib/hooks/use-now';
 import { ROUTES } from '@/lib/routes';
@@ -62,8 +62,13 @@ export function AccountScreen() {
       await linkGoogleAccount();
       await refreshAccount();
     } catch (err) {
-      const code = mapFirebaseError(err).code;
-      if (code !== 'AUTH_CANCELLED') setFailure(copy.googleFail);
+      const e = mapFirebaseError(err);
+      const code = firebaseErrorCode(e);
+      if (e.code !== 'AUTH_CANCELLED') {
+        setFailure(
+          [copy.googleFail, code && vi.auth.login.errorCode(code)].filter(Boolean).join(' '),
+        );
+      }
     }
   };
 

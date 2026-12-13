@@ -622,6 +622,7 @@ export const vi = {
         `Tạm khóa đăng nhập ${minutes} phút vì thử sai nhiều lần. Thử lại sau`,
       lockedAfter: 'hoặc đặt lại mật khẩu.',
       googleFail: 'Không đăng nhập được bằng Google. Hãy thử lại hoặc dùng email và mật khẩu.',
+      errorCode: (code: string) => `Mã lỗi: ${code}`,
       googleConflict:
         'Email này đã đăng ký bằng mật khẩu. Hãy đăng nhập bằng mật khẩu, rồi liên kết Google trong Hồ sơ.',
       offline: 'Bạn đang offline nên chưa đăng nhập được. Bạn vẫn học được với tư cách khách.',

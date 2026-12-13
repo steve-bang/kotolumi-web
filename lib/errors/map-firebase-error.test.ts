@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { AppError } from './app-error';
-import { mapFirebaseError } from './map-firebase-error';
+import { firebaseErrorCode, mapFirebaseError } from './map-firebase-error';
 
 describe('mapFirebaseError', () => {
   it('should map too-many-requests to retryable RATE_LIMITED', () => {
@@ -25,5 +25,16 @@ describe('mapFirebaseError', () => {
     expect(mapFirebaseError(new Error('x')).code).toBe('UNKNOWN');
     const a = new AppError('NOT_FOUND');
     expect(mapFirebaseError(a)).toBe(a);
+  });
+});
+
+describe('firebaseErrorCode', () => {
+  it('returns the raw Firebase code so it can be shown to the learner', () => {
+    const e = mapFirebaseError({ code: 'auth/unauthorized-domain' });
+    expect(firebaseErrorCode(e)).toBe('auth/unauthorized-domain');
+  });
+
+  it('is null when the thrown value carries no code', () => {
+    expect(firebaseErrorCode(mapFirebaseError(new Error('boom')))).toBeNull();
   });
 });

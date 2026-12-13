@@ -16,56 +16,64 @@
           "ch": "はる",
           "romaji": "haru",
           "hint": "Mùa xuân",
-          "example": "はるは あたたかいです。 (Mùa xuân ấm áp.)"
+          "example": "はるは あたたかいです。 (Mùa xuân ấm áp.)",
+          "audio": "/audio/vocab/haru.mp3"
         },
         {
           "code": "vocab.natsu",
           "ch": "なつ",
           "romaji": "natsu",
           "hint": "Mùa hè",
-          "example": "なつは あついです。 (Mùa hè nóng.)"
+          "example": "なつは あついです。 (Mùa hè nóng.)",
+          "audio": "/audio/vocab/natsu.mp3"
         },
         {
           "code": "vocab.aki",
           "ch": "あき",
           "romaji": "aki",
           "hint": "Mùa thu",
-          "example": "あきは すずしいです。 (Mùa thu mát mẻ.)"
+          "example": "あきは すずしいです。 (Mùa thu mát mẻ.)",
+          "audio": "/audio/vocab/aki.mp3"
         },
         {
           "code": "vocab.fuyu",
           "ch": "ふゆ",
           "romaji": "fuyu",
           "hint": "Mùa đông",
-          "example": "ふゆは さむいです。 (Mùa đông lạnh.)"
+          "example": "ふゆは さむいです。 (Mùa đông lạnh.)",
+          "audio": "/audio/vocab/fuyu.mp3"
         },
         {
           "code": "vocab.atsui",
           "ch": "あつい",
           "romaji": "atsui",
           "hint": "Nóng (thời tiết)",
-          "example": "きょうは あついです。 (Hôm nay nóng.)"
+          "example": "きょうは あついです。 (Hôm nay nóng.)",
+          "audio": "/audio/vocab/atsui.mp3"
         },
         {
           "code": "vocab.samui",
           "ch": "さむい",
           "romaji": "samui",
           "hint": "Lạnh (thời tiết)",
-          "example": "あさは さむいです。 (Buổi sáng lạnh.)"
+          "example": "あさは さむいです。 (Buổi sáng lạnh.)",
+          "audio": "/audio/vocab/samui.mp3"
         },
         {
           "code": "vocab.suzushii",
           "ch": "すずしい",
           "romaji": "suzushii",
           "hint": "Mát mẻ",
-          "example": "ここは すずしいです。 (Ở đây mát.)"
+          "example": "ここは すずしいです。 (Ở đây mát.)",
+          "audio": "/audio/vocab/suzushii.mp3"
         },
         {
           "code": "vocab.atatakai",
           "ch": "あたたかい",
           "romaji": "atatakai",
           "hint": "Ấm",
-          "example": "あたたかい おちゃを のみます。 (Tôi uống trà ấm.)"
+          "example": "あたたかい おちゃを のみます。 (Tôi uống trà ấm.)",
+          "audio": "/audio/vocab/atatakai.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.aki",
-              "ch": "Mùa thu"
+              "ch": "Mùa thu",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "Ấm"
+              "ch": "Ấm",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "Mùa đông"
+              "ch": "Mùa đông",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "Mùa hè"
+              "ch": "Mùa hè",
+              "audio": "/audio/vocab/natsu.mp3"
             }
           ],
           "answer": "vocab.natsu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.haru",
-              "ch": "haru"
+              "ch": "haru",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "natsu"
+              "ch": "natsu",
+              "audio": "/audio/vocab/natsu.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "ch": "fuyu",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "atatakai"
+              "ch": "atatakai",
+              "audio": "/audio/vocab/atatakai.mp3"
             }
           ],
           "answer": "vocab.haru",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.natsu",
-              "ch": "なつ"
+              "ch": "なつ",
+              "audio": "/audio/vocab/natsu.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "あつい"
+              "ch": "あつい",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "はる"
+              "ch": "はる",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.suzushii",
-              "ch": "すずしい"
+              "ch": "すずしい",
+              "audio": "/audio/vocab/suzushii.mp3"
             }
           ],
           "answer": "vocab.haru",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.atsui",
-              "ch": "あつい"
+              "ch": "あつい",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "ふゆ"
+              "ch": "ふゆ",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "あたたかい"
+              "ch": "あたたかい",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "はる"
+              "ch": "はる",
+              "audio": "/audio/vocab/haru.mp3"
             }
           ],
           "answer": "vocab.atsui",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "ch": "fuyu",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "atsui"
+              "ch": "atsui",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "atatakai"
+              "ch": "atatakai",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "haru"
+              "ch": "haru",
+              "audio": "/audio/vocab/haru.mp3"
             }
           ],
           "answer": "vocab.fuyu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.haru",
-              "ch": "Mùa xuân"
+              "ch": "Mùa xuân",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "Lạnh (thời tiết)"
+              "ch": "Lạnh (thời tiết)",
+              "audio": "/audio/vocab/samui.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "Ấm"
+              "ch": "Ấm",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "Nóng (thời tiết)"
+              "ch": "Nóng (thời tiết)",
+              "audio": "/audio/vocab/atsui.mp3"
             }
           ],
           "answer": "vocab.atatakai",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.atatakai",
-              "ch": "Ấm"
+              "ch": "Ấm",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "Lạnh (thời tiết)"
+              "ch": "Lạnh (thời tiết)",
+              "audio": "/audio/vocab/samui.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "Mùa đông"
+              "ch": "Mùa đông",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "Nóng (thời tiết)"
+              "ch": "Nóng (thời tiết)",
+              "audio": "/audio/vocab/atsui.mp3"
             }
           ],
           "answer": "vocab.fuyu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.fuyu",
-              "ch": "ふゆ"
+              "ch": "ふゆ",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "なつ"
+              "ch": "なつ",
+              "audio": "/audio/vocab/natsu.mp3"
             },
             {
               "code": "vocab.aki",
-              "ch": "あき"
+              "ch": "あき",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.suzushii",
-              "ch": "すずしい"
+              "ch": "すずしい",
+              "audio": "/audio/vocab/suzushii.mp3"
             }
           ],
           "answer": "vocab.aki",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.suzushii",
-              "ch": "すずしい"
+              "ch": "すずしい",
+              "audio": "/audio/vocab/suzushii.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "あたたかい"
+              "ch": "あたたかい",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "さむい"
+              "ch": "さむい",
+              "audio": "/audio/vocab/samui.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "はる"
+              "ch": "はる",
+              "audio": "/audio/vocab/haru.mp3"
             }
           ],
           "answer": "vocab.suzushii",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.suzushii",
-              "ch": "suzushii"
+              "ch": "suzushii",
+              "audio": "/audio/vocab/suzushii.mp3"
             },
             {
               "code": "vocab.aki",
-              "ch": "aki"
+              "ch": "aki",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "ch": "fuyu",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "atsui"
+              "ch": "atsui",
+              "audio": "/audio/vocab/atsui.mp3"
             }
           ],
           "answer": "vocab.suzushii",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.atsui",
-              "ch": "atsui"
+              "ch": "atsui",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "samui"
+              "ch": "samui",
+              "audio": "/audio/vocab/samui.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "ch": "fuyu",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "natsu"
+              "ch": "natsu",
+              "audio": "/audio/vocab/natsu.mp3"
             }
           ],
           "answer": "vocab.samui",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.aki",
-              "ch": "Mùa thu"
+              "ch": "Mùa thu",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.atsui",
-              "ch": "Nóng (thời tiết)"
+              "ch": "Nóng (thời tiết)",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "Mùa xuân"
+              "ch": "Mùa xuân",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "Lạnh (thời tiết)"
+              "ch": "Lạnh (thời tiết)",
+              "audio": "/audio/vocab/samui.mp3"
             }
           ],
           "answer": "vocab.samui",

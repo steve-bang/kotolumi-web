@@ -16,56 +16,64 @@
           "ch": "なに",
           "romaji": "nani",
           "hint": "Cái gì",
-          "example": "なにを たべますか。 (Bạn ăn gì?)"
+          "example": "なにを たべますか。 (Bạn ăn gì?)",
+          "audio": "/audio/vocab/nani.mp3"
         },
         {
           "code": "vocab.dare",
           "ch": "だれ",
           "romaji": "dare",
           "hint": "Ai",
-          "example": "あの ひとは だれですか。 (Người kia là ai?)"
+          "example": "あの ひとは だれですか。 (Người kia là ai?)",
+          "audio": "/audio/vocab/dare.mp3"
         },
         {
           "code": "vocab.itsu",
           "ch": "いつ",
           "romaji": "itsu",
           "hint": "Khi nào",
-          "example": "いつ かえりますか。 (Khi nào bạn về?)"
+          "example": "いつ かえりますか。 (Khi nào bạn về?)",
+          "audio": "/audio/vocab/itsu.mp3"
         },
         {
           "code": "vocab.doko",
           "ch": "どこ",
           "romaji": "doko",
           "hint": "Ở đâu",
-          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)"
+          "example": "トイレは どこですか。 (Nhà vệ sinh ở đâu?)",
+          "audio": "/audio/vocab/doko.mp3"
         },
         {
           "code": "vocab.dore",
           "ch": "どれ",
           "romaji": "dore",
           "hint": "Cái nào (trong nhiều cái)",
-          "example": "あなたの かばんは どれですか。 (Cái nào là cặp của bạn?)"
+          "example": "あなたの かばんは どれですか。 (Cái nào là cặp của bạn?)",
+          "audio": "/audio/vocab/dore.mp3"
         },
         {
           "code": "vocab.dou",
           "ch": "どう",
           "romaji": "dou",
           "hint": "Thế nào",
-          "example": "てんきは どうですか。 (Thời tiết thế nào?)"
+          "example": "てんきは どうですか。 (Thời tiết thế nào?)",
+          "audio": "/audio/vocab/dou.mp3"
         },
         {
           "code": "vocab.doushite",
           "ch": "どうして",
           "romaji": "doushite",
           "hint": "Tại sao",
-          "example": "どうして べんきょうしますか。 (Tại sao bạn học?)"
+          "example": "どうして べんきょうしますか。 (Tại sao bạn học?)",
+          "audio": "/audio/vocab/doushite.mp3"
         },
         {
           "code": "vocab.dochira",
           "ch": "どちら",
           "romaji": "dochira",
           "hint": "Cái nào (trong hai); hướng nào",
-          "example": "どちらが すきですか。 (Bạn thích cái nào hơn?)"
+          "example": "どちらが すきですか。 (Bạn thích cái nào hơn?)",
+          "audio": "/audio/vocab/dochira.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.dou",
-              "ch": "Thế nào"
+              "ch": "Thế nào",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.doko",
-              "ch": "Ở đâu"
+              "ch": "Ở đâu",
+              "audio": "/audio/vocab/doko.mp3"
             },
             {
               "code": "vocab.doushite",
-              "ch": "Tại sao"
+              "ch": "Tại sao",
+              "audio": "/audio/vocab/doushite.mp3"
             },
             {
               "code": "vocab.dore",
-              "ch": "Cái nào (trong nhiều cái)"
+              "ch": "Cái nào (trong nhiều cái)",
+              "audio": "/audio/vocab/dore.mp3"
             }
           ],
           "answer": "vocab.doko",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.itsu",
-              "ch": "いつ"
+              "ch": "いつ",
+              "audio": "/audio/vocab/itsu.mp3"
             },
             {
               "code": "vocab.nani",
-              "ch": "なに"
+              "ch": "なに",
+              "audio": "/audio/vocab/nani.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "どう"
+              "ch": "どう",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.doushite",
-              "ch": "どうして"
+              "ch": "どうして",
+              "audio": "/audio/vocab/doushite.mp3"
             }
           ],
           "answer": "vocab.nani",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.dare",
-              "ch": "dare"
+              "ch": "dare",
+              "audio": "/audio/vocab/dare.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "dou"
+              "ch": "dou",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.nani",
-              "ch": "nani"
+              "ch": "nani",
+              "audio": "/audio/vocab/nani.mp3"
             },
             {
               "code": "vocab.itsu",
-              "ch": "itsu"
+              "ch": "itsu",
+              "audio": "/audio/vocab/itsu.mp3"
             }
           ],
           "answer": "vocab.dare",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.dare",
-              "ch": "Ai"
+              "ch": "Ai",
+              "audio": "/audio/vocab/dare.mp3"
             },
             {
               "code": "vocab.doushite",
-              "ch": "Tại sao"
+              "ch": "Tại sao",
+              "audio": "/audio/vocab/doushite.mp3"
             },
             {
               "code": "vocab.dore",
-              "ch": "Cái nào (trong nhiều cái)"
+              "ch": "Cái nào (trong nhiều cái)",
+              "audio": "/audio/vocab/dore.mp3"
             },
             {
               "code": "vocab.itsu",
-              "ch": "Khi nào"
+              "ch": "Khi nào",
+              "audio": "/audio/vocab/itsu.mp3"
             }
           ],
           "answer": "vocab.dore",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.doushite",
-              "ch": "どうして"
+              "ch": "どうして",
+              "audio": "/audio/vocab/doushite.mp3"
             },
             {
               "code": "vocab.dore",
-              "ch": "どれ"
+              "ch": "どれ",
+              "audio": "/audio/vocab/dore.mp3"
             },
             {
               "code": "vocab.doko",
-              "ch": "どこ"
+              "ch": "どこ",
+              "audio": "/audio/vocab/doko.mp3"
             },
             {
               "code": "vocab.nani",
-              "ch": "なに"
+              "ch": "なに",
+              "audio": "/audio/vocab/nani.mp3"
             }
           ],
           "answer": "vocab.doko",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.doko",
-              "ch": "Ở đâu"
+              "ch": "Ở đâu",
+              "audio": "/audio/vocab/doko.mp3"
             },
             {
               "code": "vocab.dore",
-              "ch": "Cái nào (trong nhiều cái)"
+              "ch": "Cái nào (trong nhiều cái)",
+              "audio": "/audio/vocab/dore.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "Thế nào"
+              "ch": "Thế nào",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.dochira",
-              "ch": "Cái nào (trong hai); hướng nào"
+              "ch": "Cái nào (trong hai); hướng nào",
+              "audio": "/audio/vocab/dochira.mp3"
             }
           ],
           "answer": "vocab.dochira",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.doushite",
-              "ch": "どうして"
+              "ch": "どうして",
+              "audio": "/audio/vocab/doushite.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "どう"
+              "ch": "どう",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.itsu",
-              "ch": "いつ"
+              "ch": "いつ",
+              "audio": "/audio/vocab/itsu.mp3"
             },
             {
               "code": "vocab.doko",
-              "ch": "どこ"
+              "ch": "どこ",
+              "audio": "/audio/vocab/doko.mp3"
             }
           ],
           "answer": "vocab.itsu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.dou",
-              "ch": "dou"
+              "ch": "dou",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.dochira",
-              "ch": "dochira"
+              "ch": "dochira",
+              "audio": "/audio/vocab/dochira.mp3"
             },
             {
               "code": "vocab.itsu",
-              "ch": "itsu"
+              "ch": "itsu",
+              "audio": "/audio/vocab/itsu.mp3"
             },
             {
               "code": "vocab.doko",
-              "ch": "doko"
+              "ch": "doko",
+              "audio": "/audio/vocab/doko.mp3"
             }
           ],
           "answer": "vocab.itsu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.dore",
-              "ch": "どれ"
+              "ch": "どれ",
+              "audio": "/audio/vocab/dore.mp3"
             },
             {
               "code": "vocab.dare",
-              "ch": "だれ"
+              "ch": "だれ",
+              "audio": "/audio/vocab/dare.mp3"
             },
             {
               "code": "vocab.dochira",
-              "ch": "どちら"
+              "ch": "どちら",
+              "audio": "/audio/vocab/dochira.mp3"
             },
             {
               "code": "vocab.doushite",
-              "ch": "どうして"
+              "ch": "どうして",
+              "audio": "/audio/vocab/doushite.mp3"
             }
           ],
           "answer": "vocab.doushite",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.dou",
-              "ch": "dou"
+              "ch": "dou",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.dare",
-              "ch": "dare"
+              "ch": "dare",
+              "audio": "/audio/vocab/dare.mp3"
             },
             {
               "code": "vocab.nani",
-              "ch": "nani"
+              "ch": "nani",
+              "audio": "/audio/vocab/nani.mp3"
             },
             {
               "code": "vocab.dochira",
-              "ch": "dochira"
+              "ch": "dochira",
+              "audio": "/audio/vocab/dochira.mp3"
             }
           ],
           "answer": "vocab.dou",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.itsu",
-              "ch": "Khi nào"
+              "ch": "Khi nào",
+              "audio": "/audio/vocab/itsu.mp3"
             },
             {
               "code": "vocab.dare",
-              "ch": "Ai"
+              "ch": "Ai",
+              "audio": "/audio/vocab/dare.mp3"
             },
             {
               "code": "vocab.nani",
-              "ch": "Cái gì"
+              "ch": "Cái gì",
+              "audio": "/audio/vocab/nani.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "Thế nào"
+              "ch": "Thế nào",
+              "audio": "/audio/vocab/dou.mp3"
             }
           ],
           "answer": "vocab.nani",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.doko",
-              "ch": "Ở đâu"
+              "ch": "Ở đâu",
+              "audio": "/audio/vocab/doko.mp3"
             },
             {
               "code": "vocab.dore",
-              "ch": "Cái nào (trong nhiều cái)"
+              "ch": "Cái nào (trong nhiều cái)",
+              "audio": "/audio/vocab/dore.mp3"
             },
             {
               "code": "vocab.dou",
-              "ch": "Thế nào"
+              "ch": "Thế nào",
+              "audio": "/audio/vocab/dou.mp3"
             },
             {
               "code": "vocab.dare",
-              "ch": "Ai"
+              "ch": "Ai",
+              "audio": "/audio/vocab/dare.mp3"
             }
           ],
           "answer": "vocab.dare",

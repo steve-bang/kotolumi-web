@@ -16,56 +16,64 @@
           "ch": "レストラン",
           "romaji": "resutoran",
           "hint": "Nhà hàng",
-          "example": "レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.)"
+          "example": "レストランで ばんごはんを たべます。 (Tôi ăn tối ở nhà hàng.)",
+          "audio": "/audio/vocab/resutoran.mp3"
         },
         {
           "code": "vocab.kissaten",
           "ch": "きっさてん",
           "romaji": "kissaten",
           "hint": "Quán cà phê (kiểu Nhật)",
-          "example": "きっさてんで コーヒーを のみます。 (Tôi uống cà phê ở quán.)"
+          "example": "きっさてんで コーヒーを のみます。 (Tôi uống cà phê ở quán.)",
+          "audio": "/audio/vocab/kissaten.mp3"
         },
         {
           "code": "vocab.menyuu",
           "ch": "メニュー",
           "romaji": "menyuu",
           "hint": "Thực đơn",
-          "example": "メニューを ください。 (Cho tôi thực đơn.)"
+          "example": "メニューを ください。 (Cho tôi thực đơn.)",
+          "audio": "/audio/vocab/menyuu.mp3"
         },
         {
           "code": "vocab.chuumon",
           "ch": "ちゅうもん",
           "romaji": "chuumon",
           "hint": "Gọi món; đặt hàng",
-          "example": "ちゅうもんを おねがいします。 (Cho tôi gọi món.)"
+          "example": "ちゅうもんを おねがいします。 (Cho tôi gọi món.)",
+          "audio": "/audio/vocab/chuumon.mp3"
         },
         {
           "code": "vocab.tabemono",
           "ch": "たべもの",
           "romaji": "tabemono",
           "hint": "Đồ ăn",
-          "example": "たべものは なにが すきですか。 (Bạn thích đồ ăn gì?)"
+          "example": "たべものは なにが すきですか。 (Bạn thích đồ ăn gì?)",
+          "audio": "/audio/vocab/tabemono.mp3"
         },
         {
           "code": "vocab.nomimono",
           "ch": "のみもの",
           "romaji": "nomimono",
           "hint": "Đồ uống",
-          "example": "のみものは おちゃです。 (Đồ uống là trà.)"
+          "example": "のみものは おちゃです。 (Đồ uống là trà.)",
+          "audio": "/audio/vocab/nomimono.mp3"
         },
         {
           "code": "vocab.obentou",
           "ch": "おべんとう",
           "romaji": "obentou",
           "hint": "Cơm hộp",
-          "example": "おべんとうを つくります。 (Tôi làm cơm hộp.)"
+          "example": "おべんとうを つくります。 (Tôi làm cơm hộp.)",
+          "audio": "/audio/vocab/obentou.mp3"
         },
         {
           "code": "vocab.ranchi",
           "ch": "ランチ",
           "romaji": "ranchi",
           "hint": "Bữa trưa (suất ăn)",
-          "example": "ランチは せんえんです。 (Suất trưa giá 1000 yên.)"
+          "example": "ランチは せんえんです。 (Suất trưa giá 1000 yên.)",
+          "audio": "/audio/vocab/ranchi.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.nomimono",
-              "ch": "Đồ uống"
+              "ch": "Đồ uống",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "Nhà hàng"
+              "ch": "Nhà hàng",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.chuumon",
-              "ch": "Gọi món; đặt hàng"
+              "ch": "Gọi món; đặt hàng",
+              "audio": "/audio/vocab/chuumon.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "Quán cà phê (kiểu Nhật)"
+              "ch": "Quán cà phê (kiểu Nhật)",
+              "audio": "/audio/vocab/kissaten.mp3"
             }
           ],
           "answer": "vocab.resutoran",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.chuumon",
-              "ch": "ちゅうもん"
+              "ch": "ちゅうもん",
+              "audio": "/audio/vocab/chuumon.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "おべんとう"
+              "ch": "おべんとう",
+              "audio": "/audio/vocab/obentou.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "ランチ"
+              "ch": "ランチ",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "のみもの"
+              "ch": "のみもの",
+              "audio": "/audio/vocab/nomimono.mp3"
             }
           ],
           "answer": "vocab.chuumon",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.chuumon",
-              "ch": "Gọi món; đặt hàng"
+              "ch": "Gọi món; đặt hàng",
+              "audio": "/audio/vocab/chuumon.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "Quán cà phê (kiểu Nhật)"
+              "ch": "Quán cà phê (kiểu Nhật)",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "Cơm hộp"
+              "ch": "Cơm hộp",
+              "audio": "/audio/vocab/obentou.mp3"
             }
           ],
           "answer": "vocab.chuumon",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.menyuu",
-              "ch": "Thực đơn"
+              "ch": "Thực đơn",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "Bữa trưa (suất ăn)"
+              "ch": "Bữa trưa (suất ăn)",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.chuumon",
-              "ch": "Gọi món; đặt hàng"
+              "ch": "Gọi món; đặt hàng",
+              "audio": "/audio/vocab/chuumon.mp3"
             }
           ],
           "answer": "vocab.tabemono",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kissaten",
-              "ch": "きっさてん"
+              "ch": "きっさてん",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.menyuu",
-              "ch": "メニュー"
+              "ch": "メニュー",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "のみもの"
+              "ch": "のみもの",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.chuumon",
-              "ch": "ちゅうもん"
+              "ch": "ちゅうもん",
+              "audio": "/audio/vocab/chuumon.mp3"
             }
           ],
           "answer": "vocab.menyuu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "おべんとう"
+              "ch": "おべんとう",
+              "audio": "/audio/vocab/obentou.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "のみもの"
+              "ch": "のみもの",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "ランチ"
+              "ch": "ランチ",
+              "audio": "/audio/vocab/ranchi.mp3"
             }
           ],
           "answer": "vocab.obentou",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.nomimono",
-              "ch": "nomimono"
+              "ch": "nomimono",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.menyuu",
-              "ch": "menyuu"
+              "ch": "menyuu",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "kissaten"
+              "ch": "kissaten",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "tabemono"
+              "ch": "tabemono",
+              "audio": "/audio/vocab/tabemono.mp3"
             }
           ],
           "answer": "vocab.kissaten",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.menyuu",
-              "ch": "Thực đơn"
+              "ch": "Thực đơn",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "Quán cà phê (kiểu Nhật)"
+              "ch": "Quán cà phê (kiểu Nhật)",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "Đồ uống"
+              "ch": "Đồ uống",
+              "audio": "/audio/vocab/nomimono.mp3"
             }
           ],
           "answer": "vocab.kissaten",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "のみもの"
+              "ch": "のみもの",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "レストラン"
+              "ch": "レストラン",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "ランチ"
+              "ch": "ランチ",
+              "audio": "/audio/vocab/ranchi.mp3"
             }
           ],
           "answer": "vocab.resutoran",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.menyuu",
-              "ch": "menyuu"
+              "ch": "menyuu",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "tabemono"
+              "ch": "tabemono",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "obentou"
+              "ch": "obentou",
+              "audio": "/audio/vocab/obentou.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "nomimono"
+              "ch": "nomimono",
+              "audio": "/audio/vocab/nomimono.mp3"
             }
           ],
           "answer": "vocab.nomimono",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.resutoran",
-              "ch": "Nhà hàng"
+              "ch": "Nhà hàng",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "Cơm hộp"
+              "ch": "Cơm hộp",
+              "audio": "/audio/vocab/obentou.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "Bữa trưa (suất ăn)"
+              "ch": "Bữa trưa (suất ăn)",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "Đồ uống"
+              "ch": "Đồ uống",
+              "audio": "/audio/vocab/nomimono.mp3"
             }
           ],
           "answer": "vocab.ranchi",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.menyuu",
-              "ch": "menyuu"
+              "ch": "menyuu",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "obentou"
+              "ch": "obentou",
+              "audio": "/audio/vocab/obentou.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "resutoran"
+              "ch": "resutoran",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "nomimono"
+              "ch": "nomimono",
+              "audio": "/audio/vocab/nomimono.mp3"
             }
           ],
           "answer": "vocab.menyuu",

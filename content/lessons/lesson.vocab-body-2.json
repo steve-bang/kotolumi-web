@@ -16,56 +16,64 @@
           "ch": "て",
           "romaji": "te",
           "hint": "Tay",
-          "example": "てを あらいます。 (Tôi rửa tay.)"
+          "example": "てを あらいます。 (Tôi rửa tay.)",
+          "audio": "/audio/vocab/te.mp3"
         },
         {
           "code": "vocab.ashi",
           "ch": "あし",
           "romaji": "ashi",
           "hint": "Chân; bàn chân",
-          "example": "あしが いたいです。 (Tôi đau chân.)"
+          "example": "あしが いたいです。 (Tôi đau chân.)",
+          "audio": "/audio/vocab/ashi.mp3"
         },
         {
           "code": "vocab.karada",
           "ch": "からだ",
           "romaji": "karada",
           "hint": "Cơ thể",
-          "example": "からだに いいです。 (Tốt cho cơ thể.)"
+          "example": "からだに いいです。 (Tốt cho cơ thể.)",
+          "audio": "/audio/vocab/karada.mp3"
         },
         {
           "code": "vocab.nodo",
           "ch": "のど",
           "romaji": "nodo",
           "hint": "Cổ họng",
-          "example": "のどが いたいです。 (Tôi đau họng.)"
+          "example": "のどが いたいです。 (Tôi đau họng.)",
+          "audio": "/audio/vocab/nodo.mp3"
         },
         {
           "code": "vocab.senaka",
           "ch": "せなか",
           "romaji": "senaka",
           "hint": "Lưng",
-          "example": "せなかが いたいです。 (Tôi đau lưng.)"
+          "example": "せなかが いたいです。 (Tôi đau lưng.)",
+          "audio": "/audio/vocab/senaka.mp3"
         },
         {
           "code": "vocab.itai",
           "ch": "いたい",
           "romaji": "itai",
           "hint": "Đau",
-          "example": "あたまが いたいです。 (Tôi đau đầu.)"
+          "example": "あたまが いたいです。 (Tôi đau đầu.)",
+          "audio": "/audio/vocab/itai.mp3"
         },
         {
           "code": "vocab.netsu",
           "ch": "ねつ",
           "romaji": "netsu",
           "hint": "Sốt",
-          "example": "ねつが あります。 (Tôi bị sốt.)"
+          "example": "ねつが あります。 (Tôi bị sốt.)",
+          "audio": "/audio/vocab/netsu.mp3"
         },
         {
           "code": "vocab.kusuri",
           "ch": "くすり",
           "romaji": "kusuri",
           "hint": "Thuốc",
-          "example": "くすりを のみます。 (Tôi uống thuốc.)"
+          "example": "くすりを のみます。 (Tôi uống thuốc.)",
+          "audio": "/audio/vocab/kusuri.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.karada",
-              "ch": "からだ"
+              "ch": "からだ",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.netsu",
-              "ch": "ねつ"
+              "ch": "ねつ",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "いたい"
+              "ch": "いたい",
+              "audio": "/audio/vocab/itai.mp3"
             },
             {
               "code": "vocab.ashi",
-              "ch": "あし"
+              "ch": "あし",
+              "audio": "/audio/vocab/ashi.mp3"
             }
           ],
           "answer": "vocab.karada",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.netsu",
-              "ch": "ねつ"
+              "ch": "ねつ",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "のど"
+              "ch": "のど",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "からだ"
+              "ch": "からだ",
+              "audio": "/audio/vocab/karada.mp3"
             }
           ],
           "answer": "vocab.netsu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.netsu",
-              "ch": "Sốt"
+              "ch": "Sốt",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.ashi",
-              "ch": "Chân; bàn chân"
+              "ch": "Chân; bàn chân",
+              "audio": "/audio/vocab/ashi.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "Tay"
+              "ch": "Tay",
+              "audio": "/audio/vocab/te.mp3"
             },
             {
               "code": "vocab.kusuri",
-              "ch": "Thuốc"
+              "ch": "Thuốc",
+              "audio": "/audio/vocab/kusuri.mp3"
             }
           ],
           "answer": "vocab.kusuri",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.senaka",
-              "ch": "せなか"
+              "ch": "せなか",
+              "audio": "/audio/vocab/senaka.mp3"
             },
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "いたい"
+              "ch": "いたい",
+              "audio": "/audio/vocab/itai.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "のど"
+              "ch": "のど",
+              "audio": "/audio/vocab/nodo.mp3"
             }
           ],
           "answer": "vocab.senaka",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.netsu",
-              "ch": "netsu"
+              "ch": "netsu",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "nodo"
+              "ch": "nodo",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "itai"
+              "ch": "itai",
+              "audio": "/audio/vocab/itai.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "te"
+              "ch": "te",
+              "audio": "/audio/vocab/te.mp3"
             }
           ],
           "answer": "vocab.netsu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.ashi",
-              "ch": "Chân; bàn chân"
+              "ch": "Chân; bàn chân",
+              "audio": "/audio/vocab/ashi.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "Tay"
+              "ch": "Tay",
+              "audio": "/audio/vocab/te.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "Cổ họng"
+              "ch": "Cổ họng",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "Đau"
+              "ch": "Đau",
+              "audio": "/audio/vocab/itai.mp3"
             }
           ],
           "answer": "vocab.nodo",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.netsu",
-              "ch": "netsu"
+              "ch": "netsu",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.senaka",
-              "ch": "senaka"
+              "ch": "senaka",
+              "audio": "/audio/vocab/senaka.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "itai"
+              "ch": "itai",
+              "audio": "/audio/vocab/itai.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "karada"
+              "ch": "karada",
+              "audio": "/audio/vocab/karada.mp3"
             }
           ],
           "answer": "vocab.itai",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.kusuri",
-              "ch": "くすり"
+              "ch": "くすり",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "からだ"
+              "ch": "からだ",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "て"
+              "ch": "て",
+              "audio": "/audio/vocab/te.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "いたい"
+              "ch": "いたい",
+              "audio": "/audio/vocab/itai.mp3"
             }
           ],
           "answer": "vocab.te",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kusuri",
-              "ch": "Thuốc"
+              "ch": "Thuốc",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.ashi",
-              "ch": "Chân; bàn chân"
+              "ch": "Chân; bàn chân",
+              "audio": "/audio/vocab/ashi.mp3"
             },
             {
               "code": "vocab.netsu",
-              "ch": "Sốt"
+              "ch": "Sốt",
+              "audio": "/audio/vocab/netsu.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "Cổ họng"
+              "ch": "Cổ họng",
+              "audio": "/audio/vocab/nodo.mp3"
             }
           ],
           "answer": "vocab.ashi",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.ashi",
-              "ch": "ashi"
+              "ch": "ashi",
+              "audio": "/audio/vocab/ashi.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "nodo"
+              "ch": "nodo",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "karada"
+              "ch": "karada",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "te"
+              "ch": "te",
+              "audio": "/audio/vocab/te.mp3"
             }
           ],
           "answer": "vocab.nodo",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.ashi",
-              "ch": "ashi"
+              "ch": "ashi",
+              "audio": "/audio/vocab/ashi.mp3"
             },
             {
               "code": "vocab.te",
-              "ch": "te"
+              "ch": "te",
+              "audio": "/audio/vocab/te.mp3"
             },
             {
               "code": "vocab.nodo",
-              "ch": "nodo"
+              "ch": "nodo",
+              "audio": "/audio/vocab/nodo.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "karada"
+              "ch": "karada",
+              "audio": "/audio/vocab/karada.mp3"
             }
           ],
           "answer": "vocab.te",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kusuri",
-              "ch": "Thuốc"
+              "ch": "Thuốc",
+              "audio": "/audio/vocab/kusuri.mp3"
             },
             {
               "code": "vocab.karada",
-              "ch": "Cơ thể"
+              "ch": "Cơ thể",
+              "audio": "/audio/vocab/karada.mp3"
             },
             {
               "code": "vocab.senaka",
-              "ch": "Lưng"
+              "ch": "Lưng",
+              "audio": "/audio/vocab/senaka.mp3"
             },
             {
               "code": "vocab.itai",
-              "ch": "Đau"
+              "ch": "Đau",
+              "audio": "/audio/vocab/itai.mp3"
             }
           ],
           "answer": "vocab.itai",

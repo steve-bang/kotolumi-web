@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "カレー"
+              "ch": "カレー",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "きっさてん"
+              "ch": "きっさてん",
+              "audio": "/audio/vocab/kissaten.mp3"
             }
           ],
           "answer": "vocab.karee",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "shouyu"
+              "ch": "shouyu",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "ranchi"
+              "ch": "ranchi",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "fooku"
+              "ch": "fooku",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "soba"
+              "ch": "soba",
+              "audio": "/audio/vocab/soba.mp3"
             }
           ],
           "answer": "vocab.ranchi",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.onigiri",
-              "ch": "Cơm nắm"
+              "ch": "Cơm nắm",
+              "audio": "/audio/vocab/onigiri.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "Cái nĩa"
+              "ch": "Cái nĩa",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "Tempura (đồ chiên giòn)"
+              "ch": "Tempura (đồ chiên giòn)",
+              "audio": "/audio/vocab/tenpura.mp3"
             }
           ],
           "answer": "vocab.onigiri",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.naifu",
-              "ch": "ナイフ"
+              "ch": "ナイフ",
+              "audio": "/audio/vocab/naifu.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "さとう"
+              "ch": "さとう",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.nomimono",
-              "ch": "のみもの"
+              "ch": "のみもの",
+              "audio": "/audio/vocab/nomimono.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             }
           ],
           "answer": "vocab.nomimono",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.ranchi",
-              "ch": "ranchi"
+              "ch": "ranchi",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "resutoran"
+              "ch": "resutoran",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "hashi"
+              "ch": "hashi",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.menyuu",
-              "ch": "menyuu"
+              "ch": "menyuu",
+              "audio": "/audio/vocab/menyuu.mp3"
             }
           ],
           "answer": "vocab.resutoran",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.resutoran",
-              "ch": "レストラン"
+              "ch": "レストラン",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.udon",
-              "ch": "うどん"
+              "ch": "うどん",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "きっさてん"
+              "ch": "きっさてん",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "みそしる"
+              "ch": "みそしる",
+              "audio": "/audio/vocab/misoshiru.mp3"
             }
           ],
           "answer": "vocab.udon",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.sara",
-              "ch": "さら"
+              "ch": "さら",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "さとう"
+              "ch": "さとう",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "そば"
+              "ch": "そば",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             }
           ],
           "answer": "vocab.satou",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.karee",
-              "ch": "カレー"
+              "ch": "カレー",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "しょうゆ"
+              "ch": "しょうゆ",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.sara",
-              "ch": "さら"
+              "ch": "さら",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.sara",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.misoshiru",
-              "ch": "misoshiru"
+              "ch": "misoshiru",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "satou"
+              "ch": "satou",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "resutoran"
+              "ch": "resutoran",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "fooku"
+              "ch": "fooku",
+              "audio": "/audio/vocab/fooku.mp3"
             }
           ],
           "answer": "vocab.fooku",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.resutoran",
-              "ch": "Nhà hàng"
+              "ch": "Nhà hàng",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "Quán cà phê (kiểu Nhật)"
+              "ch": "Quán cà phê (kiểu Nhật)",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.obentou",
-              "ch": "Cơm hộp"
+              "ch": "Cơm hộp",
+              "audio": "/audio/vocab/obentou.mp3"
             }
           ],
           "answer": "vocab.obentou",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.menyuu",
-              "ch": "Thực đơn"
+              "ch": "Thực đơn",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "Nhà hàng"
+              "ch": "Nhà hàng",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "Cái thìa"
+              "ch": "Cái thìa",
+              "audio": "/audio/vocab/supuun.mp3"
             }
           ],
           "answer": "vocab.menyuu",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "Đũa"
+              "ch": "Đũa",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.misoshiru",
-              "ch": "Súp miso"
+              "ch": "Súp miso",
+              "audio": "/audio/vocab/misoshiru.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "Bữa trưa (suất ăn)"
+              "ch": "Bữa trưa (suất ăn)",
+              "audio": "/audio/vocab/ranchi.mp3"
             }
           ],
           "answer": "vocab.hashi",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.karee",
-              "ch": "カレー"
+              "ch": "カレー",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.tenpura",
-              "ch": "てんぷら"
+              "ch": "てんぷら",
+              "audio": "/audio/vocab/tenpura.mp3"
             },
             {
               "code": "vocab.chuumon",
-              "ch": "ちゅうもん"
+              "ch": "ちゅうもん",
+              "audio": "/audio/vocab/chuumon.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             }
           ],
           "answer": "vocab.tenpura",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.soba",
-              "ch": "Mì soba"
+              "ch": "Mì soba",
+              "audio": "/audio/vocab/soba.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "Cà ri"
+              "ch": "Cà ri",
+              "audio": "/audio/vocab/karee.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "Sashimi (cá sống thái lát)"
+              "ch": "Sashimi (cá sống thái lát)",
+              "audio": "/audio/vocab/sashimi.mp3"
             }
           ],
           "answer": "vocab.sashimi",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.fooku",
-              "ch": "フォーク"
+              "ch": "フォーク",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "スプーン"
+              "ch": "スプーン",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "たべもの"
+              "ch": "たべもの",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.karee",
-              "ch": "カレー"
+              "ch": "カレー",
+              "audio": "/audio/vocab/karee.mp3"
             }
           ],
           "answer": "vocab.tabemono",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.kissaten",
-              "ch": "Quán cà phê (kiểu Nhật)"
+              "ch": "Quán cà phê (kiểu Nhật)",
+              "audio": "/audio/vocab/kissaten.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "Sushi"
+              "ch": "Sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "Nhà hàng"
+              "ch": "Nhà hàng",
+              "audio": "/audio/vocab/resutoran.mp3"
             }
           ],
           "answer": "vocab.shouyu",
@@ -416,19 +480,23 @@
           "options": [
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.menyuu",
-              "ch": "メニュー"
+              "ch": "メニュー",
+              "audio": "/audio/vocab/menyuu.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "すし"
+              "ch": "すし",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.sashimi",
-              "ch": "さしみ"
+              "ch": "さしみ",
+              "audio": "/audio/vocab/sashimi.mp3"
             }
           ],
           "answer": "vocab.shio",
@@ -441,19 +509,23 @@
           "options": [
             {
               "code": "vocab.naifu",
-              "ch": "Con dao ăn"
+              "ch": "Con dao ăn",
+              "audio": "/audio/vocab/naifu.mp3"
             },
             {
               "code": "vocab.tabemono",
-              "ch": "Đồ ăn"
+              "ch": "Đồ ăn",
+              "audio": "/audio/vocab/tabemono.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "Đường"
+              "ch": "Đường",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.soba",
-              "ch": "Mì soba"
+              "ch": "Mì soba",
+              "audio": "/audio/vocab/soba.mp3"
             }
           ],
           "answer": "vocab.soba",
@@ -466,19 +538,23 @@
           "options": [
             {
               "code": "vocab.ranchi",
-              "ch": "ranchi"
+              "ch": "ranchi",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.sushi",
-              "ch": "sushi"
+              "ch": "sushi",
+              "audio": "/audio/vocab/sushi.mp3"
             },
             {
               "code": "vocab.resutoran",
-              "ch": "resutoran"
+              "ch": "resutoran",
+              "audio": "/audio/vocab/resutoran.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "shio"
+              "ch": "shio",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.sushi",
@@ -491,19 +567,23 @@
           "options": [
             {
               "code": "vocab.udon",
-              "ch": "Mì udon"
+              "ch": "Mì udon",
+              "audio": "/audio/vocab/udon.mp3"
             },
             {
               "code": "vocab.ranchi",
-              "ch": "Bữa trưa (suất ăn)"
+              "ch": "Bữa trưa (suất ăn)",
+              "audio": "/audio/vocab/ranchi.mp3"
             },
             {
               "code": "vocab.naifu",
-              "ch": "Con dao ăn"
+              "ch": "Con dao ăn",
+              "audio": "/audio/vocab/naifu.mp3"
             },
             {
               "code": "vocab.sara",
-              "ch": "Cái đĩa"
+              "ch": "Cái đĩa",
+              "audio": "/audio/vocab/sara.mp3"
             }
           ],
           "answer": "vocab.naifu",

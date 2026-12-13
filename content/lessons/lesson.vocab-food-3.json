@@ -16,56 +16,64 @@
           "ch": "しお",
           "romaji": "shio",
           "hint": "Muối",
-          "example": "しおを ください。 (Cho tôi muối.)"
+          "example": "しおを ください。 (Cho tôi muối.)",
+          "audio": "/audio/vocab/shio.mp3"
         },
         {
           "code": "vocab.satou",
           "ch": "さとう",
           "romaji": "satou",
           "hint": "Đường",
-          "example": "さとうを いれます。 (Tôi cho đường vào.)"
+          "example": "さとうを いれます。 (Tôi cho đường vào.)",
+          "audio": "/audio/vocab/satou.mp3"
         },
         {
           "code": "vocab.shouyu",
           "ch": "しょうゆ",
           "romaji": "shouyu",
           "hint": "Nước tương",
-          "example": "しょうゆを かけます。 (Tôi rưới nước tương.)"
+          "example": "しょうゆを かけます。 (Tôi rưới nước tương.)",
+          "audio": "/audio/vocab/shouyu.mp3"
         },
         {
           "code": "vocab.hashi",
           "ch": "はし",
           "romaji": "hashi",
           "hint": "Đũa",
-          "example": "はしで たべます。 (Tôi ăn bằng đũa.)"
+          "example": "はしで たべます。 (Tôi ăn bằng đũa.)",
+          "audio": "/audio/vocab/hashi.mp3"
         },
         {
           "code": "vocab.sara",
           "ch": "さら",
           "romaji": "sara",
           "hint": "Cái đĩa",
-          "example": "さらを あらいます。 (Tôi rửa đĩa.)"
+          "example": "さらを あらいます。 (Tôi rửa đĩa.)",
+          "audio": "/audio/vocab/sara.mp3"
         },
         {
           "code": "vocab.supuun",
           "ch": "スプーン",
           "romaji": "supuun",
           "hint": "Cái thìa",
-          "example": "スプーンで たべます。 (Tôi ăn bằng thìa.)"
+          "example": "スプーンで たべます。 (Tôi ăn bằng thìa.)",
+          "audio": "/audio/vocab/supuun.mp3"
         },
         {
           "code": "vocab.fooku",
           "ch": "フォーク",
           "romaji": "fooku",
           "hint": "Cái nĩa",
-          "example": "フォークを ください。 (Cho tôi cái nĩa.)"
+          "example": "フォークを ください。 (Cho tôi cái nĩa.)",
+          "audio": "/audio/vocab/fooku.mp3"
         },
         {
           "code": "vocab.naifu",
           "ch": "ナイフ",
           "romaji": "naifu",
           "hint": "Con dao ăn",
-          "example": "ナイフで きります。 (Tôi cắt bằng dao.)"
+          "example": "ナイフで きります。 (Tôi cắt bằng dao.)",
+          "audio": "/audio/vocab/naifu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "はし"
+              "ch": "はし",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "さとう"
+              "ch": "さとう",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "スプーン"
+              "ch": "スプーン",
+              "audio": "/audio/vocab/supuun.mp3"
             }
           ],
           "answer": "vocab.hashi",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.hashi",
-              "ch": "はし"
+              "ch": "はし",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.naifu",
-              "ch": "ナイフ"
+              "ch": "ナイフ",
+              "audio": "/audio/vocab/naifu.mp3"
             },
             {
               "code": "vocab.sara",
-              "ch": "さら"
+              "ch": "さら",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "しょうゆ"
+              "ch": "しょうゆ",
+              "audio": "/audio/vocab/shouyu.mp3"
             }
           ],
           "answer": "vocab.shouyu",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.shio",
-              "ch": "Muối"
+              "ch": "Muối",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "Cái thìa"
+              "ch": "Cái thìa",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "Đũa"
+              "ch": "Đũa",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             }
           ],
           "answer": "vocab.hashi",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "shouyu"
+              "ch": "shouyu",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "fooku"
+              "ch": "fooku",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "supuun"
+              "ch": "supuun",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "hashi"
+              "ch": "hashi",
+              "audio": "/audio/vocab/hashi.mp3"
             }
           ],
           "answer": "vocab.supuun",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.shouyu",
-              "ch": "しょうゆ"
+              "ch": "しょうゆ",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "はし"
+              "ch": "はし",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "スプーン"
+              "ch": "スプーン",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "しお"
+              "ch": "しお",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.shio",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.supuun",
-              "ch": "Cái thìa"
+              "ch": "Cái thìa",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "Đường"
+              "ch": "Đường",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.sara",
-              "ch": "Cái đĩa"
+              "ch": "Cái đĩa",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "Muối"
+              "ch": "Muối",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.satou",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.sara",
-              "ch": "Cái đĩa"
+              "ch": "Cái đĩa",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "Muối"
+              "ch": "Muối",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "Cái thìa"
+              "ch": "Cái thìa",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "Đường"
+              "ch": "Đường",
+              "audio": "/audio/vocab/satou.mp3"
             }
           ],
           "answer": "vocab.sara",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.sara",
-              "ch": "Cái đĩa"
+              "ch": "Cái đĩa",
+              "audio": "/audio/vocab/sara.mp3"
             },
             {
               "code": "vocab.hashi",
-              "ch": "Đũa"
+              "ch": "Đũa",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "Cái nĩa"
+              "ch": "Cái nĩa",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.naifu",
-              "ch": "Con dao ăn"
+              "ch": "Con dao ăn",
+              "audio": "/audio/vocab/naifu.mp3"
             }
           ],
           "answer": "vocab.naifu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.satou",
-              "ch": "Đường"
+              "ch": "Đường",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "Muối"
+              "ch": "Muối",
+              "audio": "/audio/vocab/shio.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "Nước tương"
+              "ch": "Nước tương",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "Cái nĩa"
+              "ch": "Cái nĩa",
+              "audio": "/audio/vocab/fooku.mp3"
             }
           ],
           "answer": "vocab.shio",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.hashi",
-              "ch": "はし"
+              "ch": "はし",
+              "audio": "/audio/vocab/hashi.mp3"
             },
             {
               "code": "vocab.naifu",
-              "ch": "ナイフ"
+              "ch": "ナイフ",
+              "audio": "/audio/vocab/naifu.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "スプーン"
+              "ch": "スプーン",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "フォーク"
+              "ch": "フォーク",
+              "audio": "/audio/vocab/fooku.mp3"
             }
           ],
           "answer": "vocab.fooku",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.satou",
-              "ch": "satou"
+              "ch": "satou",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.supuun",
-              "ch": "supuun"
+              "ch": "supuun",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.fooku",
-              "ch": "fooku"
+              "ch": "fooku",
+              "audio": "/audio/vocab/fooku.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "shouyu"
+              "ch": "shouyu",
+              "audio": "/audio/vocab/shouyu.mp3"
             }
           ],
           "answer": "vocab.shouyu",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.supuun",
-              "ch": "supuun"
+              "ch": "supuun",
+              "audio": "/audio/vocab/supuun.mp3"
             },
             {
               "code": "vocab.satou",
-              "ch": "satou"
+              "ch": "satou",
+              "audio": "/audio/vocab/satou.mp3"
             },
             {
               "code": "vocab.shouyu",
-              "ch": "shouyu"
+              "ch": "shouyu",
+              "audio": "/audio/vocab/shouyu.mp3"
             },
             {
               "code": "vocab.shio",
-              "ch": "shio"
+              "ch": "shio",
+              "audio": "/audio/vocab/shio.mp3"
             }
           ],
           "answer": "vocab.satou",

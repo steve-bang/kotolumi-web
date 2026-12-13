@@ -16,56 +16,64 @@
           "ch": "いぬ",
           "romaji": "inu",
           "hint": "Chó",
-          "example": "いえに いぬが います。 (Nhà tôi có chó.)"
+          "example": "いえに いぬが います。 (Nhà tôi có chó.)",
+          "audio": "/audio/vocab/inu.mp3"
         },
         {
           "code": "vocab.neko",
           "ch": "ねこ",
           "romaji": "neko",
           "hint": "Mèo",
-          "example": "ねこは さかなが すきです。 (Mèo thích cá.)"
+          "example": "ねこは さかなが すきです。 (Mèo thích cá.)",
+          "audio": "/audio/vocab/neko.mp3"
         },
         {
           "code": "vocab.tori",
           "ch": "とり",
           "romaji": "tori",
           "hint": "Chim",
-          "example": "にわに とりが います。 (Trong vườn có chim.)"
+          "example": "にわに とりが います。 (Trong vườn có chim.)",
+          "audio": "/audio/vocab/tori.mp3"
         },
         {
           "code": "vocab.uma",
           "ch": "うま",
           "romaji": "uma",
           "hint": "Ngựa",
-          "example": "うまに のります。 (Tôi cưỡi ngựa.)"
+          "example": "うまに のります。 (Tôi cưỡi ngựa.)",
+          "audio": "/audio/vocab/uma.mp3"
         },
         {
           "code": "vocab.usagi",
           "ch": "うさぎ",
           "romaji": "usagi",
           "hint": "Thỏ",
-          "example": "うさぎは かわいいです。 (Thỏ dễ thương.)"
+          "example": "うさぎは かわいいです。 (Thỏ dễ thương.)",
+          "audio": "/audio/vocab/usagi.mp3"
         },
         {
           "code": "vocab.saru",
           "ch": "さる",
           "romaji": "saru",
           "hint": "Khỉ",
-          "example": "やまに さるが います。 (Trên núi có khỉ.)"
+          "example": "やまに さるが います。 (Trên núi có khỉ.)",
+          "audio": "/audio/vocab/saru.mp3"
         },
         {
           "code": "vocab.buta",
           "ch": "ぶた",
           "romaji": "buta",
           "hint": "Lợn",
-          "example": "ぶたの にくを たべます。 (Tôi ăn thịt lợn.)"
+          "example": "ぶたの にくを たべます。 (Tôi ăn thịt lợn.)",
+          "audio": "/audio/vocab/buta.mp3"
         },
         {
           "code": "vocab.zou",
           "ch": "ぞう",
           "romaji": "zou",
           "hint": "Voi",
-          "example": "ぞうは おおきいです。 (Voi to.)"
+          "example": "ぞうは おおきいです。 (Voi to.)",
+          "audio": "/audio/vocab/zou.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.zou",
-              "ch": "Voi"
+              "ch": "Voi",
+              "audio": "/audio/vocab/zou.mp3"
             },
             {
               "code": "vocab.usagi",
-              "ch": "Thỏ"
+              "ch": "Thỏ",
+              "audio": "/audio/vocab/usagi.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "Chim"
+              "ch": "Chim",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "Mèo"
+              "ch": "Mèo",
+              "audio": "/audio/vocab/neko.mp3"
             }
           ],
           "answer": "vocab.zou",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.tori",
-              "ch": "Chim"
+              "ch": "Chim",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.usagi",
-              "ch": "Thỏ"
+              "ch": "Thỏ",
+              "audio": "/audio/vocab/usagi.mp3"
             },
             {
               "code": "vocab.inu",
-              "ch": "Chó"
+              "ch": "Chó",
+              "audio": "/audio/vocab/inu.mp3"
             },
             {
               "code": "vocab.uma",
-              "ch": "Ngựa"
+              "ch": "Ngựa",
+              "audio": "/audio/vocab/uma.mp3"
             }
           ],
           "answer": "vocab.uma",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.saru",
-              "ch": "saru"
+              "ch": "saru",
+              "audio": "/audio/vocab/saru.mp3"
             },
             {
               "code": "vocab.inu",
-              "ch": "inu"
+              "ch": "inu",
+              "audio": "/audio/vocab/inu.mp3"
             },
             {
               "code": "vocab.uma",
-              "ch": "uma"
+              "ch": "uma",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.zou",
-              "ch": "zou"
+              "ch": "zou",
+              "audio": "/audio/vocab/zou.mp3"
             }
           ],
           "answer": "vocab.saru",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.neko",
-              "ch": "Mèo"
+              "ch": "Mèo",
+              "audio": "/audio/vocab/neko.mp3"
             },
             {
               "code": "vocab.buta",
-              "ch": "Lợn"
+              "ch": "Lợn",
+              "audio": "/audio/vocab/buta.mp3"
             },
             {
               "code": "vocab.usagi",
-              "ch": "Thỏ"
+              "ch": "Thỏ",
+              "audio": "/audio/vocab/usagi.mp3"
             },
             {
               "code": "vocab.inu",
-              "ch": "Chó"
+              "ch": "Chó",
+              "audio": "/audio/vocab/inu.mp3"
             }
           ],
           "answer": "vocab.inu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.inu",
-              "ch": "Chó"
+              "ch": "Chó",
+              "audio": "/audio/vocab/inu.mp3"
             },
             {
               "code": "vocab.buta",
-              "ch": "Lợn"
+              "ch": "Lợn",
+              "audio": "/audio/vocab/buta.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "Chim"
+              "ch": "Chim",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "Mèo"
+              "ch": "Mèo",
+              "audio": "/audio/vocab/neko.mp3"
             }
           ],
           "answer": "vocab.neko",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.saru",
-              "ch": "さる"
+              "ch": "さる",
+              "audio": "/audio/vocab/saru.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "とり"
+              "ch": "とり",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "ねこ"
+              "ch": "ねこ",
+              "audio": "/audio/vocab/neko.mp3"
             },
             {
               "code": "vocab.inu",
-              "ch": "いぬ"
+              "ch": "いぬ",
+              "audio": "/audio/vocab/inu.mp3"
             }
           ],
           "answer": "vocab.inu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.uma",
-              "ch": "uma"
+              "ch": "uma",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "tori"
+              "ch": "tori",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.zou",
-              "ch": "zou"
+              "ch": "zou",
+              "audio": "/audio/vocab/zou.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "neko"
+              "ch": "neko",
+              "audio": "/audio/vocab/neko.mp3"
             }
           ],
           "answer": "vocab.tori",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.saru",
-              "ch": "さる"
+              "ch": "さる",
+              "audio": "/audio/vocab/saru.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "ねこ"
+              "ch": "ねこ",
+              "audio": "/audio/vocab/neko.mp3"
             },
             {
               "code": "vocab.uma",
-              "ch": "うま"
+              "ch": "うま",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "とり"
+              "ch": "とり",
+              "audio": "/audio/vocab/tori.mp3"
             }
           ],
           "answer": "vocab.uma",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.inu",
-              "ch": "いぬ"
+              "ch": "いぬ",
+              "audio": "/audio/vocab/inu.mp3"
             },
             {
               "code": "vocab.buta",
-              "ch": "ぶた"
+              "ch": "ぶた",
+              "audio": "/audio/vocab/buta.mp3"
             },
             {
               "code": "vocab.saru",
-              "ch": "さる"
+              "ch": "さる",
+              "audio": "/audio/vocab/saru.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "とり"
+              "ch": "とり",
+              "audio": "/audio/vocab/tori.mp3"
             }
           ],
           "answer": "vocab.tori",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.uma",
-              "ch": "uma"
+              "ch": "uma",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.zou",
-              "ch": "zou"
+              "ch": "zou",
+              "audio": "/audio/vocab/zou.mp3"
             },
             {
               "code": "vocab.tori",
-              "ch": "tori"
+              "ch": "tori",
+              "audio": "/audio/vocab/tori.mp3"
             },
             {
               "code": "vocab.neko",
-              "ch": "neko"
+              "ch": "neko",
+              "audio": "/audio/vocab/neko.mp3"
             }
           ],
           "answer": "vocab.neko",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.zou",
-              "ch": "Voi"
+              "ch": "Voi",
+              "audio": "/audio/vocab/zou.mp3"
             },
             {
               "code": "vocab.uma",
-              "ch": "Ngựa"
+              "ch": "Ngựa",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.usagi",
-              "ch": "Thỏ"
+              "ch": "Thỏ",
+              "audio": "/audio/vocab/usagi.mp3"
             },
             {
               "code": "vocab.saru",
-              "ch": "Khỉ"
+              "ch": "Khỉ",
+              "audio": "/audio/vocab/saru.mp3"
             }
           ],
           "answer": "vocab.usagi",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.inu",
-              "ch": "いぬ"
+              "ch": "いぬ",
+              "audio": "/audio/vocab/inu.mp3"
             },
             {
               "code": "vocab.saru",
-              "ch": "さる"
+              "ch": "さる",
+              "audio": "/audio/vocab/saru.mp3"
             },
             {
               "code": "vocab.uma",
-              "ch": "うま"
+              "ch": "うま",
+              "audio": "/audio/vocab/uma.mp3"
             },
             {
               "code": "vocab.buta",
-              "ch": "ぶた"
+              "ch": "ぶた",
+              "audio": "/audio/vocab/buta.mp3"
             }
           ],
           "answer": "vocab.buta",

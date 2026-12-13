@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.gosai",
-              "ch": "ごさい"
+              "ch": "ごさい",
+              "audio": "/audio/vocab/gosai.mp3"
             },
             {
               "code": "vocab.nannin",
-              "ch": "なんにん"
+              "ch": "なんにん",
+              "audio": "/audio/vocab/nannin.mp3"
             }
           ],
           "answer": "vocab.nannin",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "4 người"
+              "ch": "4 người",
+              "audio": "/audio/vocab/yonin.mp3"
             },
             {
               "code": "vocab.nanatsu",
-              "ch": "7 cái"
+              "ch": "7 cái",
+              "audio": "/audio/vocab/nanatsu.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             }
           ],
           "answer": "vocab.minna",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.nansai",
-              "ch": "なんさい"
+              "ch": "なんさい",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "ここのつ"
+              "ch": "ここのつ",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.gonin",
-              "ch": "ごにん"
+              "ch": "ごにん",
+              "audio": "/audio/vocab/gonin.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             }
           ],
           "answer": "vocab.kokonotsu",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.nanatsu",
-              "ch": "7 cái"
+              "ch": "7 cái",
+              "audio": "/audio/vocab/nanatsu.mp3"
             },
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "9 cái"
+              "ch": "9 cái",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "5 cái"
+              "ch": "5 cái",
+              "audio": "/audio/vocab/itsutsu.mp3"
             }
           ],
           "answer": "vocab.nanatsu",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.mittsu",
-              "ch": "みっつ"
+              "ch": "みっつ",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.ikutsu",
-              "ch": "いくつ"
+              "ch": "いくつ",
+              "audio": "/audio/vocab/ikutsu.mp3"
             },
             {
               "code": "vocab.gonin",
-              "ch": "ごにん"
+              "ch": "ごにん",
+              "audio": "/audio/vocab/gonin.mp3"
             }
           ],
           "answer": "vocab.mittsu",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.futari",
-              "ch": "futari"
+              "ch": "futari",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yattsu",
-              "ch": "yattsu"
+              "ch": "yattsu",
+              "audio": "/audio/vocab/yattsu.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "minna"
+              "ch": "minna",
+              "audio": "/audio/vocab/minna.mp3"
             }
           ],
           "answer": "vocab.futatsu",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.hitotsu",
-              "ch": "1 cái"
+              "ch": "1 cái",
+              "audio": "/audio/vocab/hitotsu.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.nannin",
-              "ch": "Mấy người?"
+              "ch": "Mấy người?",
+              "audio": "/audio/vocab/nannin.mp3"
             },
             {
               "code": "vocab.nanatsu",
-              "ch": "7 cái"
+              "ch": "7 cái",
+              "audio": "/audio/vocab/nanatsu.mp3"
             }
           ],
           "answer": "vocab.hitotsu",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.mittsu",
-              "ch": "3 cái"
+              "ch": "3 cái",
+              "audio": "/audio/vocab/mittsu.mp3"
             },
             {
               "code": "vocab.issai",
-              "ch": "1 tuổi"
+              "ch": "1 tuổi",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "Mấy tuổi?"
+              "ch": "Mấy tuổi?",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.too",
-              "ch": "10 cái"
+              "ch": "10 cái",
+              "audio": "/audio/vocab/too.mp3"
             }
           ],
           "answer": "vocab.too",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.too",
-              "ch": "とお"
+              "ch": "とお",
+              "audio": "/audio/vocab/too.mp3"
             },
             {
               "code": "vocab.muttsu",
-              "ch": "むっつ"
+              "ch": "むっつ",
+              "audio": "/audio/vocab/muttsu.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "なんさい"
+              "ch": "なんさい",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.gosai",
-              "ch": "ごさい"
+              "ch": "ごさい",
+              "audio": "/audio/vocab/gosai.mp3"
             }
           ],
           "answer": "vocab.muttsu",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "issai"
+              "ch": "issai",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "nansai"
+              "ch": "nansai",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "yonin"
+              "ch": "yonin",
+              "audio": "/audio/vocab/yonin.mp3"
             }
           ],
           "answer": "vocab.nansai",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "1 tuổi"
+              "ch": "1 tuổi",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "9 cái"
+              "ch": "9 cái",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "2 cái"
+              "ch": "2 cái",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "Mấy tuổi?"
+              "ch": "Mấy tuổi?",
+              "audio": "/audio/vocab/nansai.mp3"
             }
           ],
           "answer": "vocab.issai",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.issai",
-              "ch": "いっさい"
+              "ch": "いっさい",
+              "audio": "/audio/vocab/issai.mp3"
             },
             {
               "code": "vocab.nanatsu",
-              "ch": "ななつ"
+              "ch": "ななつ",
+              "audio": "/audio/vocab/nanatsu.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "はたち"
+              "ch": "はたち",
+              "audio": "/audio/vocab/hatachi.mp3"
             },
             {
               "code": "vocab.too",
-              "ch": "とお"
+              "ch": "とお",
+              "audio": "/audio/vocab/too.mp3"
             }
           ],
           "answer": "vocab.hatachi",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "ここのつ"
+              "ch": "ここのつ",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.gonin",
-              "ch": "ごにん"
+              "ch": "ごにん",
+              "audio": "/audio/vocab/gonin.mp3"
             },
             {
               "code": "vocab.jussai",
-              "ch": "じゅっさい"
+              "ch": "じゅっさい",
+              "audio": "/audio/vocab/jussai.mp3"
             }
           ],
           "answer": "vocab.jussai",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.jussai",
-              "ch": "じゅっさい"
+              "ch": "じゅっさい",
+              "audio": "/audio/vocab/jussai.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.futatsu",
-              "ch": "ふたつ"
+              "ch": "ふたつ",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.yonin",
-              "ch": "よにん"
+              "ch": "よにん",
+              "audio": "/audio/vocab/yonin.mp3"
             }
           ],
           "answer": "vocab.itsutsu",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.futari",
-              "ch": "ふたり"
+              "ch": "ふたり",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.itsutsu",
-              "ch": "いつつ"
+              "ch": "いつつ",
+              "audio": "/audio/vocab/itsutsu.mp3"
             },
             {
               "code": "vocab.muttsu",
-              "ch": "むっつ"
+              "ch": "むっつ",
+              "audio": "/audio/vocab/muttsu.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "よっつ"
+              "ch": "よっつ",
+              "audio": "/audio/vocab/yottsu.mp3"
             }
           ],
           "answer": "vocab.futari",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.yottsu",
-              "ch": "4 cái"
+              "ch": "4 cái",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "9 cái"
+              "ch": "9 cái",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "2 người"
+              "ch": "2 người",
+              "audio": "/audio/vocab/futari.mp3"
             },
             {
               "code": "vocab.rokunin",
-              "ch": "6 người"
+              "ch": "6 người",
+              "audio": "/audio/vocab/rokunin.mp3"
             }
           ],
           "answer": "vocab.rokunin",
@@ -416,19 +480,23 @@
           "options": [
             {
               "code": "vocab.sansai",
-              "ch": "3 tuổi"
+              "ch": "3 tuổi",
+              "audio": "/audio/vocab/sansai.mp3"
             },
             {
               "code": "vocab.hassai",
-              "ch": "8 tuổi"
+              "ch": "8 tuổi",
+              "audio": "/audio/vocab/hassai.mp3"
             },
             {
               "code": "vocab.nansai",
-              "ch": "Mấy tuổi?"
+              "ch": "Mấy tuổi?",
+              "audio": "/audio/vocab/nansai.mp3"
             },
             {
               "code": "vocab.futari",
-              "ch": "2 người"
+              "ch": "2 người",
+              "audio": "/audio/vocab/futari.mp3"
             }
           ],
           "answer": "vocab.sansai",
@@ -441,19 +509,23 @@
           "options": [
             {
               "code": "vocab.futatsu",
-              "ch": "futatsu"
+              "ch": "futatsu",
+              "audio": "/audio/vocab/futatsu.mp3"
             },
             {
               "code": "vocab.ikutsu",
-              "ch": "ikutsu"
+              "ch": "ikutsu",
+              "audio": "/audio/vocab/ikutsu.mp3"
             },
             {
               "code": "vocab.yattsu",
-              "ch": "yattsu"
+              "ch": "yattsu",
+              "audio": "/audio/vocab/yattsu.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "hatachi"
+              "ch": "hatachi",
+              "audio": "/audio/vocab/hatachi.mp3"
             }
           ],
           "answer": "vocab.yattsu",
@@ -466,19 +538,23 @@
           "options": [
             {
               "code": "vocab.minna",
-              "ch": "Mọi người"
+              "ch": "Mọi người",
+              "audio": "/audio/vocab/minna.mp3"
             },
             {
               "code": "vocab.yottsu",
-              "ch": "4 cái"
+              "ch": "4 cái",
+              "audio": "/audio/vocab/yottsu.mp3"
             },
             {
               "code": "vocab.oikutsu",
-              "ch": "Bao nhiêu tuổi (lịch sự)"
+              "ch": "Bao nhiêu tuổi (lịch sự)",
+              "audio": "/audio/vocab/oikutsu.mp3"
             },
             {
               "code": "vocab.hatachi",
-              "ch": "20 tuổi"
+              "ch": "20 tuổi",
+              "audio": "/audio/vocab/hatachi.mp3"
             }
           ],
           "answer": "vocab.yottsu",
@@ -491,19 +567,23 @@
           "options": [
             {
               "code": "vocab.sannin",
-              "ch": "sannin"
+              "ch": "sannin",
+              "audio": "/audio/vocab/sannin.mp3"
             },
             {
               "code": "vocab.kokonotsu",
-              "ch": "kokonotsu"
+              "ch": "kokonotsu",
+              "audio": "/audio/vocab/kokonotsu.mp3"
             },
             {
               "code": "vocab.ikutsu",
-              "ch": "ikutsu"
+              "ch": "ikutsu",
+              "audio": "/audio/vocab/ikutsu.mp3"
             },
             {
               "code": "vocab.minna",
-              "ch": "minna"
+              "ch": "minna",
+              "audio": "/audio/vocab/minna.mp3"
             }
           ],
           "answer": "vocab.sannin",

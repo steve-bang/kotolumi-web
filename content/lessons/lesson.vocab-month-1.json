@@ -16,49 +16,56 @@
           "ch": "いちがつ",
           "romaji": "ichigatsu",
           "hint": "Tháng 1",
-          "example": "いちがつは さむいです。 (Tháng 1 lạnh.)"
+          "example": "いちがつは さむいです。 (Tháng 1 lạnh.)",
+          "audio": "/audio/vocab/ichigatsu.mp3"
         },
         {
           "code": "vocab.nigatsu",
           "ch": "にがつ",
           "romaji": "nigatsu",
           "hint": "Tháng 2",
-          "example": "にがつに しけんが あります。 (Tháng 2 có kỳ thi.)"
+          "example": "にがつに しけんが あります。 (Tháng 2 có kỳ thi.)",
+          "audio": "/audio/vocab/nigatsu.mp3"
         },
         {
           "code": "vocab.sangatsu",
           "ch": "さんがつ",
           "romaji": "sangatsu",
           "hint": "Tháng 3",
-          "example": "さんがつは あたたかいです。 (Tháng 3 ấm áp.)"
+          "example": "さんがつは あたたかいです。 (Tháng 3 ấm áp.)",
+          "audio": "/audio/vocab/sangatsu.mp3"
         },
         {
           "code": "vocab.shigatsu",
           "ch": "しがつ",
           "romaji": "shigatsu",
           "hint": "Tháng 4",
-          "example": "しがつは はるです。 (Tháng 4 là mùa xuân.)"
+          "example": "しがつは はるです。 (Tháng 4 là mùa xuân.)",
+          "audio": "/audio/vocab/shigatsu.mp3"
         },
         {
           "code": "vocab.gogatsu",
           "ch": "ごがつ",
           "romaji": "gogatsu",
           "hint": "Tháng 5",
-          "example": "ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.)"
+          "example": "ごがつは やすみが おおいです。 (Tháng 5 có nhiều ngày nghỉ.)",
+          "audio": "/audio/vocab/gogatsu.mp3"
         },
         {
           "code": "vocab.rokugatsu",
           "ch": "ろくがつ",
           "romaji": "rokugatsu",
           "hint": "Tháng 6",
-          "example": "ろくがつは あめが おおいです。 (Tháng 6 mưa nhiều.)"
+          "example": "ろくがつは あめが おおいです。 (Tháng 6 mưa nhiều.)",
+          "audio": "/audio/vocab/rokugatsu.mp3"
         },
         {
           "code": "vocab.nangatsu",
           "ch": "なんがつ",
           "romaji": "nangatsu",
           "hint": "Tháng mấy?",
-          "example": "なんがつですか。 (Tháng mấy vậy?)"
+          "example": "なんがつですか。 (Tháng mấy vậy?)",
+          "audio": "/audio/vocab/nangatsu.mp3"
         }
       ]
     },
@@ -73,19 +80,23 @@
           "options": [
             {
               "code": "vocab.rokugatsu",
-              "ch": "Tháng 6"
+              "ch": "Tháng 6",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "Tháng 4"
+              "ch": "Tháng 4",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "Tháng 2"
+              "ch": "Tháng 2",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.shigatsu",
@@ -98,19 +109,23 @@
           "options": [
             {
               "code": "vocab.ichigatsu",
-              "ch": "ichigatsu"
+              "ch": "ichigatsu",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "nangatsu"
+              "ch": "nangatsu",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "gogatsu"
+              "ch": "gogatsu",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "shigatsu"
+              "ch": "shigatsu",
+              "audio": "/audio/vocab/shigatsu.mp3"
             }
           ],
           "answer": "vocab.gogatsu",
@@ -123,19 +138,23 @@
           "options": [
             {
               "code": "vocab.sangatsu",
-              "ch": "さんがつ"
+              "ch": "さんがつ",
+              "audio": "/audio/vocab/sangatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "なんがつ"
+              "ch": "なんがつ",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "いちがつ"
+              "ch": "いちがつ",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             }
           ],
           "answer": "vocab.nangatsu",
@@ -148,19 +167,23 @@
           "options": [
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "いちがつ"
+              "ch": "いちがつ",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "しがつ"
+              "ch": "しがつ",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.rokugatsu",
-              "ch": "ろくがつ"
+              "ch": "ろくがつ",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             }
           ],
           "answer": "vocab.shigatsu",
@@ -173,19 +196,23 @@
           "options": [
             {
               "code": "vocab.rokugatsu",
-              "ch": "rokugatsu"
+              "ch": "rokugatsu",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "nigatsu"
+              "ch": "nigatsu",
+              "audio": "/audio/vocab/nigatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "gogatsu"
+              "ch": "gogatsu",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "sangatsu"
+              "ch": "sangatsu",
+              "audio": "/audio/vocab/sangatsu.mp3"
             }
           ],
           "answer": "vocab.rokugatsu",
@@ -198,19 +225,23 @@
           "options": [
             {
               "code": "vocab.nangatsu",
-              "ch": "Tháng mấy?"
+              "ch": "Tháng mấy?",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.rokugatsu",
-              "ch": "Tháng 6"
+              "ch": "Tháng 6",
+              "audio": "/audio/vocab/rokugatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "Tháng 1"
+              "ch": "Tháng 1",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             }
           ],
           "answer": "vocab.ichigatsu",
@@ -223,19 +254,23 @@
           "options": [
             {
               "code": "vocab.shigatsu",
-              "ch": "shigatsu"
+              "ch": "shigatsu",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "ichigatsu"
+              "ch": "ichigatsu",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "nangatsu"
+              "ch": "nangatsu",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "nigatsu"
+              "ch": "nigatsu",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.nigatsu",
@@ -248,19 +283,23 @@
           "options": [
             {
               "code": "vocab.ichigatsu",
-              "ch": "いちがつ"
+              "ch": "いちがつ",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "さんがつ"
+              "ch": "さんがつ",
+              "audio": "/audio/vocab/sangatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "しがつ"
+              "ch": "しがつ",
+              "audio": "/audio/vocab/shigatsu.mp3"
             }
           ],
           "answer": "vocab.ichigatsu",
@@ -273,19 +312,23 @@
           "options": [
             {
               "code": "vocab.nangatsu",
-              "ch": "なんがつ"
+              "ch": "なんがつ",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "しがつ"
+              "ch": "しがつ",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "さんがつ"
+              "ch": "さんがつ",
+              "audio": "/audio/vocab/sangatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "ごがつ"
+              "ch": "ごがつ",
+              "audio": "/audio/vocab/gogatsu.mp3"
             }
           ],
           "answer": "vocab.sangatsu",
@@ -298,19 +341,23 @@
           "options": [
             {
               "code": "vocab.nangatsu",
-              "ch": "Tháng mấy?"
+              "ch": "Tháng mấy?",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "Tháng 1"
+              "ch": "Tháng 1",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "Tháng 4"
+              "ch": "Tháng 4",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.nigatsu",
-              "ch": "Tháng 2"
+              "ch": "Tháng 2",
+              "audio": "/audio/vocab/nigatsu.mp3"
             }
           ],
           "answer": "vocab.nigatsu",
@@ -323,19 +370,23 @@
           "options": [
             {
               "code": "vocab.nigatsu",
-              "ch": "nigatsu"
+              "ch": "nigatsu",
+              "audio": "/audio/vocab/nigatsu.mp3"
             },
             {
               "code": "vocab.nangatsu",
-              "ch": "nangatsu"
+              "ch": "nangatsu",
+              "audio": "/audio/vocab/nangatsu.mp3"
             },
             {
               "code": "vocab.ichigatsu",
-              "ch": "ichigatsu"
+              "ch": "ichigatsu",
+              "audio": "/audio/vocab/ichigatsu.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "sangatsu"
+              "ch": "sangatsu",
+              "audio": "/audio/vocab/sangatsu.mp3"
             }
           ],
           "answer": "vocab.sangatsu",
@@ -348,19 +399,23 @@
           "options": [
             {
               "code": "vocab.nigatsu",
-              "ch": "Tháng 2"
+              "ch": "Tháng 2",
+              "audio": "/audio/vocab/nigatsu.mp3"
             },
             {
               "code": "vocab.gogatsu",
-              "ch": "Tháng 5"
+              "ch": "Tháng 5",
+              "audio": "/audio/vocab/gogatsu.mp3"
             },
             {
               "code": "vocab.shigatsu",
-              "ch": "Tháng 4"
+              "ch": "Tháng 4",
+              "audio": "/audio/vocab/shigatsu.mp3"
             },
             {
               "code": "vocab.sangatsu",
-              "ch": "Tháng 3"
+              "ch": "Tháng 3",
+              "audio": "/audio/vocab/sangatsu.mp3"
             }
           ],
           "answer": "vocab.gogatsu",

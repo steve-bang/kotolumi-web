@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.nedan",
-              "ch": "ねだん"
+              "ch": "ねだん",
+              "audio": "/audio/vocab/nedan.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "ふゆ"
+              "ch": "ふゆ",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "にわ"
+              "ch": "にわ",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "おかね"
+              "ch": "おかね",
+              "audio": "/audio/vocab/okane.mp3"
             }
           ],
           "answer": "vocab.okane",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.atsui",
-              "ch": "あつい"
+              "ch": "あつい",
+              "audio": "/audio/vocab/atsui.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "ふくろ"
+              "ch": "ふくろ",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.reji",
-              "ch": "レジ"
+              "ch": "レジ",
+              "audio": "/audio/vocab/reji.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "なつ"
+              "ch": "なつ",
+              "audio": "/audio/vocab/natsu.mp3"
             }
           ],
           "answer": "vocab.fukuro",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "Bếp"
+              "ch": "Bếp",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.heya",
-              "ch": "Phòng"
+              "ch": "Phòng",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.okane",
-              "ch": "Tiền"
+              "ch": "Tiền",
+              "audio": "/audio/vocab/okane.mp3"
             }
           ],
           "answer": "vocab.heya",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.mado",
-              "ch": "まど"
+              "ch": "まど",
+              "audio": "/audio/vocab/mado.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "あたたかい"
+              "ch": "あたたかい",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "さむい"
+              "ch": "さむい",
+              "audio": "/audio/vocab/samui.mp3"
             },
             {
               "code": "vocab.kooto",
-              "ch": "コート"
+              "ch": "コート",
+              "audio": "/audio/vocab/kooto.mp3"
             }
           ],
           "answer": "vocab.samui",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.kooto",
-              "ch": "kooto"
+              "ch": "kooto",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "haru"
+              "ch": "haru",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "shatsu"
+              "ch": "shatsu",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "natsu"
+              "ch": "natsu",
+              "audio": "/audio/vocab/natsu.mp3"
             }
           ],
           "answer": "vocab.shatsu",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.sukaato",
-              "ch": "sukaato"
+              "ch": "sukaato",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "daidokoro"
+              "ch": "daidokoro",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "niwa"
+              "ch": "niwa",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             }
           ],
           "answer": "vocab.kaidan",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.aki",
-              "ch": "aki"
+              "ch": "aki",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "niwa"
+              "ch": "niwa",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.otsuri",
-              "ch": "otsuri"
+              "ch": "otsuri",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "ofuro"
+              "ch": "ofuro",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.aki",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.fuyu",
-              "ch": "Mùa đông"
+              "ch": "Mùa đông",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "Bồn tắm; việc tắm"
+              "ch": "Bồn tắm; việc tắm",
+              "audio": "/audio/vocab/ofuro.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "Lạnh (thời tiết)"
+              "ch": "Lạnh (thời tiết)",
+              "audio": "/audio/vocab/samui.mp3"
             }
           ],
           "answer": "vocab.fuyu",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.doa",
-              "ch": "Cửa ra vào"
+              "ch": "Cửa ra vào",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "Găng tay"
+              "ch": "Găng tay",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.sukaato",
-              "ch": "Váy"
+              "ch": "Váy",
+              "audio": "/audio/vocab/sukaato.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "Bồn tắm; việc tắm"
+              "ch": "Bồn tắm; việc tắm",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.doa",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.otsuri",
-              "ch": "Tiền thối"
+              "ch": "Tiền thối",
+              "audio": "/audio/vocab/otsuri.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "Mũ, nón"
+              "ch": "Mũ, nón",
+              "audio": "/audio/vocab/boushi.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "Mùa đông"
+              "ch": "Mùa đông",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.fuku",
-              "ch": "Quần áo"
+              "ch": "Quần áo",
+              "audio": "/audio/vocab/fuku.mp3"
             }
           ],
           "answer": "vocab.otsuri",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.tebukuro",
-              "ch": "てぶくろ"
+              "ch": "てぶくろ",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.boushi",
-              "ch": "ぼうし"
+              "ch": "ぼうし",
+              "audio": "/audio/vocab/boushi.mp3"
             },
             {
               "code": "vocab.suzushii",
-              "ch": "すずしい"
+              "ch": "すずしい",
+              "audio": "/audio/vocab/suzushii.mp3"
             },
             {
               "code": "vocab.aki",
-              "ch": "あき"
+              "ch": "あき",
+              "audio": "/audio/vocab/aki.mp3"
             }
           ],
           "answer": "vocab.boushi",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.atatakai",
-              "ch": "あたたかい"
+              "ch": "あたたかい",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "げんかん"
+              "ch": "げんかん",
+              "audio": "/audio/vocab/genkan.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "シャツ"
+              "ch": "シャツ",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "はる"
+              "ch": "はる",
+              "audio": "/audio/vocab/haru.mp3"
             }
           ],
           "answer": "vocab.atatakai",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.kooto",
-              "ch": "Áo khoác"
+              "ch": "Áo khoác",
+              "audio": "/audio/vocab/kooto.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "Bếp"
+              "ch": "Bếp",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.haru",
-              "ch": "Mùa xuân"
+              "ch": "Mùa xuân",
+              "audio": "/audio/vocab/haru.mp3"
             },
             {
               "code": "vocab.reji",
-              "ch": "Quầy thanh toán"
+              "ch": "Quầy thanh toán",
+              "audio": "/audio/vocab/reji.mp3"
             }
           ],
           "answer": "vocab.kooto",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "fuyu"
+              "ch": "fuyu",
+              "audio": "/audio/vocab/fuyu.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "ikura"
+              "ch": "ikura",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.samui",
-              "ch": "samui"
+              "ch": "samui",
+              "audio": "/audio/vocab/samui.mp3"
             }
           ],
           "answer": "vocab.ikura",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.fuku",
-              "ch": "Quần áo"
+              "ch": "Quần áo",
+              "audio": "/audio/vocab/fuku.mp3"
             },
             {
               "code": "vocab.fukuro",
-              "ch": "Cái túi (đựng đồ)"
+              "ch": "Cái túi (đựng đồ)",
+              "audio": "/audio/vocab/fukuro.mp3"
             },
             {
               "code": "vocab.shatsu",
-              "ch": "Áo sơ mi"
+              "ch": "Áo sơ mi",
+              "audio": "/audio/vocab/shatsu.mp3"
             },
             {
               "code": "vocab.fuyu",
-              "ch": "Mùa đông"
+              "ch": "Mùa đông",
+              "audio": "/audio/vocab/fuyu.mp3"
             }
           ],
           "answer": "vocab.fuku",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.okane",
-              "ch": "Tiền"
+              "ch": "Tiền",
+              "audio": "/audio/vocab/okane.mp3"
             },
             {
               "code": "vocab.kaimono",
-              "ch": "Việc mua sắm"
+              "ch": "Việc mua sắm",
+              "audio": "/audio/vocab/kaimono.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "Găng tay"
+              "ch": "Găng tay",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.en",
-              "ch": "Yên (tiền Nhật)"
+              "ch": "Yên (tiền Nhật)",
+              "audio": "/audio/vocab/en.mp3"
             }
           ],
           "answer": "vocab.en",
@@ -416,19 +480,23 @@
           "options": [
             {
               "code": "vocab.daidokoro",
-              "ch": "だいどころ"
+              "ch": "だいどころ",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.atatakai",
-              "ch": "あたたかい"
+              "ch": "あたたかい",
+              "audio": "/audio/vocab/atatakai.mp3"
             },
             {
               "code": "vocab.aki",
-              "ch": "あき"
+              "ch": "あき",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "おふろ"
+              "ch": "おふろ",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.ofuro",
@@ -441,19 +509,23 @@
           "options": [
             {
               "code": "vocab.suzushii",
-              "ch": "すずしい"
+              "ch": "すずしい",
+              "audio": "/audio/vocab/suzushii.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "にわ"
+              "ch": "にわ",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.kutsushita",
-              "ch": "くつした"
+              "ch": "くつした",
+              "audio": "/audio/vocab/kutsushita.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "てぶくろ"
+              "ch": "てぶくろ",
+              "audio": "/audio/vocab/tebukuro.mp3"
             }
           ],
           "answer": "vocab.niwa",
@@ -466,19 +538,23 @@
           "options": [
             {
               "code": "vocab.doa",
-              "ch": "ドア"
+              "ch": "ドア",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.tebukuro",
-              "ch": "てぶくろ"
+              "ch": "てぶくろ",
+              "audio": "/audio/vocab/tebukuro.mp3"
             },
             {
               "code": "vocab.ikura",
-              "ch": "いくら"
+              "ch": "いくら",
+              "audio": "/audio/vocab/ikura.mp3"
             },
             {
               "code": "vocab.mado",
-              "ch": "まど"
+              "ch": "まど",
+              "audio": "/audio/vocab/mado.mp3"
             }
           ],
           "answer": "vocab.tebukuro",
@@ -491,19 +567,23 @@
           "options": [
             {
               "code": "vocab.zubon",
-              "ch": "Quần dài"
+              "ch": "Quần dài",
+              "audio": "/audio/vocab/zubon.mp3"
             },
             {
               "code": "vocab.aki",
-              "ch": "Mùa thu"
+              "ch": "Mùa thu",
+              "audio": "/audio/vocab/aki.mp3"
             },
             {
               "code": "vocab.suzushii",
-              "ch": "Mát mẻ"
+              "ch": "Mát mẻ",
+              "audio": "/audio/vocab/suzushii.mp3"
             },
             {
               "code": "vocab.natsu",
-              "ch": "Mùa hè"
+              "ch": "Mùa hè",
+              "audio": "/audio/vocab/natsu.mp3"
             }
           ],
           "answer": "vocab.natsu",

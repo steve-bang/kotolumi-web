@@ -16,56 +16,64 @@
           "ch": "にほん",
           "romaji": "nihon",
           "hint": "Nhật Bản",
-          "example": "にほんへ いきます。 (Tôi đi Nhật Bản.)"
+          "example": "にほんへ いきます。 (Tôi đi Nhật Bản.)",
+          "audio": "/audio/vocab/nihon.mp3"
         },
         {
           "code": "vocab.betonamu",
           "ch": "ベトナム",
           "romaji": "betonamu",
           "hint": "Việt Nam",
-          "example": "わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.)"
+          "example": "わたしは ベトナムの ひとです。 (Tôi là người Việt Nam.)",
+          "audio": "/audio/vocab/betonamu.mp3"
         },
         {
           "code": "vocab.amerika",
           "ch": "アメリカ",
           "romaji": "amerika",
           "hint": "Mỹ",
-          "example": "アメリカは おおきい くにです。 (Mỹ là một nước lớn.)"
+          "example": "アメリカは おおきい くにです。 (Mỹ là một nước lớn.)",
+          "audio": "/audio/vocab/amerika.mp3"
         },
         {
           "code": "vocab.chuugoku",
           "ch": "ちゅうごく",
           "romaji": "chuugoku",
           "hint": "Trung Quốc",
-          "example": "ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)"
+          "example": "ちゅうごくの おちゃです。 (Đây là trà Trung Quốc.)",
+          "audio": "/audio/vocab/chuugoku.mp3"
         },
         {
           "code": "vocab.kankoku",
           "ch": "かんこく",
           "romaji": "kankoku",
           "hint": "Hàn Quốc",
-          "example": "かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.)"
+          "example": "かんこくの ともだちが います。 (Tôi có bạn người Hàn Quốc.)",
+          "audio": "/audio/vocab/kankoku.mp3"
         },
         {
           "code": "vocab.furansu",
           "ch": "フランス",
           "romaji": "furansu",
           "hint": "Pháp",
-          "example": "フランスの パンは おいしいです。 (Bánh mì Pháp ngon.)"
+          "example": "フランスの パンは おいしいです。 (Bánh mì Pháp ngon.)",
+          "audio": "/audio/vocab/furansu.mp3"
         },
         {
           "code": "vocab.igirisu",
           "ch": "イギリス",
           "romaji": "igirisu",
           "hint": "Anh",
-          "example": "イギリスへ いきます。 (Tôi đi Anh.)"
+          "example": "イギリスへ いきます。 (Tôi đi Anh.)",
+          "audio": "/audio/vocab/igirisu.mp3"
         },
         {
           "code": "vocab.kuni",
           "ch": "くに",
           "romaji": "kuni",
           "hint": "Đất nước; quê hương",
-          "example": "くにへ かえります。 (Tôi về nước.)"
+          "example": "くにへ かえります。 (Tôi về nước.)",
+          "audio": "/audio/vocab/kuni.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.nihon",
-              "ch": "Nhật Bản"
+              "ch": "Nhật Bản",
+              "audio": "/audio/vocab/nihon.mp3"
             },
             {
               "code": "vocab.kuni",
-              "ch": "Đất nước; quê hương"
+              "ch": "Đất nước; quê hương",
+              "audio": "/audio/vocab/kuni.mp3"
             },
             {
               "code": "vocab.betonamu",
-              "ch": "Việt Nam"
+              "ch": "Việt Nam",
+              "audio": "/audio/vocab/betonamu.mp3"
             },
             {
               "code": "vocab.amerika",
-              "ch": "Mỹ"
+              "ch": "Mỹ",
+              "audio": "/audio/vocab/amerika.mp3"
             }
           ],
           "answer": "vocab.betonamu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.chuugoku",
-              "ch": "Trung Quốc"
+              "ch": "Trung Quốc",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.amerika",
-              "ch": "Mỹ"
+              "ch": "Mỹ",
+              "audio": "/audio/vocab/amerika.mp3"
             },
             {
               "code": "vocab.kankoku",
-              "ch": "Hàn Quốc"
+              "ch": "Hàn Quốc",
+              "audio": "/audio/vocab/kankoku.mp3"
             },
             {
               "code": "vocab.kuni",
-              "ch": "Đất nước; quê hương"
+              "ch": "Đất nước; quê hương",
+              "audio": "/audio/vocab/kuni.mp3"
             }
           ],
           "answer": "vocab.kankoku",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.igirisu",
-              "ch": "イギリス"
+              "ch": "イギリス",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.kuni",
-              "ch": "くに"
+              "ch": "くに",
+              "audio": "/audio/vocab/kuni.mp3"
             },
             {
               "code": "vocab.nihon",
-              "ch": "にほん"
+              "ch": "にほん",
+              "audio": "/audio/vocab/nihon.mp3"
             },
             {
               "code": "vocab.kankoku",
-              "ch": "かんこく"
+              "ch": "かんこく",
+              "audio": "/audio/vocab/kankoku.mp3"
             }
           ],
           "answer": "vocab.igirisu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kankoku",
-              "ch": "kankoku"
+              "ch": "kankoku",
+              "audio": "/audio/vocab/kankoku.mp3"
             },
             {
               "code": "vocab.amerika",
-              "ch": "amerika"
+              "ch": "amerika",
+              "audio": "/audio/vocab/amerika.mp3"
             },
             {
               "code": "vocab.igirisu",
-              "ch": "igirisu"
+              "ch": "igirisu",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.nihon",
-              "ch": "nihon"
+              "ch": "nihon",
+              "audio": "/audio/vocab/nihon.mp3"
             }
           ],
           "answer": "vocab.amerika",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.betonamu",
-              "ch": "Việt Nam"
+              "ch": "Việt Nam",
+              "audio": "/audio/vocab/betonamu.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "Trung Quốc"
+              "ch": "Trung Quốc",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.igirisu",
-              "ch": "Anh"
+              "ch": "Anh",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.kuni",
-              "ch": "Đất nước; quê hương"
+              "ch": "Đất nước; quê hương",
+              "audio": "/audio/vocab/kuni.mp3"
             }
           ],
           "answer": "vocab.kuni",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kuni",
-              "ch": "kuni"
+              "ch": "kuni",
+              "audio": "/audio/vocab/kuni.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "chuugoku"
+              "ch": "chuugoku",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.betonamu",
-              "ch": "betonamu"
+              "ch": "betonamu",
+              "audio": "/audio/vocab/betonamu.mp3"
             },
             {
               "code": "vocab.amerika",
-              "ch": "amerika"
+              "ch": "amerika",
+              "audio": "/audio/vocab/amerika.mp3"
             }
           ],
           "answer": "vocab.betonamu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.igirisu",
-              "ch": "Anh"
+              "ch": "Anh",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "Trung Quốc"
+              "ch": "Trung Quốc",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.furansu",
-              "ch": "Pháp"
+              "ch": "Pháp",
+              "audio": "/audio/vocab/furansu.mp3"
             },
             {
               "code": "vocab.nihon",
-              "ch": "Nhật Bản"
+              "ch": "Nhật Bản",
+              "audio": "/audio/vocab/nihon.mp3"
             }
           ],
           "answer": "vocab.chuugoku",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.amerika",
-              "ch": "amerika"
+              "ch": "amerika",
+              "audio": "/audio/vocab/amerika.mp3"
             },
             {
               "code": "vocab.igirisu",
-              "ch": "igirisu"
+              "ch": "igirisu",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.nihon",
-              "ch": "nihon"
+              "ch": "nihon",
+              "audio": "/audio/vocab/nihon.mp3"
             },
             {
               "code": "vocab.furansu",
-              "ch": "furansu"
+              "ch": "furansu",
+              "audio": "/audio/vocab/furansu.mp3"
             }
           ],
           "answer": "vocab.furansu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.amerika",
-              "ch": "アメリカ"
+              "ch": "アメリカ",
+              "audio": "/audio/vocab/amerika.mp3"
             },
             {
               "code": "vocab.furansu",
-              "ch": "フランス"
+              "ch": "フランス",
+              "audio": "/audio/vocab/furansu.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "ちゅうごく"
+              "ch": "ちゅうごく",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.nihon",
-              "ch": "にほん"
+              "ch": "にほん",
+              "audio": "/audio/vocab/nihon.mp3"
             }
           ],
           "answer": "vocab.nihon",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.nihon",
-              "ch": "にほん"
+              "ch": "にほん",
+              "audio": "/audio/vocab/nihon.mp3"
             },
             {
               "code": "vocab.furansu",
-              "ch": "フランス"
+              "ch": "フランス",
+              "audio": "/audio/vocab/furansu.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "ちゅうごく"
+              "ch": "ちゅうごく",
+              "audio": "/audio/vocab/chuugoku.mp3"
             },
             {
               "code": "vocab.betonamu",
-              "ch": "ベトナム"
+              "ch": "ベトナム",
+              "audio": "/audio/vocab/betonamu.mp3"
             }
           ],
           "answer": "vocab.chuugoku",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.kuni",
-              "ch": "くに"
+              "ch": "くに",
+              "audio": "/audio/vocab/kuni.mp3"
             },
             {
               "code": "vocab.amerika",
-              "ch": "アメリカ"
+              "ch": "アメリカ",
+              "audio": "/audio/vocab/amerika.mp3"
             },
             {
               "code": "vocab.igirisu",
-              "ch": "イギリス"
+              "ch": "イギリス",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.chuugoku",
-              "ch": "ちゅうごく"
+              "ch": "ちゅうごく",
+              "audio": "/audio/vocab/chuugoku.mp3"
             }
           ],
           "answer": "vocab.amerika",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.nihon",
-              "ch": "Nhật Bản"
+              "ch": "Nhật Bản",
+              "audio": "/audio/vocab/nihon.mp3"
             },
             {
               "code": "vocab.igirisu",
-              "ch": "Anh"
+              "ch": "Anh",
+              "audio": "/audio/vocab/igirisu.mp3"
             },
             {
               "code": "vocab.kuni",
-              "ch": "Đất nước; quê hương"
+              "ch": "Đất nước; quê hương",
+              "audio": "/audio/vocab/kuni.mp3"
             },
             {
               "code": "vocab.kankoku",
-              "ch": "Hàn Quốc"
+              "ch": "Hàn Quốc",
+              "audio": "/audio/vocab/kankoku.mp3"
             }
           ],
           "answer": "vocab.nihon",

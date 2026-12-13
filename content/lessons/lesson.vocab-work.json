@@ -16,56 +16,64 @@
           "ch": "しごと",
           "romaji": "shigoto",
           "hint": "Công việc",
-          "example": "しごとは たのしいです。 (Công việc vui.)"
+          "example": "しごとは たのしいです。 (Công việc vui.)",
+          "audio": "/audio/vocab/shigoto.mp3"
         },
         {
           "code": "vocab.yasumi",
           "ch": "やすみ",
           "romaji": "yasumi",
           "hint": "Ngày nghỉ; kỳ nghỉ",
-          "example": "あしたは やすみです。 (Ngày mai là ngày nghỉ.)"
+          "example": "あしたは やすみです。 (Ngày mai là ngày nghỉ.)",
+          "audio": "/audio/vocab/yasumi.mp3"
         },
         {
           "code": "vocab.isha",
           "ch": "いしゃ",
           "romaji": "isha",
           "hint": "Bác sĩ",
-          "example": "ちちは いしゃです。 (Bố tôi là bác sĩ.)"
+          "example": "ちちは いしゃです。 (Bố tôi là bác sĩ.)",
+          "audio": "/audio/vocab/isha.mp3"
         },
         {
           "code": "vocab.kangoshi",
           "ch": "かんごし",
           "romaji": "kangoshi",
           "hint": "Y tá",
-          "example": "あねは かんごしです。 (Chị tôi là y tá.)"
+          "example": "あねは かんごしです。 (Chị tôi là y tá.)",
+          "audio": "/audio/vocab/kangoshi.mp3"
         },
         {
           "code": "vocab.keisatsu",
           "ch": "けいさつ",
           "romaji": "keisatsu",
           "hint": "Cảnh sát; sở cảnh sát",
-          "example": "けいさつは えきの ちかくに あります。 (Sở cảnh sát ở gần nhà ga.)"
+          "example": "けいさつは えきの ちかくに あります。 (Sở cảnh sát ở gần nhà ga.)",
+          "audio": "/audio/vocab/keisatsu.mp3"
         },
         {
           "code": "vocab.kaigi",
           "ch": "かいぎ",
           "romaji": "kaigi",
           "hint": "Cuộc họp",
-          "example": "ごじから かいぎです。 (Từ 5 giờ có cuộc họp.)"
+          "example": "ごじから かいぎです。 (Từ 5 giờ có cuộc họp.)",
+          "audio": "/audio/vocab/kaigi.mp3"
         },
         {
           "code": "vocab.meeru",
           "ch": "メール",
           "romaji": "meeru",
           "hint": "Email, thư điện tử",
-          "example": "メールを かきます。 (Tôi viết email.)"
+          "example": "メールを かきます。 (Tôi viết email.)",
+          "audio": "/audio/vocab/meeru.mp3"
         },
         {
           "code": "vocab.hiruyasumi",
           "ch": "ひるやすみ",
           "romaji": "hiruyasumi",
           "hint": "Giờ nghỉ trưa",
-          "example": "ひるやすみに ごはんを たべます。 (Tôi ăn cơm vào giờ nghỉ trưa.)"
+          "example": "ひるやすみに ごはんを たべます。 (Tôi ăn cơm vào giờ nghỉ trưa.)",
+          "audio": "/audio/vocab/hiruyasumi.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "yasumi"
+              "ch": "yasumi",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "shigoto"
+              "ch": "shigoto",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.hiruyasumi",
-              "ch": "hiruyasumi"
+              "ch": "hiruyasumi",
+              "audio": "/audio/vocab/hiruyasumi.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "isha"
+              "ch": "isha",
+              "audio": "/audio/vocab/isha.mp3"
             }
           ],
           "answer": "vocab.shigoto",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.kaigi",
-              "ch": "kaigi"
+              "ch": "kaigi",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.hiruyasumi",
-              "ch": "hiruyasumi"
+              "ch": "hiruyasumi",
+              "audio": "/audio/vocab/hiruyasumi.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "isha"
+              "ch": "isha",
+              "audio": "/audio/vocab/isha.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "shigoto"
+              "ch": "shigoto",
+              "audio": "/audio/vocab/shigoto.mp3"
             }
           ],
           "answer": "vocab.kaigi",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "Ngày nghỉ; kỳ nghỉ"
+              "ch": "Ngày nghỉ; kỳ nghỉ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "Công việc"
+              "ch": "Công việc",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.kaigi",
-              "ch": "Cuộc họp"
+              "ch": "Cuộc họp",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "Bác sĩ"
+              "ch": "Bác sĩ",
+              "audio": "/audio/vocab/isha.mp3"
             }
           ],
           "answer": "vocab.kaigi",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.isha",
-              "ch": "isha"
+              "ch": "isha",
+              "audio": "/audio/vocab/isha.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "shigoto"
+              "ch": "shigoto",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.kaigi",
-              "ch": "kaigi"
+              "ch": "kaigi",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "kangoshi"
+              "ch": "kangoshi",
+              "audio": "/audio/vocab/kangoshi.mp3"
             }
           ],
           "answer": "vocab.kangoshi",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.isha",
-              "ch": "いしゃ"
+              "ch": "いしゃ",
+              "audio": "/audio/vocab/isha.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "しごと"
+              "ch": "しごと",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.meeru",
-              "ch": "メール"
+              "ch": "メール",
+              "audio": "/audio/vocab/meeru.mp3"
             },
             {
               "code": "vocab.keisatsu",
-              "ch": "けいさつ"
+              "ch": "けいさつ",
+              "audio": "/audio/vocab/keisatsu.mp3"
             }
           ],
           "answer": "vocab.isha",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "Ngày nghỉ; kỳ nghỉ"
+              "ch": "Ngày nghỉ; kỳ nghỉ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "Y tá"
+              "ch": "Y tá",
+              "audio": "/audio/vocab/kangoshi.mp3"
             },
             {
               "code": "vocab.hiruyasumi",
-              "ch": "Giờ nghỉ trưa"
+              "ch": "Giờ nghỉ trưa",
+              "audio": "/audio/vocab/hiruyasumi.mp3"
             },
             {
               "code": "vocab.meeru",
-              "ch": "Email, thư điện tử"
+              "ch": "Email, thư điện tử",
+              "audio": "/audio/vocab/meeru.mp3"
             }
           ],
           "answer": "vocab.hiruyasumi",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.kaigi",
-              "ch": "かいぎ"
+              "ch": "かいぎ",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "いしゃ"
+              "ch": "いしゃ",
+              "audio": "/audio/vocab/isha.mp3"
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "かんごし"
+              "ch": "かんごし",
+              "audio": "/audio/vocab/kangoshi.mp3"
             },
             {
               "code": "vocab.meeru",
-              "ch": "メール"
+              "ch": "メール",
+              "audio": "/audio/vocab/meeru.mp3"
             }
           ],
           "answer": "vocab.meeru",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.meeru",
-              "ch": "meeru"
+              "ch": "meeru",
+              "audio": "/audio/vocab/meeru.mp3"
             },
             {
               "code": "vocab.keisatsu",
-              "ch": "keisatsu"
+              "ch": "keisatsu",
+              "audio": "/audio/vocab/keisatsu.mp3"
             },
             {
               "code": "vocab.hiruyasumi",
-              "ch": "hiruyasumi"
+              "ch": "hiruyasumi",
+              "audio": "/audio/vocab/hiruyasumi.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "isha"
+              "ch": "isha",
+              "audio": "/audio/vocab/isha.mp3"
             }
           ],
           "answer": "vocab.meeru",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kangoshi",
-              "ch": "Y tá"
+              "ch": "Y tá",
+              "audio": "/audio/vocab/kangoshi.mp3"
             },
             {
               "code": "vocab.keisatsu",
-              "ch": "Cảnh sát; sở cảnh sát"
+              "ch": "Cảnh sát; sở cảnh sát",
+              "audio": "/audio/vocab/keisatsu.mp3"
             },
             {
               "code": "vocab.kaigi",
-              "ch": "Cuộc họp"
+              "ch": "Cuộc họp",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.yasumi",
-              "ch": "Ngày nghỉ; kỳ nghỉ"
+              "ch": "Ngày nghỉ; kỳ nghỉ",
+              "audio": "/audio/vocab/yasumi.mp3"
             }
           ],
           "answer": "vocab.yasumi",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.yasumi",
-              "ch": "やすみ"
+              "ch": "やすみ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.meeru",
-              "ch": "メール"
+              "ch": "メール",
+              "audio": "/audio/vocab/meeru.mp3"
             },
             {
               "code": "vocab.keisatsu",
-              "ch": "けいさつ"
+              "ch": "けいさつ",
+              "audio": "/audio/vocab/keisatsu.mp3"
             },
             {
               "code": "vocab.isha",
-              "ch": "いしゃ"
+              "ch": "いしゃ",
+              "audio": "/audio/vocab/isha.mp3"
             }
           ],
           "answer": "vocab.keisatsu",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.isha",
-              "ch": "いしゃ"
+              "ch": "いしゃ",
+              "audio": "/audio/vocab/isha.mp3"
             },
             {
               "code": "vocab.shigoto",
-              "ch": "しごと"
+              "ch": "しごと",
+              "audio": "/audio/vocab/shigoto.mp3"
             },
             {
               "code": "vocab.yasumi",
-              "ch": "やすみ"
+              "ch": "やすみ",
+              "audio": "/audio/vocab/yasumi.mp3"
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "かんごし"
+              "ch": "かんごし",
+              "audio": "/audio/vocab/kangoshi.mp3"
             }
           ],
           "answer": "vocab.shigoto",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.kaigi",
-              "ch": "Cuộc họp"
+              "ch": "Cuộc họp",
+              "audio": "/audio/vocab/kaigi.mp3"
             },
             {
               "code": "vocab.kangoshi",
-              "ch": "Y tá"
+              "ch": "Y tá",
+              "audio": "/audio/vocab/kangoshi.mp3"
             },
             {
               "code": "vocab.hiruyasumi",
-              "ch": "Giờ nghỉ trưa"
+              "ch": "Giờ nghỉ trưa",
+              "audio": "/audio/vocab/hiruyasumi.mp3"
             },
             {
               "code": "vocab.yasumi",
-              "ch": "Ngày nghỉ; kỳ nghỉ"
+              "ch": "Ngày nghỉ; kỳ nghỉ",
+              "audio": "/audio/vocab/yasumi.mp3"
             }
           ],
           "answer": "vocab.kangoshi",

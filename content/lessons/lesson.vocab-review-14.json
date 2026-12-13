@@ -16,19 +16,23 @@
           "options": [
             {
               "code": "vocab.shumi",
-              "ch": "shumi"
+              "ch": "shumi",
+              "audio": "/audio/vocab/shumi.mp3"
             },
             {
               "code": "vocab.terebi",
-              "ch": "terebi"
+              "ch": "terebi",
+              "audio": "/audio/vocab/terebi.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "sanpo"
+              "ch": "sanpo",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "supootsu"
+              "ch": "supootsu",
+              "audio": "/audio/vocab/supootsu.mp3"
             }
           ],
           "answer": "vocab.sanpo",
@@ -41,19 +45,23 @@
           "options": [
             {
               "code": "vocab.dokusho",
-              "ch": "dokusho"
+              "ch": "dokusho",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "gitaa"
+              "ch": "gitaa",
+              "audio": "/audio/vocab/gitaa.mp3"
             },
             {
               "code": "vocab.terebi",
-              "ch": "terebi"
+              "ch": "terebi",
+              "audio": "/audio/vocab/terebi.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "tenisu"
+              "ch": "tenisu",
+              "audio": "/audio/vocab/tenisu.mp3"
             }
           ],
           "answer": "vocab.tenisu",
@@ -66,19 +74,23 @@
           "options": [
             {
               "code": "vocab.undou",
-              "ch": "うんどう"
+              "ch": "うんどう",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "ギター"
+              "ch": "ギター",
+              "audio": "/audio/vocab/gitaa.mp3"
             },
             {
               "code": "vocab.ongaku",
-              "ch": "おんがく"
+              "ch": "おんがく",
+              "audio": "/audio/vocab/ongaku.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "テニス"
+              "ch": "テニス",
+              "audio": "/audio/vocab/tenisu.mp3"
             }
           ],
           "answer": "vocab.gitaa",
@@ -91,19 +103,23 @@
           "options": [
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.undou",
-              "ch": "うんどう"
+              "ch": "うんどう",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "ギター"
+              "ch": "ギター",
+              "audio": "/audio/vocab/gitaa.mp3"
             }
           ],
           "answer": "vocab.supootsu",
@@ -116,19 +132,23 @@
           "options": [
             {
               "code": "vocab.ongaku",
-              "ch": "Âm nhạc"
+              "ch": "Âm nhạc",
+              "audio": "/audio/vocab/ongaku.mp3"
             },
             {
               "code": "vocab.ryokou",
-              "ch": "Du lịch"
+              "ch": "Du lịch",
+              "audio": "/audio/vocab/ryokou.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "Quần vợt (tennis)"
+              "ch": "Quần vợt (tennis)",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.undou",
-              "ch": "Vận động, tập thể dục"
+              "ch": "Vận động, tập thể dục",
+              "audio": "/audio/vocab/undou.mp3"
             }
           ],
           "answer": "vocab.undou",
@@ -141,19 +161,23 @@
           "options": [
             {
               "code": "vocab.yakyuu",
-              "ch": "yakyuu"
+              "ch": "yakyuu",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.shashin",
-              "ch": "shashin"
+              "ch": "shashin",
+              "audio": "/audio/vocab/shashin.mp3"
             },
             {
               "code": "vocab.ryokou",
-              "ch": "ryokou"
+              "ch": "ryokou",
+              "audio": "/audio/vocab/ryokou.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "piano"
+              "ch": "piano",
+              "audio": "/audio/vocab/piano.mp3"
             }
           ],
           "answer": "vocab.shashin",
@@ -166,19 +190,23 @@
           "options": [
             {
               "code": "vocab.ongaku",
-              "ch": "おんがく"
+              "ch": "おんがく",
+              "audio": "/audio/vocab/ongaku.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "ピアノ"
+              "ch": "ピアノ",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             }
           ],
           "answer": "vocab.piano",
@@ -191,19 +219,23 @@
           "options": [
             {
               "code": "vocab.ryouri",
-              "ch": "Món ăn; việc nấu ăn"
+              "ch": "Món ăn; việc nấu ăn",
+              "audio": "/audio/vocab/ryouri.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "Quần vợt (tennis)"
+              "ch": "Quần vợt (tennis)",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.terebi",
-              "ch": "Ti vi"
+              "ch": "Ti vi",
+              "audio": "/audio/vocab/terebi.mp3"
             },
             {
               "code": "vocab.ongaku",
-              "ch": "Âm nhạc"
+              "ch": "Âm nhạc",
+              "audio": "/audio/vocab/ongaku.mp3"
             }
           ],
           "answer": "vocab.ongaku",
@@ -216,19 +248,23 @@
           "options": [
             {
               "code": "vocab.terebi",
-              "ch": "テレビ"
+              "ch": "テレビ",
+              "audio": "/audio/vocab/terebi.mp3"
             },
             {
               "code": "vocab.geemu",
-              "ch": "ゲーム"
+              "ch": "ゲーム",
+              "audio": "/audio/vocab/geemu.mp3"
             },
             {
               "code": "vocab.uta",
-              "ch": "うた"
+              "ch": "うた",
+              "audio": "/audio/vocab/uta.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             }
           ],
           "answer": "vocab.geemu",
@@ -241,19 +277,23 @@
           "options": [
             {
               "code": "vocab.ryouri",
-              "ch": "Món ăn; việc nấu ăn"
+              "ch": "Món ăn; việc nấu ăn",
+              "audio": "/audio/vocab/ryouri.mp3"
             },
             {
               "code": "vocab.shumi",
-              "ch": "Sở thích"
+              "ch": "Sở thích",
+              "audio": "/audio/vocab/shumi.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "Thể thao"
+              "ch": "Thể thao",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "Đọc sách"
+              "ch": "Đọc sách",
+              "audio": "/audio/vocab/dokusho.mp3"
             }
           ],
           "answer": "vocab.ryouri",
@@ -266,19 +306,23 @@
           "options": [
             {
               "code": "vocab.geemu",
-              "ch": "ゲーム"
+              "ch": "ゲーム",
+              "audio": "/audio/vocab/geemu.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "やきゅう"
+              "ch": "やきゅう",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.shumi",
-              "ch": "しゅみ"
+              "ch": "しゅみ",
+              "audio": "/audio/vocab/shumi.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             }
           ],
           "answer": "vocab.yakyuu",
@@ -291,19 +335,23 @@
           "options": [
             {
               "code": "vocab.uta",
-              "ch": "Bài hát"
+              "ch": "Bài hát",
+              "audio": "/audio/vocab/uta.mp3"
             },
             {
               "code": "vocab.geemu",
-              "ch": "Trò chơi, game"
+              "ch": "Trò chơi, game",
+              "audio": "/audio/vocab/geemu.mp3"
             },
             {
               "code": "vocab.shumi",
-              "ch": "Sở thích"
+              "ch": "Sở thích",
+              "audio": "/audio/vocab/shumi.mp3"
             },
             {
               "code": "vocab.terebi",
-              "ch": "Ti vi"
+              "ch": "Ti vi",
+              "audio": "/audio/vocab/terebi.mp3"
             }
           ],
           "answer": "vocab.uta",
@@ -316,19 +364,23 @@
           "options": [
             {
               "code": "vocab.ongaku",
-              "ch": "おんがく"
+              "ch": "おんがく",
+              "audio": "/audio/vocab/ongaku.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "どくしょ"
+              "ch": "どくしょ",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.terebi",
-              "ch": "テレビ"
+              "ch": "テレビ",
+              "audio": "/audio/vocab/terebi.mp3"
             }
           ],
           "answer": "vocab.terebi",
@@ -341,19 +393,23 @@
           "options": [
             {
               "code": "vocab.ongaku",
-              "ch": "Âm nhạc"
+              "ch": "Âm nhạc",
+              "audio": "/audio/vocab/ongaku.mp3"
             },
             {
               "code": "vocab.ryouri",
-              "ch": "Món ăn; việc nấu ăn"
+              "ch": "Món ăn; việc nấu ăn",
+              "audio": "/audio/vocab/ryouri.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "Đọc sách"
+              "ch": "Đọc sách",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.shashin",
-              "ch": "Ảnh, bức ảnh"
+              "ch": "Ảnh, bức ảnh",
+              "audio": "/audio/vocab/shashin.mp3"
             }
           ],
           "answer": "vocab.dokusho",
@@ -366,19 +422,23 @@
           "options": [
             {
               "code": "vocab.uta",
-              "ch": "うた"
+              "ch": "うた",
+              "audio": "/audio/vocab/uta.mp3"
             },
             {
               "code": "vocab.ryokou",
-              "ch": "りょこう"
+              "ch": "りょこう",
+              "audio": "/audio/vocab/ryokou.mp3"
             },
             {
               "code": "vocab.ryouri",
-              "ch": "りょうり"
+              "ch": "りょうり",
+              "audio": "/audio/vocab/ryouri.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             }
           ],
           "answer": "vocab.ryokou",
@@ -391,19 +451,23 @@
           "options": [
             {
               "code": "vocab.ryouri",
-              "ch": "Món ăn; việc nấu ăn"
+              "ch": "Món ăn; việc nấu ăn",
+              "audio": "/audio/vocab/ryouri.mp3"
             },
             {
               "code": "vocab.geemu",
-              "ch": "Trò chơi, game"
+              "ch": "Trò chơi, game",
+              "audio": "/audio/vocab/geemu.mp3"
             },
             {
               "code": "vocab.shumi",
-              "ch": "Sở thích"
+              "ch": "Sở thích",
+              "audio": "/audio/vocab/shumi.mp3"
             },
             {
               "code": "vocab.shashin",
-              "ch": "Ảnh, bức ảnh"
+              "ch": "Ảnh, bức ảnh",
+              "audio": "/audio/vocab/shashin.mp3"
             }
           ],
           "answer": "vocab.shumi",

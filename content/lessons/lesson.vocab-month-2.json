@@ -16,42 +16,48 @@
           "ch": "しちがつ",
           "romaji": "shichigatsu",
           "hint": "Tháng 7",
-          "example": "しちがつは あついです。 (Tháng 7 nóng.)"
+          "example": "しちがつは あついです。 (Tháng 7 nóng.)",
+          "audio": "/audio/vocab/shichigatsu.mp3"
         },
         {
           "code": "vocab.hachigatsu",
           "ch": "はちがつ",
           "romaji": "hachigatsu",
           "hint": "Tháng 8",
-          "example": "はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.)"
+          "example": "はちがつは なつやすみです。 (Tháng 8 là kỳ nghỉ hè.)",
+          "audio": "/audio/vocab/hachigatsu.mp3"
         },
         {
           "code": "vocab.kugatsu",
           "ch": "くがつ",
           "romaji": "kugatsu",
           "hint": "Tháng 9",
-          "example": "くがつは あきです。 (Tháng 9 là mùa thu.)"
+          "example": "くがつは あきです。 (Tháng 9 là mùa thu.)",
+          "audio": "/audio/vocab/kugatsu.mp3"
         },
         {
           "code": "vocab.juugatsu",
           "ch": "じゅうがつ",
           "romaji": "juugatsu",
           "hint": "Tháng 10",
-          "example": "じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)"
+          "example": "じゅうがつに しけんが あります。 (Tháng 10 có kỳ thi.)",
+          "audio": "/audio/vocab/juugatsu.mp3"
         },
         {
           "code": "vocab.juuichigatsu",
           "ch": "じゅういちがつ",
           "romaji": "juuichigatsu",
           "hint": "Tháng 11",
-          "example": "じゅういちがつは すずしいです。 (Tháng 11 mát mẻ.)"
+          "example": "じゅういちがつは すずしいです。 (Tháng 11 mát mẻ.)",
+          "audio": "/audio/vocab/juuichigatsu.mp3"
         },
         {
           "code": "vocab.juunigatsu",
           "ch": "じゅうにがつ",
           "romaji": "juunigatsu",
           "hint": "Tháng 12",
-          "example": "じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.)"
+          "example": "じゅうにがつは ふゆです。 (Tháng 12 là mùa đông.)",
+          "audio": "/audio/vocab/juunigatsu.mp3"
         }
       ]
     },
@@ -66,19 +72,23 @@
           "options": [
             {
               "code": "vocab.hachigatsu",
-              "ch": "Tháng 8"
+              "ch": "Tháng 8",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "Tháng 7"
+              "ch": "Tháng 7",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "Tháng 11"
+              "ch": "Tháng 11",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             }
           ],
           "answer": "vocab.hachigatsu",
@@ -91,19 +101,23 @@
           "options": [
             {
               "code": "vocab.shichigatsu",
-              "ch": "Tháng 7"
+              "ch": "Tháng 7",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "Tháng 9"
+              "ch": "Tháng 9",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "Tháng 10"
+              "ch": "Tháng 10",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             }
           ],
           "answer": "vocab.shichigatsu",
@@ -116,19 +130,23 @@
           "options": [
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.hachigatsu",
-              "ch": "はちがつ"
+              "ch": "はちがつ",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "じゅういちがつ"
+              "ch": "じゅういちがつ",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "じゅうがつ"
+              "ch": "じゅうがつ",
+              "audio": "/audio/vocab/juugatsu.mp3"
             }
           ],
           "answer": "vocab.juugatsu",
@@ -141,19 +159,23 @@
           "options": [
             {
               "code": "vocab.kugatsu",
-              "ch": "Tháng 9"
+              "ch": "Tháng 9",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "Tháng 10"
+              "ch": "Tháng 10",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.hachigatsu",
-              "ch": "Tháng 8"
+              "ch": "Tháng 8",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             }
           ],
           "answer": "vocab.juugatsu",
@@ -166,19 +188,23 @@
           "options": [
             {
               "code": "vocab.hachigatsu",
-              "ch": "hachigatsu"
+              "ch": "hachigatsu",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "juunigatsu"
+              "ch": "juunigatsu",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "shichigatsu"
+              "ch": "shichigatsu",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             }
           ],
           "answer": "vocab.juunigatsu",
@@ -191,19 +217,23 @@
           "options": [
             {
               "code": "vocab.hachigatsu",
-              "ch": "はちがつ"
+              "ch": "はちがつ",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "じゅうがつ"
+              "ch": "じゅうがつ",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "くがつ"
+              "ch": "くがつ",
+              "audio": "/audio/vocab/kugatsu.mp3"
             }
           ],
           "answer": "vocab.kugatsu",
@@ -216,19 +246,23 @@
           "options": [
             {
               "code": "vocab.kugatsu",
-              "ch": "kugatsu"
+              "ch": "kugatsu",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "juunigatsu"
+              "ch": "juunigatsu",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "juuichigatsu"
+              "ch": "juuichigatsu",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             }
           ],
           "answer": "vocab.kugatsu",
@@ -241,19 +275,23 @@
           "options": [
             {
               "code": "vocab.kugatsu",
-              "ch": "くがつ"
+              "ch": "くがつ",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "しちがつ"
+              "ch": "しちがつ",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "じゅうがつ"
+              "ch": "じゅうがつ",
+              "audio": "/audio/vocab/juugatsu.mp3"
             }
           ],
           "answer": "vocab.shichigatsu",
@@ -266,19 +304,23 @@
           "options": [
             {
               "code": "vocab.juugatsu",
-              "ch": "じゅうがつ"
+              "ch": "じゅうがつ",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "じゅういちがつ"
+              "ch": "じゅういちがつ",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.kugatsu",
-              "ch": "くがつ"
+              "ch": "くがつ",
+              "audio": "/audio/vocab/kugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "じゅうにがつ"
+              "ch": "じゅうにがつ",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             }
           ],
           "answer": "vocab.juunigatsu",
@@ -291,19 +333,23 @@
           "options": [
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "shichigatsu"
+              "ch": "shichigatsu",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "juuichigatsu"
+              "ch": "juuichigatsu",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "juunigatsu"
+              "ch": "juunigatsu",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             }
           ],
           "answer": "vocab.juuichigatsu",
@@ -316,19 +362,23 @@
           "options": [
             {
               "code": "vocab.shichigatsu",
-              "ch": "shichigatsu"
+              "ch": "shichigatsu",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.juugatsu",
-              "ch": "juugatsu"
+              "ch": "juugatsu",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "juuichigatsu"
+              "ch": "juuichigatsu",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             },
             {
               "code": "vocab.hachigatsu",
-              "ch": "hachigatsu"
+              "ch": "hachigatsu",
+              "audio": "/audio/vocab/hachigatsu.mp3"
             }
           ],
           "answer": "vocab.hachigatsu",
@@ -341,19 +391,23 @@
           "options": [
             {
               "code": "vocab.juugatsu",
-              "ch": "Tháng 10"
+              "ch": "Tháng 10",
+              "audio": "/audio/vocab/juugatsu.mp3"
             },
             {
               "code": "vocab.juunigatsu",
-              "ch": "Tháng 12"
+              "ch": "Tháng 12",
+              "audio": "/audio/vocab/juunigatsu.mp3"
             },
             {
               "code": "vocab.shichigatsu",
-              "ch": "Tháng 7"
+              "ch": "Tháng 7",
+              "audio": "/audio/vocab/shichigatsu.mp3"
             },
             {
               "code": "vocab.juuichigatsu",
-              "ch": "Tháng 11"
+              "ch": "Tháng 11",
+              "audio": "/audio/vocab/juuichigatsu.mp3"
             }
           ],
           "answer": "vocab.juuichigatsu",

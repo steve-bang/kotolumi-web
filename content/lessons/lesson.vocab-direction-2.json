@@ -16,56 +16,64 @@
           "ch": "となり",
           "romaji": "tonari",
           "hint": "Bên cạnh (sát nhau)",
-          "example": "ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)"
+          "example": "ぎんこうの となりに コンビニが あります。 (Cạnh ngân hàng có cửa hàng tiện lợi.)",
+          "audio": "/audio/vocab/tonari.mp3"
         },
         {
           "code": "vocab.yoko",
           "ch": "よこ",
           "romaji": "yoko",
           "hint": "Bên cạnh; chiều ngang",
-          "example": "つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)"
+          "example": "つくえの よこに いすが あります。 (Cạnh bàn có cái ghế.)",
+          "audio": "/audio/vocab/yoko.mp3"
         },
         {
           "code": "vocab.aida",
           "ch": "あいだ",
           "romaji": "aida",
           "hint": "Giữa",
-          "example": "ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)"
+          "example": "ぎんこうと えきの あいだに あります。 (Nó ở giữa ngân hàng và nhà ga.)",
+          "audio": "/audio/vocab/aida.mp3"
         },
         {
           "code": "vocab.chikaku",
           "ch": "ちかく",
           "romaji": "chikaku",
           "hint": "Gần đây",
-          "example": "ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)"
+          "example": "ちかくに コンビニが あります。 (Gần đây có cửa hàng tiện lợi.)",
+          "audio": "/audio/vocab/chikaku.mp3"
         },
         {
           "code": "vocab.tooi",
           "ch": "とおい",
           "romaji": "tooi",
           "hint": "Xa",
-          "example": "えきは とおいです。 (Nhà ga xa.)"
+          "example": "えきは とおいです。 (Nhà ga xa.)",
+          "audio": "/audio/vocab/tooi.mp3"
         },
         {
           "code": "vocab.chikai",
           "ch": "ちかい",
           "romaji": "chikai",
           "hint": "Gần",
-          "example": "がっこうは ちかいです。 (Trường học gần.)"
+          "example": "がっこうは ちかいです。 (Trường học gần.)",
+          "audio": "/audio/vocab/chikai.mp3"
         },
         {
           "code": "vocab.massugu",
           "ch": "まっすぐ",
           "romaji": "massugu",
           "hint": "Thẳng",
-          "example": "まっすぐ いきます。 (Tôi đi thẳng.)"
+          "example": "まっすぐ いきます。 (Tôi đi thẳng.)",
+          "audio": "/audio/vocab/massugu.mp3"
         },
         {
           "code": "vocab.kado",
           "ch": "かど",
           "romaji": "kado",
           "hint": "Góc (đường)",
-          "example": "かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.)"
+          "example": "かどに こうばんが あります。 (Ở góc đường có đồn cảnh sát.)",
+          "audio": "/audio/vocab/kado.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "とおい"
+              "ch": "とおい",
+              "audio": "/audio/vocab/tooi.mp3"
             },
             {
               "code": "vocab.massugu",
-              "ch": "まっすぐ"
+              "ch": "まっすぐ",
+              "audio": "/audio/vocab/massugu.mp3"
             }
           ],
           "answer": "vocab.chikaku",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.kado",
-              "ch": "kado"
+              "ch": "kado",
+              "audio": "/audio/vocab/kado.mp3"
             },
             {
               "code": "vocab.yoko",
-              "ch": "yoko"
+              "ch": "yoko",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "tooi"
+              "ch": "tooi",
+              "audio": "/audio/vocab/tooi.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "tonari"
+              "ch": "tonari",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.yoko",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "Bên cạnh; chiều ngang"
+              "ch": "Bên cạnh; chiều ngang",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.massugu",
-              "ch": "Thẳng"
+              "ch": "Thẳng",
+              "audio": "/audio/vocab/massugu.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "Xa"
+              "ch": "Xa",
+              "audio": "/audio/vocab/tooi.mp3"
             }
           ],
           "answer": "vocab.yoko",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.chikai",
-              "ch": "Gần"
+              "ch": "Gần",
+              "audio": "/audio/vocab/chikai.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "Xa"
+              "ch": "Xa",
+              "audio": "/audio/vocab/tooi.mp3"
             },
             {
               "code": "vocab.kado",
-              "ch": "Góc (đường)"
+              "ch": "Góc (đường)",
+              "audio": "/audio/vocab/kado.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.tonari",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kado",
-              "ch": "kado"
+              "ch": "kado",
+              "audio": "/audio/vocab/kado.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "tooi"
+              "ch": "tooi",
+              "audio": "/audio/vocab/tooi.mp3"
             },
             {
               "code": "vocab.chikai",
-              "ch": "chikai"
+              "ch": "chikai",
+              "audio": "/audio/vocab/chikai.mp3"
             }
           ],
           "answer": "vocab.chikai",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.chikai",
-              "ch": "chikai"
+              "ch": "chikai",
+              "audio": "/audio/vocab/chikai.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "aida"
+              "ch": "aida",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "chikaku"
+              "ch": "chikaku",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "tooi"
+              "ch": "tooi",
+              "audio": "/audio/vocab/tooi.mp3"
             }
           ],
           "answer": "vocab.aida",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "よこ"
+              "ch": "よこ",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.massugu",
-              "ch": "まっすぐ"
+              "ch": "まっすぐ",
+              "audio": "/audio/vocab/massugu.mp3"
             },
             {
               "code": "vocab.chikai",
-              "ch": "ちかい"
+              "ch": "ちかい",
+              "audio": "/audio/vocab/chikai.mp3"
             }
           ],
           "answer": "vocab.tonari",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.aida",
-              "ch": "あいだ"
+              "ch": "あいだ",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             },
             {
               "code": "vocab.chikai",
-              "ch": "ちかい"
+              "ch": "ちかい",
+              "audio": "/audio/vocab/chikai.mp3"
             },
             {
               "code": "vocab.massugu",
-              "ch": "まっすぐ"
+              "ch": "まっすぐ",
+              "audio": "/audio/vocab/massugu.mp3"
             }
           ],
           "answer": "vocab.aida",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.kado",
-              "ch": "Góc (đường)"
+              "ch": "Góc (đường)",
+              "audio": "/audio/vocab/kado.mp3"
             },
             {
               "code": "vocab.tooi",
-              "ch": "Xa"
+              "ch": "Xa",
+              "audio": "/audio/vocab/tooi.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             }
           ],
           "answer": "vocab.tooi",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.tonari",
-              "ch": "Bên cạnh (sát nhau)"
+              "ch": "Bên cạnh (sát nhau)",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.massugu",
-              "ch": "Thẳng"
+              "ch": "Thẳng",
+              "audio": "/audio/vocab/massugu.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "Gần đây"
+              "ch": "Gần đây",
+              "audio": "/audio/vocab/chikaku.mp3"
             }
           ],
           "answer": "vocab.chikaku",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.yoko",
-              "ch": "Bên cạnh; chiều ngang"
+              "ch": "Bên cạnh; chiều ngang",
+              "audio": "/audio/vocab/yoko.mp3"
             },
             {
               "code": "vocab.chikai",
-              "ch": "Gần"
+              "ch": "Gần",
+              "audio": "/audio/vocab/chikai.mp3"
             },
             {
               "code": "vocab.aida",
-              "ch": "Giữa"
+              "ch": "Giữa",
+              "audio": "/audio/vocab/aida.mp3"
             },
             {
               "code": "vocab.kado",
-              "ch": "Góc (đường)"
+              "ch": "Góc (đường)",
+              "audio": "/audio/vocab/kado.mp3"
             }
           ],
           "answer": "vocab.kado",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.massugu",
-              "ch": "まっすぐ"
+              "ch": "まっすぐ",
+              "audio": "/audio/vocab/massugu.mp3"
             },
             {
               "code": "vocab.chikai",
-              "ch": "ちかい"
+              "ch": "ちかい",
+              "audio": "/audio/vocab/chikai.mp3"
             },
             {
               "code": "vocab.tonari",
-              "ch": "となり"
+              "ch": "となり",
+              "audio": "/audio/vocab/tonari.mp3"
             },
             {
               "code": "vocab.chikaku",
-              "ch": "ちかく"
+              "ch": "ちかく",
+              "audio": "/audio/vocab/chikaku.mp3"
             }
           ],
           "answer": "vocab.massugu",

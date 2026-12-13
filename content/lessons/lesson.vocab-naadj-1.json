@@ -16,56 +16,64 @@
           "ch": "きれい",
           "romaji": "kirei",
           "hint": "Đẹp; sạch",
-          "example": "きれいな はなです。 (Một bông hoa đẹp.)"
+          "example": "きれいな はなです。 (Một bông hoa đẹp.)",
+          "audio": "/audio/vocab/kirei.mp3"
         },
         {
           "code": "vocab.shizuka",
           "ch": "しずか",
           "romaji": "shizuka",
           "hint": "Yên tĩnh",
-          "example": "ここは しずかです。 (Ở đây yên tĩnh.)"
+          "example": "ここは しずかです。 (Ở đây yên tĩnh.)",
+          "audio": "/audio/vocab/shizuka.mp3"
         },
         {
           "code": "vocab.nigiyaka",
           "ch": "にぎやか",
           "romaji": "nigiyaka",
           "hint": "Nhộn nhịp",
-          "example": "えきの まえは にぎやかです。 (Trước nhà ga nhộn nhịp.)"
+          "example": "えきの まえは にぎやかです。 (Trước nhà ga nhộn nhịp.)",
+          "audio": "/audio/vocab/nigiyaka.mp3"
         },
         {
           "code": "vocab.yuumei",
           "ch": "ゆうめい",
           "romaji": "yuumei",
           "hint": "Nổi tiếng",
-          "example": "ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)"
+          "example": "ゆうめいな みせです。 (Một cửa hàng nổi tiếng.)",
+          "audio": "/audio/vocab/yuumei.mp3"
         },
         {
           "code": "vocab.genki",
           "ch": "げんき",
           "romaji": "genki",
           "hint": "Khỏe, khỏe mạnh",
-          "example": "ちちは げんきです。 (Bố tôi khỏe.)"
+          "example": "ちちは げんきです。 (Bố tôi khỏe.)",
+          "audio": "/audio/vocab/genki.mp3"
         },
         {
           "code": "vocab.hima",
           "ch": "ひま",
           "romaji": "hima",
           "hint": "Rảnh, rỗi",
-          "example": "きょうは ひまです。 (Hôm nay tôi rảnh.)"
+          "example": "きょうは ひまです。 (Hôm nay tôi rảnh.)",
+          "audio": "/audio/vocab/hima.mp3"
         },
         {
           "code": "vocab.benri",
           "ch": "べんり",
           "romaji": "benri",
           "hint": "Tiện lợi",
-          "example": "コンビニは べんりです。 (Cửa hàng tiện lợi rất tiện.)"
+          "example": "コンビニは べんりです。 (Cửa hàng tiện lợi rất tiện.)",
+          "audio": "/audio/vocab/benri.mp3"
         },
         {
           "code": "vocab.shinsetsu",
           "ch": "しんせつ",
           "romaji": "shinsetsu",
           "hint": "Tốt bụng, thân thiện",
-          "example": "せんせいは しんせつです。 (Cô giáo tốt bụng.)"
+          "example": "せんせいは しんせつです。 (Cô giáo tốt bụng.)",
+          "audio": "/audio/vocab/shinsetsu.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.kirei",
-              "ch": "きれい"
+              "ch": "きれい",
+              "audio": "/audio/vocab/kirei.mp3"
             },
             {
               "code": "vocab.yuumei",
-              "ch": "ゆうめい"
+              "ch": "ゆうめい",
+              "audio": "/audio/vocab/yuumei.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "べんり"
+              "ch": "べんり",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.nigiyaka",
-              "ch": "にぎやか"
+              "ch": "にぎやか",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             }
           ],
           "answer": "vocab.benri",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.yuumei",
-              "ch": "ゆうめい"
+              "ch": "ゆうめい",
+              "audio": "/audio/vocab/yuumei.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "べんり"
+              "ch": "べんり",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.nigiyaka",
-              "ch": "にぎやか"
+              "ch": "にぎやか",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.kirei",
-              "ch": "きれい"
+              "ch": "きれい",
+              "audio": "/audio/vocab/kirei.mp3"
             }
           ],
           "answer": "vocab.kirei",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.genki",
-              "ch": "げんき"
+              "ch": "げんき",
+              "audio": "/audio/vocab/genki.mp3"
             },
             {
               "code": "vocab.kirei",
-              "ch": "きれい"
+              "ch": "きれい",
+              "audio": "/audio/vocab/kirei.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "しずか"
+              "ch": "しずか",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.yuumei",
-              "ch": "ゆうめい"
+              "ch": "ゆうめい",
+              "audio": "/audio/vocab/yuumei.mp3"
             }
           ],
           "answer": "vocab.yuumei",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.shinsetsu",
-              "ch": "shinsetsu"
+              "ch": "shinsetsu",
+              "audio": "/audio/vocab/shinsetsu.mp3"
             },
             {
               "code": "vocab.nigiyaka",
-              "ch": "nigiyaka"
+              "ch": "nigiyaka",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "benri"
+              "ch": "benri",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "shizuka"
+              "ch": "shizuka",
+              "audio": "/audio/vocab/shizuka.mp3"
             }
           ],
           "answer": "vocab.nigiyaka",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.nigiyaka",
-              "ch": "Nhộn nhịp"
+              "ch": "Nhộn nhịp",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.genki",
-              "ch": "Khỏe, khỏe mạnh"
+              "ch": "Khỏe, khỏe mạnh",
+              "audio": "/audio/vocab/genki.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "Tiện lợi"
+              "ch": "Tiện lợi",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "Yên tĩnh"
+              "ch": "Yên tĩnh",
+              "audio": "/audio/vocab/shizuka.mp3"
             }
           ],
           "answer": "vocab.shizuka",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.shizuka",
-              "ch": "shizuka"
+              "ch": "shizuka",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.hima",
-              "ch": "hima"
+              "ch": "hima",
+              "audio": "/audio/vocab/hima.mp3"
             },
             {
               "code": "vocab.shinsetsu",
-              "ch": "shinsetsu"
+              "ch": "shinsetsu",
+              "audio": "/audio/vocab/shinsetsu.mp3"
             },
             {
               "code": "vocab.genki",
-              "ch": "genki"
+              "ch": "genki",
+              "audio": "/audio/vocab/genki.mp3"
             }
           ],
           "answer": "vocab.shizuka",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.nigiyaka",
-              "ch": "Nhộn nhịp"
+              "ch": "Nhộn nhịp",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "Yên tĩnh"
+              "ch": "Yên tĩnh",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.hima",
-              "ch": "Rảnh, rỗi"
+              "ch": "Rảnh, rỗi",
+              "audio": "/audio/vocab/hima.mp3"
             },
             {
               "code": "vocab.genki",
-              "ch": "Khỏe, khỏe mạnh"
+              "ch": "Khỏe, khỏe mạnh",
+              "audio": "/audio/vocab/genki.mp3"
             }
           ],
           "answer": "vocab.genki",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.yuumei",
-              "ch": "Nổi tiếng"
+              "ch": "Nổi tiếng",
+              "audio": "/audio/vocab/yuumei.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "Yên tĩnh"
+              "ch": "Yên tĩnh",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.kirei",
-              "ch": "Đẹp; sạch"
+              "ch": "Đẹp; sạch",
+              "audio": "/audio/vocab/kirei.mp3"
             },
             {
               "code": "vocab.shinsetsu",
-              "ch": "Tốt bụng, thân thiện"
+              "ch": "Tốt bụng, thân thiện",
+              "audio": "/audio/vocab/shinsetsu.mp3"
             }
           ],
           "answer": "vocab.shinsetsu",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.nigiyaka",
-              "ch": "にぎやか"
+              "ch": "にぎやか",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.hima",
-              "ch": "ひま"
+              "ch": "ひま",
+              "audio": "/audio/vocab/hima.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "しずか"
+              "ch": "しずか",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.yuumei",
-              "ch": "ゆうめい"
+              "ch": "ゆうめい",
+              "audio": "/audio/vocab/yuumei.mp3"
             }
           ],
           "answer": "vocab.nigiyaka",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.hima",
-              "ch": "hima"
+              "ch": "hima",
+              "audio": "/audio/vocab/hima.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "benri"
+              "ch": "benri",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.genki",
-              "ch": "genki"
+              "ch": "genki",
+              "audio": "/audio/vocab/genki.mp3"
             },
             {
               "code": "vocab.yuumei",
-              "ch": "yuumei"
+              "ch": "yuumei",
+              "audio": "/audio/vocab/yuumei.mp3"
             }
           ],
           "answer": "vocab.hima",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.hima",
-              "ch": "Rảnh, rỗi"
+              "ch": "Rảnh, rỗi",
+              "audio": "/audio/vocab/hima.mp3"
             },
             {
               "code": "vocab.genki",
-              "ch": "Khỏe, khỏe mạnh"
+              "ch": "Khỏe, khỏe mạnh",
+              "audio": "/audio/vocab/genki.mp3"
             },
             {
               "code": "vocab.benri",
-              "ch": "Tiện lợi"
+              "ch": "Tiện lợi",
+              "audio": "/audio/vocab/benri.mp3"
             },
             {
               "code": "vocab.kirei",
-              "ch": "Đẹp; sạch"
+              "ch": "Đẹp; sạch",
+              "audio": "/audio/vocab/kirei.mp3"
             }
           ],
           "answer": "vocab.kirei",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.nigiyaka",
-              "ch": "Nhộn nhịp"
+              "ch": "Nhộn nhịp",
+              "audio": "/audio/vocab/nigiyaka.mp3"
             },
             {
               "code": "vocab.shizuka",
-              "ch": "Yên tĩnh"
+              "ch": "Yên tĩnh",
+              "audio": "/audio/vocab/shizuka.mp3"
             },
             {
               "code": "vocab.yuumei",
-              "ch": "Nổi tiếng"
+              "ch": "Nổi tiếng",
+              "audio": "/audio/vocab/yuumei.mp3"
             },
             {
               "code": "vocab.hima",
-              "ch": "Rảnh, rỗi"
+              "ch": "Rảnh, rỗi",
+              "audio": "/audio/vocab/hima.mp3"
             }
           ],
           "answer": "vocab.yuumei",

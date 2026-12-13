@@ -16,56 +16,64 @@
           "ch": "へや",
           "romaji": "heya",
           "hint": "Phòng",
-          "example": "わたしの へやです。 (Đây là phòng của tôi.)"
+          "example": "わたしの へやです。 (Đây là phòng của tôi.)",
+          "audio": "/audio/vocab/heya.mp3"
         },
         {
           "code": "vocab.mado",
           "ch": "まど",
           "romaji": "mado",
           "hint": "Cửa sổ",
-          "example": "まどを あけます。 (Tôi mở cửa sổ.)"
+          "example": "まどを あけます。 (Tôi mở cửa sổ.)",
+          "audio": "/audio/vocab/mado.mp3"
         },
         {
           "code": "vocab.doa",
           "ch": "ドア",
           "romaji": "doa",
           "hint": "Cửa ra vào",
-          "example": "ドアを しめます。 (Tôi đóng cửa.)"
+          "example": "ドアを しめます。 (Tôi đóng cửa.)",
+          "audio": "/audio/vocab/doa.mp3"
         },
         {
           "code": "vocab.niwa",
           "ch": "にわ",
           "romaji": "niwa",
           "hint": "Vườn, sân vườn",
-          "example": "にわに はなが あります。 (Trong vườn có hoa.)"
+          "example": "にわに はなが あります。 (Trong vườn có hoa.)",
+          "audio": "/audio/vocab/niwa.mp3"
         },
         {
           "code": "vocab.daidokoro",
           "ch": "だいどころ",
           "romaji": "daidokoro",
           "hint": "Bếp",
-          "example": "だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.)"
+          "example": "だいどころで りょうりを します。 (Tôi nấu ăn trong bếp.)",
+          "audio": "/audio/vocab/daidokoro.mp3"
         },
         {
           "code": "vocab.ofuro",
           "ch": "おふろ",
           "romaji": "ofuro",
           "hint": "Bồn tắm; việc tắm",
-          "example": "おふろに はいります。 (Tôi vào tắm.)"
+          "example": "おふろに はいります。 (Tôi vào tắm.)",
+          "audio": "/audio/vocab/ofuro.mp3"
         },
         {
           "code": "vocab.genkan",
           "ch": "げんかん",
           "romaji": "genkan",
           "hint": "Lối vào nhà",
-          "example": "げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.)"
+          "example": "げんかんで くつを ぬぎます。 (Tôi cởi giày ở lối vào.)",
+          "audio": "/audio/vocab/genkan.mp3"
         },
         {
           "code": "vocab.kaidan",
           "ch": "かいだん",
           "romaji": "kaidan",
           "hint": "Cầu thang",
-          "example": "かいだんは せまいです。 (Cầu thang hẹp.)"
+          "example": "かいだんは せまいです。 (Cầu thang hẹp.)",
+          "audio": "/audio/vocab/kaidan.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.heya",
-              "ch": "へや"
+              "ch": "へや",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "にわ"
+              "ch": "にわ",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "かいだん"
+              "ch": "かいだん",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "げんかん"
+              "ch": "げんかん",
+              "audio": "/audio/vocab/genkan.mp3"
             }
           ],
           "answer": "vocab.heya",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.heya",
-              "ch": "Phòng"
+              "ch": "Phòng",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "Cầu thang"
+              "ch": "Cầu thang",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "Vườn, sân vườn"
+              "ch": "Vườn, sân vườn",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "Lối vào nhà"
+              "ch": "Lối vào nhà",
+              "audio": "/audio/vocab/genkan.mp3"
             }
           ],
           "answer": "vocab.kaidan",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.heya",
-              "ch": "へや"
+              "ch": "へや",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "にわ"
+              "ch": "にわ",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "げんかん"
+              "ch": "げんかん",
+              "audio": "/audio/vocab/genkan.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "だいどころ"
+              "ch": "だいどころ",
+              "audio": "/audio/vocab/daidokoro.mp3"
             }
           ],
           "answer": "vocab.genkan",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.heya",
-              "ch": "heya"
+              "ch": "heya",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "ofuro"
+              "ch": "ofuro",
+              "audio": "/audio/vocab/ofuro.mp3"
             },
             {
               "code": "vocab.mado",
-              "ch": "mado"
+              "ch": "mado",
+              "audio": "/audio/vocab/mado.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             }
           ],
           "answer": "vocab.ofuro",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.doa",
-              "ch": "doa"
+              "ch": "doa",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "daidokoro"
+              "ch": "daidokoro",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.heya",
-              "ch": "heya"
+              "ch": "heya",
+              "audio": "/audio/vocab/heya.mp3"
             }
           ],
           "answer": "vocab.heya",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.mado",
-              "ch": "Cửa sổ"
+              "ch": "Cửa sổ",
+              "audio": "/audio/vocab/mado.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "Bếp"
+              "ch": "Bếp",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "Cầu thang"
+              "ch": "Cầu thang",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "Bồn tắm; việc tắm"
+              "ch": "Bồn tắm; việc tắm",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.mado",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.ofuro",
-              "ch": "ofuro"
+              "ch": "ofuro",
+              "audio": "/audio/vocab/ofuro.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "genkan"
+              "ch": "genkan",
+              "audio": "/audio/vocab/genkan.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "niwa"
+              "ch": "niwa",
+              "audio": "/audio/vocab/niwa.mp3"
             }
           ],
           "answer": "vocab.genkan",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.doa",
-              "ch": "Cửa ra vào"
+              "ch": "Cửa ra vào",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.genkan",
-              "ch": "Lối vào nhà"
+              "ch": "Lối vào nhà",
+              "audio": "/audio/vocab/genkan.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "Vườn, sân vườn"
+              "ch": "Vườn, sân vườn",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "Bồn tắm; việc tắm"
+              "ch": "Bồn tắm; việc tắm",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.ofuro",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.daidokoro",
-              "ch": "daidokoro"
+              "ch": "daidokoro",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "niwa"
+              "ch": "niwa",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.kaidan",
-              "ch": "kaidan"
+              "ch": "kaidan",
+              "audio": "/audio/vocab/kaidan.mp3"
             },
             {
               "code": "vocab.doa",
-              "ch": "doa"
+              "ch": "doa",
+              "audio": "/audio/vocab/doa.mp3"
             }
           ],
           "answer": "vocab.niwa",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.daidokoro",
-              "ch": "だいどころ"
+              "ch": "だいどころ",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.heya",
-              "ch": "へや"
+              "ch": "へや",
+              "audio": "/audio/vocab/heya.mp3"
             },
             {
               "code": "vocab.doa",
-              "ch": "ドア"
+              "ch": "ドア",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "おふろ"
+              "ch": "おふろ",
+              "audio": "/audio/vocab/ofuro.mp3"
             }
           ],
           "answer": "vocab.daidokoro",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.niwa",
-              "ch": "Vườn, sân vườn"
+              "ch": "Vườn, sân vườn",
+              "audio": "/audio/vocab/niwa.mp3"
             },
             {
               "code": "vocab.doa",
-              "ch": "Cửa ra vào"
+              "ch": "Cửa ra vào",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.daidokoro",
-              "ch": "Bếp"
+              "ch": "Bếp",
+              "audio": "/audio/vocab/daidokoro.mp3"
             },
             {
               "code": "vocab.heya",
-              "ch": "Phòng"
+              "ch": "Phòng",
+              "audio": "/audio/vocab/heya.mp3"
             }
           ],
           "answer": "vocab.niwa",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.doa",
-              "ch": "ドア"
+              "ch": "ドア",
+              "audio": "/audio/vocab/doa.mp3"
             },
             {
               "code": "vocab.ofuro",
-              "ch": "おふろ"
+              "ch": "おふろ",
+              "audio": "/audio/vocab/ofuro.mp3"
             },
             {
               "code": "vocab.mado",
-              "ch": "まど"
+              "ch": "まど",
+              "audio": "/audio/vocab/mado.mp3"
             },
             {
               "code": "vocab.niwa",
-              "ch": "にわ"
+              "ch": "にわ",
+              "audio": "/audio/vocab/niwa.mp3"
             }
           ],
           "answer": "vocab.doa",

@@ -3,8 +3,8 @@ import { absoluteUrl, normalizeOrigin } from './site';
 
 describe('normalizeOrigin', () => {
   it('drops trailing slashes and any path', () => {
-    expect(normalizeOrigin('https://kotolumi.com/')).toBe('https://kotolumi.com');
-    expect(normalizeOrigin(' https://kotolumi.com/learn/ ')).toBe('https://kotolumi.com');
+    expect(normalizeOrigin('https://boostjuku.com/')).toBe('https://boostjuku.com');
+    expect(normalizeOrigin(' https://boostjuku.com/learn/ ')).toBe('https://boostjuku.com');
   });
   it('falls back for blank or invalid values', () => {
     expect(normalizeOrigin(undefined)).toBe('http://localhost:3000');
@@ -15,9 +15,9 @@ describe('normalizeOrigin', () => {
 
 describe('absoluteUrl', () => {
   it('joins a path onto the origin', () => {
-    expect(absoluteUrl('/', 'https://kotolumi.com')).toBe('https://kotolumi.com/');
-    expect(absoluteUrl('/brand/og.png', 'https://kotolumi.com')).toBe(
-      'https://kotolumi.com/brand/og.png',
+    expect(absoluteUrl('/', 'https://boostjuku.com')).toBe('https://boostjuku.com/');
+    expect(absoluteUrl('/brand/og.png', 'https://boostjuku.com')).toBe(
+      'https://boostjuku.com/brand/og.png',
     );
   });
 });

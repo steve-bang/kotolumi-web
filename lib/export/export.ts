@@ -23,7 +23,7 @@ export function serializeBackup(file: BackupFile): string {
   return JSON.stringify(file, null, 2);
 }
 
-/** kotolumi-2026-12-10.json */
+/** boostjuku-2026-12-10.json */
 export function backupFileName(day: string): string {
-  return `${BACKUP_APP_ID}-${day}.json`;
+  return `boostjuku-${day}.json`;
 }

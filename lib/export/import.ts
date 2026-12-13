@@ -27,7 +27,7 @@ export async function parseBackup(text: string): Promise<ParseResult> {
   }
   const head = backupFileSchema.safeParse(raw);
   if (!head.success) {
-    // A Kotolumi file with a bad header is "tampered"; anything else is simply not ours.
+    // A BoostJuku file with a bad header is "tampered"; anything else is simply not ours.
     const app = (raw as { app?: unknown } | null)?.app;
     return { ok: false, reason: app === BACKUP_APP_ID ? 'TAMPERED' : 'NOT_BACKUP' };
   }

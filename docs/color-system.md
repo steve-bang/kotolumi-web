@@ -1,4 +1,4 @@
-# Kotolumi – Color System Specification
+# BoostJuku – Color System Specification
 
 Phiên bản **1.2.0**. Đây là nguồn chuẩn cho mọi quyết định về màu: thiết kế UI, frontend và Claude Code.
 
@@ -6,7 +6,7 @@ Phiên bản **1.2.0**. Đây là nguồn chuẩn cho mọi quyết định về
 |---|---|
 | Hệ token và Light Mode | Đã làm (đợt 1) |
 | Dark Mode, chọn theme | Đã làm (đợt 2) |
-| Logo, icon app, ảnh chia sẻ | Giữ màu xanh lá cũ |
+| Logo, icon app, ảnh chia sẻ | Logo BoostJuku, màu `teal-700`; bản trắng cho Dark |
 | `design/canvas/` | Còn màu cũ; về màu, tài liệu này thay thế canvas |
 
 ## 1. Định hướng
@@ -168,7 +168,7 @@ Kiểm tra theo thứ tự: primitive, semantic, component sẵn có. Chỉ thê
 - Lựa chọn lưu ở localStorage `kotolumi.theme`, theo từng thiết bị (không lưu Firestore).
 - `data-theme` trên `<html>` được đặt bởi script trong `<head>` trước khi vẽ (`lib/theme/theme.ts`); `features/theme/theme-sync.tsx` theo dõi hệ thống và tab khác.
 - Đổi theme không tải lại trang; meta `theme-color` là Teal ở Light, nền app ở Dark.
-- Logo (còn xanh lá) có nền sáng phía sau khi ở Dark. Biển hiệu, thực đơn và biển ga luôn giữ màu thật.
+- Logo dùng file teal ở Light và file trắng ở Dark (`components/ui/brand-logo.tsx`). Biển hiệu, thực đơn và biển ga luôn giữ màu thật.
 - `global-error.tsx` và `manifest.ts` chỉ có bản Light.
 
 ## 9. Quyết định và sai lệch

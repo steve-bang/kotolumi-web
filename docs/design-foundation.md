@@ -1,4 +1,4 @@
-# Kotolumi Design Foundation v1.0
+# BoostJuku Design Foundation v1.0
 
 Quy chuẩn về chữ, khoảng cách, bo góc và độ nổi. Đây là nguồn chuẩn cho bốn mảng này, ưu tiên hơn các màn hình trong `design/canvas/`. Màu xem [color-system.md](./color-system.md), icon xem [iconography-system.md](./iconography-system.md), chuyển động xem [motion-system.md](./motion-system.md).
 

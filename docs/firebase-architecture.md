@@ -1,4 +1,4 @@
-# Kotolumi – Kiến trúc Firebase (Auth, Firestore, Storage)
+# BoostJuku – Kiến trúc Firebase (Auth, Firestore, Storage)
 
 Bản chính thức nằm trong Docs của Claude. Đây là bản sao Markdown để lưu cùng mã nguồn. Thay thế bản PostgreSQL đề xuất trước đó.
 
@@ -33,7 +33,7 @@ Nhà cung cấp: Anonymous, Email/Password, Google.
 
 Cần làm:
 - Bật Email Enumeration Protection.
-- Tùy chỉnh mẫu email, đặt action URL trỏ về trang của Kotolumi.
+- Tùy chỉnh mẫu email, đặt action URL trỏ về trang của BoostJuku.
 - Chính sách mật khẩu cấu hình trong Auth.
 - Tài khoản khách bỏ không dùng sẽ tích tụ: bật dọn tự động (Identity Platform) hoặc tự dọn bằng Functions.
 - Quyền quản trị dùng custom claims (`admin: true`) đặt bằng Admin SDK.

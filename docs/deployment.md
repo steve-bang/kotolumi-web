@@ -1,6 +1,6 @@
-# Triển khai Kotolumi
+# Triển khai BoostJuku
 
-Kotolumi là site tĩnh (`output: 'export'`) chạy trên Firebase Hosting, dùng Auth, Firestore và Remote Config. Không có máy chủ riêng.
+BoostJuku là site tĩnh (`output: 'export'`) chạy trên Firebase Hosting, dùng Auth, Firestore và Remote Config. Không có máy chủ riêng.
 
 Trang công khai (không đăng nhập ngầm, có thể lên Google): `/` (landing), `/terms/`, `/privacy/`. Mọi trang còn lại là ứng dụng học, `noindex`. Chi tiết SEO ở `docs/seo.md`.
 
@@ -27,9 +27,9 @@ Tất cả là `NEXT_PUBLIC_*`, được nhúng vào bản build. Đây là cấ
 | `NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET` | Không | Code đọc nhưng chưa dùng Storage |
 | `NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID` | Không | Chưa dùng push |
 | `NEXT_PUBLIC_APPCHECK_SITE_KEY` | Không | Có trong `.env.example` nhưng **code chưa đọc**; App Check chưa cài |
-| `NEXT_PUBLIC_SITE_URL` | **Có (prod)** | Tên miền chính thức, không có đường dẫn, ví dụ `https://kotolumi.com`. Dùng cho canonical, sitemap, `robots.txt` và ảnh chia sẻ. Thiếu thì các URL này trỏ về `http://localhost:3000` |
+| `NEXT_PUBLIC_SITE_URL` | **Có (prod)** | Tên miền chính thức, không có đường dẫn, ví dụ `https://boostjuku.com`. Dùng cho canonical, sitemap, `robots.txt` và ảnh chia sẻ. Thiếu thì các URL này trỏ về `http://localhost:3000` |
 | `NEXT_PUBLIC_ALLOW_INDEXING` | Chỉ prod | Workflow tự đặt: `true` ở `deploy-prod.yml`, `'false'` ở `deploy-preview.yml`. Mọi giá trị khác `true` sẽ chặn `robots.txt` và đặt `noindex`, để dev/preview không lên Google. Không cần tạo biến GitHub cho nó |
-| `NEXT_PUBLIC_OPERATOR_NAME` | Nên có | Tên cá nhân hoặc đơn vị vận hành, in ở mục Liên hệ của hai trang pháp lý. Trống thì hiện "Đội ngũ Kotolumi" |
+| `NEXT_PUBLIC_OPERATOR_NAME` | Nên có | Tên cá nhân hoặc đơn vị vận hành, in ở mục Liên hệ của hai trang pháp lý. Trống thì hiện "Đội ngũ BoostJuku" |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | **Có (prod)** | Email liên hệ in ở mục Liên hệ của hai trang pháp lý (người dùng cần nó để thực hiện quyền về dữ liệu). Trống thì trang ghi "đang được cập nhật", không nên ra mắt như vậy |
 | `NEXT_PUBLIC_USE_EMULATOR` | **Không đặt** | Phải là `false` hoặc bỏ trống khi deploy |
 | `NEXT_PUBLIC_CONFIG_OVERRIDES` | **Không đặt** | Chỉ có tác dụng khi `USE_EMULATOR=true`, dùng cho e2e |

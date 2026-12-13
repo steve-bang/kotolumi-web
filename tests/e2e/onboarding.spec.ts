@@ -51,7 +51,7 @@ test('new learner starts from the landing page and the choices are saved', async
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
 
   await expect(page).toHaveURL(/\/home\/$/);
-  await expect(page.getByRole('heading', { name: 'Chào mừng bạn đến Kotolumi' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Chào mừng bạn đến BoostJuku' })).toBeVisible();
   await expect(page.getByText('0', { exact: true })).toBeVisible();
 
   const uid = await firstUid();
@@ -239,7 +239,7 @@ test('onboarding and app screens have no accessibility violations', async ({ pag
     await scan();
   }
   await page.getByRole('button', { name: 'Xem trang chủ trước' }).click();
-  await expect(page.getByRole('heading', { name: 'Chào mừng bạn đến Kotolumi' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Chào mừng bạn đến BoostJuku' })).toBeVisible();
   await scan();
   await page.goto('/roadmap/');
   await expect(page.getByRole('heading', { name: 'Lộ trình học' })).toBeVisible();

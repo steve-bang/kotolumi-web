@@ -1,4 +1,4 @@
-import Image from 'next/image';
+import { BrandLogo } from '@/components/ui/brand-logo';
 import Link from 'next/link';
 import { Icon } from '@/components/ui/icon';
 import { vi } from '@/lib/copy/vi';
@@ -7,21 +7,14 @@ const copy = vi.auth;
 
 function Logo() {
   return (
-    <Image
-      src="/brand/lockup.png"
-      alt="Kotolumi"
-      width={156}
-      height={30}
-      className="brand-logo h-[30px] w-auto self-start object-contain"
-      priority
-    />
+    <BrandLogo variant="lockup" className="h-[30px] w-auto self-start object-contain" priority />
   );
 }
 
 function BrandPanel() {
   return (
     <section
-      aria-label="Kotolumi"
+      aria-label="BoostJuku"
       className="bg-card-selected-bg hidden flex-1 basis-[440px] flex-col justify-between gap-8 p-16 lg:flex"
     >
       <Logo />

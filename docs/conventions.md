@@ -1,4 +1,4 @@
-# Kotolumi – Quy ước và cấu trúc thư mục
+# BoostJuku – Quy ước và cấu trúc thư mục
 
 Bản sao Markdown của mục 2.1–2.7 trong tài liệu "Kế hoạch implement end to end (MVP)". Mọi file mới phải đặt đúng chỗ theo cây dưới đây. Nếu cần chỗ mới thì sửa tài liệu này trước.
 

@@ -51,7 +51,7 @@ export function buildIcs(i: IcsInput): string {
   const lines = [
     'BEGIN:VCALENDAR',
     'VERSION:2.0',
-    'PRODID:-//Kotolumi//Reminder//VI',
+    'PRODID:-//BoostJuku//Reminder//VI',
     'CALSCALE:GREGORIAN',
     'BEGIN:VEVENT',
     `UID:${i.uid}`,

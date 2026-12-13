@@ -84,10 +84,12 @@
   --achievement-border: var(--amber-800);
 }
 
-/* The logo is still the green one: give it a light plate so it stays visible. */
-:root[data-theme='dark'] .brand-logo {
-  background-color: var(--slate-50);
-  border-color: var(--slate-50);
-  box-shadow: 0 0 0 5px var(--slate-50);
-  border-radius: 6px;
+/* Two logo files: teal for light backgrounds, white for the dark theme. */
+.brand-logo-dark,
+:root[data-theme='dark'] .brand-logo-light {
+  display: none;
+}
+
+:root[data-theme='dark'] .brand-logo-dark {
+  display: block;
 }

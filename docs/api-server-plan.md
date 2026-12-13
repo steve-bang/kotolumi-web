@@ -1,4 +1,4 @@
-# Kotolumi – Kế hoạch chuyển sang API server (Next.js)
+# BoostJuku – Kế hoạch chuyển sang API server (Next.js)
 
 Trạng thái: **Đề xuất, chưa triển khai** (2026-12-11). Thay đổi này đảo nguyên tắc "client-first" trong [tech-stack.md](./tech-stack.md): trình duyệt hiện đọc và ghi Firestore trực tiếp, kế hoạch này đưa mọi truy cập dữ liệu qua API của Next.js. Mô hình dữ liệu giữ nguyên ([firebase-architecture.md](./firebase-architecture.md)).
 
@@ -89,7 +89,7 @@ Cách chuyển an toàn: **mẫu adapter (strangler)**. `lib/repo/*` hiện là 
 
 ```json
 {
-  "type": "https://kotolumi.app/problems/validation-failed",
+  "type": "https://boostjuku.com/problems/validation-failed",
   "title": "Dữ liệu không hợp lệ",
   "status": 422,
   "code": "validation_failed",

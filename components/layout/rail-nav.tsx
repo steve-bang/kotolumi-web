@@ -1,5 +1,5 @@
+import { BrandLogo } from '@/components/ui/brand-logo';
 import { Icon } from '@/components/ui/icon';
-import Image from 'next/image';
 import { NavLink } from './nav-link';
 import { NAV_ITEMS, SETTINGS_ITEM, type NavId, type NavItem } from './nav-items';
 
@@ -27,14 +27,7 @@ export function RailNav({ active }: { active: NavId }) {
       aria-label="Điều hướng chính"
       className="border-border bg-surface sticky top-0 hidden h-dvh w-[72px] flex-none flex-col items-center gap-2 border-r px-2 py-4 md:flex lg:hidden"
     >
-      <Image
-        src="/brand/mark.png"
-        alt="Kotolumi"
-        width={40}
-        height={32}
-        className="brand-logo h-10 w-10 object-contain"
-        priority
-      />
+      <BrandLogo variant="mark" className="h-10 w-10 object-contain" priority />
       <ul className="m-0 flex flex-1 list-none flex-col items-center gap-2 p-0">
         {NAV_ITEMS.map((item) => (
           <li key={item.id}>

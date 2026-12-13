@@ -4,7 +4,7 @@
   "v": 1,
   "at": "2026-12-10T11:10:00Z"
  },
- "title": "Kotolumi – UI/UX N5",
+ "title": "BoostJuku – UI/UX N5",
  "launch": {
   "view": "canvas"
  },
@@ -1325,7 +1325,7 @@
   "t1": {
    "x": 0,
    "y": -260,
-   "text": "Kotolumi – UI/UX N5",
+   "text": "BoostJuku – UI/UX N5",
    "kind": "title1",
    "maxW": 2640,
    "w": 240

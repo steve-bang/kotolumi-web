@@ -93,7 +93,7 @@ test('the calendar file repeats weekly on the chosen days', async ({ page }) => 
   const download = page.waitForEvent('download');
   await page.getByRole('button', { name: 'Tải lịch' }).click();
   const file = await download;
-  expect(file.suggestedFilename()).toBe('kotolumi.ics');
+  expect(file.suggestedFilename()).toBe('boostjuku.ics');
   const text = await (await import('node:fs/promises')).readFile((await file.path())!, 'utf8');
   expect(text).toContain('BEGIN:VCALENDAR');
   expect(text).toContain('RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR');

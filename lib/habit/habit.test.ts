@@ -73,7 +73,7 @@ describe('time helpers', () => {
 
 describe('buildIcs', () => {
   const base = {
-    title: 'Học tiếng Nhật, Kotolumi',
+    title: 'Học tiếng Nhật, BoostJuku',
     description: 'Đến giờ học rồi',
     weekdays: [0, 2, 4],
     reminderMinute: 1230,
@@ -91,7 +91,7 @@ describe('buildIcs', () => {
   });
   it('should escape text, use CRLF and fold long lines', () => {
     const ics = buildIcs({ ...base, description: `${'dài '.repeat(40)}; xong` });
-    expect(ics).toContain('SUMMARY:Học tiếng Nhật\\, Kotolumi');
+    expect(ics).toContain('SUMMARY:Học tiếng Nhật\\, BoostJuku');
     expect(ics.split('\r\n').every((l) => new TextEncoder().encode(l).length <= 75)).toBe(true);
     expect(ics.endsWith('END:VCALENDAR\r\n')).toBe(true);
     expect(ics.replaceAll('\r\n', '')).not.toContain('\n');

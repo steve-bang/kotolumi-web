@@ -58,3 +58,9 @@ test('a returning learner can sign in with Google from the login page', async ({
   await expect(page.getByRole('heading', { name: 'Mục tiêu hôm nay' })).toBeVisible();
   expect(popups).toBe(1);
 });
+
+test('a first-time visitor who signs in with Google starts onboarding', async ({ page }) => {
+  await page.goto('/login/');
+  await googlePopup(page, () => page.getByRole('button', { name: /Google/ }).click(), false);
+  await expect(page).toHaveURL(/\/onboarding\/level\/$/);
+});

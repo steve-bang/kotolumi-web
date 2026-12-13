@@ -89,7 +89,7 @@ Cách chuyển an toàn: **mẫu adapter (strangler)**. `lib/repo/*` hiện là 
 
 ```json
 {
-  "type": "https://kotolumi.app/problems/validation-failed",
+  "type": "https://boostjuku.com/problems/validation-failed",
   "title": "Dữ liệu không hợp lệ",
   "status": 422,
   "code": "validation_failed",

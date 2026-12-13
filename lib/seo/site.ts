@@ -1,7 +1,7 @@
 /**
  * Site-wide SEO settings, read once from build-time env (public by design: they end up in the HTML).
  *
- * - NEXT_PUBLIC_SITE_URL: the canonical origin, e.g. https://kotolumi.com (no path).
+ * - NEXT_PUBLIC_SITE_URL: the canonical origin, e.g. https://boostjuku.com (no path).
  * - NEXT_PUBLIC_ALLOW_INDEXING: "true" only on the production build. Dev and preview builds stay
  *   out of search results so they never compete with, or leak into, the real site.
  */

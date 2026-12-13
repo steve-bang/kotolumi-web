@@ -16,56 +16,64 @@
           "ch": "とても",
           "romaji": "totemo",
           "hint": "Rất",
-          "example": "とても おいしいです。 (Rất ngon.)"
+          "example": "とても おいしいです。 (Rất ngon.)",
+          "audio": "/audio/vocab/totemo.mp3"
         },
         {
           "code": "vocab.sukoshi",
           "ch": "すこし",
           "romaji": "sukoshi",
           "hint": "Một chút, ít",
-          "example": "すこし たべます。 (Tôi ăn một ít.)"
+          "example": "すこし たべます。 (Tôi ăn một ít.)",
+          "audio": "/audio/vocab/sukoshi.mp3"
         },
         {
           "code": "vocab.takusan",
           "ch": "たくさん",
           "romaji": "takusan",
           "hint": "Nhiều",
-          "example": "ほんを たくさん よみます。 (Tôi đọc nhiều sách.)"
+          "example": "ほんを たくさん よみます。 (Tôi đọc nhiều sách.)",
+          "audio": "/audio/vocab/takusan.mp3"
         },
         {
           "code": "vocab.itsumo",
           "ch": "いつも",
           "romaji": "itsumo",
           "hint": "Luôn luôn",
-          "example": "いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)"
+          "example": "いつも あさ コーヒーを のみます。 (Tôi luôn uống cà phê vào buổi sáng.)",
+          "audio": "/audio/vocab/itsumo.mp3"
         },
         {
           "code": "vocab.tokidoki",
           "ch": "ときどき",
           "romaji": "tokidoki",
           "hint": "Thỉnh thoảng",
-          "example": "ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.)"
+          "example": "ときどき えいがを みます。 (Thỉnh thoảng tôi xem phim.)",
+          "audio": "/audio/vocab/tokidoki.mp3"
         },
         {
           "code": "vocab.mou",
           "ch": "もう",
           "romaji": "mou",
           "hint": "Đã (rồi)",
-          "example": "もう たべました。 (Tôi ăn rồi.)"
+          "example": "もう たべました。 (Tôi ăn rồi.)",
+          "audio": "/audio/vocab/mou.mp3"
         },
         {
           "code": "vocab.mada",
           "ch": "まだ",
           "romaji": "mada",
           "hint": "Vẫn chưa; vẫn còn",
-          "example": "まだ たべて いません。 (Tôi vẫn chưa ăn.)"
+          "example": "まだ たべて いません。 (Tôi vẫn chưa ăn.)",
+          "audio": "/audio/vocab/mada.mp3"
         },
         {
           "code": "vocab.zenzen",
           "ch": "ぜんぜん",
           "romaji": "zenzen",
           "hint": "Hoàn toàn (không)",
-          "example": "ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.)"
+          "example": "ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.)",
+          "audio": "/audio/vocab/zenzen.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.totemo",
-              "ch": "Rất"
+              "ch": "Rất",
+              "audio": "/audio/vocab/totemo.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "Thỉnh thoảng"
+              "ch": "Thỉnh thoảng",
+              "audio": "/audio/vocab/tokidoki.mp3"
             },
             {
               "code": "vocab.sukoshi",
-              "ch": "Một chút, ít"
+              "ch": "Một chút, ít",
+              "audio": "/audio/vocab/sukoshi.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "Luôn luôn"
+              "ch": "Luôn luôn",
+              "audio": "/audio/vocab/itsumo.mp3"
             }
           ],
           "answer": "vocab.itsumo",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.takusan",
-              "ch": "たくさん"
+              "ch": "たくさん",
+              "audio": "/audio/vocab/takusan.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "いつも"
+              "ch": "いつも",
+              "audio": "/audio/vocab/itsumo.mp3"
             },
             {
               "code": "vocab.zenzen",
-              "ch": "ぜんぜん"
+              "ch": "ぜんぜん",
+              "audio": "/audio/vocab/zenzen.mp3"
             },
             {
               "code": "vocab.sukoshi",
-              "ch": "すこし"
+              "ch": "すこし",
+              "audio": "/audio/vocab/sukoshi.mp3"
             }
           ],
           "answer": "vocab.takusan",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.zenzen",
-              "ch": "Hoàn toàn (không)"
+              "ch": "Hoàn toàn (không)",
+              "audio": "/audio/vocab/zenzen.mp3"
             },
             {
               "code": "vocab.takusan",
-              "ch": "Nhiều"
+              "ch": "Nhiều",
+              "audio": "/audio/vocab/takusan.mp3"
             },
             {
               "code": "vocab.mou",
-              "ch": "Đã (rồi)"
+              "ch": "Đã (rồi)",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "Luôn luôn"
+              "ch": "Luôn luôn",
+              "audio": "/audio/vocab/itsumo.mp3"
             }
           ],
           "answer": "vocab.zenzen",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.zenzen",
-              "ch": "ぜんぜん"
+              "ch": "ぜんぜん",
+              "audio": "/audio/vocab/zenzen.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "いつも"
+              "ch": "いつも",
+              "audio": "/audio/vocab/itsumo.mp3"
             },
             {
               "code": "vocab.mada",
-              "ch": "まだ"
+              "ch": "まだ",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.takusan",
-              "ch": "たくさん"
+              "ch": "たくさん",
+              "audio": "/audio/vocab/takusan.mp3"
             }
           ],
           "answer": "vocab.itsumo",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.takusan",
-              "ch": "takusan"
+              "ch": "takusan",
+              "audio": "/audio/vocab/takusan.mp3"
             },
             {
               "code": "vocab.mada",
-              "ch": "mada"
+              "ch": "mada",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.totemo",
-              "ch": "totemo"
+              "ch": "totemo",
+              "audio": "/audio/vocab/totemo.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "tokidoki"
+              "ch": "tokidoki",
+              "audio": "/audio/vocab/tokidoki.mp3"
             }
           ],
           "answer": "vocab.takusan",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.mada",
-              "ch": "mada"
+              "ch": "mada",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.mou",
-              "ch": "mou"
+              "ch": "mou",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.sukoshi",
-              "ch": "sukoshi"
+              "ch": "sukoshi",
+              "audio": "/audio/vocab/sukoshi.mp3"
             },
             {
               "code": "vocab.takusan",
-              "ch": "takusan"
+              "ch": "takusan",
+              "audio": "/audio/vocab/takusan.mp3"
             }
           ],
           "answer": "vocab.sukoshi",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.totemo",
-              "ch": "とても"
+              "ch": "とても",
+              "audio": "/audio/vocab/totemo.mp3"
             },
             {
               "code": "vocab.mou",
-              "ch": "もう"
+              "ch": "もう",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.mada",
-              "ch": "まだ"
+              "ch": "まだ",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "いつも"
+              "ch": "いつも",
+              "audio": "/audio/vocab/itsumo.mp3"
             }
           ],
           "answer": "vocab.mada",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.mada",
-              "ch": "Vẫn chưa; vẫn còn"
+              "ch": "Vẫn chưa; vẫn còn",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.sukoshi",
-              "ch": "Một chút, ít"
+              "ch": "Một chút, ít",
+              "audio": "/audio/vocab/sukoshi.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "Thỉnh thoảng"
+              "ch": "Thỉnh thoảng",
+              "audio": "/audio/vocab/tokidoki.mp3"
             },
             {
               "code": "vocab.totemo",
-              "ch": "Rất"
+              "ch": "Rất",
+              "audio": "/audio/vocab/totemo.mp3"
             }
           ],
           "answer": "vocab.sukoshi",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.sukoshi",
-              "ch": "Một chút, ít"
+              "ch": "Một chút, ít",
+              "audio": "/audio/vocab/sukoshi.mp3"
             },
             {
               "code": "vocab.mou",
-              "ch": "Đã (rồi)"
+              "ch": "Đã (rồi)",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.takusan",
-              "ch": "Nhiều"
+              "ch": "Nhiều",
+              "audio": "/audio/vocab/takusan.mp3"
             },
             {
               "code": "vocab.totemo",
-              "ch": "Rất"
+              "ch": "Rất",
+              "audio": "/audio/vocab/totemo.mp3"
             }
           ],
           "answer": "vocab.totemo",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.takusan",
-              "ch": "たくさん"
+              "ch": "たくさん",
+              "audio": "/audio/vocab/takusan.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "ときどき"
+              "ch": "ときどき",
+              "audio": "/audio/vocab/tokidoki.mp3"
             },
             {
               "code": "vocab.totemo",
-              "ch": "とても"
+              "ch": "とても",
+              "audio": "/audio/vocab/totemo.mp3"
             },
             {
               "code": "vocab.zenzen",
-              "ch": "ぜんぜん"
+              "ch": "ぜんぜん",
+              "audio": "/audio/vocab/zenzen.mp3"
             }
           ],
           "answer": "vocab.totemo",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.mou",
-              "ch": "mou"
+              "ch": "mou",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "tokidoki"
+              "ch": "tokidoki",
+              "audio": "/audio/vocab/tokidoki.mp3"
             },
             {
               "code": "vocab.mada",
-              "ch": "mada"
+              "ch": "mada",
+              "audio": "/audio/vocab/mada.mp3"
             },
             {
               "code": "vocab.takusan",
-              "ch": "takusan"
+              "ch": "takusan",
+              "audio": "/audio/vocab/takusan.mp3"
             }
           ],
           "answer": "vocab.mou",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.mou",
-              "ch": "Đã (rồi)"
+              "ch": "Đã (rồi)",
+              "audio": "/audio/vocab/mou.mp3"
             },
             {
               "code": "vocab.zenzen",
-              "ch": "Hoàn toàn (không)"
+              "ch": "Hoàn toàn (không)",
+              "audio": "/audio/vocab/zenzen.mp3"
             },
             {
               "code": "vocab.tokidoki",
-              "ch": "Thỉnh thoảng"
+              "ch": "Thỉnh thoảng",
+              "audio": "/audio/vocab/tokidoki.mp3"
             },
             {
               "code": "vocab.itsumo",
-              "ch": "Luôn luôn"
+              "ch": "Luôn luôn",
+              "audio": "/audio/vocab/itsumo.mp3"
             }
           ],
           "answer": "vocab.tokidoki",

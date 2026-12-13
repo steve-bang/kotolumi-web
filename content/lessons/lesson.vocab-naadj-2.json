@@ -16,56 +16,64 @@
           "ch": "すき",
           "romaji": "suki",
           "hint": "Thích",
-          "example": "ねこが すきです。 (Tôi thích mèo.)"
+          "example": "ねこが すきです。 (Tôi thích mèo.)",
+          "audio": "/audio/vocab/suki.mp3"
         },
         {
           "code": "vocab.kirai",
           "ch": "きらい",
           "romaji": "kirai",
           "hint": "Ghét; không thích",
-          "example": "やさいが きらいです。 (Tôi không thích rau.)"
+          "example": "やさいが きらいです。 (Tôi không thích rau.)",
+          "audio": "/audio/vocab/kirai.mp3"
         },
         {
           "code": "vocab.jouzu",
           "ch": "じょうず",
           "romaji": "jouzu",
           "hint": "Giỏi",
-          "example": "ちちは りょうりが じょうずです。 (Bố tôi nấu ăn giỏi.)"
+          "example": "ちちは りょうりが じょうずです。 (Bố tôi nấu ăn giỏi.)",
+          "audio": "/audio/vocab/jouzu.mp3"
         },
         {
           "code": "vocab.heta",
           "ch": "へた",
           "romaji": "heta",
           "hint": "Kém, dở",
-          "example": "わたしは うたが へたです。 (Tôi hát dở.)"
+          "example": "わたしは うたが へたです。 (Tôi hát dở.)",
+          "audio": "/audio/vocab/heta.mp3"
         },
         {
           "code": "vocab.daijoubu",
           "ch": "だいじょうぶ",
           "romaji": "daijoubu",
           "hint": "Ổn, không sao",
-          "example": "だいじょうぶです。 (Không sao ạ.)"
+          "example": "だいじょうぶです。 (Không sao ạ.)",
+          "audio": "/audio/vocab/daijoubu.mp3"
         },
         {
           "code": "vocab.taihen",
           "ch": "たいへん",
           "romaji": "taihen",
           "hint": "Vất vả, khó khăn",
-          "example": "しごとは たいへんです。 (Công việc vất vả.)"
+          "example": "しごとは たいへんです。 (Công việc vất vả.)",
+          "audio": "/audio/vocab/taihen.mp3"
         },
         {
           "code": "vocab.iroiro",
           "ch": "いろいろ",
           "romaji": "iroiro",
           "hint": "Nhiều loại",
-          "example": "いろいろな くだものが あります。 (Có nhiều loại trái cây.)"
+          "example": "いろいろな くだものが あります。 (Có nhiều loại trái cây.)",
+          "audio": "/audio/vocab/iroiro.mp3"
         },
         {
           "code": "vocab.zannen",
           "ch": "ざんねん",
           "romaji": "zannen",
           "hint": "Đáng tiếc",
-          "example": "ざんねんです。 (Tiếc quá.)"
+          "example": "ざんねんです。 (Tiếc quá.)",
+          "audio": "/audio/vocab/zannen.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.suki",
-              "ch": "すき"
+              "ch": "すき",
+              "audio": "/audio/vocab/suki.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "じょうず"
+              "ch": "じょうず",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.taihen",
-              "ch": "たいへん"
+              "ch": "たいへん",
+              "audio": "/audio/vocab/taihen.mp3"
             },
             {
               "code": "vocab.iroiro",
-              "ch": "いろいろ"
+              "ch": "いろいろ",
+              "audio": "/audio/vocab/iroiro.mp3"
             }
           ],
           "answer": "vocab.iroiro",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.iroiro",
-              "ch": "iroiro"
+              "ch": "iroiro",
+              "audio": "/audio/vocab/iroiro.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "jouzu"
+              "ch": "jouzu",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.kirai",
-              "ch": "kirai"
+              "ch": "kirai",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.suki",
-              "ch": "suki"
+              "ch": "suki",
+              "audio": "/audio/vocab/suki.mp3"
             }
           ],
           "answer": "vocab.kirai",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.kirai",
-              "ch": "きらい"
+              "ch": "きらい",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "だいじょうぶ"
+              "ch": "だいじょうぶ",
+              "audio": "/audio/vocab/daijoubu.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "じょうず"
+              "ch": "じょうず",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.iroiro",
-              "ch": "いろいろ"
+              "ch": "いろいろ",
+              "audio": "/audio/vocab/iroiro.mp3"
             }
           ],
           "answer": "vocab.jouzu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.kirai",
-              "ch": "Ghét; không thích"
+              "ch": "Ghét; không thích",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.suki",
-              "ch": "Thích"
+              "ch": "Thích",
+              "audio": "/audio/vocab/suki.mp3"
             },
             {
               "code": "vocab.heta",
-              "ch": "Kém, dở"
+              "ch": "Kém, dở",
+              "audio": "/audio/vocab/heta.mp3"
             },
             {
               "code": "vocab.iroiro",
-              "ch": "Nhiều loại"
+              "ch": "Nhiều loại",
+              "audio": "/audio/vocab/iroiro.mp3"
             }
           ],
           "answer": "vocab.kirai",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.taihen",
-              "ch": "taihen"
+              "ch": "taihen",
+              "audio": "/audio/vocab/taihen.mp3"
             },
             {
               "code": "vocab.zannen",
-              "ch": "zannen"
+              "ch": "zannen",
+              "audio": "/audio/vocab/zannen.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "daijoubu"
+              "ch": "daijoubu",
+              "audio": "/audio/vocab/daijoubu.mp3"
             },
             {
               "code": "vocab.kirai",
-              "ch": "kirai"
+              "ch": "kirai",
+              "audio": "/audio/vocab/kirai.mp3"
             }
           ],
           "answer": "vocab.taihen",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.kirai",
-              "ch": "kirai"
+              "ch": "kirai",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.zannen",
-              "ch": "zannen"
+              "ch": "zannen",
+              "audio": "/audio/vocab/zannen.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "daijoubu"
+              "ch": "daijoubu",
+              "audio": "/audio/vocab/daijoubu.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "jouzu"
+              "ch": "jouzu",
+              "audio": "/audio/vocab/jouzu.mp3"
             }
           ],
           "answer": "vocab.jouzu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.jouzu",
-              "ch": "Giỏi"
+              "ch": "Giỏi",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.suki",
-              "ch": "Thích"
+              "ch": "Thích",
+              "audio": "/audio/vocab/suki.mp3"
             },
             {
               "code": "vocab.taihen",
-              "ch": "Vất vả, khó khăn"
+              "ch": "Vất vả, khó khăn",
+              "audio": "/audio/vocab/taihen.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "Ổn, không sao"
+              "ch": "Ổn, không sao",
+              "audio": "/audio/vocab/daijoubu.mp3"
             }
           ],
           "answer": "vocab.daijoubu",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.jouzu",
-              "ch": "Giỏi"
+              "ch": "Giỏi",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.suki",
-              "ch": "Thích"
+              "ch": "Thích",
+              "audio": "/audio/vocab/suki.mp3"
             },
             {
               "code": "vocab.heta",
-              "ch": "Kém, dở"
+              "ch": "Kém, dở",
+              "audio": "/audio/vocab/heta.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "Ổn, không sao"
+              "ch": "Ổn, không sao",
+              "audio": "/audio/vocab/daijoubu.mp3"
             }
           ],
           "answer": "vocab.suki",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.kirai",
-              "ch": "Ghét; không thích"
+              "ch": "Ghét; không thích",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.daijoubu",
-              "ch": "Ổn, không sao"
+              "ch": "Ổn, không sao",
+              "audio": "/audio/vocab/daijoubu.mp3"
             },
             {
               "code": "vocab.heta",
-              "ch": "Kém, dở"
+              "ch": "Kém, dở",
+              "audio": "/audio/vocab/heta.mp3"
             },
             {
               "code": "vocab.zannen",
-              "ch": "Đáng tiếc"
+              "ch": "Đáng tiếc",
+              "audio": "/audio/vocab/zannen.mp3"
             }
           ],
           "answer": "vocab.zannen",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.suki",
-              "ch": "すき"
+              "ch": "すき",
+              "audio": "/audio/vocab/suki.mp3"
             },
             {
               "code": "vocab.kirai",
-              "ch": "きらい"
+              "ch": "きらい",
+              "audio": "/audio/vocab/kirai.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "じょうず"
+              "ch": "じょうず",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.taihen",
-              "ch": "たいへん"
+              "ch": "たいへん",
+              "audio": "/audio/vocab/taihen.mp3"
             }
           ],
           "answer": "vocab.suki",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.heta",
-              "ch": "Kém, dở"
+              "ch": "Kém, dở",
+              "audio": "/audio/vocab/heta.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "Giỏi"
+              "ch": "Giỏi",
+              "audio": "/audio/vocab/jouzu.mp3"
             },
             {
               "code": "vocab.iroiro",
-              "ch": "Nhiều loại"
+              "ch": "Nhiều loại",
+              "audio": "/audio/vocab/iroiro.mp3"
             },
             {
               "code": "vocab.kirai",
-              "ch": "Ghét; không thích"
+              "ch": "Ghét; không thích",
+              "audio": "/audio/vocab/kirai.mp3"
             }
           ],
           "answer": "vocab.heta",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.taihen",
-              "ch": "たいへん"
+              "ch": "たいへん",
+              "audio": "/audio/vocab/taihen.mp3"
             },
             {
               "code": "vocab.heta",
-              "ch": "へた"
+              "ch": "へた",
+              "audio": "/audio/vocab/heta.mp3"
             },
             {
               "code": "vocab.zannen",
-              "ch": "ざんねん"
+              "ch": "ざんねん",
+              "audio": "/audio/vocab/zannen.mp3"
             },
             {
               "code": "vocab.jouzu",
-              "ch": "じょうず"
+              "ch": "じょうず",
+              "audio": "/audio/vocab/jouzu.mp3"
             }
           ],
           "answer": "vocab.heta",

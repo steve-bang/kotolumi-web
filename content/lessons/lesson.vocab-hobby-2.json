@@ -16,56 +16,64 @@
           "ch": "スポーツ",
           "romaji": "supootsu",
           "hint": "Thể thao",
-          "example": "スポーツが すきです。 (Tôi thích thể thao.)"
+          "example": "スポーツが すきです。 (Tôi thích thể thao.)",
+          "audio": "/audio/vocab/supootsu.mp3"
         },
         {
           "code": "vocab.tenisu",
           "ch": "テニス",
           "romaji": "tenisu",
           "hint": "Quần vợt (tennis)",
-          "example": "テニスを します。 (Tôi chơi tennis.)"
+          "example": "テニスを します。 (Tôi chơi tennis.)",
+          "audio": "/audio/vocab/tenisu.mp3"
         },
         {
           "code": "vocab.yakyuu",
           "ch": "やきゅう",
           "romaji": "yakyuu",
           "hint": "Bóng chày",
-          "example": "やきゅうを みます。 (Tôi xem bóng chày.)"
+          "example": "やきゅうを みます。 (Tôi xem bóng chày.)",
+          "audio": "/audio/vocab/yakyuu.mp3"
         },
         {
           "code": "vocab.undou",
           "ch": "うんどう",
           "romaji": "undou",
           "hint": "Vận động, tập thể dục",
-          "example": "まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)"
+          "example": "まいあさ うんどうします。 (Mỗi sáng tôi tập thể dục.)",
+          "audio": "/audio/vocab/undou.mp3"
         },
         {
           "code": "vocab.piano",
           "ch": "ピアノ",
           "romaji": "piano",
           "hint": "Đàn piano",
-          "example": "ピアノが じょうずです。 (Tôi chơi piano giỏi.)"
+          "example": "ピアノが じょうずです。 (Tôi chơi piano giỏi.)",
+          "audio": "/audio/vocab/piano.mp3"
         },
         {
           "code": "vocab.gitaa",
           "ch": "ギター",
           "romaji": "gitaa",
           "hint": "Đàn guitar",
-          "example": "ギターを ひきます。 (Tôi chơi guitar.)"
+          "example": "ギターを ひきます。 (Tôi chơi guitar.)",
+          "audio": "/audio/vocab/gitaa.mp3"
         },
         {
           "code": "vocab.dokusho",
           "ch": "どくしょ",
           "romaji": "dokusho",
           "hint": "Đọc sách",
-          "example": "どくしょは たのしいです。 (Đọc sách vui.)"
+          "example": "どくしょは たのしいです。 (Đọc sách vui.)",
+          "audio": "/audio/vocab/dokusho.mp3"
         },
         {
           "code": "vocab.sanpo",
           "ch": "さんぽ",
           "romaji": "sanpo",
           "hint": "Đi dạo",
-          "example": "こうえんを さんぽします。 (Tôi đi dạo trong công viên.)"
+          "example": "こうえんを さんぽします。 (Tôi đi dạo trong công viên.)",
+          "audio": "/audio/vocab/sanpo.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.dokusho",
-              "ch": "dokusho"
+              "ch": "dokusho",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "tenisu"
+              "ch": "tenisu",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "piano"
+              "ch": "piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "gitaa"
+              "ch": "gitaa",
+              "audio": "/audio/vocab/gitaa.mp3"
             }
           ],
           "answer": "vocab.tenisu",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.supootsu",
-              "ch": "Thể thao"
+              "ch": "Thể thao",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "Đi dạo"
+              "ch": "Đi dạo",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "Bóng chày"
+              "ch": "Bóng chày",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "Đọc sách"
+              "ch": "Đọc sách",
+              "audio": "/audio/vocab/dokusho.mp3"
             }
           ],
           "answer": "vocab.sanpo",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "やきゅう"
+              "ch": "やきゅう",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "どくしょ"
+              "ch": "どくしょ",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             }
           ],
           "answer": "vocab.yakyuu",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.supootsu",
-              "ch": "スポーツ"
+              "ch": "スポーツ",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "ピアノ"
+              "ch": "ピアノ",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "テニス"
+              "ch": "テニス",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             }
           ],
           "answer": "vocab.supootsu",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.piano",
-              "ch": "Đàn piano"
+              "ch": "Đàn piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "Đọc sách"
+              "ch": "Đọc sách",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "Thể thao"
+              "ch": "Thể thao",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "Đi dạo"
+              "ch": "Đi dạo",
+              "audio": "/audio/vocab/sanpo.mp3"
             }
           ],
           "answer": "vocab.supootsu",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.piano",
-              "ch": "piano"
+              "ch": "piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "gitaa"
+              "ch": "gitaa",
+              "audio": "/audio/vocab/gitaa.mp3"
             },
             {
               "code": "vocab.undou",
-              "ch": "undou"
+              "ch": "undou",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "yakyuu"
+              "ch": "yakyuu",
+              "audio": "/audio/vocab/yakyuu.mp3"
             }
           ],
           "answer": "vocab.yakyuu",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.undou",
-              "ch": "うんどう"
+              "ch": "うんどう",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "やきゅう"
+              "ch": "やきゅう",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "テニス"
+              "ch": "テニス",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.dokusho",
-              "ch": "どくしょ"
+              "ch": "どくしょ",
+              "audio": "/audio/vocab/dokusho.mp3"
             }
           ],
           "answer": "vocab.dokusho",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.gitaa",
-              "ch": "Đàn guitar"
+              "ch": "Đàn guitar",
+              "audio": "/audio/vocab/gitaa.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "Thể thao"
+              "ch": "Thể thao",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "Đàn piano"
+              "ch": "Đàn piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.sanpo",
-              "ch": "Đi dạo"
+              "ch": "Đi dạo",
+              "audio": "/audio/vocab/sanpo.mp3"
             }
           ],
           "answer": "vocab.piano",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.sanpo",
-              "ch": "Đi dạo"
+              "ch": "Đi dạo",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "Quần vợt (tennis)"
+              "ch": "Quần vợt (tennis)",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.yakyuu",
-              "ch": "Bóng chày"
+              "ch": "Bóng chày",
+              "audio": "/audio/vocab/yakyuu.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "Đàn guitar"
+              "ch": "Đàn guitar",
+              "audio": "/audio/vocab/gitaa.mp3"
             }
           ],
           "answer": "vocab.tenisu",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.dokusho",
-              "ch": "Đọc sách"
+              "ch": "Đọc sách",
+              "audio": "/audio/vocab/dokusho.mp3"
             },
             {
               "code": "vocab.undou",
-              "ch": "Vận động, tập thể dục"
+              "ch": "Vận động, tập thể dục",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "Đàn piano"
+              "ch": "Đàn piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "Thể thao"
+              "ch": "Thể thao",
+              "audio": "/audio/vocab/supootsu.mp3"
             }
           ],
           "answer": "vocab.undou",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.piano",
-              "ch": "piano"
+              "ch": "piano",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "tenisu"
+              "ch": "tenisu",
+              "audio": "/audio/vocab/tenisu.mp3"
             },
             {
               "code": "vocab.supootsu",
-              "ch": "supootsu"
+              "ch": "supootsu",
+              "audio": "/audio/vocab/supootsu.mp3"
             },
             {
               "code": "vocab.gitaa",
-              "ch": "gitaa"
+              "ch": "gitaa",
+              "audio": "/audio/vocab/gitaa.mp3"
             }
           ],
           "answer": "vocab.gitaa",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.sanpo",
-              "ch": "さんぽ"
+              "ch": "さんぽ",
+              "audio": "/audio/vocab/sanpo.mp3"
             },
             {
               "code": "vocab.piano",
-              "ch": "ピアノ"
+              "ch": "ピアノ",
+              "audio": "/audio/vocab/piano.mp3"
             },
             {
               "code": "vocab.undou",
-              "ch": "うんどう"
+              "ch": "うんどう",
+              "audio": "/audio/vocab/undou.mp3"
             },
             {
               "code": "vocab.tenisu",
-              "ch": "テニス"
+              "ch": "テニス",
+              "audio": "/audio/vocab/tenisu.mp3"
             }
           ],
           "answer": "vocab.undou",

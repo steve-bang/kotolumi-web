@@ -16,56 +16,64 @@
           "ch": "おとこ",
           "romaji": "otoko",
           "hint": "Đàn ông, nam",
-          "example": "おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.)"
+          "example": "おとこの ひとは せんせいです。 (Người đàn ông đó là giáo viên.)",
+          "audio": "/audio/vocab/otoko.mp3"
         },
         {
           "code": "vocab.onna",
           "ch": "おんな",
           "romaji": "onna",
           "hint": "Phụ nữ, nữ",
-          "example": "おんなの ひとは いしゃです。 (Người phụ nữ đó là bác sĩ.)"
+          "example": "おんなの ひとは いしゃです。 (Người phụ nữ đó là bác sĩ.)",
+          "audio": "/audio/vocab/onna.mp3"
         },
         {
           "code": "vocab.otokonoko",
           "ch": "おとこのこ",
           "romaji": "otokonoko",
           "hint": "Bé trai",
-          "example": "おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.)"
+          "example": "おとこのこが サッカーを します。 (Cậu bé chơi bóng đá.)",
+          "audio": "/audio/vocab/otokonoko.mp3"
         },
         {
           "code": "vocab.onnanoko",
           "ch": "おんなのこ",
           "romaji": "onnanoko",
           "hint": "Bé gái",
-          "example": "おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)"
+          "example": "おんなのこが うたを うたいます。 (Cô bé hát một bài hát.)",
+          "audio": "/audio/vocab/onnanoko.mp3"
         },
         {
           "code": "vocab.akachan",
           "ch": "あかちゃん",
           "romaji": "akachan",
           "hint": "Em bé",
-          "example": "あかちゃんが ねます。 (Em bé ngủ.)"
+          "example": "あかちゃんが ねます。 (Em bé ngủ.)",
+          "audio": "/audio/vocab/akachan.mp3"
         },
         {
           "code": "vocab.okyakusan",
           "ch": "おきゃくさん",
           "romaji": "okyakusan",
           "hint": "Khách (của cửa hàng)",
-          "example": "おきゃくさんが きます。 (Khách đến.)"
+          "example": "おきゃくさんが きます。 (Khách đến.)",
+          "audio": "/audio/vocab/okyakusan.mp3"
         },
         {
           "code": "vocab.senpai",
           "ch": "せんぱい",
           "romaji": "senpai",
           "hint": "Tiền bối, đàn anh đàn chị",
-          "example": "せんぱいに あいます。 (Tôi gặp tiền bối.)"
+          "example": "せんぱいに あいます。 (Tôi gặp tiền bối.)",
+          "audio": "/audio/vocab/senpai.mp3"
         },
         {
           "code": "vocab.shachou",
           "ch": "しゃちょう",
           "romaji": "shachou",
           "hint": "Giám đốc, chủ tịch công ty",
-          "example": "しゃちょうは いそがしいです。 (Giám đốc bận.)"
+          "example": "しゃちょうは いそがしいです。 (Giám đốc bận.)",
+          "audio": "/audio/vocab/shachou.mp3"
         }
       ]
     },
@@ -80,19 +88,23 @@
           "options": [
             {
               "code": "vocab.otoko",
-              "ch": "おとこ"
+              "ch": "おとこ",
+              "audio": "/audio/vocab/otoko.mp3"
             },
             {
               "code": "vocab.onnanoko",
-              "ch": "おんなのこ"
+              "ch": "おんなのこ",
+              "audio": "/audio/vocab/onnanoko.mp3"
             },
             {
               "code": "vocab.shachou",
-              "ch": "しゃちょう"
+              "ch": "しゃちょう",
+              "audio": "/audio/vocab/shachou.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "あかちゃん"
+              "ch": "あかちゃん",
+              "audio": "/audio/vocab/akachan.mp3"
             }
           ],
           "answer": "vocab.otoko",
@@ -105,19 +117,23 @@
           "options": [
             {
               "code": "vocab.onnanoko",
-              "ch": "Bé gái"
+              "ch": "Bé gái",
+              "audio": "/audio/vocab/onnanoko.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "Em bé"
+              "ch": "Em bé",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otoko",
-              "ch": "Đàn ông, nam"
+              "ch": "Đàn ông, nam",
+              "audio": "/audio/vocab/otoko.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "Tiền bối, đàn anh đàn chị"
+              "ch": "Tiền bối, đàn anh đàn chị",
+              "audio": "/audio/vocab/senpai.mp3"
             }
           ],
           "answer": "vocab.onnanoko",
@@ -130,19 +146,23 @@
           "options": [
             {
               "code": "vocab.okyakusan",
-              "ch": "Khách (của cửa hàng)"
+              "ch": "Khách (của cửa hàng)",
+              "audio": "/audio/vocab/okyakusan.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "Em bé"
+              "ch": "Em bé",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otokonoko",
-              "ch": "Bé trai"
+              "ch": "Bé trai",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.shachou",
-              "ch": "Giám đốc, chủ tịch công ty"
+              "ch": "Giám đốc, chủ tịch công ty",
+              "audio": "/audio/vocab/shachou.mp3"
             }
           ],
           "answer": "vocab.shachou",
@@ -155,19 +175,23 @@
           "options": [
             {
               "code": "vocab.otokonoko",
-              "ch": "おとこのこ"
+              "ch": "おとこのこ",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.okyakusan",
-              "ch": "おきゃくさん"
+              "ch": "おきゃくさん",
+              "audio": "/audio/vocab/okyakusan.mp3"
             },
             {
               "code": "vocab.onna",
-              "ch": "おんな"
+              "ch": "おんな",
+              "audio": "/audio/vocab/onna.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "せんぱい"
+              "ch": "せんぱい",
+              "audio": "/audio/vocab/senpai.mp3"
             }
           ],
           "answer": "vocab.otokonoko",
@@ -180,19 +204,23 @@
           "options": [
             {
               "code": "vocab.akachan",
-              "ch": "akachan"
+              "ch": "akachan",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otoko",
-              "ch": "otoko"
+              "ch": "otoko",
+              "audio": "/audio/vocab/otoko.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "senpai"
+              "ch": "senpai",
+              "audio": "/audio/vocab/senpai.mp3"
             },
             {
               "code": "vocab.otokonoko",
-              "ch": "otokonoko"
+              "ch": "otokonoko",
+              "audio": "/audio/vocab/otokonoko.mp3"
             }
           ],
           "answer": "vocab.otokonoko",
@@ -205,19 +233,23 @@
           "options": [
             {
               "code": "vocab.akachan",
-              "ch": "Em bé"
+              "ch": "Em bé",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otokonoko",
-              "ch": "Bé trai"
+              "ch": "Bé trai",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.otoko",
-              "ch": "Đàn ông, nam"
+              "ch": "Đàn ông, nam",
+              "audio": "/audio/vocab/otoko.mp3"
             },
             {
               "code": "vocab.shachou",
-              "ch": "Giám đốc, chủ tịch công ty"
+              "ch": "Giám đốc, chủ tịch công ty",
+              "audio": "/audio/vocab/shachou.mp3"
             }
           ],
           "answer": "vocab.otoko",
@@ -230,19 +262,23 @@
           "options": [
             {
               "code": "vocab.otokonoko",
-              "ch": "おとこのこ"
+              "ch": "おとこのこ",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.onnanoko",
-              "ch": "おんなのこ"
+              "ch": "おんなのこ",
+              "audio": "/audio/vocab/onnanoko.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "せんぱい"
+              "ch": "せんぱい",
+              "audio": "/audio/vocab/senpai.mp3"
             },
             {
               "code": "vocab.okyakusan",
-              "ch": "おきゃくさん"
+              "ch": "おきゃくさん",
+              "audio": "/audio/vocab/okyakusan.mp3"
             }
           ],
           "answer": "vocab.senpai",
@@ -255,19 +291,23 @@
           "options": [
             {
               "code": "vocab.onna",
-              "ch": "Phụ nữ, nữ"
+              "ch": "Phụ nữ, nữ",
+              "audio": "/audio/vocab/onna.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "Em bé"
+              "ch": "Em bé",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.okyakusan",
-              "ch": "Khách (của cửa hàng)"
+              "ch": "Khách (của cửa hàng)",
+              "audio": "/audio/vocab/okyakusan.mp3"
             },
             {
               "code": "vocab.shachou",
-              "ch": "Giám đốc, chủ tịch công ty"
+              "ch": "Giám đốc, chủ tịch công ty",
+              "audio": "/audio/vocab/shachou.mp3"
             }
           ],
           "answer": "vocab.akachan",
@@ -280,19 +320,23 @@
           "options": [
             {
               "code": "vocab.okyakusan",
-              "ch": "okyakusan"
+              "ch": "okyakusan",
+              "audio": "/audio/vocab/okyakusan.mp3"
             },
             {
               "code": "vocab.shachou",
-              "ch": "shachou"
+              "ch": "shachou",
+              "audio": "/audio/vocab/shachou.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "senpai"
+              "ch": "senpai",
+              "audio": "/audio/vocab/senpai.mp3"
             },
             {
               "code": "vocab.onna",
-              "ch": "onna"
+              "ch": "onna",
+              "audio": "/audio/vocab/onna.mp3"
             }
           ],
           "answer": "vocab.okyakusan",
@@ -305,19 +349,23 @@
           "options": [
             {
               "code": "vocab.otokonoko",
-              "ch": "おとこのこ"
+              "ch": "おとこのこ",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "あかちゃん"
+              "ch": "あかちゃん",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otoko",
-              "ch": "おとこ"
+              "ch": "おとこ",
+              "audio": "/audio/vocab/otoko.mp3"
             },
             {
               "code": "vocab.onnanoko",
-              "ch": "おんなのこ"
+              "ch": "おんなのこ",
+              "audio": "/audio/vocab/onnanoko.mp3"
             }
           ],
           "answer": "vocab.onnanoko",
@@ -330,19 +378,23 @@
           "options": [
             {
               "code": "vocab.onna",
-              "ch": "onna"
+              "ch": "onna",
+              "audio": "/audio/vocab/onna.mp3"
             },
             {
               "code": "vocab.senpai",
-              "ch": "senpai"
+              "ch": "senpai",
+              "audio": "/audio/vocab/senpai.mp3"
             },
             {
               "code": "vocab.onnanoko",
-              "ch": "onnanoko"
+              "ch": "onnanoko",
+              "audio": "/audio/vocab/onnanoko.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "akachan"
+              "ch": "akachan",
+              "audio": "/audio/vocab/akachan.mp3"
             }
           ],
           "answer": "vocab.onna",
@@ -355,19 +407,23 @@
           "options": [
             {
               "code": "vocab.okyakusan",
-              "ch": "Khách (của cửa hàng)"
+              "ch": "Khách (của cửa hàng)",
+              "audio": "/audio/vocab/okyakusan.mp3"
             },
             {
               "code": "vocab.akachan",
-              "ch": "Em bé"
+              "ch": "Em bé",
+              "audio": "/audio/vocab/akachan.mp3"
             },
             {
               "code": "vocab.otokonoko",
-              "ch": "Bé trai"
+              "ch": "Bé trai",
+              "audio": "/audio/vocab/otokonoko.mp3"
             },
             {
               "code": "vocab.onna",
-              "ch": "Phụ nữ, nữ"
+              "ch": "Phụ nữ, nữ",
+              "audio": "/audio/vocab/onna.mp3"
             }
           ],
           "answer": "vocab.onna",

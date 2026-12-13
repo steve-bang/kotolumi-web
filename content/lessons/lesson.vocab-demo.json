@@ -16,63 +16,72 @@
           "ch": "これ",
           "romaji": "kore",
           "hint": "Cái này",
-          "example": "これは ほんです。 (Đây là quyển sách.)"
+          "example": "これは ほんです。 (Đây là quyển sách.)",
+          "audio": "/audio/vocab/kore.mp3"
         },
         {
           "code": "vocab.sore",
           "ch": "それ",
           "romaji": "sore",
           "hint": "Cái đó",
-          "example": "それは なんですか。 (Cái đó là gì?)"
+          "example": "それは なんですか。 (Cái đó là gì?)",
+          "audio": "/audio/vocab/sore.mp3"
         },
         {
           "code": "vocab.are",
           "ch": "あれ",
           "romaji": "are",
           "hint": "Cái kia",
-          "example": "あれは えきです。 (Kia là nhà ga.)"
+          "example": "あれは えきです。 (Kia là nhà ga.)",
+          "audio": "/audio/vocab/are.mp3"
         },
         {
           "code": "vocab.koko",
           "ch": "ここ",
           "romaji": "koko",
           "hint": "Ở đây",
-          "example": "ここは がっこうです。 (Đây là trường học.)"
+          "example": "ここは がっこうです。 (Đây là trường học.)",
+          "audio": "/audio/vocab/koko.mp3"
         },
         {
           "code": "vocab.soko",
           "ch": "そこ",
           "romaji": "soko",
           "hint": "Ở đó",
-          "example": "そこに かばんが あります。 (Ở đó có cái cặp.)"
+          "example": "そこに かばんが あります。 (Ở đó có cái cặp.)",
+          "audio": "/audio/vocab/soko.mp3"
         },
         {
           "code": "vocab.asoko",
           "ch": "あそこ",
           "romaji": "asoko",
           "hint": "Ở kia",
-          "example": "あそこに トイレが あります。 (Ở kia có nhà vệ sinh.)"
+          "example": "あそこに トイレが あります。 (Ở kia có nhà vệ sinh.)",
+          "audio": "/audio/vocab/asoko.mp3"
         },
         {
           "code": "vocab.kono",
           "ch": "この",
           "romaji": "kono",
           "hint": "... này (trước danh từ)",
-          "example": "この ほんは おもしろいです。 (Quyển sách này thú vị.)"
+          "example": "この ほんは おもしろいです。 (Quyển sách này thú vị.)",
+          "audio": "/audio/vocab/kono.mp3"
         },
         {
           "code": "vocab.sono",
           "ch": "その",
           "romaji": "sono",
           "hint": "... đó (trước danh từ)",
-          "example": "その かさは わたしのです。 (Cái ô đó là của tôi.)"
+          "example": "その かさは わたしのです。 (Cái ô đó là của tôi.)",
+          "audio": "/audio/vocab/sono.mp3"
         },
         {
           "code": "vocab.ano",
           "ch": "あの",
           "romaji": "ano",
           "hint": "... kia (trước danh từ)",
-          "example": "あの ひとは せんせいです。 (Người kia là giáo viên.)"
+          "example": "あの ひとは せんせいです。 (Người kia là giáo viên.)",
+          "audio": "/audio/vocab/ano.mp3"
         }
       ]
     },
@@ -87,19 +96,23 @@
           "options": [
             {
               "code": "vocab.kono",
-              "ch": "この"
+              "ch": "この",
+              "audio": "/audio/vocab/kono.mp3"
             },
             {
               "code": "vocab.sore",
-              "ch": "それ"
+              "ch": "それ",
+              "audio": "/audio/vocab/sore.mp3"
             },
             {
               "code": "vocab.koko",
-              "ch": "ここ"
+              "ch": "ここ",
+              "audio": "/audio/vocab/koko.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "あの"
+              "ch": "あの",
+              "audio": "/audio/vocab/ano.mp3"
             }
           ],
           "answer": "vocab.kono",
@@ -112,19 +125,23 @@
           "options": [
             {
               "code": "vocab.ano",
-              "ch": "あの"
+              "ch": "あの",
+              "audio": "/audio/vocab/ano.mp3"
             },
             {
               "code": "vocab.asoko",
-              "ch": "あそこ"
+              "ch": "あそこ",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.kore",
-              "ch": "これ"
+              "ch": "これ",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.are",
-              "ch": "あれ"
+              "ch": "あれ",
+              "audio": "/audio/vocab/are.mp3"
             }
           ],
           "answer": "vocab.kore",
@@ -137,19 +154,23 @@
           "options": [
             {
               "code": "vocab.kore",
-              "ch": "kore"
+              "ch": "kore",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.koko",
-              "ch": "koko"
+              "ch": "koko",
+              "audio": "/audio/vocab/koko.mp3"
             },
             {
               "code": "vocab.sore",
-              "ch": "sore"
+              "ch": "sore",
+              "audio": "/audio/vocab/sore.mp3"
             },
             {
               "code": "vocab.are",
-              "ch": "are"
+              "ch": "are",
+              "audio": "/audio/vocab/are.mp3"
             }
           ],
           "answer": "vocab.are",
@@ -162,19 +183,23 @@
           "options": [
             {
               "code": "vocab.asoko",
-              "ch": "asoko"
+              "ch": "asoko",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.sono",
-              "ch": "sono"
+              "ch": "sono",
+              "audio": "/audio/vocab/sono.mp3"
             },
             {
               "code": "vocab.kore",
-              "ch": "kore"
+              "ch": "kore",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.kono",
-              "ch": "kono"
+              "ch": "kono",
+              "audio": "/audio/vocab/kono.mp3"
             }
           ],
           "answer": "vocab.asoko",
@@ -187,19 +212,23 @@
           "options": [
             {
               "code": "vocab.ano",
-              "ch": "... kia (trước danh từ)"
+              "ch": "... kia (trước danh từ)",
+              "audio": "/audio/vocab/ano.mp3"
             },
             {
               "code": "vocab.soko",
-              "ch": "Ở đó"
+              "ch": "Ở đó",
+              "audio": "/audio/vocab/soko.mp3"
             },
             {
               "code": "vocab.kore",
-              "ch": "Cái này"
+              "ch": "Cái này",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.sono",
-              "ch": "... đó (trước danh từ)"
+              "ch": "... đó (trước danh từ)",
+              "audio": "/audio/vocab/sono.mp3"
             }
           ],
           "answer": "vocab.soko",
@@ -212,19 +241,23 @@
           "options": [
             {
               "code": "vocab.soko",
-              "ch": "そこ"
+              "ch": "そこ",
+              "audio": "/audio/vocab/soko.mp3"
             },
             {
               "code": "vocab.koko",
-              "ch": "ここ"
+              "ch": "ここ",
+              "audio": "/audio/vocab/koko.mp3"
             },
             {
               "code": "vocab.asoko",
-              "ch": "あそこ"
+              "ch": "あそこ",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.sore",
-              "ch": "それ"
+              "ch": "それ",
+              "audio": "/audio/vocab/sore.mp3"
             }
           ],
           "answer": "vocab.koko",
@@ -237,19 +270,23 @@
           "options": [
             {
               "code": "vocab.sore",
-              "ch": "sore"
+              "ch": "sore",
+              "audio": "/audio/vocab/sore.mp3"
             },
             {
               "code": "vocab.are",
-              "ch": "are"
+              "ch": "are",
+              "audio": "/audio/vocab/are.mp3"
             },
             {
               "code": "vocab.asoko",
-              "ch": "asoko"
+              "ch": "asoko",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.sono",
-              "ch": "sono"
+              "ch": "sono",
+              "audio": "/audio/vocab/sono.mp3"
             }
           ],
           "answer": "vocab.sore",
@@ -262,19 +299,23 @@
           "options": [
             {
               "code": "vocab.sore",
-              "ch": "Cái đó"
+              "ch": "Cái đó",
+              "audio": "/audio/vocab/sore.mp3"
             },
             {
               "code": "vocab.asoko",
-              "ch": "Ở kia"
+              "ch": "Ở kia",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.soko",
-              "ch": "Ở đó"
+              "ch": "Ở đó",
+              "audio": "/audio/vocab/soko.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "... kia (trước danh từ)"
+              "ch": "... kia (trước danh từ)",
+              "audio": "/audio/vocab/ano.mp3"
             }
           ],
           "answer": "vocab.sore",
@@ -287,19 +328,23 @@
           "options": [
             {
               "code": "vocab.sono",
-              "ch": "... đó (trước danh từ)"
+              "ch": "... đó (trước danh từ)",
+              "audio": "/audio/vocab/sono.mp3"
             },
             {
               "code": "vocab.sore",
-              "ch": "Cái đó"
+              "ch": "Cái đó",
+              "audio": "/audio/vocab/sore.mp3"
             },
             {
               "code": "vocab.soko",
-              "ch": "Ở đó"
+              "ch": "Ở đó",
+              "audio": "/audio/vocab/soko.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "... kia (trước danh từ)"
+              "ch": "... kia (trước danh từ)",
+              "audio": "/audio/vocab/ano.mp3"
             }
           ],
           "answer": "vocab.sono",
@@ -312,19 +357,23 @@
           "options": [
             {
               "code": "vocab.kore",
-              "ch": "Cái này"
+              "ch": "Cái này",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.sono",
-              "ch": "... đó (trước danh từ)"
+              "ch": "... đó (trước danh từ)",
+              "audio": "/audio/vocab/sono.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "... kia (trước danh từ)"
+              "ch": "... kia (trước danh từ)",
+              "audio": "/audio/vocab/ano.mp3"
             },
             {
               "code": "vocab.are",
-              "ch": "Cái kia"
+              "ch": "Cái kia",
+              "audio": "/audio/vocab/are.mp3"
             }
           ],
           "answer": "vocab.kore",
@@ -337,19 +386,23 @@
           "options": [
             {
               "code": "vocab.asoko",
-              "ch": "あそこ"
+              "ch": "あそこ",
+              "audio": "/audio/vocab/asoko.mp3"
             },
             {
               "code": "vocab.are",
-              "ch": "あれ"
+              "ch": "あれ",
+              "audio": "/audio/vocab/are.mp3"
             },
             {
               "code": "vocab.kore",
-              "ch": "これ"
+              "ch": "これ",
+              "audio": "/audio/vocab/kore.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "あの"
+              "ch": "あの",
+              "audio": "/audio/vocab/ano.mp3"
             }
           ],
           "answer": "vocab.are",
@@ -362,19 +415,23 @@
           "options": [
             {
               "code": "vocab.koko",
-              "ch": "koko"
+              "ch": "koko",
+              "audio": "/audio/vocab/koko.mp3"
             },
             {
               "code": "vocab.sono",
-              "ch": "sono"
+              "ch": "sono",
+              "audio": "/audio/vocab/sono.mp3"
             },
             {
               "code": "vocab.ano",
-              "ch": "ano"
+              "ch": "ano",
+              "audio": "/audio/vocab/ano.mp3"
             },
             {
               "code": "vocab.soko",
-              "ch": "soko"
+              "ch": "soko",
+              "audio": "/audio/vocab/soko.mp3"
             }
           ],
           "answer": "vocab.ano",

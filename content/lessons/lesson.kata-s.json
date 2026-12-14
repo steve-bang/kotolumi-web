@@ -5,6 +5,101 @@
   "title": "サ・シ・ス・セ・ソ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng S: サ シ ス セ ソ",
+      "lead": "Có シ đọc \"shi\", và hai chữ シ, ソ cần nhìn kỹ từ đầu.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hàng S",
+          "items": [
+            {
+              "ch": "サ",
+              "caption": "sa"
+            },
+            {
+              "ch": "シ",
+              "caption": "shi"
+            },
+            {
+              "ch": "ス",
+              "caption": "su"
+            },
+            {
+              "ch": "セ",
+              "caption": "se"
+            },
+            {
+              "ch": "ソ",
+              "caption": "so"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "サ: một nét ngang xuyên qua hai nét đứng, nét đứng bên phải dài và cong.",
+            "シ: hai nét ngắn xếp trên dưới ở bên trái, nét dài hất từ dưới lên.",
+            "ス: nét ngang gập xuống bên trái, thêm một nét ngắn chìa sang phải.",
+            "セ: gần giống hiragana せ, nét gọn và thẳng hơn.",
+            "ソ: một nét ngắn gần như đứng, nét dài kéo từ trên xuống."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Âm \"s\" trong từ mượn",
+          "body": "\"s\" đứng một mình hoặc ở cuối từ thường được viết là ス. Ví dụ \"sauce\" thành ソース, \"ski\" thành スキー. Chữ ス ở cuối đọc rất nhẹ, nên アイス (kem) nghe gần như \"ais\"."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "アイス",
+              "romaji": "aisu",
+              "vi": "Kem"
+            },
+            {
+              "jp": "ソース",
+              "romaji": "soosu",
+              "vi": "Nước sốt"
+            },
+            {
+              "jp": "コース",
+              "romaji": "koosu",
+              "vi": "Khóa học; suất ăn theo thực đơn"
+            },
+            {
+              "jp": "スキー",
+              "romaji": "sukii",
+              "vi": "Trượt tuyết"
+            },
+            {
+              "jp": "シーソー",
+              "romaji": "shiisoo",
+              "vi": "Cái bập bênh"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Sau này bạn sẽ gặp ツ (rất giống シ) và ン (rất giống ソ). Ngay từ bây giờ hãy để ý hướng viết: nét dài của シ đi từ dưới lên, còn của ソ đi từ trên xuống."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng S: サ シ ス セ ソ (sa shi su se so).",
+            "シ đọc \"shi\", không phải \"si\".",
+            "Nét dài: シ hất lên, ソ kéo xuống."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng S: サ シ ス セ ソ",

@@ -5,6 +5,106 @@
   "title": "ハ・ヒ・フ・ヘ・ホ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng H: ハ ヒ フ ヘ ホ",
+      "lead": "Có フ đọc \"fu\", chữ dùng để ghi âm \"f\" trong từ mượn.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hàng H",
+          "items": [
+            {
+              "ch": "ハ",
+              "caption": "ha"
+            },
+            {
+              "ch": "ヒ",
+              "caption": "hi"
+            },
+            {
+              "ch": "フ",
+              "caption": "fu"
+            },
+            {
+              "ch": "ヘ",
+              "caption": "he"
+            },
+            {
+              "ch": "ホ",
+              "caption": "ho"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "ハ: hai nét xòe sang hai bên, giống chữ 八 là số tám.",
+            "ヒ: một nét ngắn ngang và một nét đứng gập sang phải.",
+            "フ: chỉ một nét, ngang rồi phẩy xuống.",
+            "ヘ: gần như y hệt hiragana へ.",
+            "ホ: giống chữ 木 nhưng hai nét bên tách rời ra."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "フ và âm \"f\"",
+          "body": "フ đọc \"fu\": thổi nhẹ qua hai môi, răng không chạm môi dưới. Khi mượn từ có âm \"f\" đứng cuối hoặc trước phụ âm, người Nhật thường dùng フ: \"knife\" thành ナイフ, \"soft\" thành ソフト."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "コーヒー",
+              "romaji": "koohii",
+              "vi": "Cà phê"
+            },
+            {
+              "jp": "ナイフ",
+              "romaji": "naifu",
+              "vi": "Con dao"
+            },
+            {
+              "jp": "ソフト",
+              "romaji": "sofuto",
+              "vi": "Mềm; phần mềm (nói tắt)"
+            },
+            {
+              "jp": "ハート",
+              "romaji": "haato",
+              "vi": "Trái tim (hình)"
+            },
+            {
+              "jp": "ヒーター",
+              "romaji": "hiitaa",
+              "vi": "Máy sưởi"
+            },
+            {
+              "jp": "ホース",
+              "romaji": "hoosu",
+              "vi": "Vòi (ống dẫn nước)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "コーヒー có hai dấu ー, nên đọc đủ bốn nhịp: ko-o-hi-i. Đọc ngắn thành \"kohi\" người nghe có thể không hiểu."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng H: ハ ヒ フ ヘ ホ (ha hi fu he ho).",
+            "フ đọc \"fu\" bằng hai môi.",
+            "ヘ viết gần như giống へ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng H: ハ ヒ フ ヘ ホ",

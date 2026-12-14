@@ -5,6 +5,110 @@
   "title": "マ・ミ・ム・メ・モ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng M: マ ミ ム メ モ",
+      "lead": "Đọc đúng quy luật, nhưng マ, ム, メ cần phân biệt kỹ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hàng M",
+          "items": [
+            {
+              "ch": "マ",
+              "caption": "ma"
+            },
+            {
+              "ch": "ミ",
+              "caption": "mi"
+            },
+            {
+              "ch": "ム",
+              "caption": "mu"
+            },
+            {
+              "ch": "メ",
+              "caption": "me"
+            },
+            {
+              "ch": "モ",
+              "caption": "mo"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "マ: nét ngang gập xuống, thêm một nét chấm ở dưới.",
+            "ミ: ba nét ngắn xiên, song song với nhau.",
+            "ム: một nét gập như góc nhọn, thêm một chấm bên phải.",
+            "メ: hai nét bắt chéo nhau.",
+            "モ: giống も, nét thẳng hơn."
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai cặp dễ nhầm",
+          "columns": ["Chữ này", "Chữ kia"],
+          "rows": [
+            ["マ: góc nhọn hướng xuống", "ム: góc nằm ở dưới bên trái"],
+            ["メ: chỉ hai nét chéo", "ヌ: có thêm nét ngang ở trên"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Âm \"m\" ở cuối từ mượn",
+          "body": "\"m\" ở cuối từ thường thành ム: \"ham\" thành ハム (ha-mu), \"home\" thành ホーム (hoo-mu). Ở nhà ga, ホーム nghĩa là sân ga, bạn sẽ nghe từ này trên loa."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "トマト",
+              "romaji": "tomato",
+              "vi": "Cà chua"
+            },
+            {
+              "jp": "アニメ",
+              "romaji": "anime",
+              "vi": "Phim hoạt hình"
+            },
+            {
+              "jp": "マスク",
+              "romaji": "masuku",
+              "vi": "Khẩu trang"
+            },
+            {
+              "jp": "メモ",
+              "romaji": "memo",
+              "vi": "Ghi chú"
+            },
+            {
+              "jp": "ハム",
+              "romaji": "hamu",
+              "vi": "Giăm bông"
+            },
+            {
+              "jp": "ホーム",
+              "romaji": "hoomu",
+              "vi": "Sân ga"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng M: マ ミ ム メ モ (ma mi mu me mo).",
+            "メ có hai nét chéo, ヌ có thêm nét ngang.",
+            "\"m\" cuối từ mượn thường viết là ム."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng M: マ ミ ム メ モ",

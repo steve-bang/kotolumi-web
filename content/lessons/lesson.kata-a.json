@@ -5,6 +5,82 @@
   "title": "ア・イ・ウ・エ・オ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Làm quen với Katakana",
+      "lead": "Cùng những âm bạn đã biết, nhưng là bộ chữ thứ hai, dùng nhiều cho từ mượn.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Katakana dùng để làm gì?",
+          "body": "Katakana ghi đúng những âm mà Hiragana đã ghi, chỉ khác hình chữ. Nét của nó thẳng và gấp góc hơn.\n\nNgười Nhật dùng Katakana cho từ mượn từ tiếng nước ngoài, tên người và địa danh nước ngoài, từ tượng thanh, hoặc để làm nổi một từ. Vì vậy bạn gặp nó liên tục trên thực đơn, biển hiệu và bao bì."
+        },
+        {
+          "type": "compare",
+          "heading": "Cùng âm, khác chữ",
+          "columns": ["Hiragana (đã học)", "Katakana (mới)"],
+          "rows": [
+            ["あ", "ア (a)"],
+            ["い", "イ (i)"],
+            ["う", "ウ (u)"],
+            ["え", "エ (e)"],
+            ["お", "オ (o)"]
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "ア: nét ngang gập xuống ở đầu bên phải, rồi một nét cong đi xuống.",
+            "イ: một nét xiên và một nét đứng, giống người đang đứng tựa.",
+            "ウ: có một nét ngắn trên đỉnh như cái chỏm.",
+            "エ: hai nét ngang nối bằng một nét đứng, nét dưới dài hơn.",
+            "オ: nét ngang, nét đứng có móc, thêm một nét phẩy sang trái."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dấu kéo dài ー",
+          "body": "Trong Katakana, âm dài được viết bằng một gạch ー. Nó không có âm riêng mà kéo nguyên âm ngay trước thêm một nhịp: オ đọc \"o\", オー đọc \"oo\" (dài gấp đôi). Bạn sẽ gặp dấu này rất thường xuyên và có một bài riêng về trường âm."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "エア",
+              "romaji": "ea",
+              "vi": "Không khí (hay gặp trong từ ghép)"
+            },
+            {
+              "jp": "ウエア",
+              "romaji": "uea",
+              "vi": "Quần áo chuyên dụng, đồ thể thao"
+            },
+            {
+              "jp": "エーアイ",
+              "romaji": "eeai",
+              "vi": "AI, trí tuệ nhân tạo"
+            },
+            {
+              "jp": "イエー",
+              "romaji": "iee",
+              "vi": "Yeah! (reo vui)"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ア イ ウ エ オ đọc như あ い う え お.",
+            "Katakana chủ yếu dùng cho từ mượn và tên nước ngoài.",
+            "Dấu ー kéo dài nguyên âm đứng trước."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Nguyên âm: ア イ ウ エ オ",

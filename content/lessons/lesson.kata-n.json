@@ -5,6 +5,110 @@
   "title": "ナ・ニ・ヌ・ネ・ノ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng N: ナ ニ ヌ ネ ノ",
+      "lead": "Một hàng đọc đúng quy luật, chỉ cần để ý chữ ヌ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Đọc đều như tiếng Việt",
+          "body": "Cả năm chữ đều đúng quy luật: na, ni, nu, ne, no. Phụ âm n đọc như tiếng Việt, nên phần khó chỉ là nhớ hình."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng N",
+          "items": [
+            {
+              "ch": "ナ",
+              "caption": "na"
+            },
+            {
+              "ch": "ニ",
+              "caption": "ni"
+            },
+            {
+              "ch": "ヌ",
+              "caption": "nu"
+            },
+            {
+              "ch": "ネ",
+              "caption": "ne"
+            },
+            {
+              "ch": "ノ",
+              "caption": "no"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "ナ: một nét ngang và một nét phẩy cắt qua.",
+            "ニ: hai nét ngang, nét dưới dài hơn (giống chữ 二 là số hai).",
+            "ヌ: giống ス nhưng nét ngắn cắt chéo qua nét kia.",
+            "ネ: nhiều nét nhất hàng, có một chấm trên đỉnh.",
+            "ノ: chỉ một nét phẩy từ trên phải xuống dưới trái."
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "ス và ヌ",
+          "columns": ["ス (su)", "ヌ (nu)"],
+          "rows": [
+            ["Nét ngắn chỉ chạm rồi đi ra", "Nét ngắn cắt ngang qua"],
+            ["スキー (trượt tuyết)", "カヌー (thuyền canoe)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "ノート",
+              "romaji": "nooto",
+              "vi": "Quyển vở"
+            },
+            {
+              "jp": "テニス",
+              "romaji": "tenisu",
+              "vi": "Quần vợt"
+            },
+            {
+              "jp": "ネクタイ",
+              "romaji": "nekutai",
+              "vi": "Cà vạt"
+            },
+            {
+              "jp": "サウナ",
+              "romaji": "sauna",
+              "vi": "Phòng xông hơi"
+            },
+            {
+              "jp": "ツナ",
+              "romaji": "tsuna",
+              "vi": "Cá ngừ"
+            },
+            {
+              "jp": "カヌー",
+              "romaji": "kanuu",
+              "vi": "Thuyền canoe"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng N: ナ ニ ヌ ネ ノ (na ni nu ne no).",
+            "ヌ cắt chéo, ス thì không.",
+            "ノ là chữ đơn giản nhất: một nét phẩy."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng N: ナ ニ ヌ ネ ノ",

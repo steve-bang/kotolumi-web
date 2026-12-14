@@ -5,6 +5,87 @@
   "title": "ヤ・ユ・ヨ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng Y: ヤ ユ ヨ",
+      "lead": "Chỉ ba chữ, nhưng sẽ dùng lại nhiều trong âm ghép.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Vì sao chỉ có ba chữ?",
+          "body": "Hàng Y chỉ còn ya, yu, yo. Hai vị trí \"yi\" và \"ye\" không có chữ riêng trong tiếng Nhật ngày nay, giống như ở Hiragana."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng Y",
+          "items": [
+            {
+              "ch": "ヤ",
+              "caption": "ya"
+            },
+            {
+              "ch": "ユ",
+              "caption": "yu"
+            },
+            {
+              "ch": "ヨ",
+              "caption": "yo"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Phân biệt コ, ユ, ヨ",
+          "columns": ["Chữ", "Đặc điểm"],
+          "rows": [
+            ["コ (ko)", "Khung mở trái, nét dưới không thò ra"],
+            ["ユ (yu)", "Nét dưới dài, thò ra bên phải"],
+            ["ヨ (yo)", "Có thêm một nét ngang ở giữa"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "タイヤ",
+              "romaji": "taiya",
+              "vi": "Lốp xe"
+            },
+            {
+              "jp": "ヨーヨー",
+              "romaji": "yooyoo",
+              "vi": "Đồ chơi yo-yo"
+            },
+            {
+              "jp": "ユーモア",
+              "romaji": "yuumoa",
+              "vi": "Sự hài hước"
+            },
+            {
+              "jp": "ユニーク",
+              "romaji": "yuniiku",
+              "vi": "Độc đáo"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Khi ヤ ユ ヨ được viết nhỏ (ャ ュ ョ) và đứng sau chữ khác, hai chữ đọc gộp thành một âm, ví dụ キャ (kya). Phần này có các bài âm ghép riêng."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng Y: ヤ ユ ヨ (ya yu yo).",
+            "ヤ giống や.",
+            "ユ thò chân, ヨ có ba nét ngang."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng Y: ヤ ユ ヨ",

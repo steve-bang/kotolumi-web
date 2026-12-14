@@ -5,6 +5,99 @@
   "title": "カ・キ・ク・ケ・コ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng K: カ キ ク ケ コ",
+      "lead": "Hai chữ trông quen mắt, ba chữ hoàn toàn mới.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Dựa vào chữ đã biết",
+          "body": "Hàng K vẫn là phụ âm k ghép với a, i, u, e, o. カ và キ rất giống か và き: カ là か bỏ nét chấm bên phải, キ là phần trên của き. Ba chữ ク, ケ, コ thì cần nhớ hình mới."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng K",
+          "items": [
+            {
+              "ch": "カ",
+              "caption": "ka"
+            },
+            {
+              "ch": "キ",
+              "caption": "ki"
+            },
+            {
+              "ch": "ク",
+              "caption": "ku"
+            },
+            {
+              "ch": "ケ",
+              "caption": "ke"
+            },
+            {
+              "ch": "コ",
+              "caption": "ko"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "ク: nét phẩy ngắn, rồi nét ngang gập thành một nét phẩy dài.",
+            "ケ: nét phẩy ngắn, nét ngang, và một nét phẩy dài từ giữa nét ngang.",
+            "コ: hai nét tạo thành khung vuông mở về bên trái."
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Âm \"k\" ở cuối từ mượn",
+          "body": "Tiếng Nhật hầu như không có phụ âm đứng một mình. Khi mượn một từ kết thúc bằng \"k\", người Nhật thêm nguyên âm, thường thành ク hoặc キ. Ví dụ \"cake\" thành ケーキ (keeki)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "ケーキ",
+              "romaji": "keeki",
+              "vi": "Bánh ngọt, bánh kem"
+            },
+            {
+              "jp": "ココア",
+              "romaji": "kokoa",
+              "vi": "Ca cao"
+            },
+            {
+              "jp": "キウイ",
+              "romaji": "kiui",
+              "vi": "Quả kiwi"
+            },
+            {
+              "jp": "オーケー",
+              "romaji": "ookee",
+              "vi": "OK, được"
+            },
+            {
+              "jp": "ケア",
+              "romaji": "kea",
+              "vi": "Chăm sóc"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng K: カ キ ク ケ コ (ka ki ku ke ko).",
+            "カ, キ gần giống か, き.",
+            "Từ mượn thêm nguyên âm sau phụ âm: ケーキ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng K: カ キ ク ケ コ",

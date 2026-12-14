@@ -2,6 +2,10 @@
 
 Tạo từ `content/lessons/*.json`. Cột "Trạng thái" để bạn đánh dấu khi đã rà. Mọi dòng dưới đây do Claude soạn, **chưa có người rành tiếng Nhật kiểm tra**.
 
+## Bài giảng cần rà soát (10 bài cơ bản)
+
+Nội dung nằm ở bước `lecture` trong `content/lessons/lesson.kata-{a,k,s,t,n,h,m,y,r,wn}.json`. Nên xem kỹ: mẹo nhìn hình, cách tả âm フ, âm r và ン, quy tắc thêm nguyên âm cho từ mượn, và nghĩa của từ ví dụ.
+
 ## ア・イ・ウ・エ・オ (`lesson.kata-a`)
 
 Đơn vị: Katakana · Nguyên âm · 6 phút · 5 câu hỏi

@@ -361,13 +361,13 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 
 ### F4 Soạn bài giảng cho các bài học
 
-**Hiện trạng:** 137 bài. Chỉ 20 bài Hiragana có bài giảng. Bài ôn tập (chỉ có câu hỏi) không cần.
+**Hiện trạng:** 137 bài. Có bài giảng: 20 bài Hiragana và 10 bài Katakana cơ bản. Bài ôn tập (chỉ có câu hỏi) không cần.
 
 | Nhóm | Bài cần soạn | Ghi chú |
 |---|---|---|
-| Katakana | 20 | Làm trước: cấu trúc giống Hiragana, có mẹo phân biệt シ/ツ, ソ/ン |
+| Katakana (âm đục, bán đục, âm ghép) | 10 | 10 bài cơ bản đã soạn ngày 2026-12-14 |
 | Từ vựng (gồm hai bài trường âm và âm ngắt) | 59 | Bài giảng ngắn: tình huống dùng, mẫu câu, lỗi hay gặp. Ưu tiên trường âm và âm ngắt |
-| **Tổng** | **79** | |
+| **Tổng** | **69** | |
 
 Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 bài để rà soát được. Toàn bộ cần người rành tiếng Nhật kiểm tra.
 

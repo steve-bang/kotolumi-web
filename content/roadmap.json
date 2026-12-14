@@ -321,7 +321,7 @@
               "title": "ア・イ・ウ・エ・オ",
               "minutes": 6,
               "summary": "Nhận diện và đọc đúng năm nguyên âm",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -335,14 +335,14 @@
               "title": "カ・キ・ク・ケ・コ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng K",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-s",
               "title": "サ・シ・ス・セ・ソ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng S",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-ks-read",
@@ -363,14 +363,14 @@
               "title": "タ・チ・ツ・テ・ト",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng T",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-n",
               "title": "ナ・ニ・ヌ・ネ・ノ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng N",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-tn-review",
@@ -391,14 +391,14 @@
               "title": "ハ・ヒ・フ・ヘ・ホ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-m",
               "title": "マ・ミ・ム・メ・モ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng M",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-hm-review",
@@ -419,14 +419,14 @@
               "title": "ヤ・ユ・ヨ",
               "minutes": 5,
               "summary": "Nhận diện và đọc đúng hàng Y",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-r",
               "title": "ラ・リ・ル・レ・ロ",
               "minutes": 7,
               "summary": "Nhận diện và đọc đúng hàng R",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yr-review",
@@ -447,7 +447,7 @@
               "title": "ワ・ヲ・ン",
               "minutes": 6,
               "summary": "Đọc ワ, ヲ và ン",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-basic-review-1",

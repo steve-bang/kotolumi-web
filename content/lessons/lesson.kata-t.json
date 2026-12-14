@@ -5,6 +5,105 @@
   "title": "タ・チ・ツ・テ・ト",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng T: タ チ ツ テ ト",
+      "lead": "Hai âm khác quy luật (チ, ツ) và cặp chữ dễ nhầm nhất: シ với ツ.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hàng T",
+          "items": [
+            {
+              "ch": "タ",
+              "caption": "ta"
+            },
+            {
+              "ch": "チ",
+              "caption": "chi"
+            },
+            {
+              "ch": "ツ",
+              "caption": "tsu"
+            },
+            {
+              "ch": "テ",
+              "caption": "te"
+            },
+            {
+              "ch": "ト",
+              "caption": "to"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "チ và ツ",
+          "body": "Giống Hiragana, hàng T có hai âm đặc biệt: チ đọc \"chi\" (không phải \"ti\"), ツ đọc \"tsu\" (không phải \"tu\").\n\nĐể nhớ hình: タ là ク có thêm một nét ngắn ở trong. チ giống chữ 千. テ gồm hai nét ngang và một nét phẩy. ト chỉ có một nét đứng và một nét ngắn bên phải."
+        },
+        {
+          "type": "compare",
+          "heading": "Phân biệt シ và ツ",
+          "columns": ["シ (shi)", "ツ (tsu)"],
+          "rows": [
+            ["Hai nét ngắn xếp trên dưới", "Hai nét ngắn đứng cạnh nhau"],
+            ["Nét dài hất từ dưới lên", "Nét dài kéo từ trên xuống"],
+            ["Thẳng hàng theo mép trái", "Thẳng hàng theo mép trên"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Âm \"t\" ở cuối từ mượn",
+          "body": "\"t\" ở cuối từ thường thành ト: \"test\" thành テスト (tesuto), \"coat\" thành コート (kooto). Vì thế khi đoán nghĩa một từ Katakana, thử bỏ bớt nguyên âm \"o\" sau t xem nó giống từ tiếng Anh nào."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "テスト",
+              "romaji": "tesuto",
+              "vi": "Bài kiểm tra"
+            },
+            {
+              "jp": "タクシー",
+              "romaji": "takushii",
+              "vi": "Taxi"
+            },
+            {
+              "jp": "コート",
+              "romaji": "kooto",
+              "vi": "Áo khoác; sân quần vợt"
+            },
+            {
+              "jp": "スカート",
+              "romaji": "sukaato",
+              "vi": "Chân váy"
+            },
+            {
+              "jp": "ツアー",
+              "romaji": "tsuaa",
+              "vi": "Tour du lịch"
+            },
+            {
+              "jp": "テキスト",
+              "romaji": "tekisuto",
+              "vi": "Giáo trình, sách học"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng T: タ チ ツ テ ト (ta chi tsu te to).",
+            "シ: nét ngắn xếp dọc, hất lên. ツ: xếp ngang, kéo xuống.",
+            "\"t\" cuối từ mượn thường viết là ト."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng T: タ チ ツ テ ト",

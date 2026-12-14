@@ -5,6 +5,106 @@
   "title": "ラ・リ・ル・レ・ロ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng R: ラ リ ル レ ロ",
+      "lead": "Một hàng chữ gánh cả âm \"r\" và âm \"l\" của tiếng nước ngoài.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Âm r của tiếng Nhật",
+          "body": "Đầu lưỡi chạm nhẹ một lần vào lợi ngay sau răng trên, không rung lưỡi. Âm nghe nằm giữa \"r\", \"l\" và \"đ\".\n\nTiếng Nhật không phân biệt \"r\" với \"l\", nên cả hai đều viết bằng hàng này: \"milk\" thành ミルク, \"camera\" thành カメラ."
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hàng R",
+          "items": [
+            {
+              "ch": "ラ",
+              "caption": "ra"
+            },
+            {
+              "ch": "リ",
+              "caption": "ri"
+            },
+            {
+              "ch": "ル",
+              "caption": "ru"
+            },
+            {
+              "ch": "レ",
+              "caption": "re"
+            },
+            {
+              "ch": "ロ",
+              "caption": "ro"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Mẹo nhìn hình",
+          "items": [
+            "ラ: chữ フ có thêm một gạch ngang ở trên.",
+            "リ: gần giống り, hai nét đứng.",
+            "ル: hai chân, chân phải hất lên.",
+            "レ: một nét đi xuống rồi hất lên, chính là chân phải của ル.",
+            "ロ: một hình vuông khép kín."
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "カメラ",
+              "romaji": "kamera",
+              "vi": "Máy ảnh"
+            },
+            {
+              "jp": "ホテル",
+              "romaji": "hoteru",
+              "vi": "Khách sạn"
+            },
+            {
+              "jp": "トイレ",
+              "romaji": "toire",
+              "vi": "Nhà vệ sinh"
+            },
+            {
+              "jp": "カレー",
+              "romaji": "karee",
+              "vi": "Cà ri"
+            },
+            {
+              "jp": "ミルク",
+              "romaji": "miruku",
+              "vi": "Sữa"
+            },
+            {
+              "jp": "アメリカ",
+              "romaji": "amerika",
+              "vi": "Nước Mỹ"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ロ (ro) trông giống コ nhưng khép kín cả bốn cạnh. Nó cũng giống chữ Hán 口 (cái miệng); khi đọc, hãy dựa vào các chữ xung quanh."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Hàng R: ラ リ ル レ ロ (ra ri ru re ro).",
+            "Cả \"r\" và \"l\" đều viết bằng hàng R.",
+            "ロ khép kín, コ mở bên trái."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng R: ラ リ ル レ ロ",

@@ -5,6 +5,100 @@
   "title": "ワ・ヲ・ン",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Hàng W và chữ ン",
+      "lead": "Ba chữ cuối để hoàn thành 46 chữ Katakana cơ bản.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Ba chữ cuối",
+          "items": [
+            {
+              "ch": "ワ",
+              "caption": "wa"
+            },
+            {
+              "ch": "ヲ",
+              "caption": "o"
+            },
+            {
+              "ch": "ン",
+              "caption": "n"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Cách dùng",
+          "body": "ワ đọc \"wa\" và gặp thường xuyên. ヲ đọc \"o\"; vì trợ từ được viết bằng Hiragana (を) nên bạn rất hiếm khi thấy ヲ.\n\nン là âm mũi chiếm riêng một nhịp. Nó đổi nhẹ theo âm đứng sau: nghe như \"m\" trước p, b, m và như \"ng\" trước k, g. Bạn không cần cố ý đổi, cứ đọc tự nhiên."
+        },
+        {
+          "type": "compare",
+          "heading": "Phân biệt ソ và ン",
+          "columns": ["ソ (so)", "ン (n)"],
+          "rows": [
+            ["Nét ngắn gần như dựng đứng", "Nét ngắn gần như nằm ngang"],
+            ["Nét dài kéo từ trên xuống", "Nét dài hất từ dưới lên"]
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "ウ, ワ, フ: khác nhau ở nét nào?",
+          "items": [
+            "フ: chỉ có một nét ngang gập xuống.",
+            "ワ: giống フ, thêm một nét đứng ngắn bên trái.",
+            "ウ: giống ワ, thêm một nét ngắn trên đỉnh."
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc bằng chữ đã học",
+          "items": [
+            {
+              "jp": "ラーメン",
+              "romaji": "raamen",
+              "vi": "Mì ramen"
+            },
+            {
+              "jp": "レストラン",
+              "romaji": "resutoran",
+              "vi": "Nhà hàng"
+            },
+            {
+              "jp": "ワイン",
+              "romaji": "wain",
+              "vi": "Rượu vang"
+            },
+            {
+              "jp": "レモン",
+              "romaji": "remon",
+              "vi": "Quả chanh vàng"
+            },
+            {
+              "jp": "タワー",
+              "romaji": "tawaa",
+              "vi": "Tòa tháp"
+            },
+            {
+              "jp": "ハワイ",
+              "romaji": "hawai",
+              "vi": "Hawaii"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ワ = \"wa\", ヲ = \"o\" (hiếm gặp), ン = \"n\".",
+            "ソ kéo xuống, ン hất lên.",
+            "Bạn đã học đủ 46 chữ Katakana cơ bản!"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "ワ・ヲ・ン",

@@ -19,7 +19,7 @@ async function exportFile(page: import('@playwright/test').Page): Promise<string
   const download = page.waitForEvent('download');
   await page.getByRole('button', { name: 'Tải bản sao lưu' }).click();
   const d = await download;
-  expect(d.suggestedFilename()).toMatch(/^kotolumi-\d{4}-\d{2}-\d{2}\.json$/);
+  expect(d.suggestedFilename()).toMatch(/^boostjuku-\d{4}-\d{2}-\d{2}\.json$/);
   const path = await d.path();
   return readFile(path, 'utf8');
 }

@@ -54,6 +54,7 @@ Icon không tự co trong flex (`flex-none` có sẵn). Đổi cỡ icon không 
 | `speak` | `AudioLines` | Phát âm |
 | `play` | `Play` | Bài có thể học |
 | `streak` | `Flame` | Chuỗi ngày |
+| `achievement` | `Trophy` | Thành quả, lời chúc mừng |
 | `success`, `error` | `CircleCheck`, `CircleX` | Kết quả trả lời |
 | `check` | `Check` | Đã xong, đã chọn |
 | `lock` | `Lock` | Chưa mở |

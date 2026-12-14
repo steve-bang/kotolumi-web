@@ -26,6 +26,10 @@ export const CONFIG = {
   authForgotLimitMinutes: 'auth.forgot_limit_minutes',
   authResetLinkMinutes: 'auth.reset_link_minutes',
   authRecentLoginMinutes: 'auth.recent_login_minutes',
+  /** Days after a guest's first visit on which to invite them to sign in. */
+  authGuestPromptDays: 'auth.guest_prompt_days',
+  /** Pause before that invitation opens, so the screen underneath is seen first. */
+  uiGuestPromptDelayMs: 'ui.guest_prompt_delay_ms',
   backupRemindOptionsDays: 'backup.remind_options_days',
   backupRemindDefaultDays: 'backup.remind_default_days',
   accountDeletionGraceDays: 'account.deletion_grace_days',

@@ -28,6 +28,8 @@ export const DEFAULTS = {
   [CONFIG.authForgotLimitMinutes]: 10,
   [CONFIG.authResetLinkMinutes]: 60,
   [CONFIG.authRecentLoginMinutes]: 5,
+  [CONFIG.authGuestPromptDays]: [3, 7, 15],
+  [CONFIG.uiGuestPromptDelayMs]: 1500,
   [CONFIG.backupRemindOptionsDays]: [7, 14, 30],
   [CONFIG.backupRemindDefaultDays]: 14,
   [CONFIG.accountDeletionGraceDays]: 7,

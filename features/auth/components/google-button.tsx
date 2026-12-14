@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { vi } from '@/lib/copy/vi';
 
 interface Props {
@@ -16,12 +17,7 @@ export function GoogleButton({ onClick, disabled, busy }: Props) {
       aria-busy={busy}
       className="border-border-strong text-foreground focus-visible:outline-focus disabled:text-disabled-foreground bg-surface text-body flex h-12 w-full items-center justify-center gap-3 rounded-md border-[1.5px] font-semibold focus-visible:outline-2 disabled:cursor-not-allowed"
     >
-      <span
-        aria-hidden="true"
-        className="border-muted-foreground text-caption flex size-[22px] items-center justify-center rounded-full border-[1.5px] font-bold"
-      >
-        G
-      </span>
+      <Image src="/brand/google-g.svg" alt="" width={20} height={20} />
       {busy ? vi.auth.googleOpening : vi.auth.google}
     </button>
   );

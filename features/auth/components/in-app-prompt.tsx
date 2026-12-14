@@ -25,10 +25,13 @@ export function InAppPrompt() {
     // Read on the client only: the static page cannot know the browser.
     // eslint-disable-next-line react-hooks/set-state-in-effect
     setOpen(true);
-    markInAppPromptSeen();
   }, [guest]);
 
-  const close = () => setOpen(false);
+  // Remembered only once answered: a screen that redirects away must not use up the one showing.
+  const close = () => {
+    markInAppPromptSeen();
+    setOpen(false);
+  };
   const copyLink = () =>
     navigator.clipboard
       .writeText(window.location.origin)

@@ -29,6 +29,8 @@ Tổng khoảng 10–13 tuần.
 | 6 | **Chưa bắt đầu.** Đã có sẵn: trang 404 và màn lỗi chung, toast, dải báo lỗi lưu, hướng dẫn deploy ([deployment.md](./deployment.md)), kiểm thử phóng chữ 200% ở 320 px. Chưa có: trang công khai, Điều khoản và Chính sách, Lighthouse, ma trận trình duyệt, App Check, audio thu sẵn. |
 | 7 | Chưa bắt đầu. |
 
+Các tính năng được yêu cầu thêm ngày 2026-12-14 nằm ở [mục 9](#9-tính-năng-mới-yêu-cầu-2026-12-14).
+
 Kiểm thử: 219 unit test, 77 e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
 
 **Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), cùng hai bài trường âm ー và âm ngắt ッ (dạy qua từ vựng). Phase 3 có đủ 73 bài (hơn 450 từ, bảng rà: [vocabulary-review-sheet.md](./vocabulary-review-sheet.md)), toàn bộ chưa rà soát; Phase 4–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
@@ -300,3 +302,146 @@ Ghi chú 2026-12-11: người rà soát tiếng Nhật và nguồn âm thanh đa
 | 6 | Trang công khai, Điều khoản, Chính sách | `app/(public)/*` |
 | 6 | Hiệu năng, truy cập, QA ma trận trình duyệt | `tests/e2e/*`, báo cáo Lighthouse |
 | 6 | Cảnh báo ngân sách, giám sát, chuyển sang prod | cấu hình Firebase và `.github/workflows/deploy-prod.yml` |
+
+## 9. Tính năng mới (yêu cầu 2026-12-14)
+
+Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. Phần "hiện trạng" đã đối chiếu với code ở ngày ghi. Ước lượng là thô, cho một người làm toàn thời gian.
+
+### 9.1 Thứ tự đề xuất
+
+| Đợt | Mục | Vì sao | Ước lượng |
+|---|---|---|---|
+| 1 | F5 Tài khoản trên mobile (lỗi) | Người dùng điện thoại đang không đăng xuất hay xóa dữ liệu được | 1–2 ngày |
+| 2 | F2 Giải thích điểm và cấp; F3 Âm thanh đúng/sai | Nhỏ, người học thấy ngay | 2–3 ngày |
+| 3 | F6 Khách sau 3 ngày | Cần F5 xong trước | 2–3 ngày |
+| Song song | F4 Bài giảng | Việc nội dung, không chặn code | xem F4 |
+| 4 | F1 Nghe câu ngắn rồi ghi lại | Cần soạn câu và audio | 1–1,5 tuần code |
+| 5 | F9 Thi thử | Phụ thuộc nội dung | 1,5–2 tuần code |
+| 6 | F8 Admin, rồi F7 Bảng xếp hạng | Cần quyết định về server | xem từng mục |
+
+### F1 Nghe câu ngắn rồi ghi lại
+
+**Mô tả:** phát một câu tiếng Nhật ngắn, người học ghi lại ở ô bên dưới rồi xem đúng sai. Cho chọn trình độ và chủ đề; trình độ mặc định theo tiến độ hiện tại.
+
+**Hiện trạng:** mỗi từ vựng đã có một câu ví dụ kèm nghĩa (trường `example`), nhưng audio thu sẵn chỉ có cho chữ và từ. Luyện tập chưa có dạng nghe câu.
+
+**Hướng làm:**
+- Đặt trong tab Luyện tập, là một chế độ mới.
+- Nội dung: `content/sentences/*.json`, mỗi câu có mã, chữ Nhật, romaji, nghĩa, trình độ, chủ đề, audio. Có thể lấy bản nháp từ `example` của từ vựng, nhưng phải rà soát.
+- Trình độ: suy từ bài đã học trong lộ trình (không dùng `profile.level`, vì đó chỉ là câu trả lời lúc onboarding). Chỉ đưa câu dùng chữ và từ đã học. Người học đổi được.
+- Chủ đề: theo các unit từ vựng (chào hỏi, ăn uống, gia đình…).
+- Cách ghi: bản đầu dùng **ghép các mảnh chữ hoặc từ** (chạy tốt trên điện thoại, không cần bàn phím Nhật); có thể thêm gõ romaji hoặc kana sau.
+- Chấm: bỏ qua dấu cách và dấu câu, cho nghe lại và phát chậm, chỉ ra chỗ sai.
+- Audio: tạo sẵn như phần từ vựng; giọng trình duyệt chỉ là dự phòng.
+
+**Cần chốt:** "ghi lại" là viết lại (đề xuất ở trên) hay **đọc nhắc lại bằng giọng nói** như Repeat Sentence trong thi tiếng Anh? Nếu là nói thì cần quyền micro và nhận dạng giọng nói, độ ổn định trên Safari iOS và trong trình duyệt của Facebook/Zalo là rủi ro lớn; nên coi là tính năng riêng làm sau.
+
+### F2 Giải thích điểm kinh nghiệm và cấp bậc
+
+**Hiện trạng:** Hành trình hiện "Cấp N · X điểm" và "Y điểm nữa lên cấp N+1" nhưng không giải thích ở đâu cả.
+
+**Hướng làm:**
+- Mọi chỗ hiện điểm (hai nhãn ở Hành trình, màn hoàn thành bài, tổng kết ôn tập và luyện tập, Recap) bấm được và mở cùng một hộp thoại. Nhãn bấm được cần biểu tượng "thông tin" và vùng chạm tối thiểu 44 px.
+- Nội dung hộp thoại: điểm để làm gì; cách kiếm (xong bài 30, mỗi mục ôn nhớ được 2, mỗi câu luyện đúng 3); mỗi 100 điểm lên một cấp; cấp hiện tại và thanh tiến độ.
+- Các con số lấy từ `points.*` trong Remote Config, không viết cứng trong câu chữ.
+- Component đặt ở `components/`, chữ ở `lib/copy/vi.ts`.
+
+**Cần chốt:** "cấp bậc" có cần tên riêng (ví dụ Tân binh, Người học chăm…) hay giữ số?
+
+### F3 Âm thanh khi trả lời đúng
+
+**Hiện trạng:** chỉ có phát âm tiếng Nhật (`lib/audio/speak.ts`), không có âm phản hồi.
+
+**Hướng làm:**
+- Âm ngắn (dưới 1 giây) khi đúng ở bài học, Luyện tập, thi thử và F1; âm nhẹ, không gắt khi sai; thêm âm mừng khi xong bài.
+- Âm tự tạo bằng Web Audio hoặc tệp có giấy phép dùng thương mại.
+- Có công tắc tắt trong Cài đặt (thêm vào `profile.display`, sửa schema trong `lib/repo/schemas.ts`).
+- Không đè lên giọng đọc đang phát. Màu và biểu tượng đúng/sai giữ nguyên, âm thanh không phải tín hiệu duy nhất.
+- Kiểm tra trên iPhone (chế độ im lặng, chỉ phát sau thao tác chạm).
+
+### F4 Soạn bài giảng cho các bài học
+
+**Hiện trạng:** 137 bài. Chỉ 20 bài Hiragana có bài giảng. Bài ôn tập (chỉ có câu hỏi) không cần.
+
+| Nhóm | Bài cần soạn | Ghi chú |
+|---|---|---|
+| Katakana | 20 | Làm trước: cấu trúc giống Hiragana, có mẹo phân biệt シ/ツ, ソ/ン |
+| Từ vựng (gồm hai bài trường âm và âm ngắt) | 59 | Bài giảng ngắn: tình huống dùng, mẫu câu, lỗi hay gặp. Ưu tiên trường âm và âm ngắt |
+| **Tổng** | **79** | |
+
+Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 bài để rà soát được. Toàn bộ cần người rành tiếng Nhật kiểm tra.
+
+### F5 Lỗi: điện thoại không vào được Tài khoản
+
+**Hiện trạng (đã xác nhận trong code, trùng finding K7):** thanh dưới trên mobile chỉ có Trang chủ, Học, Luyện tập, Ôn tập, Hành trình. Cài đặt chỉ có ở sidebar desktop và rail tablet; thẻ tài khoản chỉ ở sidebar desktop. Trên điện thoại chỉ còn đường vòng (liên kết "Mở cài đặt" cuối tab Hành trình dành cho khách, nút đổi mục tiêu ở Recap), nên người đã đăng nhập gần như không tìm thấy đăng xuất và xóa tài khoản. Khách thì không có lối xóa dữ liệu nào trên giao diện.
+
+**Hướng làm:**
+- Thêm ảnh đại diện (hoặc biểu tượng) ở góc trên Trang chủ và Hành trình trên mobile, mở Cài đặt. Đề xuất này giữ thanh dưới 5 mục; thêm mục thứ sáu sẽ chật ở 320 px.
+- Đầu màn Cài đặt: khối tài khoản (tên, email, hoặc nút đăng nhập Google).
+- Đăng xuất và xóa tài khoản đã có trong màn Tài khoản trên mobile, chỉ thiếu lối vào.
+- Khách: thêm "Xóa dữ liệu của tôi" (xóa tiến độ và tài khoản ẩn danh).
+- e2e ở khung điện thoại: từ Trang chủ đi tới đăng xuất và xóa được.
+
+### F6 Khách sau 3 ngày và tính năng cần đăng nhập
+
+**Hiện trạng:** khách dùng không giới hạn; lời mời đăng ký chỉ là thẻ ở Hành trình và sidebar.
+
+**Đề xuất (kết hợp hai ý):**
+- Từ ngày thứ 3 kể từ khi tạo hồ sơ: hộp thoại mời đăng nhập Google, đóng được, nhắc lại sau một khoảng. Không chen vào giữa bài học hay phiên ôn.
+- Tính năng cần đăng nhập: bảng xếp hạng, thi thử (lưu lịch sử), về sau là đồng bộ nhiều máy. Học, ôn và luyện vẫn mở cho khách.
+- Ngưỡng đặt trong Remote Config (`auth.guest_prompt_days` = 3, `auth.guest_prompt_repeat_days`).
+- Đăng nhập bằng cách liên kết vào tài khoản ẩn danh (đang làm như vậy), tiến độ giữ nguyên.
+
+**Không nên chặn hẳn:** trình duyệt trong Facebook/Zalo không đăng nhập Google được, chặn cứng sẽ khóa luôn người đến từ bài đăng Facebook. Chặn ở phía client cũng không phải bảo mật.
+
+**Cần chốt:** hộp thoại đóng được (đề xuất) hay bắt buộc; "3 ngày" là 3 ngày lịch hay 3 ngày có học.
+
+### F7 Bảng xếp hạng tuần (khi có trên 50 người dùng)
+
+**Hiện trạng:** không có server; điểm do trình duyệt tự ghi, và mỗi người chỉ đọc được dữ liệu của mình.
+
+**Hướng làm:**
+- Điều kiện hiện: cờ `feature.leaderboard`, bật tay khi trang admin cho thấy trên 50 tài khoản đã đăng nhập (ngưỡng `leaderboard.min_users`). Khách không tham gia.
+- Dữ liệu: `leaderboard/{tuần}/entries/{uid}` gồm tên hiển thị và điểm tuần. Tuần tính theo giờ Việt Nam.
+- Quyền riêng tư: người học tự chọn tham gia, được đặt biệt danh, không hiện email. Cập nhật Chính sách riêng tư.
+- **Chống gian lận:** nếu trình duyệt tự ghi điểm thì ai cũng sửa được. Rules chỉ giới hạn được một phần. Muốn tin được thì Cloud Functions phải tính điểm (gói Blaze).
+
+**Cần chốt:** chấp nhận bản đầu "cho vui" (không chống gian lận chắc chắn) hay chuyển sang Blaze trước.
+
+Ước lượng: 3–5 ngày (bản đơn giản), hơn 1,5 tuần nếu tính điểm trên server.
+
+### F8 Trang quản trị
+
+**Phạm vi giai đoạn đầu:** biểu đồ người dùng, số liệu nội dung bài học, quản lý người dùng.
+
+**Hướng làm:**
+- Route `/admin/`, không lập chỉ mục. Quyền admin bằng custom claim, gán một lần bằng script Admin SDK chạy trên máy chủ dự án. Firestore rules kiểm `request.auth.token.admin`; ẩn giao diện thôi là không đủ.
+- Bước 1 (vẫn web tĩnh): tổng người dùng, người mới theo ngày (`createdAt`), danh sách hồ sơ chỉ đọc; số bài, số từ, tỷ lệ đã rà soát lấy từ nội dung. Cần thêm rules cho admin đọc và test.
+- Bước 2 (cần Cloud Functions hoặc API server, gói Blaze): email, khóa hoặc xóa tài khoản, số người hoạt động theo ngày được tổng hợp sẵn.
+- Lượt truy cập và khách ghé trang nên xem bằng công cụ phân tích có sẵn thay vì tự làm.
+- Liên quan: [api-server-plan.md](./api-server-plan.md).
+
+**Cần chốt:** quản lý người dùng gồm những thao tác gì (chỉ xem, khóa, xóa); có nâng lên Blaze không.
+
+Ước lượng: bước 1 khoảng 1 tuần, bước 2 thêm 1–2 tuần.
+
+### F9 Thi thử (mock test)
+
+**Cấu trúc N5 tham khảo** (chưa đối chiếu được với jlpt.jp ở ngày ghi, phải kiểm trước khi code): từ vựng 20 phút; ngữ pháp và đọc 40 phút; nghe 30 phút; tổng 180 điểm, đậu từ 80, có điểm liệt từng phần.
+
+**Hiện trạng:** chưa có bài ngữ pháp (Phase 4) và chưa có nội dung đọc, nghe theo dạng đề.
+
+**Hướng làm:**
+- Bản đầu là "kiểm tra theo chặng": Hiragana, Katakana, từ vựng và nghe, có giờ. **Không gọi là thi thử N5** cho tới khi đủ ngữ pháp và đọc.
+- Đề trong `content/tests/*.json`, tự soạn. Không sao chép đề JLPT thật (bản quyền).
+- Màn làm bài: đồng hồ, chuyển câu, đánh dấu xem lại, không hiện đáp án giữa chừng, nộp bài xong mới có điểm từng phần và giải thích.
+- Lưu lịch sử (cần đăng nhập): bộ sưu tập mới dưới `users/{uid}`, phải sửa rules, sao lưu, gộp dữ liệu và xóa tài khoản.
+- Rời trang giữa chừng thì làm tiếp được; đáp án nằm trong tệp tải về nên không dùng điểm này để xếp hạng.
+
+### Việc cần chủ dự án chốt
+
+1. F1: viết lại hay đọc nhắc lại?
+2. F6: hộp thoại đóng được hay bắt buộc?
+3. F7 và F8: có nâng Firebase lên gói Blaze không?
+4. F2: có đặt tên cho cấp bậc không?
+5. Ai rà soát tiếng Nhật cho bài giảng, câu nghe và đề thi.

@@ -136,8 +136,14 @@ export function signInWithEmail(email: string, password: string): Promise<User> 
  */
 let emailTaken = false;
 
-/** A guest links Google to the same uid; if that account exists already, sign in to it instead. */
-export function continueWithGoogle(): Promise<{ user: User; signedInToExisting: boolean }> {
+/**
+ * A guest links Google to the same uid; if that account exists already, sign in to it instead.
+ * The popup must open straight from the tap (iOS Safari blocks it otherwise), so work that has to
+ * finish while still signed in as the guest goes in `beforeSwitch`, never ahead of this call.
+ */
+export function continueWithGoogle(
+  beforeSwitch: () => Promise<unknown>,
+): Promise<{ user: User; signedInToExisting: boolean }> {
   return guarded(async () => {
     const provider = new GoogleAuthProvider();
     const a = getFirebaseAuth();
@@ -152,6 +158,7 @@ export function continueWithGoogle(): Promise<{ user: User; signedInToExisting: 
         // The failed link usually carries the Google credential. Reuse it: a second popup opened
         // after an await is not a user gesture, so browsers (Safari, mobile) block it.
         const credential = GoogleAuthProvider.credentialFromError(e as FirebaseError);
+        await beforeSwitch();
         if (credential) {
           const result = await signInWithCredential(a, credential);
           return { user: result.user, signedInToExisting: true };

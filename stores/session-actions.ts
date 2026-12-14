@@ -84,13 +84,15 @@ export async function signIn(email: string, password: string): Promise<SignInOut
 }
 
 export async function signInGoogle(): Promise<SignInOutcome> {
-  const guest = await snapshotGuest();
-  const { user, signedInToExisting } = await continueWithGoogle();
+  // Started, not awaited: waiting here would cost the tap that lets the popup open.
+  const snapshot = snapshotGuest();
+  snapshot.catch(() => undefined); // only matters if we switch accounts, where it is awaited
+  const { user, signedInToExisting } = await continueWithGoogle(() => snapshot);
   if (!signedInToExisting) {
     await adoptUser(user); // linked to the guest: same uid, nothing to merge
     return 'entered';
   }
-  return enterAccount(user, guest);
+  return enterAccount(user, await snapshot);
 }
 
 export type MergeChoice = 'merge' | 'account' | 'guest';

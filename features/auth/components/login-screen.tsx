@@ -7,6 +7,7 @@ import { Button } from '@/components/ui/button';
 import { Notice } from '@/components/ui/notice';
 import { TextField } from '@/components/ui/text-field';
 import { isValidEmail, normalizeEmail } from '@/lib/account/credentials';
+import { usePasswordAuth } from '@/lib/account/use-password-auth';
 import { readLock, writeLock } from '@/lib/account/lock-storage';
 import {
   attemptsLeft,
@@ -26,8 +27,10 @@ import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
 import { signIn, signInGoogle, type SignInOutcome } from '@/stores/session-actions';
 import { useSessionStore } from '@/stores/session.store';
-import { AuthFrame, AuthHeading, linkClass } from './auth-frame';
+import { AuthFrame, AuthHeading, linkClass, PerkList } from './auth-frame';
+import { ConsentNote } from './consent-note';
 import { GoogleButton, OrDivider } from './google-button';
+import { InAppNotice } from './in-app-notice';
 
 const copy = vi.auth;
 const MIN = 60_000;
@@ -39,6 +42,7 @@ type Problem =
 
 export function LoginScreen() {
   const router = useRouter();
+  const passwordAuth = usePasswordAuth();
   const session = useSessionStore();
   const online = useOnline();
   const maxAttempts = useConfig(CONFIG.authMaxLoginAttempts);
@@ -50,6 +54,7 @@ export function LoginScreen() {
   const [lock, setLock] = useState<LockState>(readLock);
   const [problem, setProblem] = useState<Problem>(null);
   const [busy, setBusy] = useState(false);
+  const [viaGoogle, setViaGoogle] = useState(false);
   const { remainingMs: lockLeft, start } = useCountdown(() => readLock().lockedUntil ?? 0);
 
   // Someone already signed in has no business here.
@@ -58,7 +63,8 @@ export function LoginScreen() {
     if (signedIn) router.replace(ROUTES.account);
   }, [signedIn, router]);
 
-  const locked = lockLeft > 0;
+  // The lockout belongs to password guessing; without the form there is nothing to lock.
+  const locked = passwordAuth && lockLeft > 0;
 
   const applyLock = (next: LockState) => {
     setLock(next);
@@ -74,12 +80,14 @@ export function LoginScreen() {
   const fail = (e: AppError, via: 'password' | 'google') => {
     if (e.code === 'OFFLINE' || e.code === 'AUTH_CANCELLED') {
       setProblem(null);
-    } else if (e.code === 'RATE_LIMITED') {
+    } else if (e.code === 'RATE_LIMITED' && passwordAuth) {
       applyLock(lockNow(lock, Date.now(), maxAttempts, lockMinutes * MIN));
       setProblem(null);
     } else if (via === 'google') {
+      // With no password form, an email that is already registered just needs a second press.
+      const taken = e.code === 'AUTH_EMAIL_EXISTS' && !passwordAuth;
       setProblem(
-        e.code === 'AUTH_PROVIDER_CONFLICT'
+        e.code === 'AUTH_PROVIDER_CONFLICT' || taken
           ? { kind: 'google-conflict' }
           : { kind: 'google-fail', report: collectErrorReport(e, 'google-sign-in') },
       );
@@ -114,6 +122,7 @@ export function LoginScreen() {
   const google = async () => {
     if (busy) return;
     setBusy(true);
+    setViaGoogle(true);
     setProblem(null);
     try {
       done(await signInGoogle());
@@ -121,17 +130,18 @@ export function LoginScreen() {
       fail(mapFirebaseError(err), 'google');
     } finally {
       setBusy(false);
+      setViaGoogle(false);
     }
   };
 
   const left = attemptsLeft(lock, maxAttempts);
 
-  return (
-    <AuthFrame logo>
-      <AuthHeading title={copy.login.title} body={copy.login.body} />
-      <GoogleButton onClick={() => void google()} disabled={busy || !online} />
-      <OrDivider />
+  const googleButton = (
+    <GoogleButton onClick={() => void google()} disabled={busy || !online} busy={viaGoogle} />
+  );
 
+  const notices = (
+    <>
       {!online && <Notice tone="warn">{copy.login.offline}</Notice>}
       {locked && (
         <Notice tone="danger">
@@ -148,12 +158,51 @@ export function LoginScreen() {
           tone="danger"
           details={<ErrorDetails key={problem.report} report={problem.report} />}
         >
-          {problem.kind === 'google-fail' ? copy.login.googleFail : copy.login.unknown}
+          {problem.kind === 'unknown'
+            ? copy.login.unknown
+            : passwordAuth
+              ? copy.login.googleFail
+              : copy.googleOnly.fail}
         </Notice>
       )}
       {problem?.kind === 'google-conflict' && (
-        <Notice tone="danger">{copy.login.googleConflict}</Notice>
+        <Notice tone={passwordAuth ? 'danger' : 'info'}>
+          {passwordAuth ? copy.login.googleConflict : copy.googleOnly.again}
+        </Notice>
       )}
+    </>
+  );
+
+  const guestLink = (
+    <p className="m-0 text-center">
+      <Link href={ROUTES.home} className={`${linkClass} text-muted-foreground text-body-sm`}>
+        {copy.guest}
+      </Link>
+    </p>
+  );
+
+  if (!passwordAuth) {
+    return (
+      <AuthFrame logo centered>
+        <AuthHeading title={copy.googleOnly.title} body={copy.googleOnly.body} />
+        <PerkList className="lg:hidden" />
+        <InAppNotice />
+        {notices}
+        {googleButton}
+        <ConsentNote />
+        {guestLink}
+      </AuthFrame>
+    );
+  }
+
+  return (
+    <AuthFrame logo>
+      <AuthHeading title={copy.login.title} body={copy.login.body} />
+      <InAppNotice />
+      {googleButton}
+      <OrDivider />
+
+      {notices}
 
       <form onSubmit={(e) => void submit(e)} noValidate className="flex flex-col gap-4">
         <TextField
@@ -191,11 +240,7 @@ export function LoginScreen() {
           {copy.login.register}
         </Link>
       </p>
-      <p className="m-0 text-center">
-        <Link href={ROUTES.home} className={`${linkClass} text-muted-foreground text-body-sm`}>
-          {copy.guest}
-        </Link>
-      </p>
+      {guestLink}
     </AuthFrame>
   );
 }

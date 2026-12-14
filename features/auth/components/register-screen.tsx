@@ -14,6 +14,7 @@ import { vi } from '@/lib/copy/vi';
 import { sendResetEmail } from '@/lib/firebase/auth';
 import { collectErrorReport } from '@/lib/errors/collect-error-report';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
+import { usePasswordAuth } from '@/lib/account/use-password-auth';
 import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
 import { register, signInGoogle } from '@/stores/session-actions';
@@ -24,7 +25,17 @@ import { PasswordMeter } from './password-meter';
 
 const copy = vi.auth;
 
+/** Only reachable while email sign-in is on; otherwise the address leads to the sign-in screen. */
 export function RegisterScreen() {
+  const router = useRouter();
+  const passwordAuth = usePasswordAuth();
+  useEffect(() => {
+    if (!passwordAuth) router.replace(ROUTES.login);
+  }, [passwordAuth, router]);
+  return passwordAuth ? <RegisterForm /> : null;
+}
+
+function RegisterForm() {
   const router = useRouter();
   const session = useSessionStore();
   const online = useOnline();

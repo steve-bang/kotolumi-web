@@ -31,6 +31,8 @@ export const CONFIG = {
   accountDeletionGraceDays: 'account.deletion_grace_days',
   streakFreezePerWeek: 'streak.freeze_per_week',
   featurePlacementTest: 'feature.placement_test',
+  /** Email and password sign-in and sign-up. Off: Google is the only way to sign in. */
+  featurePasswordAuth: 'feature.password_auth',
   /** Backup/restore to a file, the Home backup reminder and the links to them. Hidden for now. */
   featureBackup: 'feature.backup',
   featureRealLife: 'feature.real_life',

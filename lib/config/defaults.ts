@@ -33,6 +33,7 @@ export const DEFAULTS = {
   [CONFIG.accountDeletionGraceDays]: 7,
   [CONFIG.streakFreezePerWeek]: 1,
   [CONFIG.featurePlacementTest]: false,
+  [CONFIG.featurePasswordAuth]: false,
   [CONFIG.featureBackup]: false,
   // Off until a Japanese speaker has reviewed content/real-life (launch checklist).
   [CONFIG.featureRealLife]: false,

@@ -13,6 +13,7 @@ import { vi } from '@/lib/copy/vi';
 import { collectErrorReport } from '@/lib/errors/collect-error-report';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { linkGoogleAccount } from '@/lib/firebase/auth';
+import { usePasswordAuth } from '@/lib/account/use-password-auth';
 import { useNow } from '@/lib/hooks/use-now';
 import { ROUTES } from '@/lib/routes';
 import { formatAgo } from '@/lib/time/format';
@@ -38,6 +39,7 @@ export function AccountScreen() {
   const [failure, setFailure] = useState<{ message: string; report?: string } | null>(null);
 
   const backupOn = useConfig(CONFIG.featureBackup);
+  const passwordAuth = usePasswordAuth();
   const guest = session.status === 'ready' && session.account.isGuest;
   useEffect(() => {
     if (guest) router.replace(backupOn ? ROUTES.backup : ROUTES.settings);
@@ -155,7 +157,9 @@ export function AccountScreen() {
                 onClick={() => setDialog('password')}
               />
             ) : (
-              <StaticRow label={copy.password} value={copy.passwordDialog.noPassword} />
+              passwordAuth && (
+                <StaticRow label={copy.password} value={copy.passwordDialog.noPassword} />
+              )
             )}
             {account.hasGoogle ? (
               <StaticRow label={copy.google} value={copy.linked} />

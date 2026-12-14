@@ -596,6 +596,19 @@ export const vi = {
   },
   auth: {
     google: 'Tiếp tục với Google',
+    googleOpening: 'Đang mở Google…',
+    inApp: {
+      body: 'Trình duyệt trong ứng dụng (Facebook, Zalo…) không cho đăng nhập Google. Hãy mở trang này bằng Safari hoặc Chrome.',
+      copyLink: 'Sao chép liên kết',
+      copied: 'Đã sao chép liên kết',
+    },
+    googleOnly: {
+      title: 'Đăng nhập hoặc đăng ký',
+      body: 'Dùng tài khoản Google để lưu tiến độ và học trên mọi thiết bị.',
+      consentBefore: 'Khi tiếp tục, bạn đồng ý với',
+      fail: 'Không đăng nhập được bằng Google. Hãy thử lại sau ít phút.',
+      again: 'Email này đã có tài khoản. Hãy bấm “Tiếp tục với Google” thêm một lần để đăng nhập.',
+    },
     or: 'hoặc',
     email: 'Email',
     emailPlaceholder: 'ban@gmail.com',

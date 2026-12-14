@@ -1,6 +1,7 @@
 'use client';
 import Link from 'next/link';
-import { useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { useEffect, useState } from 'react';
 import { Button, ButtonLink } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Notice } from '@/components/ui/notice';
@@ -13,6 +14,7 @@ import { vi } from '@/lib/copy/vi';
 import { sendResetEmail } from '@/lib/firebase/auth';
 import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import { useCountdown } from '@/lib/hooks/use-countdown';
+import { usePasswordAuth } from '@/lib/account/use-password-auth';
 import { useOnline } from '@/lib/hooks/use-online';
 import { ROUTES } from '@/lib/routes';
 import { AuthFrame, AuthHeading, Badge, linkClass } from './auth-frame';
@@ -20,7 +22,17 @@ import { AuthFrame, AuthHeading, Badge, linkClass } from './auth-frame';
 const copy = vi.auth;
 const MIN = 60_000;
 
+/** Only reachable while email sign-in is on; otherwise the address leads to the sign-in screen. */
 export function ForgotScreen() {
+  const router = useRouter();
+  const passwordAuth = usePasswordAuth();
+  useEffect(() => {
+    if (!passwordAuth) router.replace(ROUTES.login);
+  }, [passwordAuth, router]);
+  return passwordAuth ? <ForgotForm /> : null;
+}
+
+function ForgotForm() {
   const online = useOnline();
   const cooldownSeconds = useConfig(CONFIG.authResendCooldownSeconds);
   const limitMinutes = useConfig(CONFIG.authForgotLimitMinutes);

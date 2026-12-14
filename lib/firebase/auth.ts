@@ -130,27 +130,47 @@ export function signInWithEmail(email: string, password: string): Promise<User> 
   );
 }
 
-/** A guest links Google to the same uid; if that Google account exists, sign in to it instead. */
+/**
+ * Set when linking failed because the email already has an account and the browser refused a second
+ * popup: the next press signs straight in, from a fresh user gesture.
+ */
+let emailTaken = false;
+
+/** A guest links Google to the same uid; if that account exists already, sign in to it instead. */
 export function continueWithGoogle(): Promise<{ user: User; signedInToExisting: boolean }> {
   return guarded(async () => {
     const provider = new GoogleAuthProvider();
     const a = getFirebaseAuth();
     const user = a.currentUser;
-    if (user?.isAnonymous) {
+    if (user?.isAnonymous && !emailTaken) {
       try {
         return { user: (await linkWithPopup(user, provider)).user, signedInToExisting: false };
       } catch (e) {
-        if ((e as { code?: string }).code !== 'auth/credential-already-in-use') throw e;
-        // The failed link already carries the Google credential. Reuse it: a second popup opened
+        const code = (e as { code?: string }).code;
+        const sameEmail = code === 'auth/email-already-in-use';
+        if (code !== 'auth/credential-already-in-use' && !sameEmail) throw e;
+        // The failed link usually carries the Google credential. Reuse it: a second popup opened
         // after an await is not a user gesture, so browsers (Safari, mobile) block it.
         const credential = GoogleAuthProvider.credentialFromError(e as FirebaseError);
-        const result = credential
-          ? await signInWithCredential(a, credential)
-          : await signInWithPopup(a, provider);
-        return { user: result.user, signedInToExisting: true };
+        if (credential) {
+          const result = await signInWithCredential(a, credential);
+          return { user: result.user, signedInToExisting: true };
+        }
+        try {
+          return { user: (await signInWithPopup(a, provider)).user, signedInToExisting: true };
+        } catch (second) {
+          if (!sameEmail || (second as { code?: string }).code !== 'auth/popup-blocked') {
+            throw second;
+          }
+          emailTaken = true;
+          throw e;
+        }
       }
     }
-    return { user: (await signInWithPopup(a, provider)).user, signedInToExisting: false };
+    const result = await signInWithPopup(a, provider);
+    const signedInToExisting = emailTaken;
+    emailTaken = false;
+    return { user: result.user, signedInToExisting };
   });
 }
 

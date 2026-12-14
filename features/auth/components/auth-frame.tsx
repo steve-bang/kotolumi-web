@@ -2,12 +2,26 @@ import { BrandLogo } from '@/components/ui/brand-logo';
 import Link from 'next/link';
 import { Icon } from '@/components/ui/icon';
 import { vi } from '@/lib/copy/vi';
+import { cn } from '@/lib/utils/cn';
 
 const copy = vi.auth;
 
 function Logo() {
   return (
     <BrandLogo variant="lockup" className="h-[30px] w-auto self-start object-contain" priority />
+  );
+}
+
+export function PerkList({ className }: { className?: string }) {
+  return (
+    <ul className={cn('m-0 flex list-none flex-col gap-3 p-0', className)}>
+      {copy.brand.perks.map((perk) => (
+        <li key={perk} className="text-body-sm flex items-center gap-3 font-medium">
+          <Icon name="check" size={16} bold className="text-brand-foreground flex-none" />
+          {perk}
+        </li>
+      ))}
+    </ul>
   );
 }
 
@@ -23,14 +37,7 @@ function BrandPanel() {
           日本語
         </p>
         <p className="text-h2 m-0 max-w-[340px]">{copy.brand.headline}</p>
-        <ul className="m-0 mt-2 flex list-none flex-col gap-3 p-0">
-          {copy.brand.perks.map((perk) => (
-            <li key={perk} className="text-body flex items-center gap-3 font-medium">
-              <Icon name="check" size={16} bold className="text-brand-foreground" />
-              {perk}
-            </li>
-          ))}
-        </ul>
+        <PerkList className="mt-2" />
       </div>
       <p className="text-muted-foreground text-caption m-0">{copy.brand.footer}</p>
     </section>
@@ -83,7 +90,7 @@ export function AuthFrame({ children, logo, backHref, centered }: Props) {
 export function AuthHeading({ title, body }: { title: string; body?: React.ReactNode }) {
   return (
     <header>
-      <h1 className="text-h1 m-0">{title}</h1>
+      <h1 className="text-h1 m-0 text-balance">{title}</h1>
       {body && <p className="text-muted-foreground text-body-sm mt-2 mb-0">{body}</p>}
     </header>
   );

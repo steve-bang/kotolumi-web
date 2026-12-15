@@ -6,6 +6,111 @@
   "title": "Đồ dùng hằng ngày",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Đồ dùng hằng ngày",
+      "lead": "Tên những vật bạn gặp mỗi ngày, và một động từ dùng cho nhiều việc.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám đồ vật",
+          "items": [
+            {
+              "ch": "ほん",
+              "caption": "sách"
+            },
+            {
+              "ch": "かばん",
+              "caption": "cặp, túi"
+            },
+            {
+              "ch": "かさ",
+              "caption": "ô"
+            },
+            {
+              "ch": "とけい",
+              "caption": "đồng hồ"
+            },
+            {
+              "ch": "でんわ",
+              "caption": "điện thoại"
+            },
+            {
+              "ch": "くつ",
+              "caption": "giày"
+            },
+            {
+              "ch": "めがね",
+              "caption": "kính mắt"
+            },
+            {
+              "ch": "さいふ",
+              "caption": "ví tiền"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Vài từ có âm Hán Việt dễ nhớ: でんわ là điện thoại, ほん là bản (sách), とけい là thời kế (dụng cụ đo giờ)."
+        },
+        {
+          "type": "text",
+          "heading": "Mỗi đồ vật một động từ riêng",
+          "body": "Tiếng Nhật chọn động từ theo cách bạn dùng vật đó: ほんを よみます (đọc sách), くつを はきます (đi giày), めがねを かけます (đeo kính), かさを さします (che ô). Vì vậy hãy học đồ vật cùng với động từ đi kèm."
+        },
+        {
+          "type": "compare",
+          "heading": "かけます: một động từ, nhiều nghĩa",
+          "columns": ["Cụm từ", "Nghĩa"],
+          "rows": [
+            ["めがねを かけます", "Đeo kính"],
+            ["でんわを かけます", "Gọi điện thoại"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Câu hằng ngày",
+          "items": [
+            {
+              "jp": "ほんを よみます。",
+              "romaji": "hon o yomimasu",
+              "vi": "Tôi đọc sách."
+            },
+            {
+              "jp": "あたらしい かばんを かいます。",
+              "romaji": "atarashii kaban o kaimasu",
+              "vi": "Tôi mua cặp mới."
+            },
+            {
+              "jp": "さいふを わすれました。",
+              "romaji": "saifu o wasuremashita",
+              "vi": "Tôi quên ví."
+            },
+            {
+              "jp": "でんわを かけます。",
+              "romaji": "denwa o kakemasu",
+              "vi": "Tôi gọi điện thoại."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Người Nhật cởi giày ở lối vào nhà (げんかん) trước khi bước lên sàn. Hãy nhớ từ くつ khi đi thăm nhà ai đó."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ほん, かばん, かさ, とけい, でんわ, くつ, めがね, さいふ.",
+            "Học đồ vật cùng động từ: よみます, はきます, かけます.",
+            "かけます dùng cho cả đeo kính và gọi điện."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Đồ dùng hằng ngày",

@@ -6,6 +6,83 @@
   "title": "Các ngày trong tuần",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Các ngày trong tuần",
+      "lead": "Bảy ngày bảy tên: nhật, nguyệt và ngũ hành, rất gần với những gì người Việt đã biết.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Mỗi tên là một yếu tố",
+          "body": "Tên các ngày trong tuần ở Nhật gồm một yếu tố thiên nhiên cộng ようび (ngày trong tuần). Các yếu tố gồm mặt trăng, lửa, nước, cây, kim loại, đất và mặt trời."
+        },
+        {
+          "type": "compare",
+          "heading": "Thứ, yếu tố và Hán Việt",
+          "columns": ["Ngày", "Ý nghĩa và Hán Việt"],
+          "rows": [
+            ["げつようび (Thứ Hai)", "げつ: trăng, nguyệt"],
+            ["かようび (Thứ Ba)", "か: lửa, hỏa"],
+            ["すいようび (Thứ Tư)", "すい: nước, thủy"],
+            ["もくようび (Thứ Năm)", "もく: cây, mộc"],
+            ["きんようび (Thứ Sáu)", "きん: vàng, kim"],
+            ["どようび (Thứ Bảy)", "ど: đất, thổ"],
+            ["にちようび (Chủ nhật)", "にち: mặt trời, nhật"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Người Việt biết sẵn \"Kim, Mộc, Thủy, Hỏa, Thổ\" và \"nhật, nguyệt\". Gắn từng chữ với âm Hán Việt là cách nhớ nhanh: きん = kim, もく = mộc, すい = thủy, か = hỏa, ど = thổ."
+        },
+        {
+          "type": "examples",
+          "heading": "Nói về ngày",
+          "items": [
+            {
+              "jp": "げつようびは しごとです。",
+              "romaji": "getsuyoubi wa shigoto desu",
+              "vi": "Thứ Hai tôi đi làm."
+            },
+            {
+              "jp": "かようびに テストが あります。",
+              "romaji": "kayoubi ni tesuto ga arimasu",
+              "vi": "Thứ Ba có bài kiểm tra."
+            },
+            {
+              "jp": "にちようびは いえに います。",
+              "romaji": "nichiyoubi wa ie ni imasu",
+              "vi": "Chủ nhật tôi ở nhà."
+            },
+            {
+              "jp": "きょうは なんようびですか。",
+              "romaji": "kyou wa nanyoubi desu ka",
+              "vi": "Hôm nay là thứ mấy?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hỏi và nói \"vào thứ...\"",
+          "body": "Để hỏi, thay phần đầu bằng なん: なんようび (thứ mấy). Để nói \"vào thứ...\", thêm に sau tên ngày: かようびに.\n\nChú ý: ようび viết bằng び, là dạng đổi âm của ひ (ngày)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Lịch ở Nhật thường để Chủ nhật ở cột đầu tiên của tuần. Thứ Bảy và Chủ nhật là ngày nghỉ của đa số người đi làm."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tên ngày = yếu tố thiên nhiên + ようび.",
+            "げつ trăng, か lửa, すい nước, もく cây, きん vàng, ど đất, にち mặt trời.",
+            "Hỏi: なんようび. Nói \"vào thứ...\": thêm に."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Các ngày trong tuần",

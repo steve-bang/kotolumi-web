@@ -6,6 +6,113 @@
   "title": "Gia đình của mình",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Gia đình của mình",
+      "lead": "Nói về gia đình mình với người ngoài thì dùng một bộ từ riêng, ngắn gọn.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Người trong nhà",
+          "items": [
+            {
+              "ch": "かぞく",
+              "caption": "gia đình"
+            },
+            {
+              "ch": "りょうしん",
+              "caption": "bố mẹ"
+            },
+            {
+              "ch": "ちち",
+              "caption": "bố"
+            },
+            {
+              "ch": "はは",
+              "caption": "mẹ"
+            },
+            {
+              "ch": "あに",
+              "caption": "anh trai"
+            },
+            {
+              "ch": "あね",
+              "caption": "chị gái"
+            },
+            {
+              "ch": "おとうと",
+              "caption": "em trai"
+            },
+            {
+              "ch": "いもうと",
+              "caption": "em gái"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hai bộ từ cho một người",
+          "body": "Tiếng Nhật có hai cách gọi cùng một thành viên gia đình, tùy bạn đang nói về ai:\n\n- Gia đình mình, nói với người ngoài: ちち, はは, あに, あね. Đây là bộ từ khiêm nhường, ngắn.\n- Gia đình người khác: おとうさん, おかあさん, おにいさん, おねえさん. Đây là bộ từ kính trọng, bạn sẽ học ở bài sau."
+        },
+        {
+          "type": "compare",
+          "heading": "Cùng một người, hai cách gọi",
+          "columns": ["Của mình", "Của người khác"],
+          "rows": [
+            ["ちち (bố)", "おとうさん"],
+            ["はは (mẹ)", "おかあさん"],
+            ["あに (anh trai)", "おにいさん"],
+            ["あね (chị gái)", "おねえさん"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Giới thiệu gia đình",
+          "items": [
+            {
+              "jp": "ちちは かいしゃいんです。",
+              "romaji": "chichi wa kaishain desu",
+              "vi": "Bố tôi là nhân viên công ty."
+            },
+            {
+              "jp": "あには だいがくせいです。",
+              "romaji": "ani wa daigakusei desu",
+              "vi": "Anh trai tôi là sinh viên đại học."
+            },
+            {
+              "jp": "おとうとは ごさいです。",
+              "romaji": "otouto wa gosai desu",
+              "vi": "Em trai tôi năm tuổi."
+            },
+            {
+              "jp": "かぞくは ごにんです。",
+              "romaji": "kazoku wa gonin desu",
+              "vi": "Gia đình tôi có năm người."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "おとうと (em trai) và おとうさん (bố, người khác) rất dễ lẫn vì cùng mở đầu bằng おとう-. おとうと kết thúc bằng と, còn おとうさん có さん ở cuối."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Tiếng Nhật phân biệt anh, chị với em, nhưng ở đây không có từ riêng cho bên nội hay bên ngoại."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "かぞく gia đình, りょうしん bố mẹ.",
+            "ちち, はは, あに, あね, おとうと, いもうと: gia đình của mình.",
+            "Nói về gia đình người khác thì dùng bộ おとうさん... (bài sau)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Gia đình của mình",

@@ -6,6 +6,75 @@
   "title": "Phương hướng và vị trí",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Phương hướng và vị trí",
+      "lead": "Nói vật ở đâu: ở trên, dưới, trước, sau, trong, ngoài, phải, trái.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Từng cặp trái nghĩa",
+          "columns": ["Từ", "Từ đối"],
+          "rows": [
+            ["うえ (trên)", "した (dưới)"],
+            ["まえ (trước)", "うしろ (sau)"],
+            ["なか (trong)", "そと (ngoài)"],
+            ["みぎ (phải)", "ひだり (trái)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Thứ tự ngược với tiếng Việt",
+          "body": "Tiếng Việt nói \"trên bàn\" (vị trí trước, vật sau). Tiếng Nhật nói ngược lại: つくえの うえ, nghĩa đen là \"bàn の trên\". の nối vật với vị trí của nó.\n\nMẫu đầy đủ: [vật] + の + [vị trí] + に + あります / います. Ví dụ つくえの うえに ほんが あります."
+        },
+        {
+          "type": "text",
+          "heading": "あります và います",
+          "body": "Tiếng Nhật có hai động từ \"có, ở\": あります cho đồ vật và cây cối, います cho người và động vật. Dùng sai cặp này nghe rất lạ, nên hãy nhớ: sống và tự di chuyển thì います."
+        },
+        {
+          "type": "examples",
+          "heading": "Nói vị trí",
+          "items": [
+            {
+              "jp": "つくえの うえに ほんが あります。",
+              "romaji": "tsukue no ue ni hon ga arimasu",
+              "vi": "Trên bàn có quyển sách."
+            },
+            {
+              "jp": "つくえの したに ねこが います。",
+              "romaji": "tsukue no shita ni neko ga imasu",
+              "vi": "Dưới bàn có con mèo."
+            },
+            {
+              "jp": "かばんの なかに あります。",
+              "romaji": "kaban no naka ni arimasu",
+              "vi": "Nó ở trong cặp."
+            },
+            {
+              "jp": "みぎに まがります。",
+              "romaji": "migi ni magarimasu",
+              "vi": "Rẽ phải."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Học theo cặp: うえ-した, まえ-うしろ, なか-そと, みぎ-ひだり. Nhìn quanh phòng và thử nói vật nào ở trên, dưới, trong, ngoài vật nào."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Mẫu: [vật] の [vị trí] に あります / います.",
+            "あります cho đồ vật; います cho người và động vật.",
+            "Thứ tự tiếng Nhật ngược tiếng Việt: つくえの うえ = trên bàn."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Phương hướng và vị trí",

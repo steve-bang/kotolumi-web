@@ -6,6 +6,85 @@
   "title": "Gia đình người khác",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Gia đình người khác",
+      "lead": "Bộ từ kính trọng, kèm hai cặp từ dài ngắn dễ nhầm nhất.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Bộ từ kính trọng",
+          "columns": ["Người trong gia đình", "Cách gọi"],
+          "rows": [
+            ["Bố", "おとうさん"],
+            ["Mẹ", "おかあさん"],
+            ["Anh trai", "おにいさん"],
+            ["Chị gái", "おねえさん"],
+            ["Ông", "おじいさん"],
+            ["Bà", "おばあさん"],
+            ["Chú, bác", "おじさん"],
+            ["Cô, dì", "おばさん"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dài hay ngắn là khác nghĩa",
+          "body": "Hai cặp từ này chỉ khác nhau ở độ dài của nguyên âm:\n\nおじさん (chú, bác) và おじいさん (ông).\nおばさん (cô, dì) và おばあさん (bà).\n\nHãy vỗ nhịp khi đọc: o-ji-sa-n (4 nhịp), o-ji-i-sa-n (5 nhịp)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "おとうさんは おげんきですか。",
+              "romaji": "otousan wa ogenki desu ka",
+              "vi": "Bố bạn có khỏe không ạ?"
+            },
+            {
+              "jp": "おにいさんは なんさいですか。",
+              "romaji": "oniisan wa nansai desu ka",
+              "vi": "Anh của bạn bao nhiêu tuổi?"
+            },
+            {
+              "jp": "おじいさんは こうえんに います。",
+              "romaji": "ojiisan wa kouen ni imasu",
+              "vi": "Ông đang ở công viên."
+            },
+            {
+              "jp": "おばあさんは やさしいです。",
+              "romaji": "obaasan wa yasashii desu",
+              "vi": "Bà rất hiền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dùng được cả với người lạ",
+          "body": "おじいさん, おばあさん, おじさん, おばさん cũng dùng để gọi hoặc nói về người lạ lớn tuổi, giống cách người Việt gọi \"ông, bà, chú, cô\". Bạn cũng gọi trực tiếp bố mẹ mình là おとうさん, おかあさん."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Gọi một phụ nữ lạ là おばさん có thể làm họ phật lòng vì nghe như \"bà cô\". Khi chưa chắc, hãy dùng cách lịch sự hơn, như gọi bằng tên kèm さん."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "おじ và おば không chia ra chú, bác, cậu, dượng hay cô, dì, mợ, thím. Một từ おじさん, một từ おばさん bao gồm tất cả. Người Nhật gọi ông bà của chính mình bằng từ riêng (そふ, そぼ), bạn chưa cần học ngay."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "おとうさん, おかあさん, おにいさん, おねえさん: gia đình người khác.",
+            "おじさん khác おじいさん; おばさん khác おばあさん: độ dài đổi nghĩa.",
+            "おじさん, おばさん: không phân biệt bên nội, bên ngoại.",
+            "Có thể dùng gọi người lạ lớn tuổi, nhưng cẩn thận với おばさん."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Gia đình người khác",

@@ -6,6 +6,84 @@
   "title": "Lời chào hằng ngày",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Lời chào hằng ngày",
+      "lead": "Tám câu bạn sẽ dùng gần như mỗi ngày, và cách chọn mức lịch sự cho đúng.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "examples",
+          "heading": "Chào theo thời điểm",
+          "items": [
+            {
+              "jp": "おはよう",
+              "romaji": "ohayou",
+              "vi": "Chào buổi sáng (thân mật)"
+            },
+            {
+              "jp": "おはようございます",
+              "romaji": "ohayou gozaimasu",
+              "vi": "Chào buổi sáng (lịch sự)"
+            },
+            {
+              "jp": "こんにちは",
+              "romaji": "konnichiwa",
+              "vi": "Xin chào, dùng ban ngày"
+            },
+            {
+              "jp": "こんばんは",
+              "romaji": "konbanwa",
+              "vi": "Chào buổi tối"
+            },
+            {
+              "jp": "おやすみなさい",
+              "romaji": "oyasuminasai",
+              "vi": "Chúc ngủ ngon"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "は trong こんにちは và こんばんは đọc là \"wa\", không phải \"ha\". Đây là cách viết truyền thống: は ở đây là trợ từ cũ còn giữ lại trong lời chào. Bạn sẽ gặp lại は đọc là wa khi học ngữ pháp."
+        },
+        {
+          "type": "compare",
+          "heading": "Hai câu xin lỗi hay bị nhầm",
+          "columns": ["すみません", "ごめんなさい"],
+          "rows": [
+            ["Xin lỗi khi làm phiền hoặc gây chuyện nhỏ", "Xin lỗi vì lỗi của chính mình"],
+            ["Gọi ai đó: \"Xin lỗi, cho hỏi...\"", "Thường nói với người thân quen"],
+            ["Cũng dùng như lời cảm ơn khi ai đó đã vất vả vì mình", "Không dùng để gọi người khác"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Cảm ơn và tạm biệt",
+          "body": "ありがとう là cảm ơn với bạn bè. Với người lớn hơn hoặc người mới quen, thêm ございます: ありがとうございます.\n\nさようなら nghe khá dứt khoát, thường dùng khi tạm biệt lâu hoặc trong lớp học (せんせい、さようなら). Với bạn bè hằng ngày, người Nhật thường nói また あした (hẹn mai gặp) hoặc じゃあね."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Người Nhật thường vừa chào vừa cúi đầu nhẹ. Cúi sâu hơn khi cần thể hiện sự kính trọng hoặc biết ơn. Với bạn bè, chỉ cần gật đầu nhẹ."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Khi gọi tên người khác, thêm さん phía sau: ミンさん. Đừng thêm さん vào tên mình khi tự giới thiệu."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "おはよう, こんにちは, こんばんは: chào theo thời điểm; は đọc là wa.",
+            "Thêm ございます để lịch sự: おはようございます, ありがとうございます.",
+            "すみません dùng để gọi người và xin phép; ごめんなさい để nhận lỗi của mình."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Lời chào hằng ngày",

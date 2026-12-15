@@ -6,6 +6,107 @@
   "title": "Món ăn",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Món ăn",
+      "lead": "Từ vựng ăn uống cơ bản và mẫu câu nói về món mình thích.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về ăn uống",
+          "items": [
+            {
+              "ch": "ごはん",
+              "caption": "cơm"
+            },
+            {
+              "ch": "パン",
+              "caption": "bánh mì"
+            },
+            {
+              "ch": "たまご",
+              "caption": "trứng"
+            },
+            {
+              "ch": "にく",
+              "caption": "thịt"
+            },
+            {
+              "ch": "さかな",
+              "caption": "cá"
+            },
+            {
+              "ch": "やさい",
+              "caption": "rau"
+            },
+            {
+              "ch": "くだもの",
+              "caption": "trái cây"
+            },
+            {
+              "ch": "りんご",
+              "caption": "táo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "ごはん: cơm và bữa ăn",
+          "body": "ごはん vừa là cơm vừa là \"bữa ăn\". Ghép với buổi trong ngày ta có あさごはん (bữa sáng), ひるごはん (bữa trưa) và ばんごはん (bữa tối)."
+        },
+        {
+          "type": "compare",
+          "heading": "Nhóm chung và loại cụ thể",
+          "columns": ["Từ", "Nghĩa"],
+          "rows": [
+            ["やさい", "Rau củ nói chung"],
+            ["くだもの", "Các loại trái cây nói chung"],
+            ["りんご", "Một loại trái cây cụ thể: quả táo"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Nói về món ăn",
+          "items": [
+            {
+              "jp": "ごはんを たべます。",
+              "romaji": "gohan o tabemasu",
+              "vi": "Tôi ăn cơm."
+            },
+            {
+              "jp": "あさは パンを たべます。",
+              "romaji": "asa wa pan o tabemasu",
+              "vi": "Buổi sáng tôi ăn bánh mì."
+            },
+            {
+              "jp": "にくが すきです。",
+              "romaji": "niku ga suki desu",
+              "vi": "Tôi thích thịt."
+            },
+            {
+              "jp": "やさいを たくさん たべます。",
+              "romaji": "yasai o takusan tabemasu",
+              "vi": "Tôi ăn nhiều rau."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Hai mẫu câu rất hay dùng: ___を たべます (tôi ăn ___) và ___が すきです (tôi thích ___). Hãy đặt mỗi từ trong bài vào hai mẫu này để luyện nói."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ごはん là cơm và bữa ăn; あさごはん, ひるごはん là bữa sáng, bữa trưa.",
+            "___を たべます: ăn ___. ___が すきです: thích ___.",
+            "やさい và くだもの chỉ nhóm chung; りんご là một loại cụ thể."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Món ăn",

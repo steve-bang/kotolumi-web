@@ -6,6 +6,102 @@
   "title": "Nơi chốn quen thuộc",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Nơi chốn quen thuộc",
+      "lead": "Tám nơi bạn sẽ hỏi đường tới nhiều nhất, cùng mẫu câu hỏi \"ở đâu\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám nơi chốn",
+          "items": [
+            {
+              "ch": "いえ",
+              "caption": "nhà"
+            },
+            {
+              "ch": "かいしゃ",
+              "caption": "công ty"
+            },
+            {
+              "ch": "えき",
+              "caption": "nhà ga"
+            },
+            {
+              "ch": "ぎんこう",
+              "caption": "ngân hàng"
+            },
+            {
+              "ch": "びょういん",
+              "caption": "bệnh viện"
+            },
+            {
+              "ch": "みせ",
+              "caption": "cửa hàng"
+            },
+            {
+              "ch": "ホテル",
+              "caption": "khách sạn"
+            },
+            {
+              "ch": "トイレ",
+              "caption": "nhà vệ sinh"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hỏi \"ở đâu\"",
+          "body": "Mẫu hỏi vị trí: ___は どこですか。 (___ ở đâu?). Điền bất kỳ từ nào ở trên vào chỗ trống: トイレは どこですか。 ぎんこうは どこですか。\n\nTiếng Nhật dùng どこ cho \"đâu\". Bạn sẽ gặp lại chữ này rất nhiều."
+        },
+        {
+          "type": "examples",
+          "heading": "Hỏi và nói",
+          "items": [
+            {
+              "jp": "トイレは どこですか。",
+              "romaji": "toire wa doko desu ka",
+              "vi": "Nhà vệ sinh ở đâu?"
+            },
+            {
+              "jp": "ぎんこうは どこですか。",
+              "romaji": "ginkou wa doko desu ka",
+              "vi": "Ngân hàng ở đâu?"
+            },
+            {
+              "jp": "えきで ともだちに あいます。",
+              "romaji": "eki de tomodachi ni aimasu",
+              "vi": "Tôi gặp bạn ở ga."
+            },
+            {
+              "jp": "びょういんに いきます。",
+              "romaji": "byouin ni ikimasu",
+              "vi": "Tôi đến bệnh viện."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "びょういん (bệnh viện) và びよういん (tiệm làm tóc) chỉ khác ở chữ ょ nhỏ. Đọc rõ ょ và kéo dài う: byo-u-i-n."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "いえ là \"nhà\" nói chung. Khi nói thân mật về nhà của mình, người Nhật cũng hay dùng うち. Bạn sẽ gặp từ này khi nghe người bản xứ nói chuyện."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "___は どこですか: ___ ở đâu?",
+            "えきで あいます: gặp ở ga (で chỉ nơi diễn ra hành động).",
+            "びょういん khác びよういん: nhớ ょ nhỏ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Nơi chốn quen thuộc",

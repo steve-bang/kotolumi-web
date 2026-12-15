@@ -6,6 +6,98 @@
   "title": "Giao tiếp cơ bản",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Giao tiếp cơ bản",
+      "lead": "Đáp lời, nhờ vả, mời ăn và tự giới thiệu: những câu nhỏ giữ cuộc nói chuyện suôn sẻ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Hai chữ nhỏ nhưng dùng rất nhiều",
+          "columns": ["はい", "いいえ"],
+          "rows": [
+            ["Vâng, dạ, đúng vậy", "Không, không phải"],
+            [
+              "Cũng có thể chỉ là \"tôi đang nghe\"",
+              "Cũng dùng để khiêm tốn từ chối lời khen hoặc lời cảm ơn"
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "はい không phải lúc nào cũng có nghĩa \"đồng ý\". Người Nhật hay nói はい để báo \"tôi đang nghe\". Muốn xác nhận chắc chắn, hãy hỏi lại hoặc nghe tiếp phần sau câu."
+        },
+        {
+          "type": "examples",
+          "heading": "Nhờ và đáp lại",
+          "items": [
+            {
+              "jp": "これを おねがいします。",
+              "romaji": "kore o onegaishimasu",
+              "vi": "Cho tôi cái này nhé."
+            },
+            {
+              "jp": "ありがとう。 どういたしまして。",
+              "romaji": "arigatou. douitashimashite",
+              "vi": "Cảm ơn. Không có gì."
+            },
+            {
+              "jp": "いいえ、ちがいます。",
+              "romaji": "iie, chigaimasu",
+              "vi": "Không, không phải."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Trước và sau bữa ăn",
+          "body": "いただきます nói ngay trước khi ăn, ごちそうさまでした nói sau khi ăn xong. Người Nhật nói cả khi ăn một mình.\n\nいただきます thường được hiểu là lời cảm ơn người nấu và cả những nguyên liệu đã làm nên bữa ăn. ごちそうさまでした có nghĩa là cảm ơn vì bữa ăn ngon."
+        },
+        {
+          "type": "examples",
+          "heading": "Lần đầu gặp nhau",
+          "items": [
+            {
+              "jp": "はじめまして。",
+              "romaji": "hajimemashite",
+              "vi": "Rất vui được gặp (lần đầu)."
+            },
+            {
+              "jp": "ミンです。",
+              "romaji": "min desu",
+              "vi": "Tôi là Minh."
+            },
+            {
+              "jp": "どうぞ よろしく おねがいします。",
+              "romaji": "douzo yoroshiku onegaishimasu",
+              "vi": "Rất mong được bạn giúp đỡ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Nói câu tự giới thiệu ngắn",
+          "body": "Mẫu quen thuộc: はじめまして + tên + です + よろしくおねがいします.\n\nはじめまして。ミンです。どうぞ よろしく おねがいします。\n\nよろしくおねがいします không dịch gọn được: nó là lời nhờ cậy \"mong được quan tâm, giúp đỡ\", cũng dùng khi gửi gắm một việc cho ai."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Nói いただきます và ごちそうさま là phép lịch sự cơ bản trong bữa ăn của người Nhật. Dù không có ai cùng ăn, bạn vẫn có thể nói thầm."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "はい là vâng hoặc \"tôi đang nghe\"; いいえ là không.",
+            "おねがいします để nhờ; どういたしまして để đáp lại lời cảm ơn.",
+            "いただきます trước bữa ăn, ごちそうさまでした sau bữa ăn.",
+            "Tự giới thiệu: はじめまして、... です。よろしく おねがいします。"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Giao tiếp cơ bản",

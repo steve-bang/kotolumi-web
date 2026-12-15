@@ -6,6 +6,79 @@
   "title": "Giờ giấc",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Giờ giấc",
+      "lead": "Nói \"mấy giờ\" bằng số + じ, và ba giờ có cách đọc riêng.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Số + じ",
+          "body": "Thêm じ sau số để nói giờ: いちじ (1 giờ), にじ (2 giờ), さんじ (3 giờ). Hỏi giờ là なんじ (mấy giờ), thay cho số.\n\nĐể nói \"lúc\", thêm に: にじに かいぎが あります (lúc hai giờ có cuộc họp)."
+        },
+        {
+          "type": "compare",
+          "heading": "Ba giờ đọc riêng",
+          "columns": ["Giờ", "Cách đọc"],
+          "rows": [
+            ["4 giờ", "よじ (không phải よんじ)"],
+            ["7 giờ", "しちじ (không phải ななじ)"],
+            ["9 giờ", "くじ (không phải きゅうじ)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Chỉ ba giờ 4, 7, 9 là đặc biệt, hãy học thuộc: よじ, しちじ, くじ. Các giờ còn lại đọc số bình thường: ごじ, ろくじ, はちじ, じゅういちじ, じゅうにじ."
+        },
+        {
+          "type": "text",
+          "heading": "Giờ rưỡi",
+          "body": "Thêm はん (rưỡi) sau giờ: さんじはん là ba giờ rưỡi. Phút lẻ sẽ học ở bài sau; hãy làm quen với giờ chẵn và giờ rưỡi trước."
+        },
+        {
+          "type": "examples",
+          "heading": "Nói về giờ",
+          "items": [
+            {
+              "jp": "いま、なんじですか。",
+              "romaji": "ima, nanji desu ka",
+              "vi": "Bây giờ là mấy giờ?"
+            },
+            {
+              "jp": "さんじはんです。",
+              "romaji": "sanji han desu",
+              "vi": "Ba giờ rưỡi."
+            },
+            {
+              "jp": "しちじに おきます。",
+              "romaji": "shichiji ni okimasu",
+              "vi": "Tôi dậy lúc bảy giờ."
+            },
+            {
+              "jp": "よじに かえります。",
+              "romaji": "yoji ni kaerimasu",
+              "vi": "Tôi về lúc bốn giờ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Để chia buổi sáng và chiều, người Nhật thêm ごぜん (trước 12 giờ) và ごご (sau 12 giờ) trước giờ: ごぜん くじ (9 giờ sáng), ごご さんじ (3 giờ chiều)."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Số + じ = giờ; なんじ = mấy giờ; はん = rưỡi.",
+            "4, 7, 9 giờ đọc riêng: よじ, しちじ, くじ.",
+            "Thêm に sau giờ để nói \"lúc\"."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Giờ giấc",

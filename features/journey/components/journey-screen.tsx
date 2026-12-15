@@ -1,4 +1,5 @@
 'use client';
+import { SettingsLink } from '@/components/layout/settings-link';
 import { useMemo } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
 import { Skeleton } from '@/components/feedback/skeleton';
@@ -77,11 +78,14 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
   return (
     <main className="max-w-dashboard flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 lg:gap-6 lg:p-8">
       <header className="flex flex-wrap items-end justify-between gap-3 md:gap-4">
-        <div>
-          <h1 className="text-h1 m-0">{copy.title}</h1>
-          <p className="text-muted-foreground text-body-sm mt-1 mb-0 md:mt-2">
-            {copy.subtitle(model.studyDays)}
-          </p>
+        <div className="flex w-full items-start justify-between gap-2 md:w-auto">
+          <div>
+            <h1 className="text-h1 m-0">{copy.title}</h1>
+            <p className="text-muted-foreground text-body-sm mt-1 mb-0 md:mt-2">
+              {copy.subtitle(model.studyDays)}
+            </p>
+          </div>
+          <SettingsLink />
         </div>
         <div className="flex flex-wrap gap-2">
           <span className="bg-achievement-bg text-achievement-text text-body-sm inline-flex h-9 items-center rounded-full px-4 font-medium">

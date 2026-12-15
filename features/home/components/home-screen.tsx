@@ -1,4 +1,5 @@
 'use client';
+import { SettingsLink } from '@/components/layout/settings-link';
 import { CARD } from '@/components/ui/card';
 import { cn } from '@/lib/utils/cn';
 import { Icon } from '@/components/ui/icon';
@@ -132,7 +133,7 @@ function HomeContent({
 
   return (
     <main className="max-w-reading mx-auto flex w-full flex-col gap-4 p-4 sm:gap-5 sm:p-6 md:mx-0 lg:gap-6 lg:p-8">
-      <header className="flex flex-wrap items-start justify-between gap-2 pt-1">
+      <header className="flex items-start justify-between gap-2 pt-1">
         <div>
           <p lang="ja" className="text-brand-foreground text-body-sm m-0 font-medium">
             {firstRun ? copy.firstRun : copy.welcomeBack}
@@ -141,11 +142,14 @@ function HomeContent({
             {firstRun ? copy.firstRunTitle : copy.welcomeBackTitle}
           </h1>
         </div>
-        {!firstRun && streak !== null && streak > 0 && (
-          <span className="bg-achievement-bg text-achievement-text text-caption inline-flex h-8 items-center rounded-full px-3 font-semibold whitespace-nowrap">
-            {copy.streak(streak)}
-          </span>
-        )}
+        <div className="ml-auto flex items-center gap-2">
+          {!firstRun && streak !== null && streak > 0 && (
+            <span className="bg-achievement-bg text-achievement-text text-caption inline-flex h-8 items-center rounded-full px-3 font-semibold whitespace-nowrap">
+              {copy.streak(streak)}
+            </span>
+          )}
+          <SettingsLink />
+        </div>
       </header>
 
       {showRecap && (

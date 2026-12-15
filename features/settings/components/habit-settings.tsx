@@ -4,11 +4,13 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { Switch } from '@/components/ui/switch';
+import { AccountBlock } from './account-block';
 import { ThemePicker } from './theme-picker';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { Button } from '@/components/ui/button';
 import { vi } from '@/lib/copy/vi';
+import type { AccountInfo } from '@/lib/firebase/auth';
 import { buildIcs } from '@/lib/habit/ics';
 import {
   formatMinute,
@@ -64,20 +66,19 @@ const chip = (on: boolean) =>
 export function HabitSettings() {
   const session = useSessionStore();
   if (session.status !== 'ready') return null; // <SessionGate> guarantees a ready session
-  return (
-    <HabitForm uid={session.uid} profile={session.profile} isGuest={session.account.isGuest} />
-  );
+  return <HabitForm uid={session.uid} profile={session.profile} account={session.account} />;
 }
 
 function HabitForm({
   uid,
   profile,
-  isGuest,
+  account,
 }: {
-  isGuest: boolean;
+  account: AccountInfo;
   uid: string;
   profile: Extract<ReturnType<typeof useSessionStore.getState>, { status: 'ready' }>['profile'];
 }) {
+  const { isGuest } = account;
   const router = useRouter();
   const backupOn = useConfig(CONFIG.featureBackup);
   const goals = useConfig(CONFIG.onboardingGoalOptionsMinutes);
@@ -148,6 +149,8 @@ function HabitForm({
         </Link>
         <h1 className="text-h1 m-0">{copy.title}</h1>
       </header>
+
+      <AccountBlock account={account} displayName={profile.displayName} backupOn={backupOn} />
 
       {support === 'denied' && (
         <div role="alert" className="bg-warning-bg text-warning text-body-sm rounded-xl px-4 py-3">
@@ -248,17 +251,14 @@ function HabitForm({
         </Row>
       </section>
       <ThemePicker />
-      <Link
-        href={isGuest ? (backupOn ? ROUTES.backup : ROUTES.register) : ROUTES.account}
-        className="border-border focus-visible:outline-focus bg-surface text-body flex min-h-14 items-center justify-between rounded-xl border px-4 font-medium focus-visible:outline-2"
-      >
-        {isGuest
-          ? backupOn
-            ? vi.account.settingsLinkGuest
-            : vi.account.settingsLinkGuestNoBackup
-          : vi.account.settingsLink}
-        <Icon name="chevron" size={16} />
-      </Link>
+      {isGuest && (
+        <Link
+          href={ROUTES.deleteAccount}
+          className="text-error focus-visible:outline-focus text-body flex min-h-11 items-center justify-center rounded-md font-semibold focus-visible:outline-2"
+        >
+          {vi.account.deleteGuest}
+        </Link>
+      )}
     </main>
   );
 }

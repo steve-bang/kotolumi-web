@@ -97,6 +97,16 @@
           "body": "Từ おなか có お ở đầu như một phần của từ. Bạn sẽ gặp lại nó trong おなかが すきました (tôi đói)."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Chỉ vào từng bộ phận trên mặt và đọc tên bằng tiếng Nhật.",
+            "Nói hai thói quen hằng ngày: はを みがきます, かおを あらいます.",
+            "Đọc to câu ぞうは はなが ながいです."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "あたま, かお, め, みみ, はな, くち, は, おなか.",

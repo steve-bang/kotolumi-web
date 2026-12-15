@@ -101,6 +101,16 @@
           "body": "Năm học ở Nhật thường bắt đầu vào tháng tư. Ở nhiều trường, học sinh tự dọn dẹp lớp học của mình sau giờ học."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nhìn quanh bàn học và gọi tên: つくえ, いす, えんぴつ, かみ.",
+            "Nói えんぴつで かきます và かみに かきます.",
+            "Nói あした しけんが あります."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "きょうしつ, しゅくだい, しけん, つくえ, いす, えんぴつ, かみ, じしょ.",

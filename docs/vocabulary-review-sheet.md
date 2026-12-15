@@ -955,3 +955,5 @@ Các tệp `lesson.vocab-{clothes,house,season,verbs-3,verbs-4,verbs-5,month-1,m
 - ☐ Tháng 7 đến 12: しちがつ, くがつ; so sánh số 4 giờ (よじ) và tháng 4 (しがつ); おぼん, おおみそか, しょうがつ.
 - ☐ Tuần và năm: せん, こん, らい, まい; せんげつ, こんげつ, らいげつ, まいつき; ました; không thêm に.
 - ☐ Ngày trong tháng: nguồn gốc từ cách đếm ふたつ...; じゅうよっか, はつか, にじゅうよっか; thứ tự năm, tháng, ngày.
+
+**Ghi chú:** 20 bài giảng của đợt 3 và đợt 4 đều có mục "Tự luyện nói" (3 gợi ý) ngay trước phần tóm tắt. Bài Tính từ い (1) có thêm lưu ý về きれい; bài Động từ 5 có thêm mẫu に khi dạy ai; bài Ngày trong tháng có thêm なんにち.

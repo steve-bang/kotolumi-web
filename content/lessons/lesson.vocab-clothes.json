@@ -97,6 +97,16 @@
           ]
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Ghép màu với món đồ: しろい シャツ, くろい ズボン.",
+            "Dùng đúng động từ: シャツを きます, ズボンを はきます, ぼうしを かぶります.",
+            "Phân biệt ともだちが きます (bạn đến) và シャツを きます (mặc áo)."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "ふく là quần áo nói chung; シャツ, ズボン, スカート, コート là từ mượn.",

@@ -97,6 +97,16 @@
           "body": "Bạn sẽ thường nghe いい てんきですね (trời đẹp nhỉ). ね ở cuối câu như \"nhỉ\", dùng để tìm sự đồng tình của người nghe, rất hợp để bắt chuyện."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nhìn ra ngoài rồi nói: きょうの てんきは いいです (hoặc わるいです).",
+            "Đặt một câu về mùa lạnh: ふゆは ゆきが ふります.",
+            "Đọc to bảy lần: あめ, ゆき, かぜ, そら, やま, うみ, かわ."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "てんきは いいです / わるいです: thời tiết đẹp / xấu.",

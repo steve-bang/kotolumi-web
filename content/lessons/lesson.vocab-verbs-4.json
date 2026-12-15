@@ -101,6 +101,16 @@
           "body": "います còn dùng khi nói bạn có người thân: いもうとが います (tôi có em gái), vì người thuộc nhóm có sự sống. Đồ vật thì あります."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói bạn sống ở đâu: ___に すんで います.",
+            "Nói にほんごが わかります.",
+            "Nói gia đình bạn: いもうとが います hoặc あにが います."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "しって います (biết), すんで います (sống ở): dạng thường dùng.",

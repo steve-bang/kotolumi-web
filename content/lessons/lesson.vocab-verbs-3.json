@@ -97,6 +97,16 @@
           "body": "あけます (mở) và しめます (đóng) là cặp đối nhau, cùng đi với を: ドアを あけます, ドアを しめます. Học theo cặp sẽ nhớ nhanh hơn."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói bạn hay chơi ở đâu: ___で あそびます.",
+            "Nói ともだちと はなします.",
+            "Nói サッカーを します (thể thao dùng します)."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "を cho đối tượng, で cho nơi diễn ra, と cho \"cùng với\".",

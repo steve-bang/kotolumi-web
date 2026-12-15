@@ -112,6 +112,16 @@
           "body": "Giữa tháng tám là dịp Obon (おぼん), khi nhiều người về quê, nên cả nước Nhật khá đông đúc di chuyển. Cuối năm có おおみそか (31 tháng 12) và しょうがつ (Tết dương lịch), kỳ nghỉ quan trọng nhất năm."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Đọc mười hai tháng liên tục mà không nhìn.",
+            "Nói tháng hiện tại: いま じゅうにがつです.",
+            "Nói しちがつ và くがつ ba lần."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "Tháng 7 しちがつ, tháng 9 くがつ.",

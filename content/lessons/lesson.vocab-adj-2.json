@@ -105,6 +105,16 @@
           "body": "おいしい dùng cho đồ ăn, đồ uống. Với người Nhật, khen ngon là cách tặng lời khen tốt nhất cho người nấu. Hãy nói おいしいです sau khi ăn."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nhận xét bữa ăn gần nhất của bạn bằng おいしいです.",
+            "Nói tiếng Nhật với bạn thế nào: むずかしいです hay たのしいです.",
+            "Mô tả phòng của bạn: ひろい へやです hoặc せまい へやです."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "おいしい: ngon; むずかしい ↔ やさしい; ひろい ↔ せまい.",

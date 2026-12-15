@@ -92,6 +92,16 @@
           "body": "おかねが ありません nghĩa là \"tôi không có tiền\". Bạn đã quen あります (có) ở các bài trước; ありません là dạng phủ định của nó."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Hỏi giá một món đồ: これは いくらですか.",
+            "Nói giá 150 yên: ひゃくごじゅうえんです.",
+            "Nói ふくろを ください và おつりを ください."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "[vật] は いくらですか: bao nhiêu tiền?",

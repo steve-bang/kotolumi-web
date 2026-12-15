@@ -102,6 +102,16 @@
           "body": "Khi về đến nhà, người Nhật nói ただいま (tôi về rồi) và người trong nhà đáp おかえりなさい (bạn về rồi à). Hãy dùng chúng cùng động từ かえります."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói giờ bạn dậy và giờ bạn ngủ: ___じに おきます / ねます.",
+            "Nói nơi bạn làm việc hoặc học: ___で はたらきます / べんきょうします.",
+            "Đọc to ba lần: かえります, かいます."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "danh từ + します = động từ mới: べんきょうします.",

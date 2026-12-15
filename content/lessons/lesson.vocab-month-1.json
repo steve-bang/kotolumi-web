@@ -88,6 +88,16 @@
           "body": "Năm học và năm tài chính ở Nhật thường bắt đầu vào tháng tư (しがつ). Cuối tháng tư đến đầu tháng năm là Tuần lễ Vàng (ゴールデンウィーク) với nhiều ngày nghỉ. Tháng sáu thường là mùa mưa (つゆ)."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Hỏi và đáp: なんがつですか → ごがつです.",
+            "Đọc to sáu tháng đầu mà không nhìn chữ.",
+            "Đọc よじ và しがつ để nhớ số 4 đọc khác nhau."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "Tháng = số + がつ; hỏi bằng なんがつ.",

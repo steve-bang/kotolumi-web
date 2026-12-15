@@ -68,8 +68,9 @@
           "heading": "Thứ tự ngày tháng khác tiếng Việt",
           "columns": ["Tiếng Việt", "Tiếng Nhật"],
           "rows": [
-            ["Ngày đứng trước, rồi tháng: 15 tháng 12", "Tháng đứng trước, rồi ngày"],
-            ["15 tháng 12 (ngày, tháng)", "じゅうにがつ じゅうごにち (tháng, ngày)"]
+            ["Việt: ngày 15 tháng 12 (ngày trước)", "Nhật: tháng 12 ngày 15 (tháng trước)"],
+            ["Đầy đủ: ngày, tháng, năm", "Đầy đủ: năm, tháng, ngày"],
+            ["15 tháng 12", "じゅうにがつ じゅうごにち"]
           ]
         },
         {
@@ -106,7 +107,17 @@
         {
           "type": "callout",
           "tone": "tip",
-          "body": "Từ ngày 11 trở đi, phần lớn là số + にち: じゅういちにち (11), じゅうごにち (15). Chỉ vài ngày đặc biệt: じゅうよっか (14), はつか (20), にじゅうよっか (24)."
+          "body": "Từ ngày 11 trở đi, phần lớn là số + にち: じゅういちにち (11), じゅうごにち (15). Chỉ vài ngày đặc biệt: じゅうよっか (14), はつか (20), にじゅうよっか (24). Hỏi ngày là なんにち (ngày mấy)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Đọc ngày 1 đến 10 mà không nhìn chữ.",
+            "Đọc to よっか và ようか để phân biệt.",
+            "Hỏi và đáp: なんにちですか → ふつかです."
+          ],
+          "ordered": true
         },
         {
           "type": "summary",

@@ -94,7 +94,17 @@
         {
           "type": "callout",
           "tone": "tip",
-          "body": "まで nghĩa là \"đến tận\": えきまで あるきます (đi bộ đến tận nhà ga). Còn いえを でます dùng を vì nơi mà bạn rời đi."
+          "body": "まで nghĩa là \"đến tận\": えきまで あるきます. Còn いえを でます dùng を để đánh dấu nơi bạn rời khỏi. Khi dạy ai, người học đi với に: がくせいに にほんごを おしえます (tôi dạy tiếng Nhật cho học sinh)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói ごはんを つくります và えきまで あるきます.",
+            "Nói ピアノを ならいます hoặc にほんごを おしえます.",
+            "Đọc to かえります, かいます, かります để phân biệt."
+          ],
+          "ordered": true
         },
         {
           "type": "summary",

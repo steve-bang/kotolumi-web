@@ -97,6 +97,16 @@
           "body": "けいさつ là \"cảnh sát\" nói chung; sở cảnh sát đầy đủ là けいさつしょ. Còn メール (meeru) có âm kéo dài, hãy đọc me-e-ru."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói nghề của bạn: わたしは ___です (ví dụ がくせい, かいしゃいん).",
+            "Hỏi bạn bè: おしごとは なんですか.",
+            "Nói giờ họp: ___じから かいぎです."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "Nghề nghiệp + です: いしゃです, かんごしです.",

@@ -97,6 +97,16 @@
           "body": "かいだん (cầu thang) đừng nhầm với かいもの (mua sắm) vì cùng mở đầu bằng かい. Hãy nghe cả từ."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Gọi tên các phòng và bộ phận trong nhà bạn bằng tiếng Nhật.",
+            "Nói げんかんで くつを ぬぎます.",
+            "Nói まどを あけます và ドアを しめます."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "へや, まど, ドア, にわ, だいどころ, おふろ, げんかん, かいだん.",

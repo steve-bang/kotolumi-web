@@ -102,6 +102,16 @@
           "body": "Người Nhật rất coi trọng các mùa: mùa xuân ngắm hoa anh đào (はなみ), mùa thu ngắm lá đỏ. Ở miền Nam Việt Nam chỉ có hai mùa là mùa mưa và mùa khô, nên bạn sẽ thấy cách nói về bốn mùa khá mới."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói mùa hiện tại và đặc điểm của nó: ___は ___です.",
+            "Ghép bốn mùa với bốn tính từ: あつい, さむい, すずしい, あたたかい.",
+            "Nói きょうは あついですね (hoặc さむいですね)."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "はる, なつ, あき, ふゆ: xuân, hạ, thu, đông.",

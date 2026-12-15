@@ -105,6 +105,16 @@
           "body": "Với các từ như せんしゅう, こんしゅう, らいしゅう, きょねん, ことし, らいねん, thường không thêm に phía sau: らいしゅう しけんが あります."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói kế hoạch tuần sau: らいしゅう しけんが あります.",
+            "Nói こんしゅうは いそがしいです và しゅうまつは やすみです.",
+            "Nói きょねん ___へ いきました (điền một nơi bạn đã đến)."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "せん (trước), こん (này), らい (sau), まい (mỗi) + しゅう.",

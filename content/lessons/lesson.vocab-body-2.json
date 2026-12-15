@@ -97,6 +97,16 @@
           "body": "Khi đi khám hoặc mua thuốc ở Nhật, bạn chỉ cần nói bộ phận và いたいです. Câu đơn giản này đủ để người khác hiểu bạn cần gì."
         },
         {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói bạn đau ở ba chỗ: あたまが / のどが / せなかが いたいです.",
+            "Nói ねつが あります và くすりを のみます.",
+            "Đọc to あし và あした để nghe chữ た."
+          ],
+          "ordered": true
+        },
+        {
           "type": "summary",
           "items": [
             "[bộ phận] が いたいです: đau ở đâu.",

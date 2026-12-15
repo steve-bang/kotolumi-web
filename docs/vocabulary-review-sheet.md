@@ -923,3 +923,5 @@ Các tệp `lesson.vocab-{people,drink,food,num-3,time-2,place-1,transport,direc
 - ☐ Vị trí: あります/います; thứ tự の + vị trí; みぎに まがります.
 - ☐ Đồ dùng: かけます cho kính và điện thoại; かさを さします; cởi giày ở げんかん.
 - ☐ Màu sắc: あお cho cả đèn xanh giao thông; みどり, ちゃいろ, ピンク đi với の.
+
+**Ghi chú về âm thanh:** ví dụ trong bài giảng chỉ có giọng trình duyệt. Với bài trường âm và âm ngắt (cặp dài ngắn như ビル/ビール, きて/きって), nên thu audio thật để người học nghe đúng độ dài.

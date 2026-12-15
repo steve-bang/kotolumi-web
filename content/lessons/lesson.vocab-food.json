@@ -53,11 +53,11 @@
         {
           "type": "text",
           "heading": "ごはん: cơm và bữa ăn",
-          "body": "ごはん vừa là cơm vừa là \"bữa ăn\", vì cơm là món chính trong bữa ăn Nhật. Ghép với giờ trong ngày ta có あさごはん (bữa sáng), ひるごはん (bữa trưa) và ばんごはん (bữa tối)."
+          "body": "ごはん vừa là cơm vừa là \"bữa ăn\". Ghép với buổi trong ngày ta có あさごはん (bữa sáng), ひるごはん (bữa trưa) và ばんごはん (bữa tối)."
         },
         {
           "type": "compare",
-          "heading": "Hai từ chỉ thức ăn nói chung",
+          "heading": "Nhóm chung và loại cụ thể",
           "columns": ["Từ", "Nghĩa"],
           "rows": [
             ["やさい", "Rau củ nói chung"],

@@ -24,8 +24,8 @@
         },
         {
           "type": "callout",
-          "tone": "tip",
-          "body": "Người Việt có sẵn cảm giác này ở các âm cuối bị chặn: hãy thử đọc \"sắc ca\" thật dứt khoát để cảm nhận サッカー (sak-kaa), hay \"kíp pu\" cho きっぷ. Đây chỉ là cách ước lượng; hãy nghe file âm thanh để chắc chắn."
+          "tone": "watch",
+          "body": "Người Việt có sẵn cảm giác gần giống ở các âm cuối bị chặn, như \"sắc\" trong \"sắc ca\" hay \"kíp\" trong \"kíp pu\". Hãy coi đó chỉ là gợi ý: trong tiếng Nhật, chỗ ngắt là một khoảng lặng ngắn, không nhấn nặng phụ âm cuối. Luôn nghe file âm thanh của từ để đối chiếu."
         },
         {
           "type": "compare",

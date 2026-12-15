@@ -53,17 +53,19 @@
         {
           "type": "text",
           "heading": "Ít nói \"bạn\", nhiều gọi tên",
-          "body": "Người Nhật ít dùng あなた khi nói với người quen vì nghe hơi xa cách. Họ thường gọi bằng tên kèm さん (ミンさん), hoặc bằng chức danh như せんせい khi nói với thầy cô.\n\nThêm さん sau tên người khác, không thêm vào tên của mình. わたし dùng được cho cả nam và nữ trong hoàn cảnh lịch sự."
+          "body": "Người Nhật ít dùng あなた khi nói với người quen vì nghe hơi xa cách. Họ thường gọi bằng tên kèm さん (ミンさん), hoặc gọi せんせい khi nói với thầy cô, bác sĩ (có thể đứng một mình hoặc sau tên, như たなかせんせい).\n\nThêm さん sau tên người khác, không thêm vào tên của mình. わたし dùng được cho cả nam và nữ trong hoàn cảnh lịch sự."
         },
         {
           "type": "compare",
-          "heading": "Đuôi gọi tên",
+          "heading": "Ba đuôi gọi tên",
           "columns": ["Đuôi", "Dùng khi"],
           "rows": [
-            ["さん", "Cách gọi lịch sự, dùng được hầu hết mọi lúc"],
-            ["くん", "Gọi bạn nam hoặc người nhỏ tuổi hơn; thân mật"],
-            ["ちゃん", "Gọi trẻ nhỏ hoặc người rất thân; dễ thương"],
-            ["せんせい", "Gọi thầy cô, bác sĩ (đứng một mình hoặc sau tên)"]
+            ["さん", "Cách gọi lịch sự, dùng được trong hầu hết mọi tình huống"],
+            [
+              "くん",
+              "Dùng cho bé trai và nam giới trẻ; cũng dùng khi người trên gọi người dưới (thầy gọi học trò nam, cấp trên gọi nhân viên nam)"
+            ],
+            ["ちゃん", "Dùng cho trẻ nhỏ hoặc người rất thân; nghe thân mật, đáng yêu"]
           ]
         },
         {

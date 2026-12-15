@@ -6,6 +6,88 @@
   "title": "Số đếm 11 đến 999",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Số đếm 11 đến 999",
+      "lead": "Số lớn ghép từ số nhỏ theo đúng thứ tự mà người Việt vẫn đọc.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Ghép số: dễ như tiếng Việt",
+          "body": "Mười một là じゅう + いち = じゅういち. Hai mươi là に + じゅう = にじゅう (hai · mười). Hai mươi ba là にじゅうさん (hai · mười · ba).\n\nThứ tự giống hệt tiếng Việt \"hai mươi ba\", nên bạn chỉ cần nói các mảnh ghép lần lượt. Riêng 10 và 100 không thêm いち: じゅう, ひゃく."
+        },
+        {
+          "type": "compare",
+          "heading": "Hàng chục",
+          "columns": ["Số", "Cách đọc"],
+          "rows": [
+            ["11", "じゅういち"],
+            ["12", "じゅうに"],
+            ["20", "にじゅう"],
+            ["30", "さんじゅう"],
+            ["50", "ごじゅう"],
+            ["99", "きゅうじゅうきゅう"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hàng trăm",
+          "body": "Ghép số + ひゃく: にひゃく (200), よんひゃく (400), ごひゃく (500), ななひゃく (700), きゅうひゃく (900). Số 4 trăm là よんひゃく, không phải しひゃく."
+        },
+        {
+          "type": "compare",
+          "heading": "Ba số trăm đổi âm",
+          "columns": ["Số", "Cách đọc"],
+          "rows": [
+            ["100", "ひゃく"],
+            ["300", "さんびゃく (び)"],
+            ["600", "ろっぴゃく (っぴ)"],
+            ["800", "はっぴゃく (っぴ)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Các biến âm trên là một phần của ngôn ngữ, không có cách giải thích đơn giản hơn. Hãy học luôn cả cụm: さんびゃく, ろっぴゃく, はっぴゃく, và đọc to nhiều lần."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc giá tiền",
+          "items": [
+            {
+              "jp": "さんじゅうえんです。",
+              "romaji": "sanjuu en desu",
+              "vi": "Ba mươi yên."
+            },
+            {
+              "jp": "ごひゃくえんです。",
+              "romaji": "gohyaku en desu",
+              "vi": "Năm trăm yên."
+            },
+            {
+              "jp": "さんびゃくえんです。",
+              "romaji": "sanbyaku en desu",
+              "vi": "Ba trăm yên."
+            },
+            {
+              "jp": "はっぴゃくえんです。",
+              "romaji": "happyaku en desu",
+              "vi": "Tám trăm yên."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "11 đến 19: じゅう + số lẻ. 20, 30...: số + じゅう.",
+            "Số + ひゃく cho hàng trăm; 100 chỉ là ひゃく.",
+            "300, 600, 800 đổi âm: さんびゃく, ろっぴゃく, はっぴゃく."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Số đếm 11 đến 999",

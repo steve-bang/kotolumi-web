@@ -6,6 +6,107 @@
   "title": "Phương tiện đi lại",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Phương tiện đi lại",
+      "lead": "Nói \"đi bằng gì\" chỉ cần thêm で sau phương tiện.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám phương tiện",
+          "items": [
+            {
+              "ch": "でんしゃ",
+              "caption": "tàu điện"
+            },
+            {
+              "ch": "バス",
+              "caption": "xe buýt"
+            },
+            {
+              "ch": "くるま",
+              "caption": "ô tô"
+            },
+            {
+              "ch": "じてんしゃ",
+              "caption": "xe đạp"
+            },
+            {
+              "ch": "ちかてつ",
+              "caption": "tàu điện ngầm"
+            },
+            {
+              "ch": "しんかんせん",
+              "caption": "tàu Shinkansen"
+            },
+            {
+              "ch": "オートバイ",
+              "caption": "xe máy"
+            },
+            {
+              "ch": "ふね",
+              "caption": "tàu thuyền"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Mẫu câu: phương tiện + で",
+          "body": "でんしゃで いきます nghĩa là \"tôi đi bằng tàu điện\". で đánh dấu cách thức hoặc phương tiện. Bạn có thể đổi chỗ phương tiện và nơi đến: バスで がっこうに いきます.\n\nMuốn nói đi bộ, dùng あるいて いきます."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Nhiều từ ở bài có âm Hán Việt: でんしゃ là điện xa (xe điện), じてんしゃ là tự chuyển xa (xe tự chạy), ちかてつ là địa hạ thiết (đường sắt dưới đất), しんかんせん là tân can tuyến (tuyến chính mới)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đi bằng gì",
+          "items": [
+            {
+              "jp": "でんしゃで いきます。",
+              "romaji": "densha de ikimasu",
+              "vi": "Tôi đi bằng tàu điện."
+            },
+            {
+              "jp": "じてんしゃで かいしゃに いきます。",
+              "romaji": "jitensha de kaisha ni ikimasu",
+              "vi": "Tôi đi làm bằng xe đạp."
+            },
+            {
+              "jp": "しんかんせんで きょうとへ いきます。",
+              "romaji": "shinkansen de kyouto e ikimasu",
+              "vi": "Tôi đi Kyoto bằng tàu Shinkansen."
+            },
+            {
+              "jp": "あるいて いきます。",
+              "romaji": "aruite ikimasu",
+              "vi": "Tôi đi bộ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "へ trong きょうとへ là trợ từ, đọc là \"e\" chứ không phải \"he\". Nó cũng nghĩa là \"đến\", tương tự に."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Tàu điện ở Nhật nổi tiếng đúng giờ. Trên tàu, mọi người thường giữ yên lặng và hạn chế nói chuyện điện thoại. Xe máy thường được gọi ngắn là バイク bên cạnh オートバイ."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Phương tiện + で + いきます: đi bằng ___.",
+            "あるいて いきます: đi bộ.",
+            "へ làm trợ từ đọc là \"e\"."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Phương tiện đi lại",

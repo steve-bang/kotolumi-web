@@ -6,6 +6,113 @@
   "title": "Con người",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Con người",
+      "lead": "Cách xưng hô và gọi người khác, những thứ đầu tiên cần biết khi nói chuyện.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về con người",
+          "items": [
+            {
+              "ch": "わたし",
+              "caption": "tôi"
+            },
+            {
+              "ch": "あなた",
+              "caption": "bạn"
+            },
+            {
+              "ch": "ともだち",
+              "caption": "bạn bè"
+            },
+            {
+              "ch": "せんせい",
+              "caption": "thầy cô"
+            },
+            {
+              "ch": "がくせい",
+              "caption": "học sinh"
+            },
+            {
+              "ch": "かいしゃいん",
+              "caption": "nhân viên"
+            },
+            {
+              "ch": "ひと",
+              "caption": "người"
+            },
+            {
+              "ch": "こども",
+              "caption": "trẻ em"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Ít nói \"bạn\", nhiều gọi tên",
+          "body": "Người Nhật ít dùng あなた khi nói với người quen vì nghe hơi xa cách. Họ thường gọi bằng tên kèm さん (ミンさん), hoặc bằng chức danh như せんせい khi nói với thầy cô.\n\nThêm さん sau tên người khác, không thêm vào tên của mình. わたし dùng được cho cả nam và nữ trong hoàn cảnh lịch sự."
+        },
+        {
+          "type": "compare",
+          "heading": "Đuôi gọi tên",
+          "columns": ["Đuôi", "Dùng khi"],
+          "rows": [
+            ["さん", "Cách gọi lịch sự, dùng được hầu hết mọi lúc"],
+            ["くん", "Gọi bạn nam hoặc người nhỏ tuổi hơn; thân mật"],
+            ["ちゃん", "Gọi trẻ nhỏ hoặc người rất thân; dễ thương"],
+            ["せんせい", "Gọi thầy cô, bác sĩ (đứng một mình hoặc sau tên)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Nhiều từ trong bài là âm Hán Việt quen thuộc: せんせい là tiên sinh, がくせい là học sinh, ひと là nhân. Dựa vào đó bạn nhớ nghĩa dễ hơn."
+        },
+        {
+          "type": "examples",
+          "heading": "Giới thiệu bản thân",
+          "items": [
+            {
+              "jp": "わたしは ミンです。",
+              "romaji": "watashi wa min desu",
+              "vi": "Tôi là Minh."
+            },
+            {
+              "jp": "わたしは だいがくの がくせいです。",
+              "romaji": "watashi wa daigaku no gakusei desu",
+              "vi": "Tôi là sinh viên đại học."
+            },
+            {
+              "jp": "わたしは かいしゃいんです。",
+              "romaji": "watashi wa kaishain desu",
+              "vi": "Tôi là nhân viên công ty."
+            },
+            {
+              "jp": "あの ひとは だれですか。",
+              "romaji": "ano hito wa dare desu ka",
+              "vi": "Người kia là ai?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "は trong わたしは đọc là \"wa\", đóng vai trò đánh dấu chủ đề của câu (\"về phần tôi thì...\"). Khi ngữ cảnh đã rõ, người Nhật thường bỏ luôn わたし và あなた."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "わたし là tôi; あなた là bạn nhưng ít dùng với người quen.",
+            "Gọi người khác bằng tên + さん; không gắn さん vào tên mình.",
+            "せんせい dùng để gọi thầy cô; がくせい là học sinh, sinh viên."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Con người",

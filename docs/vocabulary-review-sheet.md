@@ -908,3 +908,18 @@ Các tệp `lesson.vocab-{long-vowel,sokuon,greet-1,greet-2,num-1,num-2,days,tim
 - ☐ Ngày trong tuần: ようび viết bằng び; nhận xét lịch Nhật để Chủ nhật ở cột đầu.
 - ☐ Thời điểm: きょう, あした, きのう, まいにち không đi với に; あさごはん, ひるごはん.
 - ☐ Gia đình: おじ, おば không phân biệt bên nội, bên ngoại; gọi bố mẹ mình trực tiếp là おとうさん, おかあさん; そふ, そぼ; việc gọi người lạ là おばさん có thể mất lịch sự.
+
+### Đợt 2 (10 bài, soạn 2026-12-15)
+
+Các tệp `lesson.vocab-{people,drink,food,num-3,time-2,place-1,transport,direction,things,colors}.json`. Cần rà soát:
+
+- ☐ Con người: các đuôi さん, くん, ちゃん (mô tả mức thân mật); わたし dùng cho cả nam và nữ; bỏ わたし, あなた khi đã rõ ngữ cảnh.
+- ☐ Đồ uống: みず/おゆ là hai từ; nhận xét みず, ぎゅうにゅう, ジュース thường không thêm お; nước, trà miễn phí ở nhiều quán.
+- ☐ Món ăn: ごはん là cơm và bữa ăn; mẫu ___を たべます, ___が すきです.
+- ☐ Số 11 đến 999: cách ghép như tiếng Việt; biến âm 300, 600, 800.
+- ☐ Giờ giấc: よじ, しちじ, くじ; ごぜん, ごご; あるいて ở bài phương tiện.
+- ☐ Nơi chốn: びょういん/びよういん; うち là "nhà" thân mật.
+- ☐ Phương tiện: へ đọc "e"; バイク bên cạnh オートバイ; phép lịch sự trên tàu điện.
+- ☐ Vị trí: あります/います; thứ tự の + vị trí; みぎに まがります.
+- ☐ Đồ dùng: かけます cho kính và điện thoại; かさを さします; cởi giày ở げんかん.
+- ☐ Màu sắc: あお cho cả đèn xanh giao thông; みどり, ちゃいろ, ピンク đi với の.

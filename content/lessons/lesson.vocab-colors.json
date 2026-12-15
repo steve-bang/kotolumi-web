@@ -6,6 +6,109 @@
   "title": "Màu sắc",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Màu sắc",
+      "lead": "Một số màu là tính từ có い, một số chỉ là danh từ cần の.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám màu",
+          "items": [
+            {
+              "ch": "あか",
+              "caption": "đỏ"
+            },
+            {
+              "ch": "あお",
+              "caption": "xanh dương"
+            },
+            {
+              "ch": "しろ",
+              "caption": "trắng"
+            },
+            {
+              "ch": "くろ",
+              "caption": "đen"
+            },
+            {
+              "ch": "きいろ",
+              "caption": "vàng"
+            },
+            {
+              "ch": "みどり",
+              "caption": "xanh lá"
+            },
+            {
+              "ch": "ちゃいろ",
+              "caption": "nâu"
+            },
+            {
+              "ch": "ピンク",
+              "caption": "hồng"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Năm màu có hai dạng",
+          "columns": ["Danh từ", "Tính từ"],
+          "rows": [
+            ["あか (màu đỏ)", "あかい (đỏ)"],
+            ["あお (màu xanh dương)", "あおい (xanh dương)"],
+            ["しろ (màu trắng)", "しろい (trắng)"],
+            ["くろ (màu đen)", "くろい (đen)"],
+            ["きいろ (màu vàng)", "きいろい (vàng)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dùng thế nào?",
+          "body": "Tính từ đứng ngay trước danh từ: あかい りんご (quả táo đỏ), しろい くるま (xe trắng). Ba màu みどり, ちゃいろ, ピンク dùng の nối với danh từ: みどりの はっぱ (lá xanh), ピンクの かさ (ô hồng)."
+        },
+        {
+          "type": "examples",
+          "heading": "Mô tả đồ vật",
+          "items": [
+            {
+              "jp": "あかい りんごです。",
+              "romaji": "akai ringo desu",
+              "vi": "Quả táo đỏ."
+            },
+            {
+              "jp": "しろい くるまです。",
+              "romaji": "shiroi kuruma desu",
+              "vi": "Chiếc ô tô trắng."
+            },
+            {
+              "jp": "くろい くつを かいます。",
+              "romaji": "kuroi kutsu o kaimasu",
+              "vi": "Tôi mua đôi giày đen."
+            },
+            {
+              "jp": "ピンクの かさです。",
+              "romaji": "pinku no kasa desu",
+              "vi": "Chiếc ô màu hồng."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "あお là màu xanh dương, nhưng người Nhật dùng nó cả cho một số thứ mà ta gọi là xanh lá, ví dụ đèn xanh giao thông cũng gọi là あお. Tiếng Việt \"xanh\" cũng bao quát cả hai, nên bạn dễ hiểu điều này."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "あか, あお, しろ, くろ, きいろ có dạng tính từ thêm い.",
+            "みどり, ちゃいろ, ピンク đi với の.",
+            "あお có thể chỉ cả xanh dương và một số vật xanh lá."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Màu sắc",

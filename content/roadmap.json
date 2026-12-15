@@ -741,7 +741,7 @@
               "title": "Con người",
               "minutes": 7,
               "summary": "Tôi, bạn, bạn bè, thầy cô và học sinh",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-2",
@@ -762,14 +762,14 @@
               "title": "Đồ uống",
               "minutes": 6,
               "summary": "Nước, trà, sữa, nước ép và rượu",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-food",
               "title": "Món ăn",
               "minutes": 7,
               "summary": "Cơm, bánh mì, trứng, thịt, cá, rau và trái cây",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-3",
@@ -790,14 +790,14 @@
               "title": "Số đếm 11 đến 999",
               "minutes": 7,
               "summary": "Hàng chục và hàng trăm hay dùng khi nói giá tiền",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-time-2",
               "title": "Giờ giấc",
               "minutes": 7,
               "summary": "Nói mấy giờ và giờ rưỡi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -811,21 +811,21 @@
               "title": "Nơi chốn quen thuộc",
               "minutes": 6,
               "summary": "Nhà, công ty, nhà ga, ngân hàng, bệnh viện",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-transport",
               "title": "Phương tiện đi lại",
               "minutes": 6,
               "summary": "Tàu, xe buýt, ô tô, xe đạp và Shinkansen",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-direction",
               "title": "Phương hướng và vị trí",
               "minutes": 7,
               "summary": "Trên, dưới, trước, sau, trái, phải",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-4",
@@ -846,14 +846,14 @@
               "title": "Đồ dùng hằng ngày",
               "minutes": 6,
               "summary": "Sách, cặp, ô, đồng hồ, điện thoại, giày",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-colors",
               "title": "Màu sắc",
               "minutes": 6,
               "summary": "Đỏ, xanh, trắng, đen, vàng và các màu khác",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-natural",

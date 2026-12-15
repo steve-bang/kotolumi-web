@@ -6,6 +6,103 @@
   "title": "Đồ uống",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Đồ uống",
+      "lead": "Gọi nước ở quán, và vì sao tiếng Nhật có hai từ cho \"nước\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Bảy loại đồ uống",
+          "items": [
+            {
+              "ch": "みず",
+              "caption": "nước lọc"
+            },
+            {
+              "ch": "おゆ",
+              "caption": "nước nóng"
+            },
+            {
+              "ch": "おちゃ",
+              "caption": "trà"
+            },
+            {
+              "ch": "ぎゅうにゅう",
+              "caption": "sữa bò"
+            },
+            {
+              "ch": "ジュース",
+              "caption": "nước ép"
+            },
+            {
+              "ch": "ワイン",
+              "caption": "rượu vang"
+            },
+            {
+              "ch": "おさけ",
+              "caption": "rượu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Nước lạnh và nước nóng là hai từ",
+          "body": "Tiếng Nhật chia rõ: みず là nước lọc (lạnh, nước thường), còn おゆ là nước nóng. Muốn xin nước nóng thì phải nói おゆ. Điều này khác tiếng Việt, nơi cả hai đều là \"nước\"."
+        },
+        {
+          "type": "text",
+          "heading": "Chữ お đứng trước",
+          "body": "Một số từ có お ở đầu để nghe nhã nhặn hơn: おちゃ, おゆ, おさけ. Với những từ này, お đã trở thành một phần của từ, nên hãy học luôn cả cụm. Những từ khác như みず, ぎゅうにゅう, ジュース thường nói không có お."
+        },
+        {
+          "type": "examples",
+          "heading": "Gọi đồ uống",
+          "items": [
+            {
+              "jp": "みずを ください。",
+              "romaji": "mizu o kudasai",
+              "vi": "Cho tôi nước."
+            },
+            {
+              "jp": "おゆを ください。",
+              "romaji": "oyu o kudasai",
+              "vi": "Cho tôi nước nóng."
+            },
+            {
+              "jp": "あたたかい おちゃを のみます。",
+              "romaji": "atatakai ocha o nomimasu",
+              "vi": "Tôi uống trà nóng."
+            },
+            {
+              "jp": "まいあさ ぎゅうにゅうを のみます。",
+              "romaji": "maiasa gyuunyuu o nomimasu",
+              "vi": "Mỗi sáng tôi uống sữa."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Mẫu gọi đồ: [đồ vật] + を + ください. Chữ を đọc là \"o\", dùng đánh dấu vật mà bạn muốn. Bạn có thể thay bất kỳ từ nào trong bài vào chỗ trống."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "おさけ chỉ rượu nói chung. Tại Nhật, nếu bạn thấy chữ おさけ ở quán, đó có thể là rượu gạo sake hoặc bất kỳ loại rượu nào. Ở nhiều quán ăn Nhật, nước và trà thường được mang ra miễn phí."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "みず là nước lạnh, おゆ là nước nóng.",
+            "Gọi đồ: ___を ください.",
+            "おちゃ, おゆ, おさけ: học cùng お."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Đồ uống",

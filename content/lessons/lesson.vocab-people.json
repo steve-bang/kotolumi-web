@@ -60,12 +60,9 @@
           "heading": "Ba đuôi gọi tên",
           "columns": ["Đuôi", "Dùng khi"],
           "rows": [
-            ["さん", "Cách gọi lịch sự, dùng được trong hầu hết mọi tình huống"],
-            [
-              "くん",
-              "Dùng cho bé trai và nam giới trẻ; cũng dùng khi người trên gọi người dưới (thầy gọi học trò nam, cấp trên gọi nhân viên nam)"
-            ],
-            ["ちゃん", "Dùng cho trẻ nhỏ hoặc người rất thân; nghe thân mật, đáng yêu"]
+            ["さん", "Lịch sự, dùng được trong hầu hết tình huống"],
+            ["くん", "Bé trai, nam trẻ; người trên gọi người dưới (nam)"],
+            ["ちゃん", "Trẻ nhỏ hoặc người rất thân; thân mật, đáng yêu"]
           ]
         },
         {

@@ -6,6 +6,130 @@
   "title": "Ngày trong tháng",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Ngày trong tháng",
+      "lead": "Mười ngày đầu đọc theo cách riêng, và cách nói ngày tháng theo thứ tự Nhật.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Mười ngày đầu",
+          "items": [
+            {
+              "ch": "ついたち",
+              "caption": "mùng 1"
+            },
+            {
+              "ch": "ふつか",
+              "caption": "mùng 2"
+            },
+            {
+              "ch": "みっか",
+              "caption": "mùng 3"
+            },
+            {
+              "ch": "よっか",
+              "caption": "mùng 4"
+            },
+            {
+              "ch": "いつか",
+              "caption": "mùng 5"
+            },
+            {
+              "ch": "むいか",
+              "caption": "mùng 6"
+            },
+            {
+              "ch": "なのか",
+              "caption": "mùng 7"
+            },
+            {
+              "ch": "ようか",
+              "caption": "mùng 8"
+            },
+            {
+              "ch": "ここのか",
+              "caption": "mùng 9"
+            },
+            {
+              "ch": "とおか",
+              "caption": "mùng 10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Học thuộc, nhưng có manh mối",
+          "body": "Các ngày này bắt nguồn từ cách đếm vật kiểu cổ: ふたつ (2) → ふつか, みっつ (3) → みっか, よっつ (4) → よっか, いつつ (5) → いつか, ここのつ (9) → ここのか, とお (10) → とおか. Bạn sẽ gặp lại cách đếm này ở bài đếm đồ vật. Riêng ngày mùng 1 là ついたち, đọc riêng."
+        },
+        {
+          "type": "compare",
+          "heading": "Thứ tự ngày tháng khác tiếng Việt",
+          "columns": ["Tiếng Việt", "Tiếng Nhật"],
+          "rows": [
+            ["Việt: ngày 15 tháng 12 (ngày trước)", "Nhật: tháng 12 ngày 15 (tháng trước)"],
+            ["Đầy đủ: ngày, tháng, năm", "Đầy đủ: năm, tháng, ngày"],
+            ["15 tháng 12", "じゅうにがつ じゅうごにち"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "よっか (mùng 4) và ようか (mùng 8) rất dễ nhầm. よっか có っ nhỏ, ようか có âm kéo dài: yok-ka và yo-u-ka. Hãy tập đọc riêng từng cặp."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ついたちに ほんを かいます。",
+              "romaji": "tsuitachi ni hon o kaimasu",
+              "vi": "Mùng 1 tôi mua sách."
+            },
+            {
+              "jp": "みっかに しけんが あります。",
+              "romaji": "mikka ni shiken ga arimasu",
+              "vi": "Mùng 3 có kỳ thi."
+            },
+            {
+              "jp": "ようかに かえります。",
+              "romaji": "youka ni kaerimasu",
+              "vi": "Mùng 8 tôi về."
+            },
+            {
+              "jp": "とおかに あいましょう。",
+              "romaji": "tooka ni aimashou",
+              "vi": "Hẹn gặp nhau mùng 10."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Từ ngày 11 trở đi, phần lớn là số + にち: じゅういちにち (11), じゅうごにち (15). Chỉ vài ngày đặc biệt: じゅうよっか (14), はつか (20), にじゅうよっか (24). Hỏi ngày là なんにち (ngày mấy)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Đọc ngày 1 đến 10 mà không nhìn chữ.",
+            "Đọc to よっか và ようか để phân biệt.",
+            "Hỏi và đáp: なんにちですか → ふつかです."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Ngày 1 đến 10: ついたち, ふつか, みっか, よっか, いつか, むいか, なのか, ようか, ここのか, とおか.",
+            "Ngày 14 là じゅうよっか, 20 là はつか, 24 là にじゅうよっか.",
+            "Ngày tháng Nhật: năm, tháng, rồi ngày."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Ngày trong tháng",

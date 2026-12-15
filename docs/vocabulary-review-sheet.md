@@ -925,3 +925,35 @@ Các tệp `lesson.vocab-{people,drink,food,num-3,time-2,place-1,transport,direc
 - ☐ Màu sắc: あお cho cả đèn xanh giao thông; みどり, ちゃいろ, ピンク đi với の.
 
 **Ghi chú về âm thanh:** ví dụ trong bài giảng chỉ có giọng trình duyệt. Với bài trường âm và âm ngắt (cặp dài ngắn như ビル/ビール, きて/きって), nên thu audio thật để người học nghe đúng độ dài.
+
+### Đợt 3 (10 bài, soạn 2026-12-15)
+
+Các tệp `lesson.vocab-{natural,verbs-1,verbs-2,adj-1,adj-2,body-1,body-2,school,work,money}.json`. Cần rà soát:
+
+- ☐ Thiên nhiên: cao độ あめ (mưa) và あめ (kẹo) theo giọng Tokyo; つゆ vào khoảng tháng sáu đến tháng bảy; ふって います.
+- ☐ Động từ 1: mô tả dạng ます; いきます đi ra xa, きます đến gần người nói; ききます khác きます.
+- ☐ Động từ 2: bảng で, に, へ; かえります khác かいます; ただいま, おかえりなさい.
+- ☐ Tính từ 1: いい chia thành よ-; ふるい không dùng cho người; vị trí tính từ trước danh từ.
+- ☐ Tính từ 2: たのしい khác おもしろい; やさしい hai nghĩa.
+- ☐ Cơ thể 1: は (răng) đọc "ha"; ぞうは はなが ながいです; chỉ vào mũi khi nói về bản thân.
+- ☐ Cơ thể 2: あし khác あした; て (tay) khác うで (cánh tay); のど khác くび; おだいじに.
+- ☐ Trường học: ん đọc như "m" trước p (えんぴつ); で (dụng cụ) khác に (nơi viết); năm học bắt đầu tháng tư; học sinh tự dọn lớp.
+- ☐ Công việc: おしごとは なんですか; おつかれさまです; けいさつ khác けいさつしょ; số 110 và 119.
+- ☐ Tiền: ふくろは いりません; không có văn hóa tip; nhiều cửa hàng tính phí túi.
+
+### Đợt 4 (10 bài, soạn 2026-12-15)
+
+Các tệp `lesson.vocab-{clothes,house,season,verbs-3,verbs-4,verbs-5,month-1,month-2,week,date-1}.json`. Cần rà soát:
+
+- ☐ Quần áo: きます (mặc) trùng âm với きます (đến); はきます, かぶります; từ ghép くつした, てぶくろ (ふ thành ぶ).
+- ☐ Nhà cửa: げんかん; thứ tự tắm và dùng chung nước trong bồn; キッチン bên cạnh だいどころ.
+- ☐ Bốn mùa: つめたい (lạnh khi chạm); はなみ; mô tả あつい, さむい, すずしい, あたたかい.
+- ☐ Động từ 3: あそびます không dùng cho thể thao; と, で, を.
+- ☐ Động từ 4: しりません là phủ định của しって います; わかります đi với が; います cho người thân.
+- ☐ Động từ 5: べんきょうします, ならいます, おしえます; かえります, かいます, かります; えきまで.
+- ☐ Tháng 1 đến 6: しがつ; năm học, năm tài chính bắt đầu tháng tư; ゴールデンウィーク; つゆ.
+- ☐ Tháng 7 đến 12: しちがつ, くがつ; so sánh số 4 giờ (よじ) và tháng 4 (しがつ); おぼん, おおみそか, しょうがつ.
+- ☐ Tuần và năm: せん, こん, らい, まい; せんげつ, こんげつ, らいげつ, まいつき; ました; không thêm に.
+- ☐ Ngày trong tháng: nguồn gốc từ cách đếm ふたつ...; じゅうよっか, はつか, にじゅうよっか; thứ tự năm, tháng, ngày.
+
+**Ghi chú:** 20 bài giảng của đợt 3 và đợt 4 đều có mục "Tự luyện nói" (3 gợi ý) ngay trước phần tóm tắt. Bài Tính từ い (1) có thêm lưu ý về きれい; bài Động từ 5 có thêm mẫu に khi dạy ai; bài Ngày trong tháng có thêm なんにち.

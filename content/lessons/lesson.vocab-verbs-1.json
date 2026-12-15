@@ -6,6 +6,127 @@
   "title": "Động từ cơ bản 1",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động từ cơ bản 1",
+      "lead": "Động từ lịch sự kết thúc bằng ます và đứng ở cuối câu.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám động từ đầu tiên",
+          "items": [
+            {
+              "ch": "たべます",
+              "caption": "ăn"
+            },
+            {
+              "ch": "のみます",
+              "caption": "uống"
+            },
+            {
+              "ch": "みます",
+              "caption": "xem, nhìn"
+            },
+            {
+              "ch": "ききます",
+              "caption": "nghe; hỏi"
+            },
+            {
+              "ch": "よみます",
+              "caption": "đọc"
+            },
+            {
+              "ch": "かきます",
+              "caption": "viết"
+            },
+            {
+              "ch": "いきます",
+              "caption": "đi"
+            },
+            {
+              "ch": "きます",
+              "caption": "đến"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dạng ます",
+          "body": "Dạng ます là dạng lịch sự, dùng được với mọi người và mọi hoàn cảnh. Nó không đổi theo ngôi hay số: たべます là \"tôi ăn\", \"bạn ăn\" hay \"họ ăn\" đều được. Nó cũng chỉ hiện tại hoặc tương lai, tùy ngữ cảnh.\n\nTiếng Nhật không có chia động từ theo ngôi như nhiều ngôn ngữ châu Âu, nên đây là điểm dễ đối với bạn."
+        },
+        {
+          "type": "compare",
+          "heading": "Thứ tự câu khác tiếng Việt",
+          "columns": ["Tiếng Việt", "Tiếng Nhật"],
+          "rows": [
+            ["Tôi ăn cá.", "わたしは さかなを たべます。"],
+            ["Tôi uống nước.", "わたしは みずを のみます。"],
+            ["Chủ ngữ, động từ, tân ngữ", "Chủ đề, tân ngữ を, động từ ở cuối"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Động từ luôn nằm ở cuối câu. Hãy đặt tân ngữ trước, kèm を (đọc là \"o\"): さかなを たべます, てがみを かきます."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "さかなを たべます。",
+              "romaji": "sakana o tabemasu",
+              "vi": "Tôi ăn cá."
+            },
+            {
+              "jp": "おんがくを ききます。",
+              "romaji": "ongaku o kikimasu",
+              "vi": "Tôi nghe nhạc."
+            },
+            {
+              "jp": "しんぶんを よみます。",
+              "romaji": "shinbun o yomimasu",
+              "vi": "Tôi đọc báo."
+            },
+            {
+              "jp": "がっこうへ いきます。",
+              "romaji": "gakkou e ikimasu",
+              "vi": "Tôi đến trường."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "きます (đến) và ききます (nghe) rất dễ lẫn: きます có 3 nhịp, ききます có 4 nhịp. Còn いきます (đi) và きます (đến) đối nhau: いきます đi ra xa người nói, きます đến gần người nói."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "へ trong がっこうへ là trợ từ chỉ hướng, đọc là \"e\" chứ không phải \"he\". Nó tương tự に khi nói \"đến\"."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói ba việc bạn làm hôm nay theo mẫu を + ます, ví dụ みずを のみます.",
+            "Đọc to きます (đến) và ききます (nghe) để thấy độ dài khác nhau.",
+            "Nói nơi bạn đi hôm nay: ___へ いきます."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Dạng ます lịch sự, không đổi theo ngôi, đứng cuối câu.",
+            "Tân ngữ + を + động từ: みずを のみます.",
+            "いきます (đi) đối với きます (đến); きます khác ききます."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động từ cơ bản 1",

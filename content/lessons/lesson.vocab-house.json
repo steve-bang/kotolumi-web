@@ -6,6 +6,117 @@
   "title": "Nhà cửa",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Nhà cửa",
+      "lead": "Các phòng và bộ phận trong nhà, cùng vài nét văn hóa nhà ở Nhật.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về nhà",
+          "items": [
+            {
+              "ch": "へや",
+              "caption": "phòng"
+            },
+            {
+              "ch": "まど",
+              "caption": "cửa sổ"
+            },
+            {
+              "ch": "ドア",
+              "caption": "cửa ra vào"
+            },
+            {
+              "ch": "にわ",
+              "caption": "vườn"
+            },
+            {
+              "ch": "だいどころ",
+              "caption": "bếp"
+            },
+            {
+              "ch": "おふろ",
+              "caption": "bồn tắm"
+            },
+            {
+              "ch": "げんかん",
+              "caption": "lối vào"
+            },
+            {
+              "ch": "かいだん",
+              "caption": "cầu thang"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "げんかん: nơi cởi giày",
+          "body": "げんかん là khoảng nhỏ ở cửa vào, thấp hơn sàn nhà một bậc. Người Nhật cởi giày ở đây, rồi bước lên sàn. Sàn trong nhà được giữ sạch, nên giày không bao giờ lên khỏi げんかん.\n\nMẫu câu: げんかんで くつを ぬぎます (tôi cởi giày ở lối vào)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Người Nhật thường tắm theo thứ tự: rửa người bên ngoài bồn trước, rồi mới ngâm mình trong おふろ để thư giãn. Nước trong bồn thường được cả nhà dùng chung, nên không dùng xà phòng trong bồn."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "わたしの へやです。",
+              "romaji": "watashi no heya desu",
+              "vi": "Đây là phòng của tôi."
+            },
+            {
+              "jp": "まどを あけます。",
+              "romaji": "mado o akemasu",
+              "vi": "Tôi mở cửa sổ."
+            },
+            {
+              "jp": "だいどころで りょうりを します。",
+              "romaji": "daidokoro de ryouri o shimasu",
+              "vi": "Tôi nấu ăn trong bếp."
+            },
+            {
+              "jp": "おふろに はいります。",
+              "romaji": "ofuro ni hairimasu",
+              "vi": "Tôi vào tắm."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "だいどころ là bếp theo cách nói truyền thống; từ mượn キッチン cũng được dùng nhiều. おふろ nghĩa là bồn tắm, và cũng là việc đi tắm: おふろに はいります (đi tắm)."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "かいだん (cầu thang) đừng nhầm với かいもの (mua sắm) vì cùng mở đầu bằng かい. Hãy nghe cả từ."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Gọi tên các phòng và bộ phận trong nhà bạn bằng tiếng Nhật.",
+            "Nói げんかんで くつを ぬぎます.",
+            "Nói まどを あけます và ドアを しめます."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "へや, まど, ドア, にわ, だいどころ, おふろ, げんかん, かいだん.",
+            "Cởi giày ở げんかん trước khi bước lên sàn.",
+            "おふろに はいります: đi tắm (dùng はいります)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Nhà cửa",

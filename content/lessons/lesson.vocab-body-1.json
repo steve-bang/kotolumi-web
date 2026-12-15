@@ -6,6 +6,117 @@
   "title": "Cơ thể (1)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Cơ thể (1)",
+      "lead": "Các bộ phận trên đầu, và mẫu câu mô tả bộ phận bằng が.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám bộ phận",
+          "items": [
+            {
+              "ch": "あたま",
+              "caption": "đầu"
+            },
+            {
+              "ch": "かお",
+              "caption": "mặt"
+            },
+            {
+              "ch": "め",
+              "caption": "mắt"
+            },
+            {
+              "ch": "みみ",
+              "caption": "tai"
+            },
+            {
+              "ch": "はな",
+              "caption": "mũi"
+            },
+            {
+              "ch": "くち",
+              "caption": "miệng"
+            },
+            {
+              "ch": "は",
+              "caption": "răng"
+            },
+            {
+              "ch": "おなか",
+              "caption": "bụng"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Chữ は là \"răng\"",
+          "body": "は (răng) viết giống trợ từ は. Khi là trợ từ, は đọc \"wa\". Khi là từ \"răng\", nó đọc \"ha\": はを みがきます (tôi đánh răng). Ngữ cảnh sẽ cho bạn biết ngay.\n\nはな (mũi) cũng là cách đọc của \"hoa\" (はな), bạn nhận ra nhờ ngữ cảnh."
+        },
+        {
+          "type": "text",
+          "heading": "Mô tả bằng が",
+          "body": "Muốn nói về một bộ phận của người hoặc vật, dùng mẫu [chủ thể] は [bộ phận] が [tính từ]. Ví dụ ぞうは はなが ながいです (voi thì mũi dài), うさぎは みみが ながいです (thỏ thì tai dài)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "かおを あらいます。",
+              "romaji": "kao o araimasu",
+              "vi": "Tôi rửa mặt."
+            },
+            {
+              "jp": "めが おおきいです。",
+              "romaji": "me ga ookii desu",
+              "vi": "Mắt to."
+            },
+            {
+              "jp": "はを みがきます。",
+              "romaji": "ha o migakimasu",
+              "vi": "Tôi đánh răng."
+            },
+            {
+              "jp": "おなかが いたいです。",
+              "romaji": "onaka ga itai desu",
+              "vi": "Tôi đau bụng."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khi nói về bản thân, người Nhật thường chỉ ngón trỏ vào mũi, chứ không chỉ vào ngực như nhiều nước khác."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Từ おなか có お ở đầu như một phần của từ. Bạn sẽ gặp lại nó trong おなかが すきました (tôi đói)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Chỉ vào từng bộ phận trên mặt và đọc tên bằng tiếng Nhật.",
+            "Nói hai thói quen hằng ngày: はを みがきます, かおを あらいます.",
+            "Đọc to câu ぞうは はなが ながいです."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "あたま, かお, め, みみ, はな, くち, は, おなか.",
+            "は (răng) đọc \"ha\"; は (trợ từ) đọc \"wa\".",
+            "Mẫu: chủ thể は bộ phận が tính từ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Cơ thể (1)",

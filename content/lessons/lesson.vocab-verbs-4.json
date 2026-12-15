@@ -6,6 +6,121 @@
   "title": "Động từ cơ bản 4",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động từ cơ bản 4",
+      "lead": "Các động từ về trạng thái: có, biết, hiểu, sống ở đâu.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám động từ",
+          "items": [
+            {
+              "ch": "まちます",
+              "caption": "đợi"
+            },
+            {
+              "ch": "もちます",
+              "caption": "cầm, mang"
+            },
+            {
+              "ch": "あります",
+              "caption": "có (vật)"
+            },
+            {
+              "ch": "います",
+              "caption": "có; ở"
+            },
+            {
+              "ch": "わかります",
+              "caption": "hiểu"
+            },
+            {
+              "ch": "しります",
+              "caption": "biết"
+            },
+            {
+              "ch": "すみます",
+              "caption": "sống"
+            },
+            {
+              "ch": "はいります",
+              "caption": "vào"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Ba động từ cần chú ý",
+          "body": "しります (biết) và すみます (sống) hầu như luôn dùng ở dạng ている: しって います (đang biết = biết), すんで います (đang sống = sống ở). Bạn sẽ gặp ngay trong ví dụ.\n\nCòn わかります (hiểu) đi với が chứ không phải を: にほんごが わかります (tôi hiểu tiếng Nhật)."
+        },
+        {
+          "type": "compare",
+          "heading": "しります và わかります",
+          "columns": ["しります", "わかります"],
+          "rows": [
+            ["Biết (quen biết, đã nghe nói đến)", "Hiểu (nội dung, ý nghĩa, cách làm)"],
+            ["その ひとを しって います", "にほんごが わかります"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "えきで ともだちを まちます。",
+              "romaji": "eki de tomodachi o machimasu",
+              "vi": "Tôi đợi bạn ở nhà ga."
+            },
+            {
+              "jp": "いもうとが います。",
+              "romaji": "imouto ga imasu",
+              "vi": "Tôi có em gái."
+            },
+            {
+              "jp": "ベトナムに すんで います。",
+              "romaji": "betonamu ni sunde imasu",
+              "vi": "Tôi đang sống ở Việt Nam."
+            },
+            {
+              "jp": "へやに はいります。",
+              "romaji": "heya ni hairimasu",
+              "vi": "Tôi vào phòng."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Phủ định của しって います không phải しって いません mà là しりません (tôi không biết). Hãy nhớ riêng cặp này."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "います còn dùng khi nói bạn có người thân: いもうとが います (tôi có em gái), vì người thuộc nhóm có sự sống. Đồ vật thì あります."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói bạn sống ở đâu: ___に すんで います.",
+            "Nói にほんごが わかります.",
+            "Nói gia đình bạn: いもうとが います hoặc あにが います."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "しって います (biết), すんで います (sống ở): dạng thường dùng.",
+            "わかります đi với が: にほんごが わかります.",
+            "Phủ định của しって います là しりません."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động từ cơ bản 4",

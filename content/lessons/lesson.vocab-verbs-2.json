@@ -6,6 +6,122 @@
   "title": "Động từ cơ bản 2",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động từ cơ bản 2",
+      "lead": "Thêm tám động từ, và quy tắc chọn で, に, へ cho đúng.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám động từ",
+          "items": [
+            {
+              "ch": "かいます",
+              "caption": "mua"
+            },
+            {
+              "ch": "します",
+              "caption": "làm"
+            },
+            {
+              "ch": "ねます",
+              "caption": "ngủ"
+            },
+            {
+              "ch": "おきます",
+              "caption": "thức dậy"
+            },
+            {
+              "ch": "はたらきます",
+              "caption": "làm việc"
+            },
+            {
+              "ch": "べんきょうします",
+              "caption": "học"
+            },
+            {
+              "ch": "あいます",
+              "caption": "gặp"
+            },
+            {
+              "ch": "かえります",
+              "caption": "về"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "します: động từ \"làm\"",
+          "body": "します nghĩa là \"làm\". Ghép với danh từ ta được động từ mới: べんきょう (việc học) + します = べんきょうします (học). Cách này tạo ra rất nhiều động từ trong tiếng Nhật, như しゅくだいを します (làm bài tập), かいものを します (đi mua sắm)."
+        },
+        {
+          "type": "compare",
+          "heading": "Chọn trợ từ đúng",
+          "columns": ["Trợ từ", "Dùng khi"],
+          "rows": [
+            ["で", "Nơi diễn ra hành động: かいしゃで はたらきます"],
+            ["に", "Giờ giấc, người gặp: ろくじに おきます, ともだちに あいます"],
+            ["へ, に", "Nơi đến: いえへ かえります"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ろくじに おきます。",
+              "romaji": "rokuji ni okimasu",
+              "vi": "Tôi dậy lúc sáu giờ."
+            },
+            {
+              "jp": "かいしゃで はたらきます。",
+              "romaji": "kaisha de hatarakimasu",
+              "vi": "Tôi làm việc ở công ty."
+            },
+            {
+              "jp": "としょかんで べんきょうします。",
+              "romaji": "toshokan de benkyou shimasu",
+              "vi": "Tôi học ở thư viện."
+            },
+            {
+              "jp": "いえへ かえります。",
+              "romaji": "ie e kaerimasu",
+              "vi": "Tôi về nhà."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "かえります (về) và かいます (mua) chỉ khác chữ え: ka-e-ri-ma-su và ka-i-ma-su. Hãy nghe kỹ độ dài để không nhầm. Còn あいます (gặp) đi với に, nghĩa là \"gặp ai\": ともだちに あいます."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khi về đến nhà, người Nhật nói ただいま (tôi về rồi) và người trong nhà đáp おかえりなさい (bạn về rồi à). Hãy dùng chúng cùng động từ かえります."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói giờ bạn dậy và giờ bạn ngủ: ___じに おきます / ねます.",
+            "Nói nơi bạn làm việc hoặc học: ___で はたらきます / べんきょうします.",
+            "Đọc to ba lần: かえります, かいます."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "danh từ + します = động từ mới: べんきょうします.",
+            "で là nơi diễn ra hành động; に là giờ giấc và người gặp.",
+            "かえります khác かいます; あいます đi với に."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động từ cơ bản 2",

@@ -6,6 +6,121 @@
   "title": "Trường học",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Trường học",
+      "lead": "Từ vựng lớp học, và hai trợ từ で và に khi nói về việc viết.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về trường học",
+          "items": [
+            {
+              "ch": "きょうしつ",
+              "caption": "lớp học"
+            },
+            {
+              "ch": "しゅくだい",
+              "caption": "bài tập"
+            },
+            {
+              "ch": "しけん",
+              "caption": "kỳ thi"
+            },
+            {
+              "ch": "つくえ",
+              "caption": "bàn học"
+            },
+            {
+              "ch": "いす",
+              "caption": "ghế"
+            },
+            {
+              "ch": "えんぴつ",
+              "caption": "bút chì"
+            },
+            {
+              "ch": "かみ",
+              "caption": "giấy"
+            },
+            {
+              "ch": "じしょ",
+              "caption": "từ điển"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "きょうしつ viết là きょう nhưng đọc như \"kyoo\": âm お kéo dài nhờ う. Hãy đọc kyo-o-shi-tsu. Âm ん trong えんぴつ khi đứng trước p nghe gần như \"m\": empitsu, dù chữ viết là ん."
+        },
+        {
+          "type": "compare",
+          "heading": "で và に khi viết",
+          "columns": ["Cụm từ", "Ý nghĩa"],
+          "rows": [
+            ["えんぴつで かきます", "Viết BẰNG bút chì (で: dụng cụ)"],
+            ["かみに かきます", "Viết LÊN giấy (に: nơi chữ được viết)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "あした しけんが あります。",
+              "romaji": "ashita shiken ga arimasu",
+              "vi": "Ngày mai có kỳ thi."
+            },
+            {
+              "jp": "しゅくだいを します。",
+              "romaji": "shukudai o shimasu",
+              "vi": "Tôi làm bài tập."
+            },
+            {
+              "jp": "いすに すわります。",
+              "romaji": "isu ni suwarimasu",
+              "vi": "Tôi ngồi lên ghế."
+            },
+            {
+              "jp": "じしょを かいます。",
+              "romaji": "jisho o kaimasu",
+              "vi": "Tôi mua từ điển."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "かみ có nhiều nghĩa",
+          "body": "かみ (giấy) còn có nghĩa khác như \"tóc\" hay \"thần\". Bạn chỉ cần dựa vào ngữ cảnh: かみに かきます là viết lên giấy. Đây là hiện tượng đồng âm thường gặp trong tiếng Nhật."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Năm học ở Nhật thường bắt đầu vào tháng tư. Ở nhiều trường, học sinh tự dọn dẹp lớp học của mình sau giờ học."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nhìn quanh bàn học và gọi tên: つくえ, いす, えんぴつ, かみ.",
+            "Nói えんぴつで かきます và かみに かきます.",
+            "Nói あした しけんが あります."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "きょうしつ, しゅくだい, しけん, つくえ, いす, えんぴつ, かみ, じしょ.",
+            "で: bằng dụng cụ nào; に: viết lên đâu.",
+            "きょうしつ đọc \"kyoo\"; えんぴつ nghe như \"empitsu\"."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Trường học",

@@ -6,6 +6,117 @@
   "title": "Động từ cơ bản 3",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động từ cơ bản 3",
+      "lead": "Thêm tám động từ, và vài giới từ ngữ pháp quan trọng đi kèm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám động từ",
+          "items": [
+            {
+              "ch": "あそびます",
+              "caption": "chơi"
+            },
+            {
+              "ch": "およぎます",
+              "caption": "bơi"
+            },
+            {
+              "ch": "うたいます",
+              "caption": "hát"
+            },
+            {
+              "ch": "はなします",
+              "caption": "nói chuyện"
+            },
+            {
+              "ch": "あらいます",
+              "caption": "rửa"
+            },
+            {
+              "ch": "あけます",
+              "caption": "mở"
+            },
+            {
+              "ch": "しめます",
+              "caption": "đóng"
+            },
+            {
+              "ch": "つかいます",
+              "caption": "dùng"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Ba trợ từ đi cùng động từ",
+          "columns": ["Trợ từ", "Ý nghĩa"],
+          "rows": [
+            ["を", "Đối tượng của hành động: くるまを あらいます"],
+            ["で", "Nơi diễn ra: こうえんで あそびます"],
+            ["と", "Cùng với ai: ともだちと はなします"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "うみで およぎます。",
+              "romaji": "umi de oyogimasu",
+              "vi": "Tôi bơi ở biển."
+            },
+            {
+              "jp": "うたを うたいます。",
+              "romaji": "uta o utaimasu",
+              "vi": "Tôi hát một bài hát."
+            },
+            {
+              "jp": "ともだちと はなします。",
+              "romaji": "tomodachi to hanashimasu",
+              "vi": "Tôi nói chuyện với bạn."
+            },
+            {
+              "jp": "まどを あけます。",
+              "romaji": "mado o akemasu",
+              "vi": "Tôi mở cửa sổ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "あそびます dùng cho việc chơi cho vui (trẻ em chơi, bạn bè đi chơi). Với thể thao, dùng します: サッカーを します. Đừng nói サッカーを あそびます."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "あけます (mở) và しめます (đóng) là cặp đối nhau, cùng đi với を: ドアを あけます, ドアを しめます. Học theo cặp sẽ nhớ nhanh hơn."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nói bạn hay chơi ở đâu: ___で あそびます.",
+            "Nói ともだちと はなします.",
+            "Nói サッカーを します (thể thao dùng します)."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "を cho đối tượng, で cho nơi diễn ra, と cho \"cùng với\".",
+            "あけます ↔ しめます; thể thao dùng します, không dùng あそびます.",
+            "あそびます, およぎます, うたいます, はなします, あらいます, つかいます."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động từ cơ bản 3",

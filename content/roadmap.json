@@ -860,7 +860,7 @@
               "title": "Thiên nhiên và thời tiết",
               "minutes": 6,
               "summary": "Thời tiết, mưa, gió, núi, biển, sông",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -874,14 +874,14 @@
               "title": "Động từ cơ bản 1",
               "minutes": 7,
               "summary": "Ăn, uống, xem, nghe, đọc, viết, đi, đến",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-verbs-2",
               "title": "Động từ cơ bản 2",
               "minutes": 7,
               "summary": "Mua, làm, ngủ, dậy, làm việc, học, gặp, về",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-5",
@@ -902,14 +902,14 @@
               "title": "Tính từ い (1)",
               "minutes": 6,
               "summary": "Nhỏ, mới, cũ, đắt, rẻ, tốt, xấu, dài",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-adj-2",
               "title": "Tính từ い (2)",
               "minutes": 7,
               "summary": "Ngon, khó, dễ, vui, thú vị, bận, rộng, chật",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -923,14 +923,14 @@
               "title": "Cơ thể (1)",
               "minutes": 6,
               "summary": "Đầu, mặt, mắt, tai, mũi, miệng, răng, bụng",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-body-2",
               "title": "Cơ thể và sức khỏe",
               "minutes": 7,
               "summary": "Tay, chân, họng, lưng, đau, sốt, thuốc",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -944,14 +944,14 @@
               "title": "Trường học",
               "minutes": 7,
               "summary": "Lớp học, bài tập, kỳ thi, bàn, ghế, bút chì, giấy, từ điển",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-work",
               "title": "Công việc",
               "minutes": 7,
               "summary": "Công việc, ngày nghỉ, bác sĩ, y tá, cảnh sát, cuộc họp, email",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-6",
@@ -972,14 +972,14 @@
               "title": "Tiền và giá cả",
               "minutes": 6,
               "summary": "Bao nhiêu tiền, tiền, yên, giá, tiền thối, quầy thanh toán",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-clothes",
               "title": "Quần áo",
               "minutes": 6,
               "summary": "Quần áo, áo sơ mi, mũ, tất, quần, váy, áo khoác, găng tay",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -993,14 +993,14 @@
               "title": "Nhà cửa",
               "minutes": 6,
               "summary": "Phòng, cửa sổ, cửa ra vào, vườn, bếp, bồn tắm, lối vào, cầu thang",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-season",
               "title": "Bốn mùa",
               "minutes": 6,
               "summary": "Xuân, hạ, thu, đông và các từ nóng, lạnh, mát, ấm",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-7",
@@ -1021,21 +1021,21 @@
               "title": "Động từ cơ bản 3",
               "minutes": 7,
               "summary": "Chơi, bơi, hát, nói chuyện, rửa, mở, đóng, dùng",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-verbs-4",
               "title": "Động từ cơ bản 4",
               "minutes": 7,
               "summary": "Đợi, cầm, có, ở, hiểu, biết, sống, vào",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-verbs-5",
               "title": "Động từ cơ bản 5",
               "minutes": 7,
               "summary": "Ra, dạy, học nghề, nhớ, quên, làm, đi bộ, mượn",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-8",
@@ -1056,28 +1056,28 @@
               "title": "Tháng 1 đến tháng 6",
               "minutes": 7,
               "summary": "Các tháng từ một đến sáu và câu hỏi \"tháng mấy?\"",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-month-2",
               "title": "Tháng 7 đến tháng 12",
               "minutes": 7,
               "summary": "Các tháng từ bảy đến mười hai",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-week",
               "title": "Tuần và năm",
               "minutes": 7,
               "summary": "Tuần trước, tuần này, tuần sau, cuối tuần, năm nay",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-date-1",
               "title": "Ngày trong tháng",
               "minutes": 8,
               "summary": "Ngày mùng 1 đến mùng 10",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-9",

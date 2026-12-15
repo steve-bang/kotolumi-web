@@ -6,6 +6,117 @@
   "title": "Quần áo",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Quần áo",
+      "lead": "Tên các món đồ mặc, và vì sao tiếng Nhật dùng nhiều động từ cho chữ \"mặc\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám món đồ",
+          "items": [
+            {
+              "ch": "ふく",
+              "caption": "quần áo"
+            },
+            {
+              "ch": "シャツ",
+              "caption": "áo sơ mi"
+            },
+            {
+              "ch": "ぼうし",
+              "caption": "mũ, nón"
+            },
+            {
+              "ch": "くつした",
+              "caption": "tất, vớ"
+            },
+            {
+              "ch": "ズボン",
+              "caption": "quần dài"
+            },
+            {
+              "ch": "スカート",
+              "caption": "váy"
+            },
+            {
+              "ch": "コート",
+              "caption": "áo khoác"
+            },
+            {
+              "ch": "てぶくろ",
+              "caption": "găng tay"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Từ ghép dễ nhớ",
+          "body": "くつした gồm くつ (giày) + した (dưới): thứ nằm dưới giày. てぶくろ gồm て (tay) + ふくろ (túi): cái túi cho tay. Chữ ふ biến thành ぶ khi ghép.\n\nNhiều từ khác là từ mượn nước ngoài viết bằng Katakana: シャツ, スカート, コート. Chú ý các âm kéo dài ー và っ trong chúng."
+        },
+        {
+          "type": "compare",
+          "heading": "Mỗi bộ phận một động từ",
+          "columns": ["Động từ", "Dùng với"],
+          "rows": [
+            ["きます", "Áo (thân trên): シャツ, コート"],
+            ["はきます", "Phần dưới và chân: ズボン, スカート, くつ"],
+            ["かぶります", "Đội trên đầu: ぼうし"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Ở bài trước bạn học きます nghĩa là \"đến\". Còn đây là きます nghĩa là \"mặc\". Hai từ trùng âm hoàn toàn, bạn phân biệt nhờ từ đi trước: ともだちが きます (bạn đến), シャツを きます (mặc áo)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "しろい シャツです。",
+              "romaji": "shiroi shatsu desu",
+              "vi": "Một chiếc áo sơ mi trắng."
+            },
+            {
+              "jp": "くろい ズボンを はきます。",
+              "romaji": "kuroi zubon o hakimasu",
+              "vi": "Tôi mặc quần dài đen."
+            },
+            {
+              "jp": "ぼうしを かぶります。",
+              "romaji": "boushi o kaburimasu",
+              "vi": "Tôi đội mũ."
+            },
+            {
+              "jp": "てぶくろは ふゆに つかいます。",
+              "romaji": "tebukuro wa fuyu ni tsukaimasu",
+              "vi": "Găng tay dùng vào mùa đông."
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Ghép màu với món đồ: しろい シャツ, くろい ズボン.",
+            "Dùng đúng động từ: シャツを きます, ズボンを はきます, ぼうしを かぶります.",
+            "Phân biệt ともだちが きます (bạn đến) và シャツを きます (mặc áo)."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ふく là quần áo nói chung; シャツ, ズボン, スカート, コート là từ mượn.",
+            "Mặc áo: きます; mặc quần, đi giày: はきます; đội mũ: かぶります.",
+            "くつした = くつ + した; てぶくろ = て + ふくろ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Quần áo",

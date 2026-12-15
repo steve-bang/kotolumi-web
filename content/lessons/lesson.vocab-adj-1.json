@@ -6,6 +6,127 @@
   "title": "Tính từ い (1)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tính từ い (1)",
+      "lead": "Tính từ đuôi い đứng trước danh từ hoặc kết thúc câu với です.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám tính từ",
+          "items": [
+            {
+              "ch": "ちいさい",
+              "caption": "nhỏ"
+            },
+            {
+              "ch": "あたらしい",
+              "caption": "mới"
+            },
+            {
+              "ch": "ふるい",
+              "caption": "cũ"
+            },
+            {
+              "ch": "たかい",
+              "caption": "cao; đắt"
+            },
+            {
+              "ch": "やすい",
+              "caption": "rẻ"
+            },
+            {
+              "ch": "いい",
+              "caption": "tốt"
+            },
+            {
+              "ch": "わるい",
+              "caption": "xấu"
+            },
+            {
+              "ch": "ながい",
+              "caption": "dài"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Vị trí khác tiếng Việt",
+          "columns": ["Tiếng Việt", "Tiếng Nhật"],
+          "rows": [
+            ["con chó nhỏ", "ちいさい いぬ"],
+            ["đôi giày mới", "あたらしい くつ"],
+            ["Con chó nhỏ.", "いぬは ちいさいです。"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hai cách dùng",
+          "body": "Tính từ い đứng thẳng trước danh từ, khác tiếng Việt (nơi tính từ đứng sau): ちいさい いぬ. Hoặc thêm です để kết thúc câu: いぬは ちいさいです."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "あたらしい くつを かいます。",
+              "romaji": "atarashii kutsu o kaimasu",
+              "vi": "Tôi mua đôi giày mới."
+            },
+            {
+              "jp": "この かばんは たかいです。",
+              "romaji": "kono kaban wa takai desu",
+              "vi": "Cái cặp này đắt."
+            },
+            {
+              "jp": "この ほんは やすいです。",
+              "romaji": "kono hon wa yasui desu",
+              "vi": "Cuốn sách này rẻ."
+            },
+            {
+              "jp": "いい てんきですね。",
+              "romaji": "ii tenki desu ne",
+              "vi": "Thời tiết đẹp nhỉ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Học theo cặp trái nghĩa: あたらしい ↔ ふるい, たかい ↔ やすい (khi nói về giá), いい ↔ わるい. たかい nghĩa là \"cao\" hoặc \"đắt\" tùy ngữ cảnh."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ふるい chỉ dùng cho đồ vật. Đừng dùng nó để nói người lớn tuổi, vì nghe thiếu lịch sự. いい (tốt) là từ bất quy tắc; khi chia ở các bài sau, nó đổi thành よ-."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Một vài từ kết thúc bằng い nhưng không phải tính từ い, như きれい (đẹp, sạch). Chúng thuộc nhóm khác mà bạn sẽ học ở bài tính từ な, nên đừng áp dụng quy tắc trong bài này cho chúng."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Mô tả một món đồ cạnh bạn: あたらしい ___ hoặc ふるい ___.",
+            "Nói một món đồ đắt và một món rẻ: ___は たかいです / やすいです.",
+            "Hỏi bạn bè: この ほんは たかいですか."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tính từ い đứng trước danh từ hoặc thêm です cuối câu.",
+            "Học theo cặp trái nghĩa: あたらしい ↔ ふるい, たかい ↔ やすい.",
+            "たかい là \"cao\" hoặc \"đắt\"; ふるい chỉ dùng cho đồ vật."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tính từ い (1)",

@@ -6,6 +6,125 @@
   "title": "Tính từ い (2)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tính từ い (2)",
+      "lead": "Tám tính từ nữa để nhận xét về món ăn, việc học, nơi chốn.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám tính từ",
+          "items": [
+            {
+              "ch": "おいしい",
+              "caption": "ngon"
+            },
+            {
+              "ch": "むずかしい",
+              "caption": "khó"
+            },
+            {
+              "ch": "やさしい",
+              "caption": "dễ; hiền"
+            },
+            {
+              "ch": "たのしい",
+              "caption": "vui"
+            },
+            {
+              "ch": "おもしろい",
+              "caption": "thú vị"
+            },
+            {
+              "ch": "いそがしい",
+              "caption": "bận"
+            },
+            {
+              "ch": "ひろい",
+              "caption": "rộng"
+            },
+            {
+              "ch": "せまい",
+              "caption": "chật"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai cặp trái nghĩa",
+          "columns": ["Từ", "Từ đối"],
+          "rows": [
+            ["むずかしい (khó)", "やさしい (dễ)"],
+            ["ひろい (rộng)", "せまい (chật)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "やさしい có hai nghĩa",
+          "body": "やさしい nghĩa là \"dễ\" (bài dễ) và cũng nghĩa là \"hiền, dịu dàng\" (người hiền). Bạn nhận ra nghĩa nhờ ngữ cảnh: この もんだいは やさしいです (bài này dễ), せんせいは やさしいです (thầy hiền)."
+        },
+        {
+          "type": "compare",
+          "heading": "たのしい và おもしろい",
+          "columns": ["たのしい", "おもしろい"],
+          "rows": [
+            ["Bản thân thấy vui khi tham gia", "Thấy hay, hấp dẫn khi xem hoặc nghe"],
+            ["がっこうは たのしいです", "この えいがは おもしろいです"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "この ラーメンは おいしいです。",
+              "romaji": "kono raamen wa oishii desu",
+              "vi": "Món ramen này ngon."
+            },
+            {
+              "jp": "にほんごは むずかしいです。",
+              "romaji": "nihongo wa muzukashii desu",
+              "vi": "Tiếng Nhật khó."
+            },
+            {
+              "jp": "きょうは いそがしいです。",
+              "romaji": "kyou wa isogashii desu",
+              "vi": "Hôm nay tôi bận."
+            },
+            {
+              "jp": "せまい へやです。",
+              "romaji": "semai heya desu",
+              "vi": "Một căn phòng chật."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "おいしい dùng cho đồ ăn, đồ uống. Với người Nhật, khen ngon là cách tặng lời khen tốt nhất cho người nấu. Hãy nói おいしいです sau khi ăn."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "items": [
+            "Nhận xét bữa ăn gần nhất của bạn bằng おいしいです.",
+            "Nói tiếng Nhật với bạn thế nào: むずかしいです hay たのしいです.",
+            "Mô tả phòng của bạn: ひろい へやです hoặc せまい へやです."
+          ],
+          "ordered": true
+        },
+        {
+          "type": "summary",
+          "items": [
+            "おいしい: ngon; むずかしい ↔ やさしい; ひろい ↔ せまい.",
+            "やさしい là \"dễ\" hoặc \"hiền\" tùy ngữ cảnh.",
+            "たのしい: vui khi tham gia; おもしろい: thú vị, hấp dẫn."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tính từ い (2)",

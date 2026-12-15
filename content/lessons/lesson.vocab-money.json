@@ -6,6 +6,102 @@
   "title": "Tiền và giá cả",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tiền và giá cả",
+      "lead": "Hỏi giá, thanh toán và nhận tiền thối: những câu bạn dùng ngay khi mua sắm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về tiền",
+          "items": [
+            {
+              "ch": "いくら",
+              "caption": "bao nhiêu tiền"
+            },
+            {
+              "ch": "おかね",
+              "caption": "tiền"
+            },
+            {
+              "ch": "えん",
+              "caption": "yên"
+            },
+            {
+              "ch": "ねだん",
+              "caption": "giá"
+            },
+            {
+              "ch": "おつり",
+              "caption": "tiền thối"
+            },
+            {
+              "ch": "レジ",
+              "caption": "quầy tính tiền"
+            },
+            {
+              "ch": "かいもの",
+              "caption": "mua sắm"
+            },
+            {
+              "ch": "ふくろ",
+              "caption": "túi"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hỏi giá",
+          "body": "Mẫu hỏi giá: [vật] は いくらですか. Ví dụ これは いくらですか (cái này bao nhiêu tiền?), ぎゅうにゅうは いくらですか. Câu trả lời là số + えん: ひゃくえんです, せんえんです.\n\nこれ nghĩa là \"cái này\"; bạn sẽ học các từ chỉ định tương tự ở bài sau."
+        },
+        {
+          "type": "examples",
+          "heading": "Khi mua sắm",
+          "items": [
+            {
+              "jp": "これは いくらですか。",
+              "romaji": "kore wa ikura desu ka",
+              "vi": "Cái này bao nhiêu tiền?"
+            },
+            {
+              "jp": "ひゃくえんです。",
+              "romaji": "hyaku en desu",
+              "vi": "Một trăm yên."
+            },
+            {
+              "jp": "おつりを ください。",
+              "romaji": "otsuri o kudasai",
+              "vi": "Làm ơn cho tôi tiền thối."
+            },
+            {
+              "jp": "ふくろを ください。",
+              "romaji": "fukuro o kudasai",
+              "vi": "Cho tôi một cái túi."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Ở Nhật không có văn hóa tip, bạn không cần để lại tiền thừa. Nhiều cửa hàng tính phí túi, nên nếu không cần bạn có thể nói ふくろは いりません (tôi không cần túi)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "おかねが ありません nghĩa là \"tôi không có tiền\". Bạn đã quen あります (có) ở các bài trước; ありません là dạng phủ định của nó."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "[vật] は いくらですか: bao nhiêu tiền?",
+            "Trả lời: số + えん.",
+            "おつり, ふくろ, レジ: từ cần khi thanh toán."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tiền và giá cả",

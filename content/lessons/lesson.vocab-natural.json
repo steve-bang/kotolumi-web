@@ -6,6 +6,107 @@
   "title": "Thiên nhiên và thời tiết",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Thiên nhiên và thời tiết",
+      "lead": "Nói về thời tiết là cách mở đầu câu chuyện quen thuộc nhất ở Nhật.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ thiên nhiên",
+          "items": [
+            {
+              "ch": "てんき",
+              "caption": "thời tiết"
+            },
+            {
+              "ch": "あめ",
+              "caption": "mưa"
+            },
+            {
+              "ch": "ゆき",
+              "caption": "tuyết"
+            },
+            {
+              "ch": "かぜ",
+              "caption": "gió"
+            },
+            {
+              "ch": "そら",
+              "caption": "bầu trời"
+            },
+            {
+              "ch": "やま",
+              "caption": "núi"
+            },
+            {
+              "ch": "うみ",
+              "caption": "biển"
+            },
+            {
+              "ch": "かわ",
+              "caption": "sông"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Nói về thời tiết",
+          "body": "Hai mẫu hay dùng nhất: てんきは いいです (thời tiết đẹp) và てんきが わるいです (thời tiết xấu). Với hiện tượng đang xảy ra, dùng が: あめが ふって います (trời đang mưa), かぜが つよいです (gió mạnh).\n\nふります là động từ dùng cho cả mưa và tuyết: あめが ふります, ゆきが ふります."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "あめ (mưa) và あめ (kẹo) viết giống nhau, chỉ khác cao độ: theo giọng Tokyo, \"mưa\" cao rồi hạ xuống, còn \"kẹo\" thấp rồi lên. Bài này chỉ học nghĩa \"mưa\"; ngữ cảnh thường cho bạn biết ngay là từ nào."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "きょうの てんきは いいです。",
+              "romaji": "kyou no tenki wa ii desu",
+              "vi": "Thời tiết hôm nay đẹp."
+            },
+            {
+              "jp": "あめが ふって います。",
+              "romaji": "ame ga futte imasu",
+              "vi": "Trời đang mưa."
+            },
+            {
+              "jp": "ふゆは ゆきが ふります。",
+              "romaji": "fuyu wa yuki ga furimasu",
+              "vi": "Mùa đông tuyết rơi."
+            },
+            {
+              "jp": "うみで およぎます。",
+              "romaji": "umi de oyogimasu",
+              "vi": "Tôi bơi ở biển."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Bốn mùa",
+          "body": "Bốn mùa là はる (xuân), なつ (hạ), あき (thu) và ふゆ (đông). Ngoài ra, nhiều nơi ở Nhật có mùa mưa gọi là つゆ, thường vào khoảng tháng sáu đến tháng bảy."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Bạn sẽ thường nghe いい てんきですね (trời đẹp nhỉ). ね ở cuối câu như \"nhỉ\", dùng để tìm sự đồng tình của người nghe, rất hợp để bắt chuyện."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "てんきは いいです / わるいです: thời tiết đẹp / xấu.",
+            "あめが ふります, ゆきが ふります: trời mưa, tuyết rơi.",
+            "あめ (mưa) và あめ (kẹo) khác nhau ở cao độ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Thiên nhiên và thời tiết",

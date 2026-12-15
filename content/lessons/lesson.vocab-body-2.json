@@ -6,6 +6,107 @@
   "title": "Cơ thể và sức khỏe",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Cơ thể và sức khỏe",
+      "lead": "Nói mình đau ở đâu, một mẫu câu rất hữu ích khi đi du lịch.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về sức khỏe",
+          "items": [
+            {
+              "ch": "て",
+              "caption": "tay"
+            },
+            {
+              "ch": "あし",
+              "caption": "chân"
+            },
+            {
+              "ch": "からだ",
+              "caption": "cơ thể"
+            },
+            {
+              "ch": "のど",
+              "caption": "cổ họng"
+            },
+            {
+              "ch": "せなか",
+              "caption": "lưng"
+            },
+            {
+              "ch": "いたい",
+              "caption": "đau"
+            },
+            {
+              "ch": "ねつ",
+              "caption": "sốt"
+            },
+            {
+              "ch": "くすり",
+              "caption": "thuốc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Mẫu câu: [bộ phận] が いたいです",
+          "body": "Để nói đau ở đâu, đặt bộ phận trước が rồi いたいです: あたまが いたいです (tôi đau đầu), あしが いたいです (tôi đau chân), のどが いたいです (tôi đau họng).\n\nVới người khác hỏi thăm, bạn có thể được hỏi どう しましたか (bạn bị làm sao vậy?)."
+        },
+        {
+          "type": "examples",
+          "heading": "Nói về sức khỏe",
+          "items": [
+            {
+              "jp": "せなかが いたいです。",
+              "romaji": "senaka ga itai desu",
+              "vi": "Tôi đau lưng."
+            },
+            {
+              "jp": "のどが いたいです。",
+              "romaji": "nodo ga itai desu",
+              "vi": "Tôi đau họng."
+            },
+            {
+              "jp": "ねつが あります。",
+              "romaji": "netsu ga arimasu",
+              "vi": "Tôi bị sốt."
+            },
+            {
+              "jp": "くすりを のみます。",
+              "romaji": "kusuri o nomimasu",
+              "vi": "Tôi uống thuốc."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "あし (chân) và あした (ngày mai) chỉ khác chữ た, rất dễ nhầm khi nghe. Ngoài ra て là bàn tay; cánh tay là うで. あし chỉ cả bàn chân lẫn cẳng chân."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "のど là cổ họng (bên trong). Phần cổ bên ngoài là くび. Khi người khác bị ốm, bạn có thể nói おだいじに (chúc mau khỏe)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khi đi khám hoặc mua thuốc ở Nhật, bạn chỉ cần nói bộ phận và いたいです. Câu đơn giản này đủ để người khác hiểu bạn cần gì."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "[bộ phận] が いたいです: đau ở đâu.",
+            "ねつが あります: bị sốt; くすりを のみます: uống thuốc.",
+            "あし (chân) khác あした (ngày mai); おだいじに để chúc người ốm."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Cơ thể và sức khỏe",

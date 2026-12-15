@@ -6,6 +6,107 @@
   "title": "Công việc",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Công việc",
+      "lead": "Nói nghề nghiệp, và hỏi người khác làm nghề gì.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về công việc",
+          "items": [
+            {
+              "ch": "しごと",
+              "caption": "công việc"
+            },
+            {
+              "ch": "やすみ",
+              "caption": "ngày nghỉ"
+            },
+            {
+              "ch": "いしゃ",
+              "caption": "bác sĩ"
+            },
+            {
+              "ch": "かんごし",
+              "caption": "y tá"
+            },
+            {
+              "ch": "けいさつ",
+              "caption": "cảnh sát"
+            },
+            {
+              "ch": "かいぎ",
+              "caption": "cuộc họp"
+            },
+            {
+              "ch": "メール",
+              "caption": "email"
+            },
+            {
+              "ch": "ひるやすみ",
+              "caption": "nghỉ trưa"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Nói nghề nghiệp",
+          "body": "Thêm です sau nghề nghiệp: ちちは いしゃです (bố tôi là bác sĩ), あねは かんごしです (chị tôi là y tá).\n\nĐể hỏi lịch sự, nói おしごとは なんですか (bạn làm nghề gì?). お ở đầu しごと là cách nói lịch sự về công việc của người khác."
+        },
+        {
+          "type": "text",
+          "heading": "Từ ghép",
+          "body": "ひるやすみ là ひる (buổi trưa) + やすみ (nghỉ) = giờ nghỉ trưa. Nhiều từ tiếng Nhật được ghép theo cách này, nên khi biết từ đơn bạn dễ đoán từ ghép."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "しごとは たのしいです。",
+              "romaji": "shigoto wa tanoshii desu",
+              "vi": "Công việc vui."
+            },
+            {
+              "jp": "あしたは やすみです。",
+              "romaji": "ashita wa yasumi desu",
+              "vi": "Ngày mai là ngày nghỉ."
+            },
+            {
+              "jp": "ごじから かいぎです。",
+              "romaji": "goji kara kaigi desu",
+              "vi": "Từ 5 giờ có cuộc họp."
+            },
+            {
+              "jp": "メールを かきます。",
+              "romaji": "meeru o kakimasu",
+              "vi": "Tôi viết email."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Đồng nghiệp ở Nhật thường chào nhau bằng おつかれさまです, một câu có nghĩa gần như \"bạn đã vất vả rồi\". Ở Nhật, số 110 gọi cảnh sát, số 119 gọi cứu hỏa và xe cấp cứu."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "けいさつ là \"cảnh sát\" nói chung; sở cảnh sát đầy đủ là けいさつしょ. Còn メール (meeru) có âm kéo dài, hãy đọc me-e-ru."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Nghề nghiệp + です: いしゃです, かんごしです.",
+            "おしごとは なんですか: bạn làm nghề gì?",
+            "ひるやすみ = ひる + やすみ (từ ghép)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Công việc",

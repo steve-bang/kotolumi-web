@@ -6,6 +6,110 @@
   "title": "Số đếm 6 đến 10, 100, 1000",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Số đếm 6 đến 10, 100 và 1000",
+      "lead": "Tiếp tục dãy số, thêm hai mốc lớn là 100 và 1000.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Từ 6 đến 10",
+          "items": [
+            {
+              "ch": "ろく",
+              "caption": "6"
+            },
+            {
+              "ch": "なな",
+              "caption": "7"
+            },
+            {
+              "ch": "はち",
+              "caption": "8"
+            },
+            {
+              "ch": "きゅう",
+              "caption": "9"
+            },
+            {
+              "ch": "じゅう",
+              "caption": "10"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hán Việt vẫn giúp được",
+          "columns": ["Tiếng Nhật", "Hán Việt"],
+          "rows": [
+            ["ろく (roku)", "lục"],
+            ["しち (shichi)", "thất"],
+            ["はち (hachi)", "bát"],
+            ["きゅう (kyuu)", "cửu"],
+            ["じゅう (juu)", "thập"],
+            ["ひゃく (hyaku)", "bách"],
+            ["せん (sen)", "thiên"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "7 và 9 có hai cách đọc",
+          "body": "Số 7 đọc なな hoặc しち; số 9 đọc きゅう hoặc く. Khi đọc riêng một số, hay dùng なな và きゅう.\n\nなな thường được ưa dùng hơn vì しち nghe gần giống いち (1), dễ nhầm khi nghe qua điện thoại."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ろくにん います。",
+              "romaji": "rokunin imasu",
+              "vi": "Có sáu người."
+            },
+            {
+              "jp": "きゅうさいです。",
+              "romaji": "kyuusai desu",
+              "vi": "Chín tuổi."
+            },
+            {
+              "jp": "じゅうにん います。",
+              "romaji": "juunin imasu",
+              "vi": "Có mười người."
+            },
+            {
+              "jp": "ひゃくえんです。",
+              "romaji": "hyakuen desu",
+              "vi": "Một trăm yên."
+            },
+            {
+              "jp": "せんえんです。",
+              "romaji": "sen'en desu",
+              "vi": "Một nghìn yên."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Ghép số thật dễ: mười một là じゅう + いち = じゅういち. Bài sau sẽ học đầy đủ cách đếm từ 11 đến 999."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ひゃく và せん đổi âm ở một số số: 300 là さんびゃく, 600 là ろっぴゃく, 800 là はっぴゃく, 3000 là さんぜん, 8000 là はっせん. Bạn sẽ học kỹ ở các bài sau; hiện tại chỉ cần nhớ ひゃく và せん ở dạng gốc."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "6 ろく, 7 なな, 8 はち, 9 きゅう, 10 じゅう.",
+            "100 ひゃく, 1000 せん.",
+            "7 hay dùng なな, 9 hay dùng きゅう khi đọc riêng.",
+            "Ghép số: じゅう + いち = じゅういち (11)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Số đếm 6 đến 10, 100, 1000",

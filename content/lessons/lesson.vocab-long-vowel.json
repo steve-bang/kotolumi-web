@@ -6,6 +6,96 @@
   "title": "Trường âm ー",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Trường âm: kéo dài nguyên âm",
+      "lead": "Nguyên âm kéo dài thêm một nhịp, và độ dài có thể đổi nghĩa của từ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Tiếng Nhật đếm nhịp",
+          "body": "Tiếng Nhật chia từ thành các nhịp có độ dài gần bằng nhau. ラーメン có bốn nhịp: ra-a-me-n. Nếu đọc \"ra-me-n\" (ba nhịp), người nghe sẽ thấy lạ.\n\nTrường âm là nguyên âm được giữ thêm một nhịp, không phải đọc to hơn hay lên giọng."
+        },
+        {
+          "type": "text",
+          "heading": "Katakana: dùng dấu ー",
+          "body": "Trong Katakana, dấu gạch ー đặt ngay sau chữ cần kéo dài. コーヒー là ko-o-hi-i (bốn nhịp). Khi viết ngang, ー là một gạch ngang; khi viết dọc, nó là một gạch đứng."
+        },
+        {
+          "type": "compare",
+          "heading": "Hiragana: viết thêm một chữ",
+          "columns": ["Kéo dài", "Cách viết"],
+          "rows": [
+            ["a dài", "thêm あ: おかあさん"],
+            ["i dài", "thêm い: おにいさん"],
+            ["u dài", "thêm う: ゆうめい"],
+            ["e dài", "thêm い (hoặc え): えいが"],
+            ["o dài", "thêm う (hoặc お): こうえん, おおきい"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Âm o dài thường viết bằng う (こうえん, ひこうき), nhưng một số từ dùng お (おおきい). Âm e dài thường viết bằng い (えいが). Chưa có quy tắc gọn nào cho mọi từ, nên hãy học cách viết cùng với từng từ."
+        },
+        {
+          "type": "text",
+          "heading": "Dài hay ngắn đều quan trọng",
+          "body": "Một vài cặp từ chỉ khác nhau ở độ dài:\n\nビル (biru) là tòa nhà, ビール (biiru) là bia.\nおばさん (obasan) là cô, dì; おばあさん (obaasan) là bà.\nおじさん (ojisan) là chú, bác; おじいさん (ojiisan) là ông."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc và vỗ nhịp",
+          "items": [
+            {
+              "jp": "コーヒー",
+              "romaji": "koohii",
+              "vi": "Cà phê (ko-o-hi-i)"
+            },
+            {
+              "jp": "ラーメン",
+              "romaji": "raamen",
+              "vi": "Mì ramen (ra-a-me-n)"
+            },
+            {
+              "jp": "スーパー",
+              "romaji": "suupaa",
+              "vi": "Siêu thị (su-u-pa-a)"
+            },
+            {
+              "jp": "えいが",
+              "romaji": "eiga",
+              "vi": "Phim (e-i-ga)"
+            },
+            {
+              "jp": "くうこう",
+              "romaji": "kuukou",
+              "vi": "Sân bay (ku-u-ko-u)"
+            },
+            {
+              "jp": "ひこうき",
+              "romaji": "hikouki",
+              "vi": "Máy bay (hi-ko-u-ki)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Vừa đọc vừa gõ nhẹ ngón tay xuống bàn, mỗi nhịp một cái. Chữ nào có ー hoặc chữ nối dài thì gõ thêm một lần. Cách này giúp tai quen với độ dài chuẩn."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ー (Katakana) và chữ nối dài (Hiragana) kéo nguyên âm thêm một nhịp.",
+            "Hiragana: a dài thêm あ, i thêm い, u thêm う, e thêm い, o thêm う hoặc お.",
+            "ビル khác ビール, おじさん khác おじいさん: độ dài đổi nghĩa."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Từ katakana",
       "title": "Trường âm ー trong katakana",

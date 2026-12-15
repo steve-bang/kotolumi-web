@@ -6,6 +6,101 @@
   "title": "Số đếm 0 đến 5",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Số đếm 0 đến 5",
+      "lead": "Số tiếng Nhật có nhiều điểm giống tiếng Việt, vì cùng chịu ảnh hưởng của chữ Hán.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Sáu con số đầu",
+          "items": [
+            {
+              "ch": "ぜろ",
+              "caption": "0"
+            },
+            {
+              "ch": "いち",
+              "caption": "1"
+            },
+            {
+              "ch": "に",
+              "caption": "2"
+            },
+            {
+              "ch": "さん",
+              "caption": "3"
+            },
+            {
+              "ch": "よん",
+              "caption": "4"
+            },
+            {
+              "ch": "ご",
+              "caption": "5"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Nghe quen không? So với âm Hán Việt",
+          "columns": ["Tiếng Nhật", "Hán Việt"],
+          "rows": [
+            ["いち (ichi)", "nhất"],
+            ["に (ni)", "nhị"],
+            ["さん (san)", "tam"],
+            ["し (shi)", "tứ"],
+            ["ご (go)", "ngũ"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "4 và 0 có hai cách đọc",
+          "body": "Số 4 đọc là よん hoặc し. Khi đếm đơn thuần, người Nhật hay dùng よん vì し cùng âm với chữ 死 (chết), nghe không may mắn.\n\nSố 0 đọc là ぜろ (từ tiếng Anh zero) hoặc れい. Cả hai đều phổ biến; ぜろ hay dùng khi đọc dãy số."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "いち、に、さん！",
+              "romaji": "ichi, ni, san",
+              "vi": "Một, hai, ba!"
+            },
+            {
+              "jp": "さんにんです。",
+              "romaji": "sannin desu",
+              "vi": "Ba người."
+            },
+            {
+              "jp": "よんさいです。",
+              "romaji": "yonsai desu",
+              "vi": "Bốn tuổi."
+            },
+            {
+              "jp": "ごがつです。",
+              "romaji": "gogatsu desu",
+              "vi": "Tháng năm."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Chữ に vừa là số 2 vừa là một trợ từ rất thường gặp trong câu. Cũng chữ ご có thể là số 5 hoặc nằm trong từ khác (ごはん). Hãy dựa vào ngữ cảnh."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "0 ぜろ, 1 いち, 2 に, 3 さん, 4 よん, 5 ご.",
+            "Số 4 thường đọc よん, ít dùng し; số 0 đọc ぜろ hoặc れい.",
+            "Âm Hán Việt giúp nhớ: ichi (nhất), ni (nhị), san (tam), go (ngũ)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Số đếm 0 đến 5",

@@ -6,6 +6,105 @@
   "title": "Thời điểm trong ngày",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Thời điểm trong ngày",
+      "lead": "Hôm qua, hôm nay, ngày mai, và các buổi trong ngày.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Ba mốc ngày",
+          "items": [
+            {
+              "ch": "きのう",
+              "caption": "hôm qua"
+            },
+            {
+              "ch": "きょう",
+              "caption": "hôm nay"
+            },
+            {
+              "ch": "あした",
+              "caption": "ngày mai"
+            }
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Các buổi và \"bây giờ\"",
+          "items": [
+            {
+              "ch": "あさ",
+              "caption": "buổi sáng"
+            },
+            {
+              "ch": "ひる",
+              "caption": "buổi trưa"
+            },
+            {
+              "ch": "よる",
+              "caption": "buổi tối"
+            },
+            {
+              "ch": "いま",
+              "caption": "bây giờ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Chú ý phát âm",
+          "body": "きょう (kyou) gồm き + ょ nhỏ, đọc như một nhịp kyo rồi kéo dài bằng う. Đừng đọc thành ki-yo-u. きのう (kinou) cũng kéo dài âm cuối: ki-no-u.\n\nあさ, ひる, よる chỉ các phần trong ngày; ghép với ごはん ta được あさごはん (bữa sáng) và ひるごはん (bữa trưa)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Với きょう, あした, きのう và まいにち, bạn không cần thêm に: きょう いきます (hôm nay tôi đi), không nói きょうに."
+        },
+        {
+          "type": "text",
+          "heading": "Thêm まい để nói \"mỗi\"",
+          "body": "まい nghĩa là \"mỗi\". まいにち là mỗi ngày, まいあさ là mỗi sáng. Đây là một mẫu rất hữu ích và dễ nhớ."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "きょうは いい てんきです。",
+              "romaji": "kyou wa ii tenki desu",
+              "vi": "Hôm nay trời đẹp."
+            },
+            {
+              "jp": "あした また きます。",
+              "romaji": "ashita mata kimasu",
+              "vi": "Ngày mai tôi lại đến."
+            },
+            {
+              "jp": "きのう えいがを みました。",
+              "romaji": "kinou eiga o mimashita",
+              "vi": "Hôm qua tôi đã xem phim."
+            },
+            {
+              "jp": "まいにち にほんごを べんきょうします。",
+              "romaji": "mainichi nihongo o benkyou shimasu",
+              "vi": "Mỗi ngày tôi học tiếng Nhật."
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "きのう, きょう, あした: hôm qua, hôm nay, ngày mai.",
+            "あさ, ひる, よる: sáng, trưa, tối; いま: bây giờ.",
+            "まい + từ chỉ thời gian = \"mỗi\": まいにち, まいあさ.",
+            "きょう, あした, きのう, まいにち không đi với に."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Thời điểm trong ngày",

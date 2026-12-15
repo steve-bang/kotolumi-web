@@ -895,3 +895,16 @@ _Ghi chú:_ ぜんぜん thường đi với dạng phủ định: ぜんぜん 
 | ☐ | もう | mou | Đã (rồi) | もう たべました。 (Tôi ăn rồi.) |
 | ☐ | まだ | mada | Vẫn chưa; vẫn còn | まだ たべて いません。 (Tôi vẫn chưa ăn.) |
 | ☐ | ぜんぜん | zenzen | Hoàn toàn (không) | ぜんぜん わかりません。 (Tôi hoàn toàn không hiểu.) |
+
+## Bài giảng cần rà soát (10 bài, soạn 2026-12-15)
+
+Các tệp `lesson.vocab-{long-vowel,sokuon,greet-1,greet-2,num-1,num-2,days,time,family-1,family-2}.json`, bước đầu tiên `lecture`. Nhờ người rành tiếng Nhật xem các điểm sau:
+
+- ☐ Trường âm: quy tắc viết o dài và e dài (う/お, い/え); cặp ビル/ビール, おじさん/おじいさん, おばさん/おばあさん.
+- ☐ Âm ngắt: cặp きて/きって, おと/おっと, さか/さっか; mô tả "ngừng một nhịp"; nhận xét "chữ nhỏ không đứng đầu từ"; so sánh với âm cuối tiếng Việt ("sắc ca", "kíp pu").
+- ☐ Lời chào: giải thích は đọc wa; so sánh すみません và ごめんなさい; nhận xét さようなら khá dứt khoát và hay dùng また あした, じゃあね với bạn bè.
+- ☐ Giao tiếp cơ bản: はい có thể chỉ là "tôi đang nghe"; giải thích いただきます.
+- ☐ Số đếm: lý do dùng よん, なな; 0 đọc ぜろ hoặc れい; các dạng đổi âm xem trước (300, 600, 800, 3000, 8000).
+- ☐ Ngày trong tuần: ようび viết bằng び; nhận xét lịch Nhật để Chủ nhật ở cột đầu.
+- ☐ Thời điểm: きょう, あした, きのう, まいにち không đi với に; あさごはん, ひるごはん.
+- ☐ Gia đình: おじ, おば không phân biệt bên nội, bên ngoại; gọi bố mẹ mình trực tiếp là おとうさん, おかあさん; そふ, そぼ; việc gọi người lạ là おばさん có thể mất lịch sự.

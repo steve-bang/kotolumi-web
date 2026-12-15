@@ -6,6 +6,89 @@
   "title": "Âm ngắt ッ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ngắt: ッ và っ nhỏ",
+      "lead": "Chữ つ viết nhỏ không có âm riêng: nó là một nhịp lặng trước phụ âm kế tiếp.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Nhận ra chữ nhỏ",
+          "body": "ッ (Katakana) và っ (Hiragana) là chữ ツ, つ thu nhỏ, đặt thấp ở góc dưới bên trái của ô chữ. Khi viết ngang, nó nhỏ hơn hẳn các chữ bên cạnh."
+        },
+        {
+          "type": "text",
+          "heading": "Cách đọc",
+          "body": "Gặp chữ nhỏ này, bạn ngừng một nhịp, miệng đã sẵn sàng cho phụ âm kế tiếp, rồi mới bật âm ra.\n\nVí dụ きって (kit-te): đọc き, ngừng một nhịp với miệng đã tạo hình chữ t, rồi bật て. Trong romaji, phụ âm tiếp theo được viết đôi: kitte."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Người Việt có sẵn cảm giác này ở các âm cuối bị chặn: hãy thử đọc \"sắc ca\" thật dứt khoát để cảm nhận サッカー (sak-kaa), hay \"kíp pu\" cho きっぷ. Đây chỉ là cách ước lượng; hãy nghe file âm thanh để chắc chắn."
+        },
+        {
+          "type": "compare",
+          "heading": "Có và không có っ",
+          "columns": ["Không có っ", "Có っ"],
+          "rows": [
+            ["きて (kite): hãy đến", "きって (kitte): con tem"],
+            ["おと (oto): âm thanh", "おっと (otto): chồng (cách nói khiêm nhường)"],
+            ["さか (saka): con dốc", "さっか (sakka): nhà văn"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "がっこう",
+              "romaji": "gakkou",
+              "vi": "Trường học (ga-k-ko-u, bốn nhịp)"
+            },
+            {
+              "jp": "ざっし",
+              "romaji": "zasshi",
+              "vi": "Tạp chí"
+            },
+            {
+              "jp": "きっぷ",
+              "romaji": "kippu",
+              "vi": "Vé tàu, xe"
+            },
+            {
+              "jp": "サッカー",
+              "romaji": "sakkaa",
+              "vi": "Bóng đá"
+            },
+            {
+              "jp": "コップ",
+              "romaji": "koppu",
+              "vi": "Cái cốc"
+            },
+            {
+              "jp": "ベッド",
+              "romaji": "beddo",
+              "vi": "Cái giường"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Trong từ gốc Nhật, っ thường đứng trước k, s, t, p (がっこう, ざっし, きって, きっぷ). Từ mượn nước ngoài có thể gặp thêm cả d và g, như ベッド, バッグ. Chữ nhỏ không bao giờ đứng đầu từ."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ッ, っ nhỏ không có âm riêng: nó tạo một nhịp ngắt.",
+            "Sau nhịp ngắt, đọc dứt khoát phụ âm kế tiếp (kitte, gakkou).",
+            "Có hay không có っ có thể đổi nghĩa: きて và きって là hai từ khác nhau."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Từ katakana",
       "title": "Âm ngắt ッ trong katakana",

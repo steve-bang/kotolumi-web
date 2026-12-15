@@ -615,14 +615,26 @@
               "title": "Trường âm ー",
               "minutes": 7,
               "summary": "Kéo dài nguyên âm trong từ mượn và từ thường",
-              "steps": ["Từ katakana", "Luyện katakana", "Từ hiragana", "Luyện hiragana"]
+              "steps": [
+                "Bài giảng",
+                "Từ katakana",
+                "Luyện katakana",
+                "Từ hiragana",
+                "Luyện hiragana"
+              ]
             },
             {
               "code": "lesson.vocab-sokuon",
               "title": "Âm ngắt ッ",
               "minutes": 7,
               "summary": "Ngắt nhịp trước phụ âm kép",
-              "steps": ["Từ katakana", "Luyện katakana", "Từ hiragana", "Luyện hiragana"]
+              "steps": [
+                "Bài giảng",
+                "Từ katakana",
+                "Luyện katakana",
+                "Từ hiragana",
+                "Luyện hiragana"
+              ]
             }
           ]
         }
@@ -645,14 +657,14 @@
               "title": "Lời chào hằng ngày",
               "minutes": 6,
               "summary": "Chào buổi sáng, tối, cảm ơn và xin lỗi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-greet-2",
               "title": "Giao tiếp cơ bản",
               "minutes": 7,
               "summary": "Vâng, không, nhờ vả và các câu nói quen thuộc",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -666,14 +678,14 @@
               "title": "Số đếm 0 đến 5",
               "minutes": 5,
               "summary": "Đọc các số từ 0 đến 5",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-num-2",
               "title": "Số đếm 6 đến 10, 100, 1000",
               "minutes": 6,
               "summary": "Đọc các số từ 6 đến 10, trăm và nghìn",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-1",
@@ -694,14 +706,14 @@
               "title": "Các ngày trong tuần",
               "minutes": 7,
               "summary": "Từ thứ Hai đến Chủ nhật",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-time",
               "title": "Thời điểm trong ngày",
               "minutes": 6,
               "summary": "Hôm nay, ngày mai, buổi sáng, buổi tối",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             }
           ]
         },
@@ -715,14 +727,14 @@
               "title": "Gia đình của mình",
               "minutes": 7,
               "summary": "Nói về bố mẹ, anh chị em của mình",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-family-2",
               "title": "Gia đình người khác",
               "minutes": 7,
               "summary": "Gọi bố mẹ, ông bà và nói về gia đình người khác",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-people",

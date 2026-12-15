@@ -172,7 +172,7 @@ Bài ôn tập, không có chữ mới.
 
 | Chữ | Romaji | Gợi ý đọc | Từ ví dụ | Trạng thái |
 |---|---|---|---|---|
-| ざ | za | Là さ thêm dấu ゛ (tenten), âm "sa" thành "za". Đọc gần như "da" giọng miền Nam. | ざぶとん (đệm ngồi) | |
+| ざ | za | Là さ thêm dấu ゛ (tenten), âm "sa" thành "za". Đọc gần như "da" giọng miền Bắc. | ざぶとん (đệm ngồi) | |
 | じ | ji | Là し thêm dấu ゛ (tenten), âm "shi" thành "ji". Đọc gần như "gi" trong "gì", đọc ngắn. Chữ ぢ cũng đọc là "ji" nhưng rất ít dùng nên chưa học. | じかん (thời gian) | |
 | ず | zu | Là す thêm dấu ゛ (tenten), âm "su" thành "zu". Đọc gần như "zu", môi không chu tròn. Chữ づ cũng đọc là "zu" nhưng rất ít dùng nên chưa học. | みず (nước) | |
 | ぜ | ze | Là せ thêm dấu ゛ (tenten), âm "se" thành "ze". Đọc gần như "dê" trong tiếng Việt. | ぜんぶ (tất cả) | |

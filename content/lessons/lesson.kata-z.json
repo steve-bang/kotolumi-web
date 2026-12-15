@@ -5,6 +5,104 @@
   "title": "ザ・ジ・ズ・ゼ・ゾ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm đục hàng Z: ザ ジ ズ ゼ ゾ",
+      "lead": "Hàng S thêm dấu ゛. Riêng ジ đọc là \"ji\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hàng Z",
+          "items": [
+            {
+              "ch": "ザ",
+              "caption": "za"
+            },
+            {
+              "ch": "ジ",
+              "caption": "ji"
+            },
+            {
+              "ch": "ズ",
+              "caption": "zu"
+            },
+            {
+              "ch": "ゼ",
+              "caption": "ze"
+            },
+            {
+              "ch": "ゾ",
+              "caption": "zo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Cách đọc",
+          "body": "ジ đọc \"ji\" vì gốc của nó là シ (shi). Bốn chữ còn lại đọc za, zu, ze, zo; giống âm \"d\", \"gi\" trong giọng miền Bắc.\n\nヂ và ヅ cũng đọc \"ji\", \"zu\" nhưng rất ít gặp trong Katakana."
+        },
+        {
+          "type": "compare",
+          "heading": "Hai cặp cần nhìn kỹ",
+          "columns": ["ジ (ji)", "ゾ (zo)"],
+          "rows": [
+            ["Gốc là シ", "Gốc là ソ"],
+            ["Nét dài hất từ dưới lên", "Nét dài kéo từ trên xuống"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Từ mượn có \"s\" hay \"z\"",
+          "body": "Âm \"z\", kể cả chữ \"s\" đọc thành \"z\" trong tiếng Anh, thường viết bằng hàng này: \"size\" thành サイズ, \"cheese\" thành チーズ."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "サイズ",
+              "romaji": "saizu",
+              "vi": "Kích cỡ"
+            },
+            {
+              "jp": "チーズ",
+              "romaji": "chiizu",
+              "vi": "Phô mai"
+            },
+            {
+              "jp": "ラジオ",
+              "romaji": "rajio",
+              "vi": "Đài phát thanh, radio"
+            },
+            {
+              "jp": "ゼロ",
+              "romaji": "zero",
+              "vi": "Số không"
+            },
+            {
+              "jp": "ジム",
+              "romaji": "jimu",
+              "vi": "Phòng tập gym"
+            },
+            {
+              "jp": "ゾーン",
+              "romaji": "zoon",
+              "vi": "Khu vực"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ザ ジ ズ ゼ ゾ = za ji zu ze zo.",
+            "ジ = シ thêm dấu; ゾ = ソ thêm dấu.",
+            "Âm \"z\" trong từ mượn viết bằng hàng Z."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng Z: ザ ジ ズ ゼ ゾ",
@@ -13,7 +111,7 @@
           "code": "kata.za",
           "ch": "ザ",
           "romaji": "za",
-          "hint": "Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Nam.",
+          "hint": "Là サ thêm dấu ゛ (tenten), âm \"sa\" thành \"za\". Đọc gần như \"da\" giọng miền Bắc.",
           "example": "ピザ (bánh pizza)",
           "audio": "/audio/hiragana/za.mp3"
         },

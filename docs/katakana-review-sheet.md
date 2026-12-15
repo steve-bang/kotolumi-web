@@ -2,9 +2,9 @@
 
 Tạo từ `content/lessons/*.json`. Cột "Trạng thái" để bạn đánh dấu khi đã rà. Mọi dòng dưới đây do Claude soạn, **chưa có người rành tiếng Nhật kiểm tra**.
 
-## Bài giảng cần rà soát (10 bài cơ bản)
+## Bài giảng cần rà soát (20 bài)
 
-Nội dung nằm ở bước `lecture` trong `content/lessons/lesson.kata-{a,k,s,t,n,h,m,y,r,wn}.json`. Nên xem kỹ: mẹo nhìn hình, cách tả âm フ, âm r và ン, quy tắc thêm nguyên âm cho từ mượn, và nghĩa của từ ví dụ.
+Nội dung nằm ở bước `lecture` trong `content/lessons/lesson.kata-{a,k,s,t,n,h,m,y,r,wn,g,z,d,b,p}.json` và `lesson.kata-yoon-{1..5}.json`. Nên xem kỹ: mẹo nhìn hình, cách tả âm フ, âm r và ン, quy tắc thêm nguyên âm cho từ mượn, và nghĩa của từ ví dụ.
 
 ## ア・イ・ウ・エ・オ (`lesson.kata-a`)
 
@@ -176,7 +176,7 @@ Bài ôn tập, không có chữ mới.
 
 | Chữ | Romaji | Gợi ý đọc | Từ ví dụ | Trạng thái |
 |---|---|---|---|---|
-| ザ | za | Là サ thêm dấu ゛ (tenten), âm "sa" thành "za". Đọc gần như "da" giọng miền Nam. | ピザ (bánh pizza) | |
+| ザ | za | Là サ thêm dấu ゛ (tenten), âm "sa" thành "za". Đọc gần như "da" giọng miền Bắc. | ピザ (bánh pizza) | |
 | ジ | ji | Là シ thêm dấu ゛ (tenten), âm "shi" thành "ji". Đọc gần như "gi" trong "gì", đọc ngắn. Chữ ヂ cũng đọc là "ji" nhưng rất ít dùng nên chưa học. | ジム (phòng tập gym) | |
 | ズ | zu | Là ス thêm dấu ゛ (tenten), âm "su" thành "zu". Đọc gần như "zu", môi không chu tròn. Chữ ヅ cũng đọc là "zu" nhưng rất ít dùng nên chưa học. | ズボン (quần dài) | |
 | ゼ | ze | Là セ thêm dấu ゛ (tenten), âm "se" thành "ze". Đọc gần như "dê" trong tiếng Việt. | ゼロ (số không) | |

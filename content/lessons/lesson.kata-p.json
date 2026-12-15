@@ -5,6 +5,85 @@
   "title": "パ・ピ・プ・ペ・ポ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm bán đục: パ ピ プ ペ ポ",
+      "lead": "Vẫn là hàng H, nhưng thêm vòng tròn nhỏ ゜.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Dấu ゜",
+          "body": "Dấu ゜ (handakuten, hay gọi là maru) là một vòng tròn nhỏ ở góc trên bên phải. Chỉ hàng H nhận dấu này và đọc thành p: ハ thành パ."
+        },
+        {
+          "type": "list",
+          "heading": "Một gốc, ba âm",
+          "items": [
+            "ハ (ha), バ (ba), パ (pa)",
+            "ヒ (hi), ビ (bi), ピ (pi)",
+            "フ (fu), ブ (bu), プ (pu)",
+            "ヘ (he), ベ (be), ペ (pe)",
+            "ホ (ho), ボ (bo), ポ (po)"
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Dấu ゛ và ゜ rất nhỏ. Trên màn hình điện thoại hãy nhìn kỹ: là hai gạch (b) hay một vòng tròn (p)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "パン",
+              "romaji": "pan",
+              "vi": "Bánh mì"
+            },
+            {
+              "jp": "ピアノ",
+              "romaji": "piano",
+              "vi": "Đàn piano"
+            },
+            {
+              "jp": "プール",
+              "romaji": "puuru",
+              "vi": "Hồ bơi"
+            },
+            {
+              "jp": "ペン",
+              "romaji": "pen",
+              "vi": "Cây bút"
+            },
+            {
+              "jp": "スープ",
+              "romaji": "suupu",
+              "vi": "Súp, canh kiểu Tây"
+            },
+            {
+              "jp": "デパート",
+              "romaji": "depaato",
+              "vi": "Cửa hàng bách hóa"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Không phải từ nào cũng từ tiếng Anh",
+          "body": "パン bắt nguồn từ tiếng Bồ Đào Nha (pão), du nhập từ nhiều thế kỷ trước. Vì vậy đừng cố đoán mọi từ Katakana qua tiếng Anh."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "パ ピ プ ペ ポ = pa pi pu pe po.",
+            "゜ chỉ đi với hàng H.",
+            "Hai gạch là b, vòng tròn là p."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng P: パ ピ プ ペ ポ",

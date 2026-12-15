@@ -475,14 +475,14 @@
               "title": "ガ・ギ・グ・ゲ・ゴ",
               "minutes": 7,
               "summary": "Chữ hàng G: thêm dấu ゛ vào hàng K",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-z",
               "title": "ザ・ジ・ズ・ゼ・ゾ",
               "minutes": 7,
               "summary": "Chữ hàng Z: thêm dấu ゛ vào hàng S",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-gz-review",
@@ -503,14 +503,14 @@
               "title": "ダ・デ・ド",
               "minutes": 5,
               "summary": "Chữ hàng D: thêm dấu ゛ vào hàng T",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-b",
               "title": "バ・ビ・ブ・ベ・ボ",
               "minutes": 7,
               "summary": "Chữ hàng B: thêm dấu ゛ vào hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-db-review",
@@ -531,7 +531,7 @@
               "title": "パ・ピ・プ・ペ・ポ",
               "minutes": 7,
               "summary": "Chữ hàng P: thêm dấu ゜ vào hàng H",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.kata-dakuten-review",
@@ -552,35 +552,35 @@
               "title": "Âm ghép: キャ・シャ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ky và Sh",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yoon-2",
               "title": "Âm ghép: チャ・ニャ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ch và Ny",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yoon-3",
               "title": "Âm ghép: ヒャ・ミャ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Hy và My",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yoon-4",
               "title": "Âm ghép: リャ・ギャ",
               "minutes": 7,
               "summary": "Âm ghép: Hàng Ry và Gy",
-              "steps": ["Học (1)", "Học (2)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yoon-5",
               "title": "Âm ghép: ジャ・ビャ・ピャ",
               "minutes": 9,
               "summary": "Âm ghép: Hàng J, By và Py",
-              "steps": ["Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
+              "steps": ["Bài giảng", "Học (1)", "Học (2)", "Học (3)", "Luyện tập"]
             },
             {
               "code": "lesson.kata-yoon-review",

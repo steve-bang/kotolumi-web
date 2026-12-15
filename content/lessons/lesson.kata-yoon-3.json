@@ -5,6 +5,94 @@
   "title": "Âm ghép: ヒャ・ミャ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: ヒャ・ミャ",
+      "lead": "Hai nhóm ít gặp hơn, nhưng đọc theo đúng quy luật đã biết.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm của bài này",
+          "items": [
+            {
+              "ch": "ヒャ",
+              "caption": "hya"
+            },
+            {
+              "ch": "ヒュ",
+              "caption": "hyu"
+            },
+            {
+              "ch": "ヒョ",
+              "caption": "hyo"
+            },
+            {
+              "ch": "ミャ",
+              "caption": "mya"
+            },
+            {
+              "ch": "ミュ",
+              "caption": "myu"
+            },
+            {
+              "ch": "ミョ",
+              "caption": "myo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Đọc liền một hơi",
+          "body": "Đặt miệng sẵn cho âm ャ ュ ョ rồi mới bật phụ âm: hya đọc gọn một nhịp, không phải \"hi-a\". Với mya cũng vậy: môi khép cho \"m\" rồi mở thẳng ra \"ya\"."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ミャンマー",
+              "romaji": "myanmaa",
+              "vi": "Nước Myanmar"
+            },
+            {
+              "jp": "ミュージアム",
+              "romaji": "myuujiamu",
+              "vi": "Bảo tàng"
+            },
+            {
+              "jp": "ミュージカル",
+              "romaji": "myuujikaru",
+              "vi": "Nhạc kịch"
+            },
+            {
+              "jp": "ヒューマン",
+              "romaji": "hyuuman",
+              "vi": "Con người, nhân văn"
+            },
+            {
+              "jp": "ヒューズ",
+              "romaji": "hyuuzu",
+              "vi": "Cầu chì"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Trong Katakana, các âm này chủ yếu nằm trong từ mượn như ミュージアム. Đừng lo nếu hiếm gặp: nhận ra được khi nhìn thấy là đủ."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ヒャ ヒュ ヒョ = hya hyu hyo.",
+            "ミャ ミュ ミョ = mya myu myo.",
+            "Đọc một nhịp, không tách thành hai âm."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "ヒャ ヒュ ヒョ",

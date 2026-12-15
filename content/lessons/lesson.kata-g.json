@@ -5,6 +5,86 @@
   "title": "ガ・ギ・グ・ゲ・ゴ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm đục hàng G: ガ ギ グ ゲ ゴ",
+      "lead": "Không cần học hình mới: thêm hai chấm vào hàng K là có hàng G.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Dấu ゛ trong Katakana",
+          "body": "Dấu ゛ (dakuten, hay gọi là tenten) là hai nét nhỏ ở góc trên bên phải. Cũng như Hiragana, nó biến phụ âm \"trong\" thành phụ âm \"đục\": k thành g.\n\nBạn đã biết năm chữ カ キ ク ケ コ, nên chỉ cần thêm dấu và đổi cách đọc."
+        },
+        {
+          "type": "compare",
+          "heading": "Trước và sau khi thêm dấu",
+          "columns": ["Hàng K", "Hàng G"],
+          "rows": [
+            ["カ (ka)", "ガ (ga)"],
+            ["キ (ki)", "ギ (gi, đọc như \"ghi\")"],
+            ["ク (ku)", "グ (gu)"],
+            ["ケ (ke)", "ゲ (ge, đọc như \"ghê\")"],
+            ["コ (ko)", "ゴ (go)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "\"g\" ở cuối từ mượn",
+          "body": "Từ tiếng Anh kết thúc bằng \"g\" thường được viết thêm グ: \"tag\" thành タグ (ta-gu). Giống hàng K, người Nhật thêm nguyên âm để phụ âm không đứng một mình."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ゲーム",
+              "romaji": "geemu",
+              "vi": "Trò chơi, game"
+            },
+            {
+              "jp": "ギター",
+              "romaji": "gitaa",
+              "vi": "Đàn ghi-ta"
+            },
+            {
+              "jp": "ガイド",
+              "romaji": "gaido",
+              "vi": "Hướng dẫn viên; sách hướng dẫn"
+            },
+            {
+              "jp": "グラス",
+              "romaji": "gurasu",
+              "vi": "Cái ly thủy tinh"
+            },
+            {
+              "jp": "ゴール",
+              "romaji": "gooru",
+              "vi": "Đích; bàn thắng"
+            },
+            {
+              "jp": "タグ",
+              "romaji": "tagu",
+              "vi": "Nhãn, thẻ gắn"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ガイド có chữ ド (âm đục hàng T) mà bạn sẽ học ở bài hàng D. Cứ nhìn: ト thêm dấu ゛, đọc là \"do\"."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ガ ギ グ ゲ ゴ = ga gi gu ge go.",
+            "Dấu ゛ nằm ở góc trên bên phải.",
+            "Phụ âm g cuối từ mượn thường viết là グ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng G: ガ ギ グ ゲ ゴ",

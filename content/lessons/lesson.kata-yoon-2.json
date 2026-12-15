@@ -5,6 +5,99 @@
   "title": "Âm ghép: チャ・ニャ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: チャ・ニャ",
+      "lead": "Cùng quy luật, áp dụng cho チ và ニ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm của bài này",
+          "items": [
+            {
+              "ch": "チャ",
+              "caption": "cha"
+            },
+            {
+              "ch": "チュ",
+              "caption": "chu"
+            },
+            {
+              "ch": "チョ",
+              "caption": "cho"
+            },
+            {
+              "ch": "ニャ",
+              "caption": "nya"
+            },
+            {
+              "ch": "ニュ",
+              "caption": "nyu"
+            },
+            {
+              "ch": "ニョ",
+              "caption": "nyo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Cách đọc",
+          "body": "チャ チュ チョ đọc cha, chu, cho: âm \"ch\" bật nhẹ, gần \"ch\" tiếng Việt.\n\nニャ ニュ ニョ đọc gần như \"nha\", \"nhu\", \"nhô\", nhưng đầu lưỡi và mặt lưỡi chạm nhẹ hơn. Đây là âm người Việt đọc khá dễ."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "チャンス",
+              "romaji": "chansu",
+              "vi": "Cơ hội"
+            },
+            {
+              "jp": "チョコ",
+              "romaji": "choko",
+              "vi": "Sô-cô-la"
+            },
+            {
+              "jp": "チャーハン",
+              "romaji": "chaahan",
+              "vi": "Cơm rang"
+            },
+            {
+              "jp": "ニュース",
+              "romaji": "nyuusu",
+              "vi": "Tin tức"
+            },
+            {
+              "jp": "メニュー",
+              "romaji": "menyuu",
+              "vi": "Thực đơn"
+            },
+            {
+              "jp": "ニャー",
+              "romaji": "nyaa",
+              "vi": "Meo (tiếng mèo kêu)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Âm ghép có thể kéo dài bằng ー: ニュース đọc nyu-u-su, ba nhịp. Âm ghép tính là một nhịp, dấu ー thêm một nhịp nữa."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "チャ チュ チョ = cha chu cho.",
+            "ニャ ニュ ニョ = nya nyu nyo.",
+            "Âm ghép là một nhịp; ー thêm một nhịp."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "チャ チュ チョ",

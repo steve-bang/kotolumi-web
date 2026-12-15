@@ -5,6 +5,108 @@
   "title": "Âm ghép: キャ・シャ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: キャ・シャ",
+      "lead": "Một chữ nhỏ ャ ュ ョ đi sau chữ khác tạo thành một âm.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Quy luật giống Hiragana",
+          "body": "Viết nhỏ ヤ ユ ヨ (thành ャ ュ ョ) sau một chữ hàng I như キ hay シ, hai chữ đọc thành một nhịp: キ + ャ = キャ (kya)."
+        },
+        {
+          "type": "compare",
+          "heading": "To và nhỏ khác nhau",
+          "columns": ["Cách viết", "Cách đọc"],
+          "rows": [
+            ["キヤ (ヤ viết to)", "ki-ya, hai nhịp"],
+            ["キャ (ャ viết nhỏ)", "kya, một nhịp"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm của bài này",
+          "items": [
+            {
+              "ch": "キャ",
+              "caption": "kya"
+            },
+            {
+              "ch": "キュ",
+              "caption": "kyu"
+            },
+            {
+              "ch": "キョ",
+              "caption": "kyo"
+            },
+            {
+              "ch": "シャ",
+              "caption": "sha"
+            },
+            {
+              "ch": "シュ",
+              "caption": "shu"
+            },
+            {
+              "ch": "ショ",
+              "caption": "sho"
+            }
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "キャンプ",
+              "romaji": "kyanpu",
+              "vi": "Cắm trại"
+            },
+            {
+              "jp": "キャベツ",
+              "romaji": "kyabetsu",
+              "vi": "Bắp cải"
+            },
+            {
+              "jp": "シャツ",
+              "romaji": "shatsu",
+              "vi": "Áo sơ mi"
+            },
+            {
+              "jp": "シャワー",
+              "romaji": "shawaa",
+              "vi": "Vòi sen; tắm vòi sen"
+            },
+            {
+              "jp": "シュークリーム",
+              "romaji": "shuukuriimu",
+              "vi": "Bánh su kem"
+            },
+            {
+              "jp": "マンション",
+              "romaji": "manshon",
+              "vi": "Căn hộ chung cư"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "マンション không phải \"biệt thự\" như \"mansion\" tiếng Anh, mà là căn hộ trong chung cư kiên cố. Từ mượn đôi khi đổi nghĩa như vậy."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Chữ hàng I + ャ/ュ/ョ nhỏ = một âm.",
+            "キャ キュ キョ = kya kyu kyo.",
+            "シャ シュ ショ = sha shu sho."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "キャ キュ キョ",

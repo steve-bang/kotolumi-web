@@ -5,6 +5,111 @@
   "title": "Âm ghép: ジャ・ビャ・ピャ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: ジャ・ビャ・ピャ",
+      "lead": "Bài cuối của Katakana: âm ghép từ các chữ có dấu.",
+      "minutes": 4,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Ba nhóm của bài này",
+          "items": [
+            {
+              "ch": "ジャ",
+              "caption": "ja"
+            },
+            {
+              "ch": "ジュ",
+              "caption": "ju"
+            },
+            {
+              "ch": "ジョ",
+              "caption": "jo"
+            },
+            {
+              "ch": "ビャ",
+              "caption": "bya"
+            },
+            {
+              "ch": "ビュ",
+              "caption": "byu"
+            },
+            {
+              "ch": "ビョ",
+              "caption": "byo"
+            },
+            {
+              "ch": "ピャ",
+              "caption": "pya"
+            },
+            {
+              "ch": "ピュ",
+              "caption": "pyu"
+            },
+            {
+              "ch": "ピョ",
+              "caption": "pyo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Cách đọc",
+          "body": "ジャ ジュ ジョ đọc ja, ju, jo (không viết jya).\n\nビャ và ピャ khác nhau ở dấu: hai gạch là \"b\", vòng tròn là \"p\". Môi khép lại rồi bật thẳng ra ya, yu, yo."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ジュース",
+              "romaji": "juusu",
+              "vi": "Nước ép, nước ngọt"
+            },
+            {
+              "jp": "ジャム",
+              "romaji": "jamu",
+              "vi": "Mứt"
+            },
+            {
+              "jp": "ジョギング",
+              "romaji": "jogingu",
+              "vi": "Chạy bộ thể dục"
+            },
+            {
+              "jp": "コンピューター",
+              "romaji": "konpyuutaa",
+              "vi": "Máy tính"
+            },
+            {
+              "jp": "インタビュー",
+              "romaji": "intabyuu",
+              "vi": "Phỏng vấn"
+            },
+            {
+              "jp": "ピュア",
+              "romaji": "pyua",
+              "vi": "Thuần khiết"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Với コンピューター, hãy đọc theo nhịp: ko-n-pyu-u-ta-a, sáu nhịp. Đếm đúng nhịp giúp người Nhật nghe ra ngay."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ジャ ジュ ジョ = ja ju jo.",
+            "ビャ là \"bya\", ピャ là \"pya\".",
+            "Bạn đã hoàn thành toàn bộ phần Katakana!"
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "ジャ ジュ ジョ",

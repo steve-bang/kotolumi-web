@@ -5,6 +5,81 @@
   "title": "バ・ビ・ブ・ベ・ボ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm đục hàng B: バ ビ ブ ベ ボ",
+      "lead": "Hàng H thêm dấu ゛ thành hàng B, đọc giống \"b\" tiếng Việt.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Trước và sau khi thêm dấu",
+          "columns": ["Hàng H", "Hàng B"],
+          "rows": [
+            ["ハ (ha)", "バ (ba)"],
+            ["ヒ (hi)", "ビ (bi)"],
+            ["フ (fu)", "ブ (bu)"],
+            ["ヘ (he)", "ベ (be)"],
+            ["ホ (ho)", "ボ (bo)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Âm \"v\" cũng thành hàng B",
+          "body": "Tiếng Nhật không có âm \"v\", nên từ mượn thường đổi sang hàng B: \"video\" thành ビデオ. Bạn có thể gặp chữ ヴ để ghi âm \"v\", nhưng ít dùng hơn nhiều."
+        },
+        {
+          "type": "text",
+          "heading": "Một dấu ー, hai nghĩa",
+          "body": "ビル (biru) là tòa nhà, còn ビール (biiru) là bia. Hai từ chỉ khác nhau ở độ dài của âm \"i\". Khi gọi món, hãy đọc ビール đủ ba nhịp: bi-i-ru."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "バス",
+              "romaji": "basu",
+              "vi": "Xe buýt"
+            },
+            {
+              "jp": "ビール",
+              "romaji": "biiru",
+              "vi": "Bia"
+            },
+            {
+              "jp": "テレビ",
+              "romaji": "terebi",
+              "vi": "Tivi"
+            },
+            {
+              "jp": "バナナ",
+              "romaji": "banana",
+              "vi": "Quả chuối"
+            },
+            {
+              "jp": "ボール",
+              "romaji": "booru",
+              "vi": "Quả bóng"
+            },
+            {
+              "jp": "ビデオ",
+              "romaji": "bideo",
+              "vi": "Video"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "バ ビ ブ ベ ボ = ba bi bu be bo.",
+            "Âm \"v\" trong từ mượn thường đổi thành \"b\".",
+            "ビル là tòa nhà, ビール là bia."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng B: バ ビ ブ ベ ボ",

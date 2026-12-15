@@ -5,6 +5,79 @@
   "title": "ダ・デ・ド",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm đục hàng D: ダ デ ド",
+      "lead": "Chỉ học ba chữ: hàng T thêm dấu ゛.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "heading": "Vì sao chỉ có ba chữ?",
+          "body": "チ và ツ thêm dấu thành ヂ và ヅ, đọc trùng với ジ và ズ nên rất ít dùng. Vì vậy bài này chỉ cần ダ (da), デ (de), ド (do). Âm \"d\" này đọc như \"đ\" tiếng Việt."
+        },
+        {
+          "type": "compare",
+          "heading": "Trước và sau khi thêm dấu",
+          "columns": ["Hàng T", "Hàng D"],
+          "rows": [
+            ["タ (ta)", "ダ (da, đọc như \"đa\")"],
+            ["テ (te)", "デ (de, đọc như \"đê\")"],
+            ["ト (to)", "ド (do, đọc như \"đô\")"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "\"d\" ở cuối từ mượn",
+          "body": "Phụ âm \"d\" cuối từ thường thành ド: \"card\" thành カード (kaado), \"guide\" thành ガイド (gaido). Đây là cùng quy luật với \"t\" thành ト mà bạn đã gặp ở hàng T."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ドア",
+              "romaji": "doa",
+              "vi": "Cửa ra vào"
+            },
+            {
+              "jp": "カード",
+              "romaji": "kaado",
+              "vi": "Thẻ"
+            },
+            {
+              "jp": "ダンス",
+              "romaji": "dansu",
+              "vi": "Nhảy, khiêu vũ"
+            },
+            {
+              "jp": "デスク",
+              "romaji": "desuku",
+              "vi": "Bàn làm việc"
+            },
+            {
+              "jp": "サラダ",
+              "romaji": "sarada",
+              "vi": "Món salad"
+            },
+            {
+              "jp": "ドラマ",
+              "romaji": "dorama",
+              "vi": "Phim truyền hình"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ダ デ ド = da de do.",
+            "ヂ ヅ hầu như không gặp.",
+            "\"d\" cuối từ mượn thường viết là ド."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Hàng D: ダ デ ド",

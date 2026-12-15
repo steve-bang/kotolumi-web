@@ -5,6 +5,94 @@
   "title": "Âm ghép: リャ・ギャ",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Âm ghép: リャ・ギャ",
+      "lead": "Âm ghép của hàng R và một chữ âm đục.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Hai nhóm của bài này",
+          "items": [
+            {
+              "ch": "リャ",
+              "caption": "rya"
+            },
+            {
+              "ch": "リュ",
+              "caption": "ryu"
+            },
+            {
+              "ch": "リョ",
+              "caption": "ryo"
+            },
+            {
+              "ch": "ギャ",
+              "caption": "gya"
+            },
+            {
+              "ch": "ギュ",
+              "caption": "gyu"
+            },
+            {
+              "ch": "ギョ",
+              "caption": "gyo"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Lưu ý khi đọc",
+          "body": "リャ リュ リョ: đầu lưỡi gõ nhẹ một lần như âm r tiếng Nhật, rồi trượt ngay sang ya, yu, yo. Người Việt hay đọc thành \"li-a\"; hãy gộp lại.\n\nギ là âm đục, nên ギャ đọc \"gya\", khác キャ \"kya\" ở dấu ゛."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ギョーザ",
+              "romaji": "gyooza",
+              "vi": "Há cảo áp chảo (gyoza)"
+            },
+            {
+              "jp": "ボリューム",
+              "romaji": "boryuumu",
+              "vi": "Âm lượng; khối lượng"
+            },
+            {
+              "jp": "ギャラリー",
+              "romaji": "gyararii",
+              "vi": "Phòng trưng bày"
+            },
+            {
+              "jp": "レギュラー",
+              "romaji": "regyuraa",
+              "vi": "Loại thường; chính thức"
+            },
+            {
+              "jp": "ギャグ",
+              "romaji": "gyagu",
+              "vi": "Câu đùa gây cười"
+            },
+            {
+              "jp": "リャマ",
+              "romaji": "ryama",
+              "vi": "Con lạc đà không bướu (llama)"
+            }
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "リャ リュ リョ = rya ryu ryo.",
+            "ギャ ギュ ギョ = gya gyu gyo.",
+            "Dấu ゛ phân biệt ギャ với キャ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học (1)",
       "title": "リャ リュ リョ",

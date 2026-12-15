@@ -940,3 +940,18 @@ Các tệp `lesson.vocab-{natural,verbs-1,verbs-2,adj-1,adj-2,body-1,body-2,scho
 - ☐ Trường học: ん đọc như "m" trước p (えんぴつ); で (dụng cụ) khác に (nơi viết); năm học bắt đầu tháng tư; học sinh tự dọn lớp.
 - ☐ Công việc: おしごとは なんですか; おつかれさまです; けいさつ khác けいさつしょ; số 110 và 119.
 - ☐ Tiền: ふくろは いりません; không có văn hóa tip; nhiều cửa hàng tính phí túi.
+
+### Đợt 4 (10 bài, soạn 2026-12-15)
+
+Các tệp `lesson.vocab-{clothes,house,season,verbs-3,verbs-4,verbs-5,month-1,month-2,week,date-1}.json`. Cần rà soát:
+
+- ☐ Quần áo: きます (mặc) trùng âm với きます (đến); はきます, かぶります; từ ghép くつした, てぶくろ (ふ thành ぶ).
+- ☐ Nhà cửa: げんかん; thứ tự tắm và dùng chung nước trong bồn; キッチン bên cạnh だいどころ.
+- ☐ Bốn mùa: つめたい (lạnh khi chạm); はなみ; mô tả あつい, さむい, すずしい, あたたかい.
+- ☐ Động từ 3: あそびます không dùng cho thể thao; と, で, を.
+- ☐ Động từ 4: しりません là phủ định của しって います; わかります đi với が; います cho người thân.
+- ☐ Động từ 5: べんきょうします, ならいます, おしえます; かえります, かいます, かります; えきまで.
+- ☐ Tháng 1 đến 6: しがつ; năm học, năm tài chính bắt đầu tháng tư; ゴールデンウィーク; つゆ.
+- ☐ Tháng 7 đến 12: しちがつ, くがつ; so sánh số 4 giờ (よじ) và tháng 4 (しがつ); おぼん, おおみそか, しょうがつ.
+- ☐ Tuần và năm: せん, こん, らい, まい; せんげつ, こんげつ, らいげつ, まいつき; ました; không thêm に.
+- ☐ Ngày trong tháng: nguồn gốc từ cách đếm ふたつ...; じゅうよっか, はつか, にじゅうよっか; thứ tự năm, tháng, ngày.

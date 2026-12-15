@@ -6,6 +6,115 @@
   "title": "Tuần và năm",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tuần và năm",
+      "lead": "Bốn tiền tố giúp bạn nói quá khứ, hiện tại, tương lai cho tuần, tháng, năm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Bốn tiền tố thời gian",
+          "columns": ["Tiền tố", "Ý nghĩa"],
+          "rows": [
+            ["せん", "Trước (tuần trước)"],
+            ["こん", "Này (tuần này)"],
+            ["らい", "Sau, tới (tuần sau)"],
+            ["まい", "Mỗi (mỗi tuần)"]
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Ghép với しゅう (tuần)",
+          "items": [
+            {
+              "ch": "せんしゅう",
+              "caption": "tuần trước"
+            },
+            {
+              "ch": "こんしゅう",
+              "caption": "tuần này"
+            },
+            {
+              "ch": "らいしゅう",
+              "caption": "tuần sau"
+            },
+            {
+              "ch": "まいしゅう",
+              "caption": "mỗi tuần"
+            }
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Năm",
+          "items": [
+            {
+              "ch": "きょねん",
+              "caption": "năm ngoái"
+            },
+            {
+              "ch": "ことし",
+              "caption": "năm nay"
+            },
+            {
+              "ch": "らいねん",
+              "caption": "năm sau"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Mở rộng sang tháng",
+          "body": "Cùng cách ghép: せんげつ (tháng trước), こんげつ (tháng này), らいげつ (tháng sau). Riêng \"mỗi tháng\" là まいつき. Riêng năm có từ đặc biệt: きょねん, ことし, らいねん, nên bạn nên học thuộc."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "こんしゅうは いそがしいです。",
+              "romaji": "konshuu wa isogashii desu",
+              "vi": "Tuần này tôi bận."
+            },
+            {
+              "jp": "らいしゅう しけんが あります。",
+              "romaji": "raishuu shiken ga arimasu",
+              "vi": "Tuần sau có kỳ thi."
+            },
+            {
+              "jp": "しゅうまつは やすみです。",
+              "romaji": "shuumatsu wa yasumi desu",
+              "vi": "Cuối tuần là ngày nghỉ."
+            },
+            {
+              "jp": "きょねん にほんへ いきました。",
+              "romaji": "kyonen nihon e ikimashita",
+              "vi": "Năm ngoái tôi đã đi Nhật."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "ました thay cho ます để nói chuyện đã xảy ra: いきます (đi) → いきました (đã đi). Đây là quá khứ lịch sự, bạn sẽ học kỹ ở phần ngữ pháp."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Với các từ như せんしゅう, こんしゅう, らいしゅう, きょねん, ことし, らいねん, thường không thêm に phía sau: らいしゅう しけんが あります."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "せん (trước), こん (này), らい (sau), まい (mỗi) + しゅう.",
+            "きょねん, ことし, らいねん: năm ngoái, nay, sau.",
+            "Từ thời gian tương đối thường không đi với に."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tuần và năm",

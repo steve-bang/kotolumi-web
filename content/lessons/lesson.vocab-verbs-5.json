@@ -6,6 +6,107 @@
   "title": "Động từ cơ bản 5",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động từ cơ bản 5",
+      "lead": "Tám động từ về học tập và đi lại, và ba động từ dễ nhầm với nhau.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám động từ",
+          "items": [
+            {
+              "ch": "でます",
+              "caption": "ra khỏi"
+            },
+            {
+              "ch": "おしえます",
+              "caption": "dạy"
+            },
+            {
+              "ch": "ならいます",
+              "caption": "học (từ thầy)"
+            },
+            {
+              "ch": "おぼえます",
+              "caption": "nhớ"
+            },
+            {
+              "ch": "わすれます",
+              "caption": "quên"
+            },
+            {
+              "ch": "つくります",
+              "caption": "làm, nấu"
+            },
+            {
+              "ch": "あるきます",
+              "caption": "đi bộ"
+            },
+            {
+              "ch": "かります",
+              "caption": "mượn"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Ba động từ \"học\"",
+          "columns": ["Động từ", "Dùng khi"],
+          "rows": [
+            ["べんきょうします", "Tự học, học bài"],
+            ["ならいます", "Học từ một người thầy: ピアノを ならいます"],
+            ["おしえます", "Dạy người khác: にほんごを おしえます"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "いえを でます。",
+              "romaji": "ie o demasu",
+              "vi": "Tôi ra khỏi nhà."
+            },
+            {
+              "jp": "ことばを おぼえます。",
+              "romaji": "kotoba o oboemasu",
+              "vi": "Tôi ghi nhớ từ vựng."
+            },
+            {
+              "jp": "ごはんを つくります。",
+              "romaji": "gohan o tsukurimasu",
+              "vi": "Tôi nấu cơm."
+            },
+            {
+              "jp": "えきまで あるきます。",
+              "romaji": "eki made arukimasu",
+              "vi": "Tôi đi bộ đến nhà ga."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "かえります (về), かいます (mua) và かります (mượn) rất dễ lẫn khi nghe. Hãy tập đọc rõ từng nhịp: ka-e-ri-ma-su, ka-i-ma-su, ka-ri-ma-su."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "まで nghĩa là \"đến tận\": えきまで あるきます (đi bộ đến tận nhà ga). Còn いえを でます dùng を vì nơi mà bạn rời đi."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "べんきょうします (tự học), ならいます (học từ thầy), おしえます (dạy).",
+            "かえります, かいます, かります: ba từ dễ nhầm.",
+            "えきまで: đến tận nhà ga."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động từ cơ bản 5",

@@ -6,6 +6,98 @@
   "title": "Tháng 1 đến tháng 6",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tháng 1 đến tháng 6",
+      "lead": "Nói tháng bằng số + がつ, và vài mốc văn hóa đáng nhớ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Sáu tháng đầu",
+          "items": [
+            {
+              "ch": "いちがつ",
+              "caption": "tháng 1"
+            },
+            {
+              "ch": "にがつ",
+              "caption": "tháng 2"
+            },
+            {
+              "ch": "さんがつ",
+              "caption": "tháng 3"
+            },
+            {
+              "ch": "しがつ",
+              "caption": "tháng 4"
+            },
+            {
+              "ch": "ごがつ",
+              "caption": "tháng 5"
+            },
+            {
+              "ch": "ろくがつ",
+              "caption": "tháng 6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Số + がつ",
+          "body": "Tháng rất dễ: lấy số cộng がつ. Hỏi tháng là なんがつ (tháng mấy). Chỉ có một điểm cần học thuộc: tháng 4 đọc là しがつ, không đọc よんがつ.\n\nTiếng Việt cũng dùng \"tháng một, tháng hai...\", nên thứ tự quen thuộc."
+        },
+        {
+          "type": "compare",
+          "heading": "Số 4 đọc khác nhau tùy từ",
+          "columns": ["Từ", "Cách đọc"],
+          "rows": [
+            ["4 giờ", "よじ"],
+            ["4 tháng (tháng tư)", "しがつ"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "なんがつですか。",
+              "romaji": "nangatsu desu ka",
+              "vi": "Tháng mấy vậy?"
+            },
+            {
+              "jp": "さんがつは あたたかいです。",
+              "romaji": "sangatsu wa atatakai desu",
+              "vi": "Tháng 3 ấm áp."
+            },
+            {
+              "jp": "しがつは はるです。",
+              "romaji": "shigatsu wa haru desu",
+              "vi": "Tháng 4 là mùa xuân."
+            },
+            {
+              "jp": "ろくがつは あめが おおいです。",
+              "romaji": "rokugatsu wa ame ga ooi desu",
+              "vi": "Tháng 6 mưa nhiều."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Năm học và năm tài chính ở Nhật thường bắt đầu vào tháng tư (しがつ). Cuối tháng tư đến đầu tháng năm là Tuần lễ Vàng (ゴールデンウィーク) với nhiều ngày nghỉ. Tháng sáu thường là mùa mưa (つゆ)."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tháng = số + がつ; hỏi bằng なんがつ.",
+            "Tháng 4 là しがつ, không phải よんがつ.",
+            "4 giờ là よじ nhưng tháng 4 là しがつ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tháng 1 đến tháng 6",

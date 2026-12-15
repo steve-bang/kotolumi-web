@@ -6,6 +6,122 @@
   "title": "Tháng 7 đến tháng 12",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tháng 7 đến tháng 12",
+      "lead": "Hoàn tất mười hai tháng, với hai tháng đặc biệt là 7 và 9.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Mười hai tháng",
+          "items": [
+            {
+              "ch": "いちがつ",
+              "caption": "1"
+            },
+            {
+              "ch": "にがつ",
+              "caption": "2"
+            },
+            {
+              "ch": "さんがつ",
+              "caption": "3"
+            },
+            {
+              "ch": "しがつ",
+              "caption": "4"
+            },
+            {
+              "ch": "ごがつ",
+              "caption": "5"
+            },
+            {
+              "ch": "ろくがつ",
+              "caption": "6"
+            },
+            {
+              "ch": "しちがつ",
+              "caption": "7"
+            },
+            {
+              "ch": "はちがつ",
+              "caption": "8"
+            },
+            {
+              "ch": "くがつ",
+              "caption": "9"
+            },
+            {
+              "ch": "じゅうがつ",
+              "caption": "10"
+            },
+            {
+              "ch": "じゅういちがつ",
+              "caption": "11"
+            },
+            {
+              "ch": "じゅうにがつ",
+              "caption": "12"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai tháng đọc đặc biệt",
+          "columns": ["Tháng", "Cách đọc"],
+          "rows": [
+            ["Tháng 7", "しちがつ (không đọc なながつ)"],
+            ["Tháng 9", "くがつ (không đọc きゅうがつ)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Mẹo nhớ ba tháng đặc biệt",
+          "body": "Tháng 4, 7, 9 đọc là し, しち, く. Đây cũng chính là ba số đặc biệt trong giờ, nhưng riêng số 4 trong giờ là よ (よじ), còn trong tháng là し (しがつ). Hãy nhớ hai nhóm này riêng.\n\nTháng 10, 11, 12 ghép đơn giản: じゅう + がつ, じゅういち + がつ, じゅうに + がつ."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "しちがつは あついです。",
+              "romaji": "shichigatsu wa atsui desu",
+              "vi": "Tháng 7 nóng."
+            },
+            {
+              "jp": "はちがつは なつやすみです。",
+              "romaji": "hachigatsu wa natsuyasumi desu",
+              "vi": "Tháng 8 là kỳ nghỉ hè."
+            },
+            {
+              "jp": "くがつは あきです。",
+              "romaji": "kugatsu wa aki desu",
+              "vi": "Tháng 9 là mùa thu."
+            },
+            {
+              "jp": "じゅうにがつは ふゆです。",
+              "romaji": "juunigatsu wa fuyu desu",
+              "vi": "Tháng 12 là mùa đông."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Giữa tháng tám là dịp Obon (おぼん), khi nhiều người về quê, nên cả nước Nhật khá đông đúc di chuyển. Cuối năm có おおみそか (31 tháng 12) và しょうがつ (Tết dương lịch), kỳ nghỉ quan trọng nhất năm."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tháng 7 しちがつ, tháng 9 くがつ.",
+            "Tháng 10 đến 12: じゅうがつ, じゅういちがつ, じゅうにがつ.",
+            "Số 4: giờ là よじ, tháng là しがつ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tháng 7 đến tháng 12",

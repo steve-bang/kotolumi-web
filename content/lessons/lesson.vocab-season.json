@@ -6,6 +6,112 @@
   "title": "Bốn mùa",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Bốn mùa",
+      "lead": "Bốn mùa và các tính từ nói về nóng, lạnh, mát, ấm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Bốn mùa",
+          "items": [
+            {
+              "ch": "はる",
+              "caption": "xuân"
+            },
+            {
+              "ch": "なつ",
+              "caption": "hạ"
+            },
+            {
+              "ch": "あき",
+              "caption": "thu"
+            },
+            {
+              "ch": "ふゆ",
+              "caption": "đông"
+            }
+          ]
+        },
+        {
+          "type": "glyphs",
+          "heading": "Cảm giác khí hậu",
+          "items": [
+            {
+              "ch": "あつい",
+              "caption": "nóng"
+            },
+            {
+              "ch": "さむい",
+              "caption": "lạnh"
+            },
+            {
+              "ch": "すずしい",
+              "caption": "mát"
+            },
+            {
+              "ch": "あたたかい",
+              "caption": "ấm"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dùng thế nào",
+          "body": "Mẫu đơn giản: [mùa] は [tính từ] です. Ví dụ なつは あついです (mùa hè nóng), ふゆは さむいです (mùa đông lạnh), はるは あたたかいです, あきは すずしいです.\n\nあつい dùng cho thời tiết nóng. \"Nước nóng\" là おゆ, bạn đã học. さむい nói về thời tiết hoặc cảm giác của cơ thể; đồ vật lạnh khi chạm vào dùng từ khác (つめたい), sẽ học sau."
+        },
+        {
+          "type": "compare",
+          "heading": "Hai cặp đối nhau",
+          "columns": ["Từ", "Từ đối"],
+          "rows": [
+            ["あつい (nóng)", "さむい (lạnh)"],
+            ["あたたかい (ấm)", "すずしい (mát)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "なつは あついです。",
+              "romaji": "natsu wa atsui desu",
+              "vi": "Mùa hè nóng."
+            },
+            {
+              "jp": "ふゆは さむいです。",
+              "romaji": "fuyu wa samui desu",
+              "vi": "Mùa đông lạnh."
+            },
+            {
+              "jp": "あきは すずしいです。",
+              "romaji": "aki wa suzushii desu",
+              "vi": "Mùa thu mát mẻ."
+            },
+            {
+              "jp": "きょうは あついですね。",
+              "romaji": "kyou wa atsui desu ne",
+              "vi": "Hôm nay nóng nhỉ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Người Nhật rất coi trọng các mùa: mùa xuân ngắm hoa anh đào (はなみ), mùa thu ngắm lá đỏ. Ở miền Nam Việt Nam chỉ có hai mùa là mùa mưa và mùa khô, nên bạn sẽ thấy cách nói về bốn mùa khá mới."
+        },
+        {
+          "type": "summary",
+          "items": [
+            "はる, なつ, あき, ふゆ: xuân, hạ, thu, đông.",
+            "あつい ↔ さむい; あたたかい ↔ すずしい.",
+            "[mùa] は [tính từ] です là mẫu nói về mùa."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Bốn mùa",

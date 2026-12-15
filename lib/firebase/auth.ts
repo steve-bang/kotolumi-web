@@ -73,6 +73,8 @@ export interface AccountInfo {
   hasGoogle: boolean;
   /** epoch ms of the last sign-in; 0 when unknown. */
   lastSignInMs: number;
+  /** epoch ms of the first visit (guests keep it when they sign up); 0 when unknown. */
+  createdMs: number;
 }
 
 export function readAccount(user: User): AccountInfo {
@@ -85,6 +87,7 @@ export function readAccount(user: User): AccountInfo {
     hasPassword: ids.includes('password'),
     hasGoogle: ids.includes('google.com'),
     lastSignInMs: Date.parse(user.metadata.lastSignInTime ?? '') || 0,
+    createdMs: Date.parse(user.metadata.creationTime ?? '') || 0,
   };
 }
 

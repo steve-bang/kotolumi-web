@@ -1,3 +1,4 @@
+import { GuestPrompt } from '@/features/auth/components/guest-prompt';
 import { LessonScreen } from '@/features/lesson/components/lesson-screen';
 import { listLessonCodes } from '@/lib/content/source';
 
@@ -8,5 +9,5 @@ export function generateStaticParams() {
 
 export default async function LessonPage({ params }: { params: Promise<{ code: string }> }) {
   const { code } = await params;
-  return <LessonScreen code={code} />;
+  return <LessonScreen code={code} afterComplete={<GuestPrompt />} />;
 }

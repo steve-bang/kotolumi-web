@@ -31,6 +31,7 @@ import {
   Search,
   Settings,
   TriangleAlert,
+  Trophy,
   Upload,
   WifiOff,
   X,
@@ -55,6 +56,7 @@ const ICONS = {
   speak: AudioLines,
   play: Play,
   streak: Flame,
+  achievement: Trophy,
   // Feedback and state
   success: CircleCheck,
   error: CircleX,

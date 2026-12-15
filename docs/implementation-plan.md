@@ -394,7 +394,7 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 
 **Không nên chặn hẳn:** trình duyệt trong Facebook/Zalo không đăng nhập Google được, chặn cứng sẽ khóa luôn người đến từ bài đăng Facebook. Chặn ở phía client cũng không phải bảo mật.
 
-**Cần chốt:** hộp thoại đóng được (đề xuất) hay bắt buộc; "3 ngày" là 3 ngày lịch hay 3 ngày có học.
+**Đã chốt và làm (2026-12-14):** hộp thoại đóng được, hiện vào ngày thứ 3, 7 và 15 kể từ lần đầu vào web (`auth.guest_prompt_days`), sau bài học hoặc ở Trang chủ, mở đầu bằng thành quả của người học. Trong trình duyệt của Facebook, Zalo: báo một lần ngay lúc vào. Code: `lib/guest/`, `features/auth/components/guest-prompt.tsx`, `in-app-prompt.tsx`. Chưa làm: khóa tính năng theo đăng nhập (chờ bảng xếp hạng và thi thử).
 
 ### F7 Bảng xếp hạng tuần (khi có trên 50 người dùng)
 
@@ -441,7 +441,7 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 ### Việc cần chủ dự án chốt
 
 1. F1: viết lại hay đọc nhắc lại?
-2. F6: hộp thoại đóng được hay bắt buộc?
+2. F6: đã chốt hộp thoại đóng được.
 3. F7 và F8: có nâng Firebase lên gói Blaze không?
 4. F2: có đặt tên cho cấp bậc không?
 5. Ai rà soát tiếng Nhật cho bài giảng, câu nghe và đề thi.

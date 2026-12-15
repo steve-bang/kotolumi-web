@@ -41,9 +41,10 @@ interface Props {
   timeZone: string;
   startStep: number;
   next: RoadmapLesson | null;
+  afterComplete?: React.ReactNode;
 }
 
-export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) {
+export function LessonPlayer({ lesson, uid, timeZone, startStep, next, afterComplete }: Props) {
   const router = useRouter();
   const [state, setState] = useState(() => initialState(startStep));
   const [exitOpen, setExitOpen] = useState(false);
@@ -76,14 +77,17 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next }: Props) 
 
   if (state.finished && completion) {
     return (
-      <CompleteScreen
-        lesson={lesson}
-        result={lessonResult(lesson, state)}
-        minutes={completion.minutes}
-        uid={uid}
-        today={completion.today}
-        next={next}
-      />
+      <>
+        <CompleteScreen
+          lesson={lesson}
+          result={lessonResult(lesson, state)}
+          minutes={completion.minutes}
+          uid={uid}
+          today={completion.today}
+          next={next}
+        />
+        {afterComplete}
+      </>
     );
   }
 

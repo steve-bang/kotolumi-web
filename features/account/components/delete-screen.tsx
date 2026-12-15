@@ -46,6 +46,7 @@ function DeleteContent({ session }: { session: Ready }) {
   const [needsReauth, setNeedsReauth] = useState(false);
   const [failure, setFailure] = useState<string | null>(null);
 
+  const { isGuest } = session.account;
   const matches = word.trim().toLocaleUpperCase('vi') === copy.word;
 
   const run = async () => {
@@ -65,7 +66,8 @@ function DeleteContent({ session }: { session: Ready }) {
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     if (!matches || busy) return;
-    const recent = Date.now() - session.account.lastSignInMs < recentMinutes * 60_000;
+    // A guest has nothing to re-enter, so is never asked to sign in again.
+    const recent = isGuest || Date.now() - session.account.lastSignInMs < recentMinutes * 60_000;
     if (recent) void run();
     else setNeedsReauth(true);
   };
@@ -85,14 +87,14 @@ function DeleteContent({ session }: { session: Ready }) {
         <span className="bg-error-bg text-error mx-auto mt-2 flex size-[72px] items-center justify-center rounded-full">
           <Icon name="alert" size={32} />
         </span>
-        <h1 className="text-h1 m-0 text-center">{copy.title}</h1>
+        <h1 className="text-h1 m-0 text-center">{isGuest ? copy.guest.title : copy.title}</h1>
         <p className="text-muted-foreground text-body-sm m-0 text-center">{copy.body}</p>
         <div className={cn(CARD, 'text-body-sm')}>
           <p className="m-0 mb-2 font-semibold">{copy.listTitle}</p>
           <ul className="m-0 flex list-none flex-col gap-2 p-0">
             <li>{copy.progress(summary?.lessons ?? 0, summary?.mastered ?? 0)}</li>
             <li>{copy.points}</li>
-            <li>{copy.profile}</li>
+            <li>{isGuest ? copy.guest.profile : copy.profile}</li>
           </ul>
         </div>
         {backupOn && (
@@ -116,10 +118,10 @@ function DeleteContent({ session }: { session: Ready }) {
         />
         {failure && <Notice tone="danger">{failure}</Notice>}
         <Button type="submit" size="lg" variant="danger" disabled={!matches || busy}>
-          {busy ? copy.working : copy.submit}
+          {busy ? copy.working : isGuest ? copy.guest.submit : copy.submit}
         </Button>
         <Link
-          href={ROUTES.account}
+          href={isGuest ? ROUTES.settings : ROUTES.account}
           className="text-brand-foreground focus-visible:outline-focus text-body flex h-12 items-center justify-center rounded-md font-semibold focus-visible:outline-2"
         >
           {copy.cancel}

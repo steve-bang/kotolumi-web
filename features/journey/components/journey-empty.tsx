@@ -1,4 +1,5 @@
 'use client';
+import { SettingsLink } from '@/components/layout/settings-link';
 import { Icon } from '@/components/ui/icon';
 import Link from 'next/link';
 import { buttonClass } from '@/components/ui/button';
@@ -21,6 +22,7 @@ export function JourneyEmpty() {
 
   return (
     <main className="max-w-form mx-auto flex min-h-[calc(100dvh-72px)] w-full flex-col gap-3 px-4 pt-5 pb-4 md:min-h-dvh">
+      <SettingsLink className="self-end" />
       <div className="flex-1" />
       <div className="animate-fade-slide-up flex flex-col items-center gap-3 text-center">
         <div className="bg-brand-subtle text-brand-foreground animate-fade-in flex size-20 items-center justify-center rounded-full">

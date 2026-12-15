@@ -12,6 +12,7 @@ import {
   ChevronDown,
   ChevronRight,
   CircleCheck,
+  CircleUserRound,
   CircleX,
   Clock,
   Copy,
@@ -46,6 +47,7 @@ const ICONS = {
   review: RefreshCcw,
   progress: ChartNoAxesColumnIncreasing,
   settings: Settings,
+  account: CircleUserRound,
   // Movement
   back: ArrowLeft,
   arrowRight: ArrowRight,

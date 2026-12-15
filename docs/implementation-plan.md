@@ -382,6 +382,8 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 - Khách: thêm "Xóa dữ liệu của tôi" (xóa tiến độ và tài khoản ẩn danh).
 - e2e ở khung điện thoại: từ Trang chủ đi tới đăng xuất và xóa được.
 
+**Đã làm:** nút biểu tượng tài khoản ở góc trên Trang chủ và Hành trình (chỉ trên mobile), khối tài khoản ở đầu Cài đặt, “Xóa dữ liệu của tôi” cho khách (không yêu cầu đăng nhập lại), e2e `tests/e2e/mobile-account.spec.ts`.
+
 ### F6 Khách sau 3 ngày và tính năng cần đăng nhập
 
 **Hiện trạng:** khách dùng không giới hạn; lời mời đăng ký chỉ là thẻ ở Hành trình và sidebar.

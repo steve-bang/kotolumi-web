@@ -785,7 +785,10 @@ export const vi = {
   },
   account: {
     title: 'Tài khoản',
+    entry: 'Tài khoản và cài đặt',
     settingsLink: 'Tài khoản và dữ liệu',
+    guestHint: 'Tiến độ đang lưu trên thiết bị này.',
+    deleteGuest: 'Xóa dữ liệu của tôi',
     settingsLinkGuest: 'Tạo tài khoản và sao lưu',
     settingsLinkGuestNoBackup: 'Tạo tài khoản',
     verified: 'Đã xác minh',
@@ -1041,6 +1044,12 @@ export const vi = {
     submit: 'Xóa tài khoản vĩnh viễn',
     working: 'Đang xóa…',
     cancel: 'Hủy',
+    /** A guest has no account to lose, only what was learned on this device. */
+    guest: {
+      title: 'Xóa dữ liệu của tôi?',
+      profile: 'Mục tiêu và cài đặt học',
+      submit: 'Xóa dữ liệu vĩnh viễn',
+    },
   },
   time: {
     fewMinutes: 'vài phút',

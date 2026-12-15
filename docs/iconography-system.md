@@ -47,6 +47,7 @@ Icon không tự co trong flex (`flex-none` có sẵn). Đổi cỡ icon không 
 | `review` | `RefreshCcw` | Ôn tập |
 | `progress` | `ChartNoAxesColumnIncreasing` | Hành trình, tiến độ |
 | `settings` | `Settings` | Cài đặt |
+| `account` | `CircleUserRound` | Tài khoản (lối vào trên mobile) |
 | `back` | `ArrowLeft` | Quay lại (mũi tên quay lại duy nhất) |
 | `arrowRight` | `ArrowRight` | Đi tiếp, chỉ hướng |
 | `chevron`, `chevronDown` | `ChevronRight`, `ChevronDown` | Dòng danh sách, xổ xuống |

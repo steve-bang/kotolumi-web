@@ -13,6 +13,7 @@ import { mergeData } from '@/lib/export/merge';
 import type { BackupData } from '@/lib/export/schema';
 import { isEmptyData } from '@/lib/export/summary';
 import { AppError } from '@/lib/errors/app-error';
+import { mapFirebaseError } from '@/lib/errors/map-firebase-error';
 import {
   deleteAllUserData,
   readBackupData,
@@ -139,8 +140,14 @@ export async function deleteAccount(): Promise<void> {
   try {
     await deleteAuthUser();
   } catch (e) {
-    expectSignOut(false);
-    throw e;
+    // An old anonymous user cannot sign in again to prove itself. Its data is already gone,
+    // so dropping the session is enough.
+    if (s.account.isGuest && mapFirebaseError(e).code === 'AUTH_REQUIRES_RECENT_LOGIN') {
+      await signOutUser();
+    } else {
+      expectSignOut(false);
+      throw e;
+    }
   }
   clearPendingMerge();
   await startFreshGuest();

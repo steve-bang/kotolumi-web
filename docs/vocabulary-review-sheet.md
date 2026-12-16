@@ -971,3 +971,19 @@ Các tệp `lesson.vocab-{tsu-1,tsu-2,people-count,age,food-2,food-3,restaurant,
 - ☐ Nơi chốn: hậu tố や, かん, きょく; こうばん; コンビニ; từ mượn rút gọn.
 - ☐ Vị trí: となり khác よこ; ちかい khác ちかく; かどを みぎに まがります.
 - ☐ Các nước: じん và ご; にほん và にっぽん; えいご; quy ước Katakana và Hiragana cho tên nước.
+
+### Đợt 6 (9 bài, soạn 2026-12-16)
+
+Các tệp `lesson.vocab-{animals,people-2,naadj-1,naadj-2,hobby-1,hobby-2,question,demo,adverb}.json`. Cần rà soát:
+
+- ☐ Động vật: います cho con vật, あります cho đồ vật; 12 con giáp Nhật (thỏ, heo rừng) so với Việt Nam; うまに のります.
+- ☐ Con người 2: おとこの ひと, おんなの ひと; せんぱい, こうはい; しゃちょう; おきゃくさん và おきゃくさま.
+- ☐ Tính từ な 1: きれい, ゆうめい là tính từ な; しんせつ; おげんきですか chỉ dùng khi lâu mới gặp.
+- ☐ Tính từ な 2: すき, きらい, じょうず, へた đi với が; だいじょうぶです từ chối nhẹ; いろいろな.
+- ☐ Sở thích 1: しゅみは ___です; ごしゅみ; ききます, みます, とります; りょこうします.
+- ☐ Sở thích 2: します với thể thao, ひきます với nhạc cụ; こうえんを さんぽします.
+- ☐ Từ để hỏi: なに và なん; どれ và どちら; どうして + から.
+- ☐ こ/そ/あ/ど: これ, ここ, この; そ cho điều người nghe vừa nói; こちら, そちら.
+- ☐ Mức độ và tần suất: ぜんぜん, あまり đi với phủ định; もう, まだ; ちょっと khi từ chối.
+
+**Ghi chú:** 9 bài đợt 6 cũng có mục "Tự luyện nói". Với đợt này, toàn bộ 57 bài từ vựng đã có bài giảng.

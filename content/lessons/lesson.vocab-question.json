@@ -6,6 +6,125 @@
   "title": "Từ để hỏi",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Từ để hỏi",
+      "lead": "Tiếng Nhật hỏi bằng cách thêm か và thay phần cần hỏi bằng từ để hỏi.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ để hỏi",
+          "items": [
+            {
+              "ch": "なに",
+              "caption": "cái gì"
+            },
+            {
+              "ch": "だれ",
+              "caption": "ai"
+            },
+            {
+              "ch": "いつ",
+              "caption": "khi nào"
+            },
+            {
+              "ch": "どこ",
+              "caption": "ở đâu"
+            },
+            {
+              "ch": "どれ",
+              "caption": "cái nào"
+            },
+            {
+              "ch": "どう",
+              "caption": "thế nào"
+            },
+            {
+              "ch": "どうして",
+              "caption": "tại sao"
+            },
+            {
+              "ch": "どちら",
+              "caption": "cái nào, bên nào"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Chỉ cần thêm か",
+          "body": "Để thành câu hỏi, đặt か cuối câu, không đổi thứ tự từ. Từ để hỏi đứng đúng chỗ của phần trả lời: なにを たべますか → すしを たべます. だれですか → ミンさんです.\n\nCuối câu hỏi có か thì không cần dấu hỏi, nhưng nhiều khi người ta vẫn viết."
+        },
+        {
+          "type": "compare",
+          "heading": "なに và なん",
+          "columns": ["Dùng", "Ví dụ"],
+          "rows": [
+            ["なに: trước を, が", "なにを たべますか"],
+            ["なん: trước です, và từ có số", "なんですか, なんじ, なんさい"]
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "どれ và どちら",
+          "columns": ["どれ", "どちら"],
+          "rows": [
+            ["Từ ba thứ trở lên", "Hai thứ, hoặc hỏi lịch sự hơn"],
+            ["かばんは どれですか", "コーヒーと おちゃと どちらが すきですか"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "なにを たべますか。",
+              "romaji": "nani o tabemasu ka",
+              "vi": "Bạn ăn gì?"
+            },
+            {
+              "jp": "トイレは どこですか。",
+              "romaji": "toire wa doko desu ka",
+              "vi": "Nhà vệ sinh ở đâu?"
+            },
+            {
+              "jp": "てんきは どうですか。",
+              "romaji": "tenki wa dou desu ka",
+              "vi": "Thời tiết thế nào?"
+            },
+            {
+              "jp": "どうして べんきょうしますか。",
+              "romaji": "doushite benkyou shimasu ka",
+              "vi": "Tại sao bạn học?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Muốn trả lời どうして (tại sao), thêm から (vì) ở cuối: にほんが すきですから (vì tôi thích Nhật Bản). Bạn sẽ học kỹ ở phần ngữ pháp."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Hỏi một câu với なに: なにを ___ますか.",
+            "Hỏi nơi chốn bằng どこ: ___は どこですか.",
+            "Hỏi cái nào hơn trong hai thứ bằng どちら."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Thêm か cuối câu để hỏi.",
+            "なに trước を, が; なん trước です và từ có số.",
+            "どれ: từ ba thứ trở lên; どちら: hai thứ hoặc lịch sự."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Từ để hỏi",

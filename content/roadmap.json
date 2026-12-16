@@ -1210,28 +1210,28 @@
               "title": "Động vật",
               "minutes": 6,
               "summary": "Chó, mèo, chim, ngựa, thỏ, khỉ, lợn, voi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-people-2",
               "title": "Con người (2)",
               "minutes": 6,
               "summary": "Đàn ông, phụ nữ, bé trai, bé gái, em bé, khách, tiền bối, giám đốc",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-naadj-1",
               "title": "Tính từ な (1)",
               "minutes": 7,
               "summary": "Đẹp, yên tĩnh, nhộn nhịp, nổi tiếng, khỏe, rảnh, tiện lợi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-naadj-2",
               "title": "Tính từ な (2)",
               "minutes": 7,
               "summary": "Thích, ghét, giỏi, kém, ổn, vất vả...",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-13",
@@ -1252,14 +1252,14 @@
               "title": "Sở thích (1)",
               "minutes": 6,
               "summary": "Sở thích, âm nhạc, bài hát, trò chơi, TV, ảnh, nấu ăn, du lịch",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-hobby-2",
               "title": "Sở thích (2)",
               "minutes": 6,
               "summary": "Thể thao, tennis, bóng chày, tập thể dục, piano, guitar, đọc sách, đi dạo",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-14",
@@ -1280,21 +1280,21 @@
               "title": "Từ để hỏi",
               "minutes": 7,
               "summary": "Cái gì, ai, khi nào, ở đâu, cái nào, thế nào, tại sao",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-demo",
               "title": "Cái này, cái đó, cái kia",
               "minutes": 7,
               "summary": "これ, それ, あれ, ここ, そこ, あそこ, この, その, あの",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-adverb",
               "title": "Từ chỉ mức độ và tần suất",
               "minutes": 7,
               "summary": "Rất, một chút, nhiều, luôn luôn, thỉnh thoảng, đã, chưa...",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-15",

@@ -6,6 +6,122 @@
   "title": "Tính từ な (1)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tính từ な (1)",
+      "lead": "Nhóm tính từ thứ hai: thêm な khi đứng trước danh từ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám tính từ な",
+          "items": [
+            {
+              "ch": "きれい",
+              "caption": "đẹp; sạch"
+            },
+            {
+              "ch": "しずか",
+              "caption": "yên tĩnh"
+            },
+            {
+              "ch": "にぎやか",
+              "caption": "nhộn nhịp"
+            },
+            {
+              "ch": "ゆうめい",
+              "caption": "nổi tiếng"
+            },
+            {
+              "ch": "げんき",
+              "caption": "khỏe"
+            },
+            {
+              "ch": "ひま",
+              "caption": "rảnh"
+            },
+            {
+              "ch": "べんり",
+              "caption": "tiện lợi"
+            },
+            {
+              "ch": "しんせつ",
+              "caption": "tốt bụng"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai nhóm tính từ",
+          "columns": ["Tính từ い", "Tính từ な"],
+          "rows": [
+            ["ちいさい いぬ", "きれいな はな"],
+            ["いぬは ちいさいです", "はなは きれいです"],
+            ["Trước danh từ: giữ nguyên", "Trước danh từ: thêm な"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "きれい và ゆうめい kết thúc bằng い nhưng là tính từ な, nên nói きれいな はな, ゆうめいな みせ. Hãy học thuộc hai từ này như ngoại lệ. Những tính từ な khác không kết thúc bằng い (しずか, げんき, べんり...)."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "しんせつ nghe giống \"thân thiết\" trong tiếng Việt, nhưng nghĩa là tốt bụng, tận tình giúp đỡ người khác. べんり là \"tiện lợi\" như trong tiếng Việt."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "きれいな はなです。",
+              "romaji": "kirei na hana desu",
+              "vi": "Một bông hoa đẹp."
+            },
+            {
+              "jp": "ここは しずかです。",
+              "romaji": "koko wa shizuka desu",
+              "vi": "Ở đây yên tĩnh."
+            },
+            {
+              "jp": "コンビニは べんりです。",
+              "romaji": "konbini wa benri desu",
+              "vi": "Cửa hàng tiện lợi rất tiện."
+            },
+            {
+              "jp": "せんせいは しんせつです。",
+              "romaji": "sensei wa shinsetsu desu",
+              "vi": "Cô giáo tốt bụng."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "おげんきですか (bạn khỏe không?) thường hỏi khi lâu rồi mới gặp, không dùng để chào hằng ngày. Người Nhật hay đáp げんきです."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Mô tả nơi bạn ở: ___は しずかです hoặc にぎやかです.",
+            "Nói một cửa hàng nổi tiếng: ゆうめいな みせです.",
+            "Nói hôm nay bạn rảnh hay bận: きょうは ひまです / いそがしいです."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tính từ な: thêm な trước danh từ, thêm です cuối câu.",
+            "きれい và ゆうめい tuy kết thúc bằng い nhưng vẫn là tính từ な.",
+            "しんせつ là tốt bụng, không phải \"thân thiết\"."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tính từ な (1)",

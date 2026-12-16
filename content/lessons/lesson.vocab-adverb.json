@@ -6,6 +6,122 @@
   "title": "Từ chỉ mức độ và tần suất",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Từ chỉ mức độ và tần suất",
+      "lead": "Những từ nhỏ giúp câu nói của bạn tự nhiên và chính xác hơn.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "とても",
+              "caption": "rất"
+            },
+            {
+              "ch": "すこし",
+              "caption": "một chút"
+            },
+            {
+              "ch": "たくさん",
+              "caption": "nhiều"
+            },
+            {
+              "ch": "いつも",
+              "caption": "luôn luôn"
+            },
+            {
+              "ch": "ときどき",
+              "caption": "thỉnh thoảng"
+            },
+            {
+              "ch": "もう",
+              "caption": "đã"
+            },
+            {
+              "ch": "まだ",
+              "caption": "vẫn chưa"
+            },
+            {
+              "ch": "ぜんぜん",
+              "caption": "hoàn toàn không"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai nhóm",
+          "columns": ["Nhóm", "Từ"],
+          "rows": [
+            ["Mức độ", "とても, すこし, たくさん"],
+            ["Tần suất", "いつも, ときどき, ぜんぜん"],
+            ["Thời điểm", "もう (đã), まだ (chưa)"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dùng với gì?",
+          "body": "とても (rất) và すこし (một chút) đứng trước tính từ: とても おいしいです, すこし むずかしいです. たくさん (nhiều) đứng trước động từ: ほんを たくさん よみます.\n\nTừ chỉ tần suất đứng trước động từ: いつも コーヒーを のみます, ときどき えいがを みます."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ぜんぜん luôn đi với dạng phủ định: ぜんぜん わかりません (hoàn toàn không hiểu). Dạng phủ định bạn sẽ học ở phần ngữ pháp sau. Tương tự, あまり (không... lắm) cũng đi với phủ định."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "とても おいしいです。",
+              "romaji": "totemo oishii desu",
+              "vi": "Rất ngon."
+            },
+            {
+              "jp": "ときどき えいがを みます。",
+              "romaji": "tokidoki eiga o mimasu",
+              "vi": "Thỉnh thoảng tôi xem phim."
+            },
+            {
+              "jp": "もう たべました。",
+              "romaji": "mou tabemashita",
+              "vi": "Tôi ăn rồi."
+            },
+            {
+              "jp": "まだ たべて いません。",
+              "romaji": "mada tabete imasen",
+              "vi": "Tôi vẫn chưa ăn."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khi từ chối khéo, người Nhật hay nói ちょっと... rồi bỏ lửng. ちょっと là cách nói thân mật của すこし; trong trường hợp này, nó ngầm báo \"hơi khó\" mà không cần nói thẳng."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói điều bạn luôn làm vào buổi sáng: いつも ___.",
+            "Nói điều bạn thỉnh thoảng làm: ときどき ___.",
+            "Nhận xét món ăn: とても おいしいです."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "とても, すこし đứng trước tính từ; たくさん, いつも, ときどき đứng trước động từ.",
+            "ぜんぜん đi với phủ định.",
+            "もう: đã; まだ: vẫn chưa."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Từ chỉ mức độ và tần suất",

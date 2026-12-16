@@ -9,7 +9,7 @@ Mỗi bài học có thể bắt đầu bằng một bước **Bài giảng** (g
 | Hiragana (20 bài học) | Đã soạn |
 | Katakana, 46 chữ cơ bản (10 bài, ア đến ワ・ヲ・ン) | Đã soạn |
 | Katakana, âm đục, bán đục, âm ghép (10 bài) | Đã soạn |
-| Hai bài ー, ッ và từ vựng Phase 3: 48 bài đầu (đến hết "Các nước") | Đã soạn |
+| Hai bài ー, ッ và từ vựng Phase 3: toàn bộ 57 bài (đến hết "Từ chỉ mức độ và tần suất") | Đã soạn |
 | Từ vựng Phase 3, các bài còn lại | Chưa |
 
 Toàn bộ nội dung do Claude soạn, chưa có người rành tiếng Nhật rà soát.

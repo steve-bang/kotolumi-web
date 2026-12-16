@@ -6,6 +6,122 @@
   "title": "Con người (2)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Con người (2)",
+      "lead": "Các từ về giới tính, tuổi nhỏ và quan hệ trong trường học, công ty.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "おとこ",
+              "caption": "nam"
+            },
+            {
+              "ch": "おんな",
+              "caption": "nữ"
+            },
+            {
+              "ch": "おとこのこ",
+              "caption": "bé trai"
+            },
+            {
+              "ch": "おんなのこ",
+              "caption": "bé gái"
+            },
+            {
+              "ch": "あかちゃん",
+              "caption": "em bé"
+            },
+            {
+              "ch": "おきゃくさん",
+              "caption": "khách"
+            },
+            {
+              "ch": "せんぱい",
+              "caption": "tiền bối"
+            },
+            {
+              "ch": "しゃちょう",
+              "caption": "giám đốc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Nói nhẹ nhàng hơn",
+          "body": "おとこ và おんな đứng một mình nghe khá thẳng. Để nói lịch sự về một người, thêm の ひと: おとこの ひと (người đàn ông), おんなの ひと (người phụ nữ). Còn おとこのこ và おんなのこ đã là một từ nói về trẻ em, không cần thêm ひと."
+        },
+        {
+          "type": "compare",
+          "heading": "Quan hệ trên dưới",
+          "columns": ["Từ", "Nghĩa"],
+          "rows": [
+            ["せんぱい", "Người vào trường hoặc công ty trước bạn"],
+            ["こうはい", "Người vào sau bạn (đàn em)"],
+            ["しゃちょう", "Người đứng đầu công ty"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "せんぱい và こうはい rất quan trọng trong trường học và công ty Nhật: người vào trước được tôn trọng và hướng dẫn người vào sau. Bạn có thể gọi tên kèm chức danh: たなかせんぱい, たなかしゃちょう, thay cho さん."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "おとこの ひとは せんせいです。",
+              "romaji": "otoko no hito wa sensei desu",
+              "vi": "Người đàn ông đó là giáo viên."
+            },
+            {
+              "jp": "あかちゃんが ねます。",
+              "romaji": "akachan ga nemasu",
+              "vi": "Em bé ngủ."
+            },
+            {
+              "jp": "おきゃくさんが きます。",
+              "romaji": "okyakusan ga kimasu",
+              "vi": "Khách đến."
+            },
+            {
+              "jp": "しゃちょうは いそがしいです。",
+              "romaji": "shachou wa isogashii desu",
+              "vi": "Giám đốc bận."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "おきゃくさん dùng cho khách của cửa hàng, nhà hàng. Cách nói trang trọng hơn là おきゃくさま. Khi nhân viên nói với bạn, bạn có thể nghe cả hai."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Gọi tên một người bạn quen bằng chức danh: ___せんぱい hoặc ___せんせい.",
+            "Nói về một người đàn ông và một người phụ nữ: ___の ひと.",
+            "Đọc to おきゃくさん và しゃちょう."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "おとこ, おんな; おとこのこ, おんなのこ: nam, nữ; bé trai, bé gái.",
+            "Nói lịch sự: おとこの ひと, おんなの ひと.",
+            "せんぱい, しゃちょう: gọi bằng chức danh thay cho さん."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Con người (2)",

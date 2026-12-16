@@ -6,6 +6,122 @@
   "title": "Sở thích (2)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Sở thích (2)",
+      "lead": "Thể thao, nhạc cụ, vận động: chọn đúng động từ cho từng thứ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "スポーツ",
+              "caption": "thể thao"
+            },
+            {
+              "ch": "テニス",
+              "caption": "quần vợt"
+            },
+            {
+              "ch": "やきゅう",
+              "caption": "bóng chày"
+            },
+            {
+              "ch": "うんどう",
+              "caption": "vận động"
+            },
+            {
+              "ch": "ピアノ",
+              "caption": "piano"
+            },
+            {
+              "ch": "ギター",
+              "caption": "guitar"
+            },
+            {
+              "ch": "どくしょ",
+              "caption": "đọc sách"
+            },
+            {
+              "ch": "さんぽ",
+              "caption": "đi dạo"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Chọn động từ",
+          "columns": ["Động từ", "Dùng với"],
+          "rows": [
+            ["します", "Chơi thể thao: テニスを します"],
+            ["みます", "Xem thi đấu: やきゅうを みます"],
+            ["ひきます", "Đàn: ピアノを ひきます, ギターを ひきます"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Danh từ + します",
+          "body": "うんどう, さんぽ, どくしょ có thể thêm します thành động từ: まいあさ うんどうします (tập thể dục mỗi sáng), こうえんを さんぽします (đi dạo trong công viên).\n\nChú ý を trong こうえんを さんぽします: nó chỉ nơi bạn đi qua, giống như えきまで あるきます."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "スポーツが すきです。",
+              "romaji": "supootsu ga suki desu",
+              "vi": "Tôi thích thể thao."
+            },
+            {
+              "jp": "やきゅうを みます。",
+              "romaji": "yakyuu o mimasu",
+              "vi": "Tôi xem bóng chày."
+            },
+            {
+              "jp": "ギターを ひきます。",
+              "romaji": "gitaa o hikimasu",
+              "vi": "Tôi chơi guitar."
+            },
+            {
+              "jp": "ピアノが じょうずです。",
+              "romaji": "piano ga jouzu desu",
+              "vi": "Tôi chơi piano giỏi."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Bóng chày (やきゅう) là một trong những môn thể thao được yêu thích nhất ở Nhật, từ trường học đến các giải chuyên nghiệp. Người Nhật cũng ham đi bộ và さんぽ là thói quen thư giãn quen thuộc."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Nhạc cụ có dây hoặc phím dùng ひきます, không dùng します. Còn thể thao thì dùng します, không dùng あそびます."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói môn thể thao bạn thích: ___が すきです.",
+            "Nói nhạc cụ bạn biết chơi: ___を ひきます.",
+            "Nói thói quen vận động: まいあさ ___します."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Thể thao: します; xem thi đấu: みます; đàn: ひきます.",
+            "うんどう, さんぽ, どくしょ + します.",
+            "を chỉ nơi đi qua: こうえんを さんぽします."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Sở thích (2)",

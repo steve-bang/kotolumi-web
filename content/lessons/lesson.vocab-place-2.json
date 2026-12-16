@@ -6,6 +6,112 @@
   "title": "Nơi chốn trong thành phố",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Nơi chốn trong thành phố",
+      "lead": "Những nơi bạn cần biết khi đi dạo hoặc hỏi đường.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám nơi chốn",
+          "items": [
+            {
+              "ch": "としょかん",
+              "caption": "thư viện"
+            },
+            {
+              "ch": "ゆうびんきょく",
+              "caption": "bưu điện"
+            },
+            {
+              "ch": "こうばん",
+              "caption": "đồn cảnh sát nhỏ"
+            },
+            {
+              "ch": "デパート",
+              "caption": "trung tâm bách hóa"
+            },
+            {
+              "ch": "コンビニ",
+              "caption": "cửa hàng tiện lợi"
+            },
+            {
+              "ch": "ほんや",
+              "caption": "hiệu sách"
+            },
+            {
+              "ch": "はなや",
+              "caption": "tiệm hoa"
+            },
+            {
+              "ch": "えいがかん",
+              "caption": "rạp phim"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hậu tố giúp đoán nghĩa",
+          "body": "や nghĩa là cửa hàng: ほんや (hiệu sách), はなや (tiệm hoa). Ghép được với nhiều từ khác: パンや (tiệm bánh mì), さかなや (cửa hàng cá).\n\nかん nghĩa là tòa nhà, hội quán: としょかん (thư viện), えいがかん (rạp phim). きょく nghĩa là cơ quan: ゆうびんきょく (bưu điện)."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "こうばん là đồn cảnh sát nhỏ ở góc phố. Người Nhật hay hỏi đường ở đây. コンビニ là cửa hàng tiện lợi mở cả ngày, nơi bạn mua đồ ăn, rút tiền, gửi bưu kiện và nhiều dịch vụ khác."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "としょかんで ほんを かります。",
+              "romaji": "toshokan de hon o karimasu",
+              "vi": "Tôi mượn sách ở thư viện."
+            },
+            {
+              "jp": "コンビニで おべんとうを かいます。",
+              "romaji": "konbini de obentou o kaimasu",
+              "vi": "Tôi mua cơm hộp ở cửa hàng tiện lợi."
+            },
+            {
+              "jp": "えいがかんで えいがを みます。",
+              "romaji": "eigakan de eiga o mimasu",
+              "vi": "Tôi xem phim ở rạp."
+            },
+            {
+              "jp": "こうばんは えきの まえに あります。",
+              "romaji": "kouban wa eki no mae ni arimasu",
+              "vi": "Đồn cảnh sát ở trước nhà ga."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Người Nhật hay rút gọn từ mượn: コンビニ (từ convenience store), デパート (từ department store). Đây là cách tạo từ rất phổ biến, bạn sẽ gặp nhiều ở bài sau."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói bạn hay đến nơi nào: ___に いきます.",
+            "Nói bạn làm gì ở đâu: ___で ___を かいます.",
+            "Đọc to ゆうびんきょく (yuu-bin-kyo-ku) và こうばん."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "や: cửa hàng; かん: tòa nhà; きょく: cơ quan.",
+            "こうばん: đồn cảnh sát nhỏ, nơi hỏi đường.",
+            "Mẫu: nơi chốn で hành động."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Nơi chốn trong thành phố",

@@ -6,6 +6,117 @@
   "title": "Tính từ な (2)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tính từ な (2)",
+      "lead": "Nói thích, ghét, giỏi, dở: các từ này đi với が chứ không phải を.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "すき",
+              "caption": "thích"
+            },
+            {
+              "ch": "きらい",
+              "caption": "ghét"
+            },
+            {
+              "ch": "じょうず",
+              "caption": "giỏi"
+            },
+            {
+              "ch": "へた",
+              "caption": "dở"
+            },
+            {
+              "ch": "だいじょうぶ",
+              "caption": "ổn"
+            },
+            {
+              "ch": "たいへん",
+              "caption": "vất vả"
+            },
+            {
+              "ch": "いろいろ",
+              "caption": "nhiều loại"
+            },
+            {
+              "ch": "ざんねん",
+              "caption": "đáng tiếc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Đối tượng đi với が",
+          "body": "Với すき, きらい, じょうず, へた, đối tượng đi với が: ねこが すきです (tôi thích mèo), やさいが きらいです (tôi ghét rau), うたが へたです (tôi hát dở), りょうりが じょうずです (nấu ăn giỏi). Không dùng を như với các động từ."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khen người khác thì dùng じょうず: おじょうずですね. Khi được khen, người Nhật thường khiêm tốn đáp いいえ、まだまだです (chưa giỏi đâu). Tự nhận mình じょうず nghe hơi khoe khoang."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "きらい nghe khá mạnh. Để nói nhẹ hơn, người Nhật thường nói あまり すきじゃ ありません (không thích lắm), bạn sẽ học ở phần ngữ pháp sau."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "ねこが すきです。",
+              "romaji": "neko ga suki desu",
+              "vi": "Tôi thích mèo."
+            },
+            {
+              "jp": "ちちは りょうりが じょうずです。",
+              "romaji": "chichi wa ryouri ga jouzu desu",
+              "vi": "Bố tôi nấu ăn giỏi."
+            },
+            {
+              "jp": "だいじょうぶです。",
+              "romaji": "daijoubu desu",
+              "vi": "Không sao ạ."
+            },
+            {
+              "jp": "ざんねんです。",
+              "romaji": "zannen desu",
+              "vi": "Tiếc quá."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "だいじょうぶです dùng được nhiều cách: \"tôi ổn\", \"không sao\" hoặc từ chối nhẹ nhàng (\"không cần đâu ạ\"). たいへんですね dùng để chia sẻ khi ai đó vất vả. いろいろ thêm な trước danh từ: いろいろな くだもの."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói món bạn thích và món bạn không thích: ___が すきです / きらいです.",
+            "Nói bạn giỏi hoặc dở việc gì: うたが へたです.",
+            "Đọc to だいじょうぶ và ざんねん."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "すき, きらい, じょうず, へた đi với が.",
+            "Khen người khác bằng じょうず; đáp khiêm tốn: まだまだです.",
+            "だいじょうぶです: ổn, không sao, hoặc từ chối nhẹ."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tính từ な (2)",

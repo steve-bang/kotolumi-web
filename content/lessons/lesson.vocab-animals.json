@@ -6,6 +6,121 @@
   "title": "Động vật",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Động vật",
+      "lead": "Tên tám con vật quen thuộc, và vì sao Nhật không có \"mèo\" trong 12 con giáp.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám con vật",
+          "items": [
+            {
+              "ch": "いぬ",
+              "caption": "chó"
+            },
+            {
+              "ch": "ねこ",
+              "caption": "mèo"
+            },
+            {
+              "ch": "とり",
+              "caption": "chim"
+            },
+            {
+              "ch": "うま",
+              "caption": "ngựa"
+            },
+            {
+              "ch": "うさぎ",
+              "caption": "thỏ"
+            },
+            {
+              "ch": "さる",
+              "caption": "khỉ"
+            },
+            {
+              "ch": "ぶた",
+              "caption": "lợn"
+            },
+            {
+              "ch": "ぞう",
+              "caption": "voi"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "います cho con vật",
+          "body": "Con vật là sinh vật sống nên dùng います (có, ở), không dùng あります. Mẫu: [nơi] に [con vật] が います. Ví dụ いえに いぬが います (nhà có chó), にわに とりが います (trong vườn có chim).\n\nĐồ vật mới dùng あります, nên đừng nói いえに いぬが あります."
+        },
+        {
+          "type": "compare",
+          "heading": "12 con giáp: Việt Nam và Nhật Bản",
+          "columns": ["Việt Nam", "Nhật Bản"],
+          "rows": [
+            ["Mão: mèo", "う: thỏ (うさぎ)"],
+            ["Hợi: lợn", "い: heo rừng (いのしし)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Phần lớn 12 con giáp giống nhau, chỉ khác hai con: người Việt có mèo (Mão) còn người Nhật có thỏ, người Việt có lợn (Hợi) còn người Nhật có heo rừng. Vì vậy いぬ, うま, さる, とり, うさぎ đều có trong con giáp Nhật."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "いえに ねこが います。",
+              "romaji": "ie ni neko ga imasu",
+              "vi": "Nhà tôi có mèo."
+            },
+            {
+              "jp": "うさぎは かわいいです。",
+              "romaji": "usagi wa kawaii desu",
+              "vi": "Thỏ dễ thương."
+            },
+            {
+              "jp": "ぞうは おおきいです。",
+              "romaji": "zou wa ookii desu",
+              "vi": "Voi to."
+            },
+            {
+              "jp": "うまに のります。",
+              "romaji": "uma ni norimasu",
+              "vi": "Tôi cưỡi ngựa."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Đi (cưỡi, đi bằng) một vật dùng のります với に: うまに のります, でんしゃに のります. Bạn sẽ gặp lại động từ này ở phần ngữ pháp."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói bạn có nuôi con vật nào không: いえに ___が います.",
+            "Nói con vật bạn thích: ___が すきです.",
+            "Đọc to tám tên con vật."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Con vật dùng います; đồ vật dùng あります.",
+            "いぬ, ねこ, とり, うま, うさぎ, さる, ぶた, ぞう.",
+            "Con giáp Nhật có thỏ và heo rừng thay cho mèo và lợn."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Động vật",

@@ -6,6 +6,122 @@
   "title": "Đếm người",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Đếm người",
+      "lead": "Hai người đầu đếm riêng, từ ba người trở đi thêm にん.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Cách đếm người",
+          "items": [
+            {
+              "ch": "ひとり",
+              "caption": "1 người"
+            },
+            {
+              "ch": "ふたり",
+              "caption": "2 người"
+            },
+            {
+              "ch": "さんにん",
+              "caption": "3 người"
+            },
+            {
+              "ch": "よにん",
+              "caption": "4 người"
+            },
+            {
+              "ch": "ごにん",
+              "caption": "5 người"
+            },
+            {
+              "ch": "ろくにん",
+              "caption": "6 người"
+            },
+            {
+              "ch": "なんにん",
+              "caption": "mấy người"
+            },
+            {
+              "ch": "みんな",
+              "caption": "mọi người"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Đếm vật và đếm người",
+          "columns": ["Đếm vật", "Đếm người"],
+          "rows": [
+            ["ひとつ", "ひとり"],
+            ["ふたつ", "ふたり"],
+            ["みっつ", "さんにん (số + にん)"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "Hai người đầu ひとり và ふたり đọc riêng, phải học thuộc. Số 4 là よにん, không đọc よんにん. Các số tiếp theo: ななにん (hoặc しちにん), はちにん, きゅうにん, じゅうにん."
+        },
+        {
+          "type": "text",
+          "heading": "Thêm で để nói \"cùng nhau\"",
+          "body": "Số người + で nghĩa là \"với số người đó\", như ひとりで (một mình), ふたりで (hai người cùng), みんなで (mọi người cùng): ひとりで いきます (tôi đi một mình), みんなで ごはんを たべます (mọi người cùng ăn cơm)."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "かぞくは よにんです。",
+              "romaji": "kazoku wa yonin desu",
+              "vi": "Gia đình tôi có bốn người."
+            },
+            {
+              "jp": "ひとりで いきます。",
+              "romaji": "hitori de ikimasu",
+              "vi": "Tôi đi một mình."
+            },
+            {
+              "jp": "ふたりで たべます。",
+              "romaji": "futari de tabemasu",
+              "vi": "Hai người cùng ăn."
+            },
+            {
+              "jp": "なんにんですか。",
+              "romaji": "nannin desu ka",
+              "vi": "Mấy người vậy?"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Ở quán ăn Nhật, nhân viên thường hỏi なんめいさまですか (cách hỏi rất lịch sự) hoặc なんにんですか. Bạn trả lời bằng số người: ふたりです."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói gia đình bạn có mấy người: かぞくは ___にんです.",
+            "Đọc to ひとり, ふたり, さんにん, よにん, ごにん.",
+            "Nói một câu với みんなで hoặc ひとりで."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ひとり, ふたり đặc biệt; từ 3 người: số + にん.",
+            "4 người là よにん.",
+            "Số người + で: ひとりで (một mình), みんなで (mọi người cùng)."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Đếm người",

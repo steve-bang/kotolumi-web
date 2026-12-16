@@ -1098,28 +1098,28 @@
               "title": "Đếm đồ vật 1 đến 5",
               "minutes": 6,
               "summary": "Một cái, hai cái, ba cái, bốn cái, năm cái",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-tsu-2",
               "title": "Đếm đồ vật 6 đến 10",
               "minutes": 6,
               "summary": "Sáu cái đến mười cái và \"mấy cái?\"",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-people-count",
               "title": "Đếm người",
               "minutes": 6,
               "summary": "Một người, hai người, ba người... và \"mấy người?\"",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-age",
               "title": "Tuổi",
               "minutes": 6,
               "summary": "Hỏi và nói tuổi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-10",
@@ -1140,21 +1140,21 @@
               "title": "Món ăn Nhật",
               "minutes": 7,
               "summary": "Sushi, súp miso, cơm nắm, sashimi, tempura, mì",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-food-3",
               "title": "Gia vị và bát đũa",
               "minutes": 7,
               "summary": "Muối, đường, nước tương, đũa, đĩa, thìa, nĩa, dao",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-restaurant",
               "title": "Ở nhà hàng",
               "minutes": 7,
               "summary": "Nhà hàng, quán cà phê, thực đơn, gọi món, đồ ăn, đồ uống",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-11",
@@ -1175,21 +1175,21 @@
               "title": "Nơi chốn trong thành phố",
               "minutes": 7,
               "summary": "Thư viện, bưu điện, đồn cảnh sát, siêu thị lớn, cửa hàng tiện lợi...",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-direction-2",
               "title": "Vị trí và khoảng cách",
               "minutes": 7,
               "summary": "Bên cạnh, giữa, gần, xa, thẳng, góc phố",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-country",
               "title": "Các nước",
               "minutes": 7,
               "summary": "Nhật Bản, Việt Nam, Mỹ, Trung Quốc, Hàn Quốc, Pháp, Anh",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-12",
@@ -1210,28 +1210,28 @@
               "title": "Động vật",
               "minutes": 6,
               "summary": "Chó, mèo, chim, ngựa, thỏ, khỉ, lợn, voi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-people-2",
               "title": "Con người (2)",
               "minutes": 6,
               "summary": "Đàn ông, phụ nữ, bé trai, bé gái, em bé, khách, tiền bối, giám đốc",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-naadj-1",
               "title": "Tính từ な (1)",
               "minutes": 7,
               "summary": "Đẹp, yên tĩnh, nhộn nhịp, nổi tiếng, khỏe, rảnh, tiện lợi",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-naadj-2",
               "title": "Tính từ な (2)",
               "minutes": 7,
               "summary": "Thích, ghét, giỏi, kém, ổn, vất vả...",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-13",
@@ -1252,14 +1252,14 @@
               "title": "Sở thích (1)",
               "minutes": 6,
               "summary": "Sở thích, âm nhạc, bài hát, trò chơi, TV, ảnh, nấu ăn, du lịch",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-hobby-2",
               "title": "Sở thích (2)",
               "minutes": 6,
               "summary": "Thể thao, tennis, bóng chày, tập thể dục, piano, guitar, đọc sách, đi dạo",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-14",
@@ -1280,21 +1280,21 @@
               "title": "Từ để hỏi",
               "minutes": 7,
               "summary": "Cái gì, ai, khi nào, ở đâu, cái nào, thế nào, tại sao",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-demo",
               "title": "Cái này, cái đó, cái kia",
               "minutes": 7,
               "summary": "これ, それ, あれ, ここ, そこ, あそこ, この, その, あの",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-adverb",
               "title": "Từ chỉ mức độ và tần suất",
               "minutes": 7,
               "summary": "Rất, một chút, nhiều, luôn luôn, thỉnh thoảng, đã, chưa...",
-              "steps": ["Học", "Luyện tập"]
+              "steps": ["Bài giảng", "Học", "Luyện tập"]
             },
             {
               "code": "lesson.vocab-review-15",

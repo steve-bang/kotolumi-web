@@ -6,6 +6,104 @@
   "title": "Đếm đồ vật 6 đến 10",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Đếm đồ vật 6 đến 10",
+      "lead": "Hoàn tất dãy đếm, và hỏi \"mấy cái\" bằng いくつ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Năm số sau và câu hỏi",
+          "items": [
+            {
+              "ch": "むっつ",
+              "caption": "6 cái"
+            },
+            {
+              "ch": "ななつ",
+              "caption": "7 cái"
+            },
+            {
+              "ch": "やっつ",
+              "caption": "8 cái"
+            },
+            {
+              "ch": "ここのつ",
+              "caption": "9 cái"
+            },
+            {
+              "ch": "とお",
+              "caption": "10 cái"
+            },
+            {
+              "ch": "いくつ",
+              "caption": "mấy cái?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "とお là ngoại lệ",
+          "body": "Từ 1 đến 9 đều kết thúc bằng つ, riêng 10 là とお, không có つ. Hãy chú ý độ dài: to-o, hai nhịp.\n\nTừ 11 trở đi không dùng dãy này nữa mà dùng số thường: じゅういち, じゅうに... (không thêm つ). Dãy ひとつ đến とお chỉ phục vụ từ 1 đến 10."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "7 cái đọc là ななつ, không đọc しちつ. むっつ (6) và やっつ (8) có っ nhỏ, đọc ngắt nhịp. Cả bốn số có っ: みっつ, よっつ, むっつ, やっつ."
+        },
+        {
+          "type": "examples",
+          "heading": "Hỏi và đáp",
+          "items": [
+            {
+              "jp": "りんごは いくつ ありますか。",
+              "romaji": "ringo wa ikutsu arimasu ka",
+              "vi": "Có mấy quả táo?"
+            },
+            {
+              "jp": "ななつ あります。",
+              "romaji": "nanatsu arimasu",
+              "vi": "Có bảy quả."
+            },
+            {
+              "jp": "たまごを むっつ ください。",
+              "romaji": "tamago o muttsu kudasai",
+              "vi": "Cho tôi sáu quả trứng."
+            },
+            {
+              "jp": "ここのつ かいます。",
+              "romaji": "kokonotsu kaimasu",
+              "vi": "Tôi mua chín cái."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "いくつ còn dùng để hỏi tuổi của trẻ nhỏ: いくつですか (bé mấy tuổi?). Với người lớn, hãy dùng おいくつですか (lịch sự hơn), bạn sẽ học trong bài về tuổi."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Đếm từ ひとつ đến とお không nhìn chữ.",
+            "Hỏi bạn bè: ___は いくつ ありますか.",
+            "Đọc to むっつ, ななつ, やっつ, ここのつ, とお."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "むっつ, ななつ, やっつ, ここのつ, とお: 6 đến 10.",
+            "10 là とお (không có つ); 7 là ななつ.",
+            "いくつ: hỏi mấy cái."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Đếm đồ vật 6 đến 10",

@@ -6,6 +6,123 @@
   "title": "Sở thích (1)",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Sở thích (1)",
+      "lead": "Giới thiệu sở thích của bạn, một phần quen thuộc của màn tự giới thiệu.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "しゅみ",
+              "caption": "sở thích"
+            },
+            {
+              "ch": "おんがく",
+              "caption": "âm nhạc"
+            },
+            {
+              "ch": "うた",
+              "caption": "bài hát"
+            },
+            {
+              "ch": "ゲーム",
+              "caption": "trò chơi"
+            },
+            {
+              "ch": "テレビ",
+              "caption": "ti vi"
+            },
+            {
+              "ch": "しゃしん",
+              "caption": "ảnh"
+            },
+            {
+              "ch": "りょうり",
+              "caption": "nấu ăn"
+            },
+            {
+              "ch": "りょこう",
+              "caption": "du lịch"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Mẫu giới thiệu",
+          "body": "しゅみは [danh từ] です. Ví dụ しゅみは おんがくです (sở thích của tôi là âm nhạc). Để hỏi, nói しゅみは なんですか. Hỏi người khác lịch sự hơn thì thêm ご: ごしゅみは なんですか."
+        },
+        {
+          "type": "compare",
+          "heading": "Mỗi sở thích một động từ",
+          "columns": ["Cụm từ", "Nghĩa"],
+          "rows": [
+            ["おんがくを ききます", "Nghe nhạc"],
+            ["テレビを みます", "Xem ti vi"],
+            ["ゲームを します", "Chơi game"],
+            ["しゃしんを とります", "Chụp ảnh"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Tự giới thiệu có sở thích",
+          "items": [
+            {
+              "jp": "はじめまして。ミンです。",
+              "romaji": "hajimemashite. min desu",
+              "vi": "Rất vui được gặp. Tôi là Minh."
+            },
+            {
+              "jp": "しゅみは りょうりです。",
+              "romaji": "shumi wa ryouri desu",
+              "vi": "Sở thích của tôi là nấu ăn."
+            },
+            {
+              "jp": "りょこうに いきます。",
+              "romaji": "ryokou ni ikimasu",
+              "vi": "Tôi đi du lịch."
+            },
+            {
+              "jp": "どうぞ よろしく おねがいします。",
+              "romaji": "douzo yoroshiku onegaishimasu",
+              "vi": "Mong được giúp đỡ."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Nhiều danh từ ghép với します thành động từ: りょこうします (đi du lịch), りょうりを します (nấu ăn). Bạn đã biết cách ghép này từ bài động từ."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "ゲーム đọc kéo dài ge-e-mu (3 nhịp), テレビ te-re-bi (3 nhịp). Hãy giữ độ dài ー."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói sở thích của bạn: しゅみは ___です.",
+            "Hỏi bạn bè: しゅみは なんですか.",
+            "Giới thiệu mình trong ba câu: tên, sở thích, よろしく おねがいします."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "しゅみは ___です; hỏi bằng しゅみは なんですか.",
+            "おんがくを ききます, テレビを みます, ゲームを します, しゃしんを とります.",
+            "りょこうします: đi du lịch."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Sở thích (1)",

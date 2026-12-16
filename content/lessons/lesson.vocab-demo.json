@@ -6,6 +6,95 @@
   "title": "Cái này, cái đó, cái kia",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Cái này, cái đó, cái kia",
+      "lead": "Bộ ba こ, そ, あ chỉ khoảng cách, và cách chọn giữa これ và この.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "compare",
+          "heading": "Bộ ba chỉ khoảng cách",
+          "columns": ["Chữ đầu", "Gần ai"],
+          "rows": [
+            ["こ-", "Gần người nói"],
+            ["そ-", "Gần người nghe"],
+            ["あ-", "Xa cả hai"],
+            ["ど-", "Từ để hỏi"]
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Bốn dạng",
+          "columns": ["Chữ đầu + ...", "Ví dụ"],
+          "rows": [
+            ["-れ (cái, một mình)", "これ, それ, あれ, どれ"],
+            ["-こ (nơi chốn)", "ここ, そこ, あそこ, どこ"],
+            ["-の (trước danh từ)", "この, その, あの, どの"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "これ, それ, あれ đứng một mình, không đi trước danh từ: これは ほんです. Khi có danh từ, dùng この: この ほんは おもしろいです. Không nói これ ほん."
+        },
+        {
+          "type": "text",
+          "heading": "そ cũng dùng cho điều người kia vừa nói",
+          "body": "Ngoài \"gần người nghe\", そ còn chỉ điều người nói chuyện vừa nhắc đến: それは いいですね (điều đó hay nhỉ). Đây là cách dùng rất phổ biến trong hội thoại."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "これは ほんです。",
+              "romaji": "kore wa hon desu",
+              "vi": "Đây là quyển sách."
+            },
+            {
+              "jp": "それは なんですか。",
+              "romaji": "sore wa nan desu ka",
+              "vi": "Cái đó là gì?"
+            },
+            {
+              "jp": "あそこに トイレが あります。",
+              "romaji": "asoko ni toire ga arimasu",
+              "vi": "Ở kia có nhà vệ sinh."
+            },
+            {
+              "jp": "あの ひとは せんせいです。",
+              "romaji": "ano hito wa sensei desu",
+              "vi": "Người kia là giáo viên."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Mỗi cột còn có dạng lịch sự cho nơi và hướng: こちら, そちら, あちら, どちら. Bạn đã gặp どちら trong bài từ để hỏi."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Chỉ vào đồ vật gần bạn và nói これは ___です.",
+            "Chỉ vào đồ vật xa và hỏi あれは なんですか.",
+            "Nói この ___は ___ です với một món đồ trước mặt."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "こ gần người nói, そ gần người nghe, あ xa cả hai, ど để hỏi.",
+            "これ, ここ, この: đại từ, nơi chốn, trước danh từ.",
+            "これ không đi trước danh từ; dùng この."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Cái này, cái đó, cái kia",

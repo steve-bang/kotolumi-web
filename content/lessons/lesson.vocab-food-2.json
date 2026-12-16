@@ -6,6 +6,118 @@
   "title": "Món ăn Nhật",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Món ăn Nhật",
+      "lead": "Những món Nhật phổ biến nhất, và cách nói về món mình thích.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám món ăn",
+          "items": [
+            {
+              "ch": "すし",
+              "caption": "sushi"
+            },
+            {
+              "ch": "みそしる",
+              "caption": "súp miso"
+            },
+            {
+              "ch": "おにぎり",
+              "caption": "cơm nắm"
+            },
+            {
+              "ch": "さしみ",
+              "caption": "sashimi"
+            },
+            {
+              "ch": "てんぷら",
+              "caption": "tempura"
+            },
+            {
+              "ch": "うどん",
+              "caption": "mì udon"
+            },
+            {
+              "ch": "そば",
+              "caption": "mì soba"
+            },
+            {
+              "ch": "カレー",
+              "caption": "cà ri"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "Hai loại mì",
+          "columns": ["うどん", "そば"],
+          "rows": [["Mì dày, màu trắng, làm từ bột mì", "Mì mảnh, màu nâu, làm từ kiều mạch"]]
+        },
+        {
+          "type": "text",
+          "heading": "Từ ghép dễ nhớ",
+          "body": "みそしる gồm みそ (tương miso) + しる (súp, canh): súp làm từ miso. おにぎり nghĩa là cơm được nắm thành khối, thường có nhân bên trong. Từ カレー (cà ri) là từ mượn: Nhật có món cà ri riêng, đậm vị và hơi ngọt."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "すしを たべます。",
+              "romaji": "sushi o tabemasu",
+              "vi": "Tôi ăn sushi."
+            },
+            {
+              "jp": "みそしるを のみます。",
+              "romaji": "misoshiru o nomimasu",
+              "vi": "Tôi uống súp miso."
+            },
+            {
+              "jp": "てんぷらは おいしいです。",
+              "romaji": "tenpura wa oishii desu",
+              "vi": "Tempura ngon."
+            },
+            {
+              "jp": "カレーが すきです。",
+              "romaji": "karee ga suki desu",
+              "vi": "Tôi thích cà ri."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Ăn mì ở Nhật, bạn có thể húp xì xụp, không bị coi là thất lễ. Đêm giao thừa nhiều gia đình ăn そば. Khi ăn sushi, bạn có thể dùng tay hoặc đũa đều được."
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "てんぷら (tenpura) có chữ ん đứng trước p nên nghe gần như \"tempura\"; さしみ là cá sống thái lát, không phải sushi (sushi có cơm)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói món bạn thích: ___が すきです.",
+            "Nói món bạn ăn hôm nay: ___を たべます.",
+            "Đọc to tám tên món ăn."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "すし, みそしる, おにぎり, さしみ, てんぷら, うどん, そば, カレー.",
+            "うどん dày, làm từ bột mì; そば mảnh, làm từ kiều mạch.",
+            "Mẫu: ___を たべます; ___が すきです."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Món ăn Nhật",

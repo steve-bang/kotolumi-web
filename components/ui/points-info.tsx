@@ -36,7 +36,7 @@ export function PointsInfoButton({ points, children, className }: Props) {
           className,
         )}
       >
-        {children}
+        <span>{children}</span>
         <Icon name="info" size={16} />
         <span className="sr-only">{copy.open}</span>
       </button>

@@ -6,6 +6,125 @@
   "title": "Vị trí và khoảng cách",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Vị trí và khoảng cách",
+      "lead": "Nói một nơi ở cạnh, giữa, gần hay xa, và chỉ đường thẳng, rẽ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "となり",
+              "caption": "bên cạnh"
+            },
+            {
+              "ch": "よこ",
+              "caption": "bên hông"
+            },
+            {
+              "ch": "あいだ",
+              "caption": "giữa"
+            },
+            {
+              "ch": "ちかく",
+              "caption": "gần đây"
+            },
+            {
+              "ch": "とおい",
+              "caption": "xa"
+            },
+            {
+              "ch": "ちかい",
+              "caption": "gần"
+            },
+            {
+              "ch": "まっすぐ",
+              "caption": "thẳng"
+            },
+            {
+              "ch": "かど",
+              "caption": "góc đường"
+            }
+          ]
+        },
+        {
+          "type": "compare",
+          "heading": "となり và よこ",
+          "columns": ["となり", "よこ"],
+          "rows": [
+            ["Kề bên, cùng loại: nhà bên cạnh", "Bên hông, theo chiều ngang"],
+            ["ぎんこうの となり", "つくえの よこ"]
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Giữa hai nơi",
+          "body": "Mẫu ở giữa: [A] と [B] の あいだ. Ví dụ ぎんこうと えきの あいだに あります (nó ở giữa ngân hàng và nhà ga). Nhớ dùng と để nối hai nơi."
+        },
+        {
+          "type": "compare",
+          "heading": "ちかい và ちかく",
+          "columns": ["Từ", "Cách dùng"],
+          "rows": [
+            ["ちかい (tính từ)", "えきは ちかいです (nhà ga gần)"],
+            ["ちかく (danh từ)", "えきの ちかくに あります (gần nhà ga)"]
+          ]
+        },
+        {
+          "type": "examples",
+          "heading": "Chỉ đường",
+          "items": [
+            {
+              "jp": "まっすぐ いきます。",
+              "romaji": "massugu ikimasu",
+              "vi": "Tôi đi thẳng."
+            },
+            {
+              "jp": "かどを みぎに まがります。",
+              "romaji": "kado o migi ni magarimasu",
+              "vi": "Rẽ phải ở góc đường."
+            },
+            {
+              "jp": "かどに こうばんが あります。",
+              "romaji": "kado ni kouban ga arimasu",
+              "vi": "Ở góc đường có đồn cảnh sát."
+            },
+            {
+              "jp": "ちかくに コンビニが あります。",
+              "romaji": "chikaku ni konbini ga arimasu",
+              "vi": "Gần đây có cửa hàng tiện lợi."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "とおい (xa) viết là とおい nhưng đọc kéo dài: to-o-i. Đừng nhầm ちかい (gần) với ちかく (gần đây): ちかい là tính từ nên đứng cuối câu với です."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói cái gì ở cạnh nhà bạn: ___の となりに ___が あります.",
+            "Chỉ đường cho bạn: まっすぐ いきます. かどを ひだりに まがります.",
+            "Nói trường hoặc nơi làm việc của bạn xa hay gần."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "となり, よこ, あいだ, ちかく: vị trí tương đối.",
+            "ちかい (tính từ), ちかく (danh từ); とおい là xa.",
+            "Chỉ đường: まっすぐ, かどを みぎ/ひだりに まがります."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Vị trí và khoảng cách",

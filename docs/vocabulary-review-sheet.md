@@ -957,3 +957,17 @@ Các tệp `lesson.vocab-{clothes,house,season,verbs-3,verbs-4,verbs-5,month-1,m
 - ☐ Ngày trong tháng: nguồn gốc từ cách đếm ふたつ...; じゅうよっか, はつか, にじゅうよっか; thứ tự năm, tháng, ngày.
 
 **Ghi chú:** 20 bài giảng của đợt 3 và đợt 4 đều có mục "Tự luyện nói" (3 gợi ý) ngay trước phần tóm tắt. Bài Tính từ い (1) có thêm lưu ý về きれい; bài Động từ 5 có thêm mẫu に khi dạy ai; bài Ngày trong tháng có thêm なんにち.
+
+### Đợt 5 (10 bài, soạn 2026-12-16)
+
+Các tệp `lesson.vocab-{tsu-1,tsu-2,people-count,age,food-2,food-3,restaurant,place-2,direction-2,country}.json`. Cần rà soát:
+
+- ☐ Đếm đồ vật: nguồn gốc ひい, ふう, みい; とお không có つ; 11 trở đi dùng số thường; ななつ không đọc しちつ; mẫu đồ vật を số lượng ください.
+- ☐ Đếm người: ひとり, ふたり, よにん; ななにん hoặc しちにん; ひとりで, みんなで; なんめいさま.
+- ☐ Tuổi: いっさい, はっさい, じゅっさい, はたち; おいくつ; tuổi trưởng thành 18 nhưng rượu và thuốc từ 20; nhận xét hỏi tuổi người lớn là tế nhị.
+- ☐ Món ăn Nhật: うどん và そば; ăn mì húp xì xụp; そば đêm giao thừa; sushi ăn bằng tay hoặc đũa.
+- ☐ Gia vị, bát đũa: hai điều kiêng khi dùng đũa; しょうゆ đọc kéo dài; で cho dụng cụ.
+- ☐ Nhà hàng: たべもの, のみもの = bỏ ます + もの; いらっしゃいませ; おかいけい; きっさてん và カフェ.
+- ☐ Nơi chốn: hậu tố や, かん, きょく; こうばん; コンビニ; từ mượn rút gọn.
+- ☐ Vị trí: となり khác よこ; ちかい khác ちかく; かどを みぎに まがります.
+- ☐ Các nước: じん và ご; にほん và にっぽん; えいご; quy ước Katakana và Hiragana cho tên nước.

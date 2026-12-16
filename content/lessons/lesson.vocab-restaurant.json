@@ -6,6 +6,112 @@
   "title": "Ở nhà hàng",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Ở nhà hàng",
+      "lead": "Những câu cần dùng từ lúc bước vào quán đến lúc gọi món.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ ở quán ăn",
+          "items": [
+            {
+              "ch": "レストラン",
+              "caption": "nhà hàng"
+            },
+            {
+              "ch": "きっさてん",
+              "caption": "quán cà phê"
+            },
+            {
+              "ch": "メニュー",
+              "caption": "thực đơn"
+            },
+            {
+              "ch": "ちゅうもん",
+              "caption": "gọi món"
+            },
+            {
+              "ch": "たべもの",
+              "caption": "đồ ăn"
+            },
+            {
+              "ch": "のみもの",
+              "caption": "đồ uống"
+            },
+            {
+              "ch": "おべんとう",
+              "caption": "cơm hộp"
+            },
+            {
+              "ch": "ランチ",
+              "caption": "suất trưa"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Từ ghép với もの",
+          "body": "もの nghĩa là \"vật\". たべもの là たべ + もの (vật để ăn), のみもの là のみ + もの (vật để uống). Cách ghép là bỏ ます khỏi động từ rồi thêm もの. Bạn đã gặp cùng cách ghép ở かいもの (mua sắm)."
+        },
+        {
+          "type": "examples",
+          "heading": "Tại quán",
+          "items": [
+            {
+              "jp": "メニューを ください。",
+              "romaji": "menyuu o kudasai",
+              "vi": "Cho tôi thực đơn."
+            },
+            {
+              "jp": "ちゅうもんを おねがいします。",
+              "romaji": "chuumon o onegaishimasu",
+              "vi": "Cho tôi gọi món."
+            },
+            {
+              "jp": "ランチを ひとつ ください。",
+              "romaji": "ranchi o hitotsu kudasai",
+              "vi": "Cho tôi một suất trưa."
+            },
+            {
+              "jp": "おかいけいを おねがいします。",
+              "romaji": "okaikei o onegaishimasu",
+              "vi": "Cho tôi tính tiền."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Khi muốn gọi nhân viên, người Nhật nói すみません chứ không vẫy tay. Khi bạn bước vào, nhân viên chào いらっしゃいませ (kính chào quý khách). Ở Nhật không có văn hóa tip."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "きっさてん là quán cà phê kiểu truyền thống, thường yên tĩnh và có không khí hoài cổ. Quán cà phê hiện đại thường gọi là カフェ."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Xin thực đơn: メニューを ください.",
+            "Gọi một suất trưa và một ly trà: ランチを ひとつ, おちゃを ひとつ ください.",
+            "Nói khi tính tiền: おかいけいを おねがいします."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "メニューを ください; ちゅうもんを おねがいします.",
+            "たべもの, のみもの = động từ bỏ ます + もの.",
+            "Gọi nhân viên bằng すみません."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Ở nhà hàng",

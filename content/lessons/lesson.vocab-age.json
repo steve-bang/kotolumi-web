@@ -6,6 +6,116 @@
   "title": "Tuổi",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Tuổi",
+      "lead": "Nói tuổi bằng số + さい, và vài trường hợp đổi âm.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Cách nói tuổi",
+          "items": [
+            {
+              "ch": "いっさい",
+              "caption": "1 tuổi"
+            },
+            {
+              "ch": "さんさい",
+              "caption": "3 tuổi"
+            },
+            {
+              "ch": "ごさい",
+              "caption": "5 tuổi"
+            },
+            {
+              "ch": "はっさい",
+              "caption": "8 tuổi"
+            },
+            {
+              "ch": "じゅっさい",
+              "caption": "10 tuổi"
+            },
+            {
+              "ch": "はたち",
+              "caption": "20 tuổi"
+            },
+            {
+              "ch": "なんさい",
+              "caption": "mấy tuổi"
+            },
+            {
+              "ch": "おいくつ",
+              "caption": "mấy tuổi (lịch sự)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Số + さい",
+          "body": "Tuổi là số + さい: ごさい (5 tuổi), じゅうごさい (15 tuổi). Có ba trường hợp đổi âm cần nhớ: いっさい (1), はっさい (8), じゅっさい (10). Riêng 20 tuổi có từ đặc biệt là はたち.\n\nCác số khác đọc bình thường: にさい, さんさい, よんさい, ごさい, ろくさい, ななさい, きゅうさい."
+        },
+        {
+          "type": "compare",
+          "heading": "Hai cách hỏi tuổi",
+          "columns": ["Cách hỏi", "Dùng khi"],
+          "rows": [
+            ["なんさいですか", "Hỏi trẻ em hoặc người thân quen"],
+            ["おいくつですか", "Hỏi lịch sự, người lớn"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Hỏi tuổi người lớn, nhất là người mới quen, có thể bị xem là tế nhị. Nếu cần hỏi, hãy dùng おいくつですか. Theo luật hiện nay, tuổi trưởng thành là 18, nhưng uống rượu và hút thuốc vẫn từ 20 tuổi, nên はたち vẫn là mốc quan trọng."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "おとうとは ごさいです。",
+              "romaji": "otouto wa gosai desu",
+              "vi": "Em trai tôi năm tuổi."
+            },
+            {
+              "jp": "いぬは じゅっさいです。",
+              "romaji": "inu wa jussai desu",
+              "vi": "Con chó mười tuổi."
+            },
+            {
+              "jp": "あねは はたちです。",
+              "romaji": "ane wa hatachi desu",
+              "vi": "Chị tôi hai mươi tuổi."
+            },
+            {
+              "jp": "おいくつですか。",
+              "romaji": "oikutsu desu ka",
+              "vi": "Bạn bao nhiêu tuổi ạ?"
+            }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói tuổi của bạn: わたしは ___さいです.",
+            "Nói tuổi một người thân: ___は ___さいです.",
+            "Đọc to いっさい, はっさい, じゅっさい, はたち."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "Tuổi = số + さい; hỏi bằng なんさい hoặc おいくつ (lịch sự).",
+            "Đổi âm: いっさい, はっさい, じゅっさい.",
+            "20 tuổi là はたち."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Tuổi",

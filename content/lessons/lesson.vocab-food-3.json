@@ -6,6 +6,117 @@
   "title": "Gia vị và bát đũa",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Gia vị và bát đũa",
+      "lead": "Đồ dùng trên bàn ăn, và phép lịch sự khi dùng đũa.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ về bàn ăn",
+          "items": [
+            {
+              "ch": "しお",
+              "caption": "muối"
+            },
+            {
+              "ch": "さとう",
+              "caption": "đường"
+            },
+            {
+              "ch": "しょうゆ",
+              "caption": "nước tương"
+            },
+            {
+              "ch": "はし",
+              "caption": "đũa"
+            },
+            {
+              "ch": "さら",
+              "caption": "đĩa"
+            },
+            {
+              "ch": "スプーン",
+              "caption": "thìa"
+            },
+            {
+              "ch": "フォーク",
+              "caption": "nĩa"
+            },
+            {
+              "ch": "ナイフ",
+              "caption": "dao ăn"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Dùng で cho dụng cụ",
+          "body": "Với dụng cụ ăn uống, dùng で: はしで たべます (ăn bằng đũa), スプーンで たべます (ăn bằng thìa), ナイフで きります (cắt bằng dao). で nghĩa là \"bằng\".\n\nVới gia vị, dùng các động từ như いれます (cho vào) và かけます (rưới, rắc): さとうを いれます, しょうゆを かけます."
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Có hai điều kiêng khi dùng đũa ở Nhật: không cắm đũa thẳng đứng vào bát cơm, và không chuyền thức ăn từ đũa này sang đũa kia, vì cả hai gợi nhớ nghi lễ tang. Người Việt cũng kiêng cắm đũa vào bát cơm."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "しおを ください。",
+              "romaji": "shio o kudasai",
+              "vi": "Cho tôi muối."
+            },
+            {
+              "jp": "はしで たべます。",
+              "romaji": "hashi de tabemasu",
+              "vi": "Tôi ăn bằng đũa."
+            },
+            {
+              "jp": "スプーンで たべます。",
+              "romaji": "supuun de tabemasu",
+              "vi": "Tôi ăn bằng thìa."
+            },
+            {
+              "jp": "フォークを ください。",
+              "romaji": "fooku o kudasai",
+              "vi": "Cho tôi cái nĩa."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "watch",
+          "body": "しょうゆ viết là しょうゆ nhưng đọc như \"shoyu\" với o kéo dài: sho-u-yu. しお (muối) ngắn hơn nhiều, chỉ hai nhịp: shi-o."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Ở nhiều nhà hàng Nhật, nếu bạn không quen dùng đũa, chỉ cần nói フォークを ください để xin nĩa."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói bạn ăn gì bằng dụng cụ nào: ___を ___で たべます.",
+            "Xin một món ở bàn: しおを ください.",
+            "Đọc to しお, さとう, しょうゆ."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "しお, さとう, しょうゆ: gia vị; はし, さら, スプーン, フォーク, ナイフ: đồ dùng.",
+            "で nghĩa là \"bằng\": はしで たべます.",
+            "Không cắm đũa vào bát cơm."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Gia vị và bát đũa",

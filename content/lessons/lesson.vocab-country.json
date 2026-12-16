@@ -6,6 +6,112 @@
   "title": "Các nước",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Các nước",
+      "lead": "Tên các nước, cách nói \"người nước nào\" và \"tiếng nước nào\".",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Tám từ",
+          "items": [
+            {
+              "ch": "にほん",
+              "caption": "Nhật Bản"
+            },
+            {
+              "ch": "ベトナム",
+              "caption": "Việt Nam"
+            },
+            {
+              "ch": "アメリカ",
+              "caption": "Mỹ"
+            },
+            {
+              "ch": "ちゅうごく",
+              "caption": "Trung Quốc"
+            },
+            {
+              "ch": "かんこく",
+              "caption": "Hàn Quốc"
+            },
+            {
+              "ch": "フランス",
+              "caption": "Pháp"
+            },
+            {
+              "ch": "イギリス",
+              "caption": "Anh"
+            },
+            {
+              "ch": "くに",
+              "caption": "đất nước"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Ghép thêm じん và ご",
+          "body": "Thêm じん sau tên nước để nói \"người nước đó\": にほんじん (người Nhật), ベトナムじん (người Việt), アメリカじん (người Mỹ). Thêm ご để nói \"tiếng của nước đó\": にほんご (tiếng Nhật), ベトナムご (tiếng Việt), ちゅうごくご (tiếng Trung). Tiếng Anh là えいご (từ riêng)."
+        },
+        {
+          "type": "examples",
+          "heading": "Giới thiệu",
+          "items": [
+            {
+              "jp": "わたしは ベトナムの ひとです。",
+              "romaji": "watashi wa betonamu no hito desu",
+              "vi": "Tôi là người Việt Nam."
+            },
+            {
+              "jp": "にほんへ いきます。",
+              "romaji": "nihon e ikimasu",
+              "vi": "Tôi đi Nhật Bản."
+            },
+            {
+              "jp": "かんこくの ともだちが います。",
+              "romaji": "kankoku no tomodachi ga imasu",
+              "vi": "Tôi có bạn người Hàn Quốc."
+            },
+            {
+              "jp": "くにへ かえります。",
+              "romaji": "kuni e kaerimasu",
+              "vi": "Tôi về nước."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "culture",
+          "body": "Nhật Bản có hai cách đọc: にほん và にっぽん. にほん phổ biến hơn trong đời thường; にっぽん hay dùng trong những dịp trang trọng hoặc khi cổ vũ thể thao (ニッポン!)."
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Tên nhiều nước phương Tây viết bằng Katakana (アメリカ, フランス, イギリス), còn tên các nước châu Á lớn gần Nhật như ちゅうごく, かんこく thì viết bằng Hiragana."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nói quốc tịch của bạn: わたしは ベトナムじんです.",
+            "Nói tiếng bạn đang học: にほんごを べんきょうします.",
+            "Nói một nước bạn sắp đi: ___へ いきます."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "にほん, ベトナム, アメリカ, ちゅうごく, かんこく, フランス, イギリス.",
+            "Tên nước + じん = người; tên nước + ご = ngôn ngữ.",
+            "くに: đất nước, quê hương."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Các nước",

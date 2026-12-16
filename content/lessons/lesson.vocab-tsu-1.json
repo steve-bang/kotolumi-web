@@ -6,6 +6,109 @@
   "title": "Đếm đồ vật 1 đến 5",
   "steps": [
     {
+      "kind": "lecture",
+      "label": "Bài giảng",
+      "title": "Đếm đồ vật 1 đến 5",
+      "lead": "Cách đếm chung cho đồ vật nhỏ, kết thúc bằng つ.",
+      "minutes": 3,
+      "blocks": [
+        {
+          "type": "glyphs",
+          "heading": "Năm số đầu",
+          "items": [
+            {
+              "ch": "ひとつ",
+              "caption": "1 cái"
+            },
+            {
+              "ch": "ふたつ",
+              "caption": "2 cái"
+            },
+            {
+              "ch": "みっつ",
+              "caption": "3 cái"
+            },
+            {
+              "ch": "よっつ",
+              "caption": "4 cái"
+            },
+            {
+              "ch": "いつつ",
+              "caption": "5 cái"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Một cách đếm riêng",
+          "body": "Bên cạnh ichi, ni, san, tiếng Nhật còn một dãy đếm đồ vật riêng, bắt nguồn từ cách đếm cổ ひい, ふう, みい, よう, いつ. Dãy này đi từ 1 đến 10, dùng cho hầu hết đồ vật nhỏ, không cần biết đồ vật đó thuộc loại gì.\n\nCác số 3 và 4 có っ nhỏ: みっつ, よっつ. Hãy ngắt nhịp ở chỗ っ như bài âm ngắt đã học."
+        },
+        {
+          "type": "compare",
+          "heading": "Thứ tự khác tiếng Việt",
+          "columns": ["Tiếng Việt", "Tiếng Nhật"],
+          "rows": [
+            ["Một quả táo (số đứng trước)", "りんごを ひとつ (số đứng sau)"],
+            ["Cho tôi hai ly cà phê", "コーヒーを ふたつ ください"]
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Mẫu gọi đồ: [đồ vật] を [số lượng] ください. Không cần thêm trợ từ giữa số lượng và ください. Đây là mẫu bạn sẽ dùng rất nhiều ở quán ăn và cửa hàng."
+        },
+        {
+          "type": "examples",
+          "heading": "Đọc thử",
+          "items": [
+            {
+              "jp": "りんごを ひとつ ください。",
+              "romaji": "ringo o hitotsu kudasai",
+              "vi": "Cho tôi một quả táo."
+            },
+            {
+              "jp": "コーヒーを ふたつ ください。",
+              "romaji": "koohii o futatsu kudasai",
+              "vi": "Cho tôi hai ly cà phê."
+            },
+            {
+              "jp": "ケーキを みっつ ください。",
+              "romaji": "keeki o mittsu kudasai",
+              "vi": "Cho tôi ba cái bánh."
+            },
+            {
+              "jp": "いつつ かいます。",
+              "romaji": "itsutsu kaimasu",
+              "vi": "Tôi mua năm cái."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "tone": "tip",
+          "body": "Bạn đã gặp dãy này ở bài ngày trong tháng: ふたつ trở thành ふつか (mùng 2), みっつ thành みっか (mùng 3), よっつ thành よっか (mùng 4)."
+        },
+        {
+          "type": "list",
+          "heading": "Tự luyện nói",
+          "ordered": true,
+          "items": [
+            "Nhìn quanh bàn và đếm 1 đến 5 đồ vật bằng ひとつ, ふたつ...",
+            "Gọi đồ thử: パンを ふたつ ください.",
+            "Đọc to みっつ và よっつ, ngắt nhịp ở っ."
+          ]
+        },
+        {
+          "type": "summary",
+          "items": [
+            "ひとつ, ふたつ, みっつ, よっつ, いつつ: đếm đồ vật 1 đến 5.",
+            "Mẫu: đồ vật を số lượng ください.",
+            "Số lượng đứng sau đồ vật, khác tiếng Việt."
+          ]
+        }
+      ]
+    },
+    {
       "kind": "learn",
       "label": "Học",
       "title": "Đếm đồ vật 1 đến 5",

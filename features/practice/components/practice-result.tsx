@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { buttonClass } from '@/components/ui/button';
+import { PointsInfoButton } from '@/components/ui/points-info';
 import type { CharIndex } from '@/lib/content/schema';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
@@ -37,9 +38,9 @@ export function PracticeResult({ outcome, chars, onAgain, onHub }: Props) {
           <h1 className="text-h1 m-0 mt-3">{copy.resultTitle(percent)}</h1>
           <p className="text-muted-foreground text-body-sm m-0">{copy.resultBody(percent)}</p>
           {outcome.points > 0 && (
-            <span className="bg-achievement-bg text-achievement-text text-label mt-2 rounded-full px-3 py-1">
+            <PointsInfoButton className="bg-achievement-bg text-achievement-text mt-2 px-3">
               {copy.points(outcome.points)}
-            </span>
+            </PointsInfoButton>
           )}
         </div>
 

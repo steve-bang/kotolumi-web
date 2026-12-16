@@ -1,6 +1,7 @@
 import { Icon, type IconName } from '@/components/ui/icon';
 import Link from 'next/link';
 import { buttonClass } from '@/components/ui/button';
+import { PointsInfoButton } from '@/components/ui/points-info';
 import { vi } from '@/lib/copy/vi';
 import { ROUTES } from '@/lib/routes';
 import type { ReviewSummary } from './review-session';
@@ -79,7 +80,15 @@ export function ReviewDone({
               key={label}
               className={`border-border bg-surface rounded-lg border px-2 py-3 text-center ${all.length === 1 ? 'col-span-2' : ''}`}
             >
-              <dd className="text-h5 m-0">{value}</dd>
+              <dd className="text-h5 m-0">
+                {label === copy.summary.points ? (
+                  <PointsInfoButton className="text-h5 justify-center px-2">
+                    {value}
+                  </PointsInfoButton>
+                ) : (
+                  value
+                )}
+              </dd>
               <dt className="text-muted-foreground text-caption mt-0.5">{label}</dt>
             </div>
           ))}

@@ -348,6 +348,8 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 
 **Cần chốt:** "cấp bậc" có cần tên riêng (ví dụ Tân binh, Người học chăm…) hay giữ số?
 
+**Đã làm (2026-12-16):** `components/ui/points-info.tsx` (`PointsInfoButton`, `PointsInfoDialog`), chữ trong `vi.pointsInfo`, các số lấy từ `points.*`. Nhãn bấm được ở Hành trình (hai nhãn, có khối cấp hiện tại và thanh tiến độ), màn xong bài (+điểm bài học), kết quả Luyện tập, tổng kết ôn tập và Recap (ba màn sau chỉ giải thích cách tính, không hiện cấp). Cấp vẫn là số. e2e: `tests/e2e/points-info.spec.ts`.
+
 ### F3 Âm thanh khi trả lời đúng
 
 **Hiện trạng:** chỉ có phát âm tiếng Nhật (`lib/audio/speak.ts`), không có âm phản hồi.

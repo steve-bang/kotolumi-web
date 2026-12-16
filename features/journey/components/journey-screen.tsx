@@ -1,4 +1,5 @@
 'use client';
+import { PointsInfoButton } from '@/components/ui/points-info';
 import { SettingsLink } from '@/components/layout/settings-link';
 import { useMemo } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -88,12 +89,15 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
           <SettingsLink />
         </div>
         <div className="flex flex-wrap gap-2">
-          <span className="bg-achievement-bg text-achievement-text text-body-sm inline-flex h-9 items-center rounded-full px-4 font-medium">
+          <PointsInfoButton
+            points={model.points}
+            className="bg-achievement-bg text-achievement-text px-4"
+          >
             {copy.levelChip(model.level, model.points)}
-          </span>
-          <span className="border-border bg-surface text-body-sm inline-flex h-9 items-center rounded-full border px-4 font-medium">
+          </PointsInfoButton>
+          <PointsInfoButton points={model.points} className="border-border bg-surface border px-4">
             {copy.toNext(model.toNextLevel, model.level + 1)}
-          </span>
+          </PointsInfoButton>
         </div>
       </header>
 

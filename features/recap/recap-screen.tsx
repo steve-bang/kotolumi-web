@@ -1,5 +1,6 @@
 'use client';
 import { Icon } from '@/components/ui/icon';
+import { PointsInfoButton } from '@/components/ui/points-info';
 import Link from 'next/link';
 import { useEffect, useMemo } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -171,7 +172,13 @@ export function RecapView({
             key={s.l}
             className="border-border bg-surface rounded-lg border px-2 py-3 text-center"
           >
-            <div className="text-h4">{s.v}</div>
+            <div className="text-h4">
+              {s.l === copy.stats.points ? (
+                <PointsInfoButton className="text-h4 justify-center px-2">{s.v}</PointsInfoButton>
+              ) : (
+                s.v
+              )}
+            </div>
             <div className="text-muted-foreground text-caption mt-0.5">{s.l}</div>
           </div>
         ))}

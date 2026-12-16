@@ -1,5 +1,6 @@
 'use client';
 import { Icon } from '@/components/ui/icon';
+import { PointsInfoButton } from '@/components/ui/points-info';
 import { ButtonLink } from '@/components/ui/button';
 import Link from 'next/link';
 import { vi } from '@/lib/copy/vi';
@@ -44,13 +45,16 @@ export function CompleteScreen({ lesson, result, minutes, uid, today, next }: Pr
           <p lang="ja" className="font-jp text-muted-foreground text-body m-0">
             {lesson.title}
           </p>
-          {streak !== null && streak > 0 && (
-            <div className="mt-2 flex flex-wrap justify-center gap-2">
+          <div className="mt-2 flex flex-wrap justify-center gap-2">
+            {streak !== null && streak > 0 && (
               <span className="bg-achievement-bg text-achievement-text animate-streak-pulse text-label rounded-full px-4 py-1">
                 {vi.lesson.streakDays(streak)}
               </span>
-            </div>
-          )}
+            )}
+            <PointsInfoButton className="border-border bg-surface border px-4">
+              {vi.pointsInfo.plus(getConfig(CONFIG.pointsPerLesson))}
+            </PointsInfoButton>
+          </div>
         </div>
 
         <dl className="m-0 grid grid-cols-3 gap-2">

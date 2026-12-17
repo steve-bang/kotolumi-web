@@ -369,13 +369,22 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 - Cấp tính từ tổng điểm nên không cần di chuyển dữ liệu. **Tác động:** người dùng cũ có thể thấy cấp thấp đi (ví dụ 380 điểm: cấp 4 hiện tại, cấp 3 theo kiểu A). Cần thông báo trong hộp thoại hoặc chấp nhận vì còn ít người dùng.
 
 **Thêm yếu tố game (đã đồng ý hướng, chờ duyệt thiết kế):**
-1. **Danh hiệu theo mốc cấp.** Cấp vẫn là số, danh hiệu hiện thêm bên cạnh. Bản nháp tên (bạn sửa được): cấp 1–4 "Người mới bắt đầu", 5–9 "Học viên chăm chỉ", 10–14 "Người đọc được chữ", 15–19 "Người nói được câu", 20 trở lên "Cao thủ chữ và từ". Tên và mốc nằm trong `lib/copy/vi.ts` và cấu hình, không viết cứng ở màn hình.
+1. **Danh hiệu theo mốc cấp (đã chọn bộ "game", 2026-12-17).** Cấp vẫn là số, danh hiệu hiện thêm bên cạnh. Tên và mốc nằm trong `lib/copy/vi.ts` và cấu hình, không viết cứng ở màn hình.
+
+   | Mốc cấp | Danh hiệu | Màu nhãn (token sẵn có) |
+   |---|---|---|
+   | 1–4 | Tân binh | Slate 100 / Slate 700 (nhãn Default) |
+   | 5–9 | Lữ khách | Teal 100 / Teal 800 (nhãn Brand) |
+   | 10–14 | Kiếm khách | Blue 50 / Blue 700 (nhãn Info) |
+   | 15–19 | Cao thủ | Teal 800 đậm / chữ trắng |
+   | 20 trở lên | Samurai | Amber 50 / Amber 800 (màu "thành tích", chỉ dành cho danh hiệu cao nhất) |
+
+   Mỗi danh hiệu có biểu tượng riêng (kiểm tra bộ `Icon` khi thiết kế, thiếu thì thêm), để không truyền thông tin chỉ bằng màu. Không thêm màu mới (theo `docs/color-system.md`). Danh hiệu không hứa năng lực tiếng Nhật, chỉ phản ánh mức độ chăm học.
 2. **Khoảnh khắc lên cấp.** Hộp chúc mừng ngắn khi lên cấp, nhấn mạnh hơn ở cấp 5, 10, 20. Hiện lúc xong bài học, kết quả luyện tập hoặc tổng kết ôn tập (nơi điểm được cộng). Cần xử lý trường hợp một lần cộng điểm qua nhiều cấp. Hiệu ứng theo `docs/motion-system.md`, tôn trọng "giảm chuyển động".
 3. **Thanh tiến độ ở Hành trình** luôn hiện "còn bao nhiêu điểm nữa lên cấp", tính theo đường cong mới.
 
 **Còn mở, cần bạn quyết:**
 - **Cày điểm:** hiện học lại một bài vẫn được +30 mỗi lần và luyện tập không giới hạn mỗi ngày. Đề xuất chỉ cộng điểm bài học cho lần hoàn thành đầu tiên (hoặc có giới hạn mỗi ngày), làm trong PR này để đường cong khó có ý nghĩa. Đây là việc phải làm trước khi bật bảng xếp hạng (F7). Chưa quyết.
-- Danh sách tên danh hiệu cuối cùng.
 
 **Quy trình:** bạn duyệt kế hoạch này, mình dựng bản thiết kế (hộp chúc mừng lên cấp, hộp thoại mới, thanh tiến độ) để bạn duyệt, rồi mới viết code.
 
@@ -476,5 +485,5 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 1. F1: viết lại hay đọc nhắc lại?
 2. F6: đã chốt hộp thoại đóng được.
 3. F7 và F8: có nâng Firebase lên gói Blaze không?
-4. F2: đã chọn danh hiệu theo mốc cấp (chi tiết ở F2b, chờ chốt tên).
+4. F2: đã chọn danh hiệu theo mốc cấp (bộ tên "game": Tân binh, Lữ khách, Kiếm khách, Cao thủ, Samurai; chi tiết ở F2b).
 5. Ai rà soát tiếng Nhật cho bài giảng, câu nghe và đề thi.

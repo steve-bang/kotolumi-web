@@ -383,10 +383,9 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 2. **Khoảnh khắc lên cấp.** Hộp chúc mừng ngắn khi lên cấp, nhấn mạnh hơn ở cấp 5, 10, 20. Hiện lúc xong bài học, kết quả luyện tập hoặc tổng kết ôn tập (nơi điểm được cộng). Cần xử lý trường hợp một lần cộng điểm qua nhiều cấp. Hiệu ứng theo `docs/motion-system.md`, tôn trọng "giảm chuyển động".
 3. **Thanh tiến độ ở Hành trình** luôn hiện "còn bao nhiêu điểm nữa lên cấp", tính theo đường cong mới.
 
-**Còn mở, cần bạn quyết:**
-- **Cày điểm:** hiện học lại một bài vẫn được +30 mỗi lần và luyện tập không giới hạn mỗi ngày. Đề xuất chỉ cộng điểm bài học cho lần hoàn thành đầu tiên (hoặc có giới hạn mỗi ngày), làm trong PR này để đường cong khó có ý nghĩa. Đây là việc phải làm trước khi bật bảng xếp hạng (F7). Chưa quyết.
+**Quyết định (2026-12-17):** không chặn cày điểm trong PR này. Học lại một bài vẫn được +30 và luyện tập không giới hạn mỗi ngày. Việc này phải xem lại trước khi bật bảng xếp hạng (F7).
 
-**Quy trình:** bạn duyệt kế hoạch này, mình dựng bản thiết kế (hộp chúc mừng lên cấp, hộp thoại mới, thanh tiến độ) để bạn duyệt, rồi mới viết code.
+**Quy trình:** kế hoạch đã duyệt; mình dựng bản thiết kế (hộp chúc mừng lên cấp, hộp thoại mới, thanh tiến độ) để bạn duyệt, rồi mới viết code.
 
 ### F3 Âm thanh khi trả lời đúng
 

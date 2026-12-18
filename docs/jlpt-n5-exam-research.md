@@ -86,6 +86,48 @@ Dạng “cách dùng từ” (用法) có ở N4 trở lên, không có ở N5.
 
 Một số chi tiết chưa đối chiếu được với trang chính thức vì jlpt.jp đang bảo trì: độ dài đoạn văn (80 và 250 ký tự), mô tả ngắn từng dạng nghe và số phương án trả lời. Đề cũ trước 12/2020 có nhiều câu hơn hẳn (ví dụ Từ vựng từng có 12 câu đọc kanji, 8 câu cách viết, 10 câu ngữ cảnh, 5 câu tương đương).
 
+## Ghi chú chi tiết từng dạng câu hỏi
+
+Mỗi dạng cần cách ra đề, cách hiển thị và cách chấm riêng. Các bảng dưới đây ghi cách làm từng dạng, phần nào có thể sinh đề từ nội dung hiện có và phần nào bắt buộc soạn tay. Mô tả giao diện làm bài là đề xuất, chưa kiểm chứng với đề thi thật.
+
+### Phần 1: Từ vựng (7 + 5 + 6 + 3 câu)
+
+| Dạng | Cách ra đề | Nguồn tạo đề | Lưu ý khi soạn |
+| --- | --- | --- | --- |
+| 漢字読み (7) | Câu ngắn có một từ kanji gạch chân; chọn cách đọc hiragana | Cần kanji N5 (Phase 5, chưa có). Soạn tay, hoặc sinh từ thẻ từ khi có trường kanji | Đáp án nhiễu là cách đọc dễ nhầm (đục/thanh, trường âm, âm ngắt), không phải chuỗi vô nghĩa |
+| 表記 (5) | Câu có từ hiragana gạch chân; chọn cách viết kanji hoặc katakana đúng | Cần thêm trường kanji cho từ vựng (thẻ từ hiện chỉ có kana) | Nhiễu là kanji gần giống, hoặc katakana sai ッ và ー |
+| 文脈規定 (6) | Câu có chỗ trống; chọn từ hợp ngữ cảnh | Sinh được: che từ đích trong câu ví dụ (trường example) của từ vựng, lấy 3 nhiễu cùng loại từ | Phải rà soát để chỉ có một đáp án đúng; câu ví dụ hiện có có thể khớp nhiều từ |
+| 言い換え類義 (3) | Câu có từ gạch chân; chọn câu cùng nghĩa | Soạn tay, khó sinh tự động | Cần cặp đồng nghĩa hoặc cách nói tương đương trong phạm vi N5 |
+
+### Phần 2: Ngữ pháp và đọc hiểu (9 + 4 + 4 + 2 + 2 + 1 câu)
+
+| Dạng | Cách ra đề | Nguồn tạo đề | Lưu ý khi soạn |
+| --- | --- | --- | --- |
+| 文法形式の判断 (9) | Câu có một chỗ trống; chọn trợ từ hoặc dạng ngữ pháp | Soạn tay theo danh sách điểm ngữ pháp Phase 4, gắn mã grammar.\* | Nhiễu là trợ từ hợp lệ khác (は, が, を, に, で, へ, と, も); tránh hai đáp án cùng đúng |
+| 文の組み立て ★ (4) | Sắp 4 mảnh thành câu đúng, chọn mảnh nằm ở ô ★ | Soạn tay | Lưu thứ tự đúng của cả 4 mảnh và vị trí ★; build kiểm tra ghép lại thành câu hợp lệ; chấm theo mảnh ở ô ★ |
+| 文章の文法 (4) | Đoạn ngắn có nhiều chỗ trống đánh số, mỗi chỗ là một câu | Soạn tay | Một đoạn là một nhóm câu dùng chung đoạn văn; số câu tính theo chỗ trống |
+| 内容理解 đoạn ngắn (2) | Đoạn khoảng 80 ký tự và câu hỏi nội dung | Soạn tay | Chỉ dùng từ trong phạm vi N5; furigana cho kanji cần kiểm tra với đề mẫu |
+| 内容理解 đoạn vừa (2) | Đoạn khoảng 250 ký tự và câu hỏi nội dung | Soạn tay | Như trên; một đoạn có thể kèm nhiều câu, nên dùng nhóm câu |
+| 情報検索 (1) | Tài liệu (thông báo, lịch, quảng cáo) khoảng 250 ký tự; hỏi tìm thông tin | Soạn tay | Cần hiển thị bảng hoặc tờ rơi; câu hỏi thường có điều kiện (ngày, giá) nên soạn sao cho chỉ một đáp án đúng |
+
+### Phần 3: Nghe hiểu (7 + 6 + 5 + 6 câu)
+
+| Dạng | Cách ra đề | Nguồn tạo đề | Lưu ý khi soạn |
+| --- | --- | --- | --- |
+| 課題理解 (7) | Nghe hội thoại, chọn việc cần làm tiếp theo | Thu âm kịch bản tự soạn | Lưu transcript tiếng Nhật và bản dịch để giải thích sau khi nộp; lựa chọn có thể là chữ hoặc tranh |
+| ポイント理解 (6) | Nghe câu hỏi trước rồi nghe hội thoại, chọn ý đúng | Thu âm | Như trên |
+| 発話表現 (5) | Xem tranh tình huống, chọn câu nên nói | Thu âm các lựa chọn | Lựa chọn có thể là âm thanh, không in chữ: schema phải cho phép lựa chọn là audio |
+| 即時応答 (6) | Nghe câu ngắn, chọn câu đáp phù hợp | Thu âm | Lựa chọn là âm thanh; số lựa chọn có thể ít hơn 4, cần xem Official Practice Workbook |
+
+Giọng đọc của trình duyệt không đủ chuẩn cho phần này, nên cần bản thu sẵn (đã nêu ở phần gợi ý). Nếu mô phỏng phần nghe như một băng liền, cần khoảng nghỉ giữa các câu; đề xuất đặt số giây nghỉ trong cấu hình thay vì cố định, vì chưa có nguồn chính thức cho thời lượng này.
+
+### Quy tắc chung cho mọi câu
+
+- Mỗi câu chỉ có một đáp án đúng, có giải thích tiếng Việt hiển thị sau khi nộp.
+- Mỗi câu gắn danh sách mã kỹ năng (skills) trỏ tới mục đã dạy, ví dụ vocab.hon hoặc hira.ka. Nhờ vậy câu sai đưa được mục đó về hàng ôn tập, và có thể thống kê điểm yếu theo bài.
+- Mọi từ và chữ trong đề phải nằm trong phạm vi đã dạy, hoặc ghi rõ ngoại lệ. Build cảnh báo khi đề dùng mục chưa có trong nội dung.
+- Đề chỉ được đưa ra cho người học khi đã rà soát tiếng Nhật (cờ reviewed), giống nội dung đời thường.
+
 ## Phạm vi nội dung N5: từ vựng, kanji, ngữ pháp
 
 JLPT không công bố danh sách từ vựng, kanji hay ngữ pháp cho từng cấp. Sau lần cải cách 2010, JLPT bỏ bản “Test Content Specifications” vì cho rằng mục tiêu là dùng ngôn ngữ để giao tiếp, chứ không phải học thuộc danh sách. Mọi danh sách N5 đang lưu hành đều là của cộng đồng, không chính thức.
@@ -160,6 +202,179 @@ Cách làm này khớp với ghi chú F9 trong `docs/implementation-plan.md` (kh
 - Quy tắc quay lại câu trước trong cùng một phần và giữa các phần: chưa tìm thấy nguồn chính thức, cần kiểm trước khi thiết kế màn làm bài.
 - Quyết định có hiển thị “điểm ước tính” hay chỉ hiển thị % và mức A/B/C.
 - Ai rà soát tiếng Nhật cho đề tự soạn, và nguồn audio cho phần nghe.
+
+## Đề xuất thiết kế schema
+
+Nên tách dữ liệu thành bốn lớp: đặc tả đề (blueprint), kho câu hỏi (unit), đề thi (paper) và lần làm bài (attempt). Cách này cho phép đổi số câu hoặc thời gian khi JLPT đổi mà không sửa code, và dùng lại một câu hỏi trong nhiều đề. Cách đặt tên và kiểm tra theo quy ước hiện có của repo: mã `codeSchema`, `schemaVersion`, Zod ở biên, đường dẫn Firestore chỉ khai báo trong `lib/firebase/paths.ts`.
+
+### 1. Bốn lớp dữ liệu
+
+| Lớp | Nơi lưu | Vai trò | Ai sửa |
+| --- | --- | --- | --- |
+| Blueprint | content/tests/blueprint.n5.json | Phần thi, dạng câu hỏi, số câu, thời gian, điểm đậu | Chủ dự án, khi JLPT đổi |
+| Unit (kho câu hỏi) | content/tests/units/\*.json | Một câu hoặc một nhóm câu dùng chung đoạn văn, tài liệu, âm thanh | Người soạn |
+| Paper (đề) | content/tests/papers/\*.json | Danh sách mã unit theo từng dạng | Người soạn |
+| Attempt (lần làm) | Firestore users/{uid}/mockAttempts/{id}, và localStorage khi đang làm | Đáp án, thời gian, kết quả | Ứng dụng |
+
+### 2. Blueprint: một nguồn duy nhất cho cấu trúc đề
+
+```ts
+const mondaiType = z.enum([
+  'kanji-reading', 'orthography', 'context-vocab', 'paraphrase',          // phần 1
+  'grammar-form', 'sentence-order', 'text-grammar',                       // phần 2 (ngữ pháp)
+  'reading-short', 'reading-mid', 'info-search',                          // phần 2 (đọc)
+  'listen-task', 'listen-point', 'listen-utterance', 'listen-response',   // phần 3
+]);
+
+const blueprintSchema = z.object({
+  schemaVersion: z.literal(1),
+  level: z.literal('N5'),
+  /** Kỳ JLPT đổi cấu trúc gần nhất; attempt cũ lưu giá trị này để biết đề theo bản nào. */
+  revision: z.string(),                          // '2020-12'
+  sections: z.array(z.object({
+    code: codeSchema,                            // 'sec.vocab', 'sec.grammar-reading', 'sec.listening'
+    title: z.string(),
+    minutes: z.number().int().positive(),        // 20 / 40 / 30
+    scoringGroup: codeSchema,                    // 'grp.language-reading' hoặc 'grp.listening'
+    parts: z.array(z.object({
+      type: mondaiType,
+      count: z.number().int().positive(),        // số CÂU HỎI của dạng này (7, 5, 6, 3, ...)
+    })),
+  })),
+  scoringGroups: z.array(z.object({
+    code: codeSchema,
+    maxScore: z.number().int(),                  // 120 / 60
+    passMin: z.number().int(),                   // 38 / 19
+  })),
+  totalPass: z.number().int(),                   // 80
+});
+```
+
+Số câu, thời gian và điểm đậu nằm trong dữ liệu này, không có hằng số trong component. Khi JLPT đổi thì sửa file và tăng `revision`.
+
+### 3. Unit: câu hỏi và nhóm câu dùng chung
+
+Một unit có thể là một câu (từ vựng, ngữ pháp) hoặc một nhóm câu dùng chung phần dẫn (đoạn văn, tài liệu, băng nghe). Blueprint đếm theo câu hỏi, không đếm theo unit.
+
+```ts
+const optionSchema = z.object({
+  id: z.string(),                       // 'a' | 'b' | 'c' | 'd'
+  text: z.string().optional(),
+  image: z.string().optional(),         // lựa chọn là tranh (phần nghe)
+  audio: z.string().optional(),         // lựa chọn là âm thanh, không in chữ (phát biểu, đáp lời)
+}).refine((o) => o.text || o.image || o.audio, 'option needs text, image or audio');
+
+const testQuestionSchema = z.object({
+  code: codeSchema,                     // 'q.n5.ctx-0042'
+  /** Câu dẫn. Dùng {{...}} đánh dấu phần gạch chân; {{★}} cho ô ★. */
+  prompt: z.string().optional(),
+  options: z.array(optionSchema).min(2).max(4),   // phần nghe có thể chỉ 3 lựa chọn
+  answer: z.string(),                   // id lựa chọn đúng
+  explain: z.string().min(1).max(300),  // giải thích tiếng Việt, hiện sau khi nộp
+  /** Mục đã dạy mà câu này kiểm tra: 'vocab.hon', 'hira.ka', 'grammar.wa-ga', 'kanji.hi'. */
+  skills: z.array(codeSchema),
+  /** Chỉ cho 'text-grammar': số thứ tự chỗ trống trong đoạn văn. */
+  blank: z.number().int().optional(),
+  /** Chỉ cho 'sentence-order': thứ tự đúng của 4 mảnh và ô ★. */
+  order: z.array(z.string()).length(4).optional(),
+  starSlot: z.number().int().min(0).max(3).optional(),
+});
+
+const unitSchema = z.object({
+  schemaVersion: z.literal(1),
+  code: codeSchema,                           // 'unit.n5.ctx-0042'
+  type: mondaiType,
+  reviewed: z.boolean(),                      // true sau khi người rành tiếng Nhật rà soát
+  source: z.enum(['authored', 'generated']),  // generated = sinh nháp từ thẻ từ vựng
+  shared: z.object({
+    passage: z.array(passageBlock).optional(),   // text, table, list (cùng kiểu khối như bài giảng)
+    audio: z.object({ src: z.string(), transcriptJa: z.string(), transcriptVi: z.string() }).optional(),
+    image: z.string().optional(),
+  }).optional(),
+  questions: z.array(testQuestionSchema).min(1).max(5),
+});
+```
+
+Quy tắc kiểm tra khi build (như `curriculum.test.ts`):
+
+- `answer` phải nằm trong `options`; không trùng id lựa chọn; mỗi `skills` phải trỏ tới mã có thật trong nội dung.
+- `sentence-order`: ghép `order` đúng thứ tự phải ra câu hợp lệ; `answer` phải là mảnh ở vị trí `starSlot`.
+- `text-grammar` và các dạng đọc phải có `shared.passage`; mọi dạng nghe phải có `shared.audio` hoặc audio ở từng lựa chọn.
+- Unit chưa `reviewed` bị cảnh báo khi build và bị ẩn ở bản chạy thật, như `feature.real_life` hiện nay.
+
+### 4. Paper: đề gồm những unit nào
+
+```ts
+const paperSchema = z.object({
+  schemaVersion: z.literal(1),
+  code: codeSchema,                   // 'paper.n5-01'
+  blueprint: z.string(),              // revision, ví dụ '2020-12'
+  title: z.string(),
+  reviewed: z.boolean(),
+  parts: z.array(z.object({ type: mondaiType, units: z.array(codeSchema) })),
+});
+```
+
+Build kiểm tra: tổng số câu của mỗi dạng bằng `count` trong blueprint; unit tồn tại và đúng dạng; không dùng một unit hai lần trong cùng đề; đề chỉ `reviewed: true` khi mọi unit đã rà soát.
+
+Bản đầu dùng đề cố định cho dễ rà soát và so sánh kết quả giữa người học. Vì unit đã tách khỏi đề, về sau có thể thêm hàm thuần `assemblePaper(blueprint, bank, seed)` để lắp đề ngẫu nhiên có hạt giống (lưu `seed` trong attempt để dựng lại đúng đề). Không cần đổi schema.
+
+### 5. Attempt: dữ liệu lưu trên Firestore
+
+```ts
+// lib/firebase/paths.ts
+mockAttempts: (uid) => `users/${uid}/mockAttempts`,
+mockAttemptDoc: (uid, id) => `users/${uid}/mockAttempts/${id}`,
+
+const attemptSchema = z.object({
+  paper: codeSchema,
+  blueprint: z.string(),                         // revision lúc làm
+  mode: z.enum(['full', 'section']),             // cả đề hoặc chỉ một phần
+  sections: z.array(codeSchema),
+  status: z.enum(['in-progress', 'submitted']),
+  startedAt: timestamp,
+  submittedAt: timestamp.optional(),
+  answers: z.record(codeSchema, z.string()),     // mã câu -> id lựa chọn; câu bỏ trống thì không có khóa
+  flagged: z.array(codeSchema).optional(),       // câu đánh dấu xem lại
+  spentSeconds: z.record(codeSchema, z.number().int()),   // theo phần thi
+  result: z.object({
+    groups: z.record(codeSchema, z.object({     // 'grp.language-reading', 'grp.listening'
+      correct: z.number().int(),
+      total: z.number().int(),
+      grade: z.enum(['A', 'B', 'C']),
+    })),
+  }).optional(),
+});
+```
+
+- **Tính điểm** bằng hàm thuần `lib/mock/score.ts` (nhận paper, answers, ngưỡng từ cấu hình; không đụng Firebase). `result` được lưu để xem lại lịch sử mà không phải tải lại đề.
+- **Số lần ghi:** khi đang làm, trạng thái nằm trong localStorage (theo mẫu `items-outbox.ts`, bọc bằng `syncInBackground` khi ghi). Chỉ ghi Firestore khi hết mỗi phần và khi nộp, tối đa khoảng 4 lần ghi một lần thi, phù hợp mục tiêu giữ chi phí Firestore thấp.
+- **Khách:** lịch sử cần đăng nhập (ghi chú F9 và F6); khách làm được nhưng kết quả chỉ nằm trong máy.
+- **Rules:** thêm `match /mockAttempts/{id}` với `hasOnly` các khóa trên; cho tạo và cập nhật khi `in-progress`; sau khi `submitted` thì bất biến; giới hạn số khóa của `answers` (khoảng 100). Viết test trong `tests/rules/`.
+- **Gắn với phần còn lại của app:** thêm `'mock'` vào `kind` của `sessions` (rules hiện chỉ cho `review` và `practice`) để tính chuỗi ngày và số phút; câu sai đưa mục trong `skills` về hàng ôn tập bằng `applyGrade(item, 'again')` như Luyện tập; thêm `mockAttempts` vào xuất/nhập (`lib/export/`), gộp dữ liệu khách và xóa tài khoản.
+
+### 6. Cấu hình (Remote Config), không hard-code
+
+| Khóa | Mặc định đề xuất | Ý nghĩa |
+| --- | --- | --- |
+| feature.mock\_test | false | Bật tính năng khi đã có nội dung rà soát |
+| mock.minutes.\<mã phần> | lấy từ blueprint | Ghi đè thời gian một phần khi cần |
+| mock.grade\_a\_min\_pct | 67 | Từ mức này trở lên là A (JLPT: trên 66%) |
+| mock.grade\_b\_min\_pct | 34 | Từ mức này đến dưới ngưỡng A là B; dưới là C |
+| mock.warn\_before\_end\_seconds | 60 | Cảnh báo sắp hết giờ |
+| mock.listening\_gap\_seconds | 8 | Nghỉ giữa các câu nghe khi mô phỏng băng liền (đề xuất, chưa có nguồn chính thức) |
+| mock.requeue\_wrong | true | Câu sai đưa vào hàng ôn tập |
+| points.per\_mock\_correct | chưa chốt | Có cộng điểm không; cần xét cùng quyết định chặn cày điểm |
+
+Mỗi khóa phải có trong `lib/config/keys.ts` và `defaults.ts`.
+
+### 7. Quyết định cần chốt
+
+- Đề cố định trước, lắp ngẫu nhiên sau (đề xuất) hay làm ngay kho câu hỏi và lắp theo hạt giống.
+- Sinh nháp dạng 文脈規定 từ câu ví dụ của từ vựng, kèm rà soát bắt buộc (đề xuất), hay soạn tay hoàn toàn.
+- Cần thêm trường `kanji` cho từ vựng để làm 表記, và danh sách kanji N5 cho 漢字読み; việc này nằm ở Phase 5.
+- Số lựa chọn của phần nghe, furigana trong đoạn đọc, và cách phát âm thanh: xem Official Practice Workbook trước khi chốt giao diện.
+- Có hiển thị “điểm ước tính” hay chỉ hiển thị % và mức A/B/C (đã nêu ở phần gợi ý).
 
 ## Nguồn và độ tin cậy
 

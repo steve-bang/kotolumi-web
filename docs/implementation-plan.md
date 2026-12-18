@@ -19,7 +19,7 @@ Giả định: một lập trình viên chính (có Claude Code hỗ trợ), là
 
 Tổng khoảng 10–13 tuần.
 
-### Tình trạng hiện tại (2026-12-11)
+### Tình trạng hiện tại (2026-12-18)
 
 | Giai đoạn | Tình trạng |
 |---|---|
@@ -29,11 +29,11 @@ Tổng khoảng 10–13 tuần.
 | 6 | **Chưa bắt đầu.** Đã có sẵn: trang 404 và màn lỗi chung, toast, dải báo lỗi lưu, hướng dẫn deploy ([deployment.md](./deployment.md)), kiểm thử phóng chữ 200% ở 320 px. Chưa có: trang công khai, Điều khoản và Chính sách, Lighthouse, ma trận trình duyệt, App Check, audio thu sẵn. |
 | 7 | Chưa bắt đầu. |
 
-Các tính năng được yêu cầu thêm ngày 2026-12-14 nằm ở [mục 9](#9-tính-năng-mới-yêu-cầu-2026-12-14).
+Các tính năng được yêu cầu thêm ngày 2026-12-14 nằm ở [mục 9](#9-tính-năng-mới-yêu-cầu-2026-12-14); đã làm xong F2, F2b, F4, F5, F6, còn F1, F3, F7, F8, F9.
 
-Kiểm thử: 219 unit test, 77 e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
+Kiểm thử: 305 unit test, 99 kịch bản e2e (Playwright + axe, màn hình điện thoại), rules test cho `users/{uid}` và các bộ sưu tập con (`progress`, `days`, `items`, `sessions`, `realLife`), lint và `tsc` sạch.
 
-**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), cùng hai bài trường âm ー và âm ngắt ッ (dạy qua từ vựng). Phase 3 có đủ 73 bài (hơn 450 từ, bảng rà: [vocabulary-review-sheet.md](./vocabulary-review-sheet.md)), toàn bộ chưa rà soát; Phase 4–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
+**Đường găng thật là nội dung, không phải code.** Phase 1 Hiragana đã có đủ 31 bài (102 chữ) nhưng do Claude soạn và **chưa được người rành tiếng Nhật rà soát** (bảng rà: [hiragana-review-sheet.md](./hiragana-review-sheet.md)). Katakana (Phase 2) cũng đã có 31 bài (102 chữ, [katakana-review-sheet.md](./katakana-review-sheet.md)), cùng hai bài trường âm ー và âm ngắt ッ (dạy qua từ vựng). Phase 3 có đủ 73 bài (hơn 450 từ, bảng rà: [vocabulary-review-sheet.md](./vocabulary-review-sheet.md)), toàn bộ chưa rà soát; **99 bài giảng** (20 Hiragana, 20 Katakana, ー, ッ và 57 bài từ vựng) đã soạn xong, cũng chưa rà soát; Phase 4–7 chưa có bài nào; nội dung đời thường cũng là bản nháp chưa rà soát; phát âm dùng giọng đọc của trình duyệt.
  Nội dung học chạy song song, không nằm trên đường găng lập trình nhưng có thể thành đường găng thực tế nếu bị trễ.
 
 ## 2. Quy trình làm việc
@@ -164,7 +164,8 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 | Katakana tương tự | Giai đoạn 3 | **Đã soạn (2026-12-11)**: 102 chữ, 31 bài, 293 câu, cùng cách làm với Hiragana, kèm mẹo phân biệt chữ dễ nhầm (シ/ツ, ソ/ン…). Hai bài trường âm ー và âm ngắt ッ đã soạn (2026-12-11, dạy qua từ vựng). Chưa có âm mở rộng (ファ, ティ…) |
 | Từ vựng khởi đầu cho luyện tập | Giai đoạn 3 | **Đã soạn đủ 73 bài (2026-12-11)**: chào hỏi, số đếm và giờ giấc, thứ trong tuần, gia đình và con người, ăn uống, nơi chốn và phương tiện, đồ vật, màu sắc, thiên nhiên, động từ cơ bản, tính từ い, cơ thể và sức khỏe, trường học, công việc, mua sắm (tiền, quần áo), nhà cửa, bốn mùa, động từ nâng cao, tháng và ngày, đếm số lượng và tuổi, món ăn Nhật, thành phố và các nước, động vật, tính từ な, sở thích, từ để hỏi và từ thông dụng, ôn tập cuối (gồm 16 bài ôn) với hơn 450 từ, mỗi từ có nghĩa, ví dụ và giọng đọc của trình duyệt. Chưa rà soát. Một số từ (かんごし, けいさつ, かいぎ, ひるやすみ) chưa xác minh có thuộc danh sách N5 chính thức |
 | Nội dung đời thường: biển hiệu, thực đơn, tên ga | Giai đoạn 5 | Mỗi nhóm 5–8 tình huống ở MVP (thiết kế mới có 1) |
-| Rà soát bởi người rành tiếng Nhật | Trước Giai đoạn 6 | Bắt buộc cho nội dung đời thường |
+| Bài giảng (`lecture`) cho Hiragana, Katakana, ー, ッ và từ vựng | Giai đoạn 2 | **Đã soạn đủ 99 bài (2026-12-17)**, theo [lecture-authoring.md](./lecture-authoring.md); câu ví dụ trong bài giảng dùng giọng đọc của trình duyệt; chưa rà soát |
+| Rà soát bởi người rành tiếng Nhật | Trước Giai đoạn 6 | Bắt buộc cho nội dung đời thường và nên có cho bài giảng |
 
 ### Cách sửa nội dung
 
@@ -305,7 +306,22 @@ Ghi chú 2026-12-11: người rà soát tiếng Nhật và nguồn âm thanh đa
 
 ## 9. Tính năng mới (yêu cầu 2026-12-14)
 
-Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. Phần "hiện trạng" đã đối chiếu với code ở ngày ghi. Ước lượng là thô, cho một người làm toàn thời gian.
+Yêu cầu của chủ dự án. Phần "hiện trạng" đã đối chiếu với code ở ngày ghi (mục đã làm có ghi "Đã làm" bên dưới). Ước lượng là thô, cho một người làm toàn thời gian.
+
+### 9.0 Tiến độ (2026-12-18)
+
+| Mục | Tình trạng |
+|---|---|
+| F1 Nghe câu ngắn rồi ghi lại | Chưa làm, chờ chốt "viết lại hay đọc nhắc lại" |
+| F2 Giải thích điểm và cấp | Xong (PR #13) |
+| F2b Cấp càng cao càng khó, danh hiệu game | Xong (PR #14) |
+| F3 Âm thanh đúng/sai | Đang chờ chủ dự án chọn trong 5 âm thanh mẫu |
+| F4 Bài giảng | Xong 99/99, chưa rà soát tiếng Nhật |
+| F5 Tài khoản trên mobile | Xong (PR #9) |
+| F6 Khách sau 3 ngày | Xong hộp thoại mời; chưa khóa tính năng theo đăng nhập |
+| F7, F8, F9 | Chưa làm |
+
+Các thay đổi đã merge nhưng muốn tới người dùng thì cần chạy workflow "Deploy production" bằng tay ([deployment.md](./deployment.md)).
 
 ### 9.1 Thứ tự đề xuất
 
@@ -346,13 +362,13 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 - Các con số lấy từ `points.*` trong Remote Config, không viết cứng trong câu chữ.
 - Component đặt ở `components/`, chữ ở `lib/copy/vi.ts`.
 
-**Cần chốt:** "cấp bậc" có cần tên riêng (ví dụ Tân binh, Người học chăm…) hay giữ số?
+**Đã chốt:** cấp vẫn là số, kèm danh hiệu theo mốc cấp (xem F2b).
 
 **Đã làm (2026-12-16):** `components/ui/points-info.tsx` (`PointsInfoButton`, `PointsInfoDialog`), chữ trong `vi.pointsInfo`, các số lấy từ `points.*`. Nhãn bấm được ở Hành trình (hai nhãn, có khối cấp hiện tại và thanh tiến độ), màn xong bài (+điểm bài học), kết quả Luyện tập, tổng kết ôn tập và Recap (ba màn sau chỉ giải thích cách tính, không hiện cấp). Cấp vẫn là số. e2e: `tests/e2e/points-info.spec.ts`.
 
-### F2b Cấp càng cao càng khó, thêm yếu tố game (đã làm, chờ duyệt PR)
+### F2b Cấp càng cao càng khó, thêm yếu tố game (đã làm, PR #14)
 
-**Mục tiêu (2026-12-17):** càng lên cấp cao thì điểm cần để lên cấp kế tiếp càng nhiều, để việc chinh phục có cảm giác khó và đáng giá. Hiện mỗi cấp luôn cần 100 điểm (`points.per_level`).
+**Mục tiêu (2026-12-17):** càng lên cấp cao thì điểm cần để lên cấp kế tiếp càng nhiều, để việc chinh phục có cảm giác khó và đáng giá. Trước F2b mỗi cấp luôn cần 100 điểm (`points.per_level`, đã bỏ).
 
 **Đường cong đã chọn (kiểu A, tăng đều):** cấp 1 lên cấp 2 cần `base` điểm; mỗi cấp sau cần thêm `step` điểm so với cấp trước. Mặc định `base = 100`, `step = 20`.
 
@@ -363,7 +379,7 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 
 **Thay đổi kỹ thuật dự kiến:**
 - `lib/journey/levels.ts`: `levelFor(points, { base, step })` vẫn là hàm thuần, trả thêm điểm đã có trong cấp và điểm cần cho cấp này để thanh tiến độ tính đúng. Tính bằng vòng lặp hoặc công thức bậc hai, có test biên (0 điểm, đúng mốc, mốc − 1, `step = 0` phải ra kết quả như hiện tại).
-- Remote Config: thêm `points.level_base` (100) và `points.level_step` (20) trong `lib/config/keys.ts` và `defaults.ts`. Giữ `points.per_level` làm giá trị cũ, hoặc đổi tên thành `level_base` và xóa key cũ (chọn khi làm).
+- Remote Config: thêm `points.level_base` (100) và `points.level_step` (20) trong `lib/config/keys.ts` và `defaults.ts`; đã xóa key cũ `points.per_level` (làm xong: đổi tên thành `level_base`).
 - Sửa chỗ dùng `levelFor`: `lib/journey/model.ts`, `components/ui/points-info.tsx`.
 - Hộp thoại "Điểm và cấp": thay câu "Cứ mỗi 100 điểm bạn lên một cấp" bằng câu mô tả đường cong ("Cấp càng cao càng cần thêm điểm"), và hiện điểm cần cho cấp tiếp theo.
 - Cấp tính từ tổng điểm nên không cần di chuyển dữ liệu. **Tác động:** người dùng cũ có thể thấy cấp thấp đi (ví dụ 380 điểm: cấp 4 hiện tại, cấp 3 theo kiểu A). Cần thông báo trong hộp thoại hoặc chấp nhận vì còn ít người dùng.

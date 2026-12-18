@@ -111,6 +111,10 @@ Because of the static export, dynamic routes (`lesson/[code]`, `real-life/[group
 
 `firebase/firestore.rules` whitelists the keys of each subcollection under `users/{uid}`, so a new field or collection there is rejected until the rules change (add tests in `tests/rules/` with it). Also check the Zod schemas in `lib/repo/schemas.ts`, backup/merge (`lib/export/`, `lib/repo/backup.repo.ts`), account deletion, and `firestore.indexes.json` for new queries.
 
+### Points and levels
+
+Level is never stored: it is derived from the sum of daily `points` by `lib/journey/levels.ts` (pure). Cost of level n to n+1 is `points.level_base + points.level_step × (n − 1)`; titles start at the levels in `level.title_starts`. `useLevelUp` (`lib/journey/use-level-up.ts`) reads the total before a lesson, practice or review run and `award(points)` shows `LevelUpDialog` when the level changes. Titles are drawn by `TitleBadge` with existing colour tokens. Anti-farming is deliberately not implemented; revisit before the leaderboard.
+
 ### Feature flags
 
 `feature.backup`, `feature.real_life` and `real_life.unlock_all` gate unfinished or hidden features (see `lib/config/defaults.ts`). E2E turns them on with `NEXT_PUBLIC_CONFIG_OVERRIDES`, which only works with the emulator.

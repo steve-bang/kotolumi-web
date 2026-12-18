@@ -544,6 +544,8 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 
 ### F9 Thi thử (mock test)
 
+**Cập nhật 2026-12-18:** đã có báo cáo nghiên cứu cấu trúc, thời gian, cách chấm và dạng câu hỏi N5 tại [jlpt-n5-exam-research.md](./jlpt-n5-exam-research.md); đoạn dưới đây là ghi chú cũ, ưu tiên theo báo cáo (90 phút, 20/40/30, khoảng 67 câu, đậu 80/180 kèm sàn 38/120 và 19/60). Số câu từng dạng cần đối chiếu lại với jlpt.jp khi trang hoạt động.
+
 **Cấu trúc N5 tham khảo** (chưa đối chiếu được với jlpt.jp ở ngày ghi, phải kiểm trước khi code): từ vựng 20 phút; ngữ pháp và đọc 40 phút; nghe 30 phút; tổng 180 điểm, đậu từ 80, có điểm liệt từng phần.
 
 **Hiện trạng:** chưa có bài ngữ pháp (Phase 4) và chưa có nội dung đọc, nghe theo dạng đề.

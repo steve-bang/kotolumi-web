@@ -1,5 +1,13 @@
 import { expect, test, type Page } from '@playwright/test';
-import { answerQuiz, finishLearnStep, firstUid, onboard, resetEmulators, seedDay } from './helpers';
+import {
+  answerQuiz,
+  finishLearnStep,
+  firstUid,
+  LESSON_URL,
+  onboard,
+  resetEmulators,
+  seedDay,
+} from './helpers';
 
 test.beforeEach(async () => {
   await resetEmulators();
@@ -9,7 +17,7 @@ test.beforeEach(async () => {
 async function finishLessonWith(page: Page, points: number) {
   await onboard(page);
   await seedDay(await firstUid(), '2026-12-01', { points });
-  await page.getByRole('link', { name: 'Bắt đầu học' }).first().click();
+  await page.goto(LESSON_URL);
   await finishLearnStep(page);
   await answerQuiz(page);
   await expect(page.getByRole('heading', { name: 'Hoàn thành bài học!' })).toBeVisible();

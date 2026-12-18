@@ -38,6 +38,9 @@ test('the level label on Journey explains points and levels', async ({ page }) =
   await expect(dialog.getByText('+30 điểm')).toBeVisible();
   await expect(dialog.getByText('+2 điểm')).toBeVisible();
   await expect(dialog.getByText('+3 điểm')).toBeVisible();
+  await expect(dialog.getByText('Lữ khách')).toBeVisible();
+  await expect(dialog.getByText('Cấp 20+')).toBeVisible();
+  await expect(dialog.getByText(/Cấp càng cao, cần thêm 20 điểm/)).toBeVisible();
 
   await page.keyboard.press('Escape');
   await expect(dialog).toBeHidden();

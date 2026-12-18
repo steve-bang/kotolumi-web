@@ -1,5 +1,6 @@
 'use client';
 import { PointsInfoButton } from '@/components/ui/points-info';
+import { TitleBadge } from '@/components/ui/title-badge';
 import { SettingsLink } from '@/components/layout/settings-link';
 import { useMemo } from 'react';
 import { LoadError } from '@/components/feedback/load-error';
@@ -7,6 +8,7 @@ import { Skeleton } from '@/components/feedback/skeleton';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
+import { pointsForLevel, titleIndexFor } from '@/lib/journey/levels';
 import { buildJourney } from '@/lib/journey/model';
 import { toLocalDate } from '@/lib/time/local-date';
 import { useStreakFreeze } from '@/stores/habit';
@@ -43,7 +45,9 @@ function JourneyLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
 }
 
 function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyData }) {
-  const pointsPerLevel = useConfig(CONFIG.pointsPerLevel);
+  const levelBase = useConfig(CONFIG.pointsLevelBase);
+  const levelStep = useConfig(CONFIG.pointsLevelStep);
+  const titleStarts = useConfig(CONFIG.levelTitleStarts);
   const hiraganaTotal = useConfig(CONFIG.journeyHiraganaTotal);
   const boxCount = useConfig(CONFIG.reviewLeitnerIntervalsDays).length;
   const freezePerWeek = useStreakFreeze();
@@ -60,12 +64,15 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
         phase1Lessons: data.phase1Lessons,
         today: toLocalDate(data.loadedAt, timeZone),
         now: data.loadedAt,
-        config: { pointsPerLevel, hiraganaTotal, boxCount, freezePerWeek },
+        config: { levelBase, levelStep, hiraganaTotal, boxCount, freezePerWeek },
       }),
-    [data, timeZone, pointsPerLevel, hiraganaTotal, boxCount, freezePerWeek],
+    [data, timeZone, levelBase, levelStep, hiraganaTotal, boxCount, freezePerWeek],
   );
 
   if (model.isEmpty) return <JourneyEmpty />;
+
+  const titleIndex = titleIndexFor(model.level, titleStarts);
+  const nextStart = titleStarts[titleIndex + 1];
 
   const hours = Math.floor(model.overview.minutes / 60);
   const overview = [
@@ -98,7 +105,17 @@ function JourneyContent({ timeZone, data }: { timeZone: string; data: JourneyDat
           <PointsInfoButton points={model.points} className="border-border bg-surface border px-4">
             {copy.toNext(model.toNextLevel, model.level + 1)}
           </PointsInfoButton>
+          <TitleBadge index={titleIndex} className="h-9" />
         </div>
+        {nextStart !== undefined && (
+          <p className="text-muted-foreground text-body-sm m-0">
+            {copy.rankHint(
+              vi.ranks.names[titleIndex + 1]!,
+              nextStart,
+              pointsForLevel(nextStart, { base: levelBase, step: levelStep }) - model.points,
+            )}
+          </p>
+        )}
       </header>
 
       <section

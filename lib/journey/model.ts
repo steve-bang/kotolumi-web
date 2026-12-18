@@ -15,7 +15,8 @@ export interface JourneyInput {
   today: string;
   now: Date;
   config: {
-    pointsPerLevel: number;
+    levelBase: number;
+    levelStep: number;
     hiraganaTotal: number;
     boxCount: number;
     freezePerWeek: number;
@@ -43,6 +44,9 @@ export interface JourneyModel {
   points: number;
   level: number;
   toNextLevel: number;
+  /** What the current level costs, and the points already earned inside it. */
+  levelSpan: number;
+  levelInto: number;
   studyDays: number;
   /** True until the first lesson is finished. */
   isEmpty: boolean;
@@ -59,7 +63,10 @@ const sum = (xs: readonly number[]) => xs.reduce((a, b) => a + b, 0);
 export function buildJourney(i: JourneyInput): JourneyModel {
   const active = i.days.filter((d) => d.lessons + d.reviews > 0).map((d) => d.day);
   const points = sum(i.days.map((d) => d.points));
-  const { level, toNext } = levelFor(points, i.config.pointsPerLevel);
+  const { level, toNext, span, into } = levelFor(points, {
+    base: i.config.levelBase,
+    step: i.config.levelStep,
+  });
   const streak = computeStreak(active, i.today, i.config.freezePerWeek);
 
   const hira = i.items.filter((x) => isHira(x.code));
@@ -79,6 +86,8 @@ export function buildJourney(i: JourneyInput): JourneyModel {
     points,
     level,
     toNextLevel: toNext,
+    levelSpan: span,
+    levelInto: into,
     studyDays: active.length,
     isEmpty: i.lessonsDone === 0,
     overview: {

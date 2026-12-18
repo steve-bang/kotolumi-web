@@ -1,5 +1,7 @@
 'use client';
 import { useMemo, useState } from 'react';
+import { LevelUpDialog } from '@/components/ui/level-up-dialog';
+import { useLevelUp } from '@/lib/journey/use-level-up';
 import { LoadError } from '@/components/feedback/load-error';
 import { Skeleton } from '@/components/feedback/skeleton';
 import { CONFIG } from '@/lib/config/keys';
@@ -49,14 +51,30 @@ function PracticeLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
   return <PracticeContent uid={uid} timeZone={timeZone} data={state.data} />;
 }
 
-function PracticeContent({
+function PracticeContent(props: { uid: string; timeZone: string; data: PracticeData }) {
+  const { levelUp, award, dismiss } = useLevelUp(props.uid);
+  return (
+    <>
+      <PracticeBody {...props} onAward={award} />
+      <LevelUpDialog
+        level={levelUp?.level ?? null}
+        points={levelUp?.points ?? 0}
+        onClose={dismiss}
+      />
+    </>
+  );
+}
+
+function PracticeBody({
   uid,
   timeZone,
   data,
+  onAward,
 }: {
   uid: string;
   timeZone: string;
   data: PracticeData;
+  onAward: (points: number) => void;
 }) {
   const minChars = useConfig(CONFIG.practiceMinLearnedChars);
   const counts = useConfig(CONFIG.practiceQuestionCounts);
@@ -129,9 +147,10 @@ function PracticeContent({
           questions={step.questions}
           items={data.items}
           chars={data.chars}
-          onFinish={(outcome) =>
-            setStep({ name: 'result', outcome, mode: step.mode, count: step.count })
-          }
+          onFinish={(outcome) => {
+            onAward(outcome.points);
+            setStep({ name: 'result', outcome, mode: step.mode, count: step.count });
+          }}
         />
       )}
       {step.name === 'result' && (

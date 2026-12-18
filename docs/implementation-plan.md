@@ -350,6 +350,48 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 
 **Đã làm (2026-12-16):** `components/ui/points-info.tsx` (`PointsInfoButton`, `PointsInfoDialog`), chữ trong `vi.pointsInfo`, các số lấy từ `points.*`. Nhãn bấm được ở Hành trình (hai nhãn, có khối cấp hiện tại và thanh tiến độ), màn xong bài (+điểm bài học), kết quả Luyện tập, tổng kết ôn tập và Recap (ba màn sau chỉ giải thích cách tính, không hiện cấp). Cấp vẫn là số. e2e: `tests/e2e/points-info.spec.ts`.
 
+### F2b Cấp càng cao càng khó, thêm yếu tố game (đã làm, chờ duyệt PR)
+
+**Mục tiêu (2026-12-17):** càng lên cấp cao thì điểm cần để lên cấp kế tiếp càng nhiều, để việc chinh phục có cảm giác khó và đáng giá. Hiện mỗi cấp luôn cần 100 điểm (`points.per_level`).
+
+**Đường cong đã chọn (kiểu A, tăng đều):** cấp 1 lên cấp 2 cần `base` điểm; mỗi cấp sau cần thêm `step` điểm so với cấp trước. Mặc định `base = 100`, `step = 20`.
+
+- Điểm cần để đi từ cấp n lên cấp n+1: `base + step × (n − 1)`.
+- Tổng điểm để đạt cấp L: `base × (L − 1) + step ÷ 2 × (L − 1) × (L − 2)`.
+- Mốc với mặc định: cấp 5 = 520 điểm, cấp 10 = 1.620, cấp 20 = 5.320, cấp 30 = 11.020.
+- Mốc tham chiếu: 137 bài học cho tối đa khoảng 4.100 điểm, chưa tính ôn tập và luyện tập. Người học đều qua 4 tháng ước tính đạt khoảng cấp 20 đến 25 (ước tính, chưa đo).
+
+**Thay đổi kỹ thuật dự kiến:**
+- `lib/journey/levels.ts`: `levelFor(points, { base, step })` vẫn là hàm thuần, trả thêm điểm đã có trong cấp và điểm cần cho cấp này để thanh tiến độ tính đúng. Tính bằng vòng lặp hoặc công thức bậc hai, có test biên (0 điểm, đúng mốc, mốc − 1, `step = 0` phải ra kết quả như hiện tại).
+- Remote Config: thêm `points.level_base` (100) và `points.level_step` (20) trong `lib/config/keys.ts` và `defaults.ts`. Giữ `points.per_level` làm giá trị cũ, hoặc đổi tên thành `level_base` và xóa key cũ (chọn khi làm).
+- Sửa chỗ dùng `levelFor`: `lib/journey/model.ts`, `components/ui/points-info.tsx`.
+- Hộp thoại "Điểm và cấp": thay câu "Cứ mỗi 100 điểm bạn lên một cấp" bằng câu mô tả đường cong ("Cấp càng cao càng cần thêm điểm"), và hiện điểm cần cho cấp tiếp theo.
+- Cấp tính từ tổng điểm nên không cần di chuyển dữ liệu. **Tác động:** người dùng cũ có thể thấy cấp thấp đi (ví dụ 380 điểm: cấp 4 hiện tại, cấp 3 theo kiểu A). Cần thông báo trong hộp thoại hoặc chấp nhận vì còn ít người dùng.
+
+**Thêm yếu tố game (đã đồng ý hướng, chờ duyệt thiết kế):**
+1. **Danh hiệu theo mốc cấp (đã chọn bộ "game", 2026-12-17).** Cấp vẫn là số, danh hiệu hiện thêm bên cạnh. Tên và mốc nằm trong `lib/copy/vi.ts` và cấu hình, không viết cứng ở màn hình.
+
+   | Mốc cấp | Danh hiệu | Màu nhãn (token sẵn có) |
+   |---|---|---|
+   | 1–4 | Tân binh | Slate 100 / Slate 700 (nhãn Default) |
+   | 5–9 | Lữ khách | Teal 100 / Teal 800 (nhãn Brand) |
+   | 10–14 | Kiếm khách | Blue 50 / Blue 700 (nhãn Info) |
+   | 15–19 | Cao thủ | Teal 800 đậm / chữ trắng |
+   | 20 trở lên | Samurai | Amber 50 / Amber 800 (màu "thành tích", chỉ dành cho danh hiệu cao nhất) |
+
+   Mỗi danh hiệu có biểu tượng riêng (kiểm tra bộ `Icon` khi thiết kế, thiếu thì thêm), để không truyền thông tin chỉ bằng màu. Không thêm màu mới (theo `docs/color-system.md`). Danh hiệu không hứa năng lực tiếng Nhật, chỉ phản ánh mức độ chăm học.
+2. **Khoảnh khắc lên cấp.** Hộp chúc mừng ngắn khi lên cấp, nhấn mạnh hơn ở cấp 5, 10, 20. Hiện lúc xong bài học, kết quả luyện tập hoặc tổng kết ôn tập (nơi điểm được cộng). Cần xử lý trường hợp một lần cộng điểm qua nhiều cấp. Hiệu ứng theo `docs/motion-system.md`, tôn trọng "giảm chuyển động".
+3. **Thanh tiến độ ở Hành trình** luôn hiện "còn bao nhiêu điểm nữa lên cấp", tính theo đường cong mới.
+
+**Quyết định (2026-12-17):** không chặn cày điểm trong PR này. Học lại một bài vẫn được +30 và luyện tập không giới hạn mỗi ngày. Việc này phải xem lại trước khi bật bảng xếp hạng (F7).
+
+**Quy trình:** kế hoạch đã duyệt; mình dựng bản thiết kế (hộp chúc mừng lên cấp, hộp thoại mới, thanh tiến độ) để bạn duyệt, rồi mới viết code.
+
+**Đã làm:** `lib/journey/levels.ts` (`levelFor(points, {base, step})`, `pointsForLevel`, `levelUpBetween`, `titleIndexFor`, `isMilestone`, thuần, có test), khóa Remote Config `points.level_base` (100), `points.level_step` (20), `level.title_starts` ([1, 5, 10, 15, 20]; thay `points.per_level`). `components/ui/title-badge.tsx` (5 danh hiệu, icon `rank-*`, chỉ dùng token màu có sẵn: badge default, badge brand, info, banner, achievement; không thêm token mới). `components/ui/level-up-dialog.tsx` (bản thường và bản "Danh hiệu mới" ở cấp 5/10/15/20) cùng hook `lib/journey/use-level-up.ts` (đọc tổng điểm trước khi bắt đầu, báo khi xong bài học, Luyện tập, ôn tập; nhảy nhiều cấp chỉ hiện cấp cao nhất). Hộp thoại "Điểm và cấp" và màn Hành trình hiện danh hiệu, thanh tiến độ theo độ dài của cấp, dòng gợi ý danh hiệu kế tiếp. e2e: `tests/e2e/level-up.spec.ts`, cập nhật `journey` và `points-info`.
+
+**Tác dụng phụ đã biết:** người dùng hiện có có thể tụt cấp (ví dụ 380 điểm: cấp 4 thành cấp 3), vì cấp là suy ra từ tổng điểm. Điểm không mất. Chưa chặn cày điểm; xem lại trước F7.
+
+
 ### F3 Âm thanh khi trả lời đúng
 
 **Hiện trạng:** chỉ có phát âm tiếng Nhật (`lib/audio/speak.ts`), không có âm phản hồi.
@@ -447,5 +489,5 @@ Soạn theo [lecture-authoring.md](./lecture-authoring.md), chia đợt 10–20 
 1. F1: viết lại hay đọc nhắc lại?
 2. F6: đã chốt hộp thoại đóng được.
 3. F7 và F8: có nâng Firebase lên gói Blaze không?
-4. F2: có đặt tên cho cấp bậc không?
+4. F2: đã chọn danh hiệu theo mốc cấp (bộ tên "game": Tân binh, Lữ khách, Kiếm khách, Cao thủ, Samurai; chi tiết ở F2b).
 5. Ai rà soát tiếng Nhật cho bài giảng, câu nghe và đề thi.

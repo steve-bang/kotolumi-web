@@ -203,6 +203,63 @@ Cách làm này khớp với ghi chú F9 trong `docs/implementation-plan.md` (kh
 - Quyết định có hiển thị “điểm ước tính” hay chỉ hiển thị % và mức A/B/C.
 - Ai rà soát tiếng Nhật cho đề tự soạn, và nguồn audio cho phần nghe.
 
+## Luồng thi thử như thật: từng bước từ đăng ký đến kết quả
+
+Yêu cầu mới (2026-12-18): tính năng thi thử phải mô phỏng cả hành trình của một thí sinh, không chỉ phần làm bài. Dưới đây là luồng đề xuất, mỗi bước ghi rõ thi thật diễn ra thế nào, thi thử làm gì, và chỗ nào chưa kiểm chứng. Thi thật ở Việt Nam do trung tâm đầu mối tại địa phương nhận đăng ký, nên các bước đăng ký và nhận phiếu có thể khác tùy nơi; luồng thi thử chỉ bám khung chung.
+
+### Nguyên tắc: giống thật về trải nghiệm, không giả mạo
+
+- Mọi màn hình ghi rõ “Thi thử” và “không phải phiếu thi chính thức”. Không dùng logo, tên hay mẫu biểu của đơn vị tổ chức kỳ thi thật, để không ai nhầm với giấy tờ thật.
+- Không thu giấy tờ tùy thân, số căn cước, thẻ thanh toán hay ảnh. Số báo danh và phòng thi là dữ liệu giả lập do app sinh ra.
+- Có hai chế độ: **Mô phỏng đầy đủ** (đi hết luồng, đúng thứ tự và thời gian, không tạm dừng) và **Luyện từng phần** (làm một phần, được tạm dừng, xem đáp án ngay). Chỉ chế độ đầy đủ mới có ý nghĩa “giống thật”.
+
+### Bảng luồng
+
+| Bước | Thi thật | Thi thử (đề xuất) | Ghi chú |
+| --- | --- | --- | --- |
+| 1. Chọn kỳ thi | Mỗi năm thi hai kỳ (tháng 7 và tháng 12), mỗi kỳ có hạn đăng ký riêng, thường mở khoảng 3 tháng trước ngày thi | Màn hình “Kỳ thi thử”: chọn đề (paper), chọn ngày giờ muốn thi (có thể thi ngay) | Giữ mô phỏng “kỳ” là tùy chọn, mặc định thi bất kỳ lúc nào |
+| 2. Đăng ký | Điền thông tin cá nhân, chọn cấp độ và địa điểm, thanh toán lệ phí, đồng ý quy chế | Form ngắn: tên hiển thị, chọn cấp N5, chọn địa điểm thi giả lập, tích đồng ý quy chế; không thanh toán | Ngày thi thật chỉ nhận đăng ký trong khoảng hạn nhất định; thi thử không giới hạn |
+| 3. Phiếu dự thi | Thí sinh nhận phiếu có số báo danh, phòng thi, giờ tập trung; phải mang theo cùng giấy tờ có ảnh | Sinh phiếu “Thi thử” gồm số báo danh giả lập, phòng, giờ tập trung, lịch từng phần, danh sách vật dụng; cho tải về hoặc in | Số báo danh sinh từ id lần thi, không trùng định dạng số thật |
+| 4. Chuẩn bị | Mang bút chì HB hoặc mềm hơn, tẩy, giấy tờ có ảnh, đồng hồ; điện thoại phải tắt | Màn hình checklist vật dụng và nhắc lịch; kiểm tra loa hoặc tai nghe, thử âm lượng bằng một đoạn thu mẫu | Phần nghe cần thiết bị âm thanh tốt, nên kiểm tra trước giờ thi |
+| 5. Ngày thi: check-in | Đến đúng giờ tập trung, kiểm tra giấy tờ, vào phòng đúng số báo danh | Màn hình đếm ngược tới giờ tập trung, “vào phòng”, xác nhận đã tắt thông báo; không cho vào sau khi đã bắt đầu phần nghe | Thi thật không cho vào muộn phần nghe và coi như vắng phần đó |
+| 6. Hướng dẫn trước mỗi phần | Giám thị đọc hướng dẫn trước mỗi phần và phát đề | Màn hình hướng dẫn ngắn trước mỗi phần, nút “Bắt đầu” chỉ mở khi hết giờ hướng dẫn hoặc người thi bấm | Thời lượng hướng dẫn chưa kiểm chứng, đặt trong cấu hình |
+| 7. Phần 1: Từ vựng (20 phút) | Làm trên đề giấy, tô đáp án vào phiếu trả lời | Giao diện làm bài có đồng hồ đếm ngược; chế độ “phiếu tô” cho phép chọn đáp án ở một bảng ô tròn riêng, tách khỏi câu hỏi | Bật phiếu tô là tùy chọn, vì trên màn hình nhỏ có thể bất tiện |
+| 8. Nghỉ | Có giờ nghỉ giữa các phần; thí sinh quay lại ghế trước khi hết giờ nghỉ | Màn hình nghỉ đếm ngược; hết giờ nghỉ tự vào phần kế | Độ dài giờ nghỉ chưa kiểm chứng, đặt trong cấu hình |
+| 9. Phần 2: Ngữ pháp và đọc hiểu (40 phút) | Được quay lại các câu trong cùng phần, nhưng không được quay lại phần trước | Cho phép đánh dấu và đổi đáp án trong phần; sau khi hết phần thì khóa, không quay lại | Bắt buộc cho chế độ đầy đủ |
+| 10. Phần 3: Nghe hiểu (30 phút) | Nghe băng, đánh dấu đáp án ngay trong lúc nghe | Phát bản thu theo thứ tự, người thi chọn đáp án trong lúc nghe; không tua lại | Cách phát lặp từng dạng chưa kiểm chứng, theo Official Practice Workbook |
+| 11. Kết thúc, nộp bài | Hết giờ thì thu đề và phiếu, không được mang đề ra ngoài | Hết giờ tự nộp; hiện màn hình “Đã thu bài” và không cho xem lại đề ngay | Không cho phép xem đáp án trước khi thi xong cả ba phần |
+| 12. Chờ kết quả | Kết quả công bố trực tuyến khoảng hai tháng sau, giấy báo điểm gửi sau đó; ai vắng một phần thì bị tính trượt và không có điểm từng phần | Màn hình “Đang chấm” rồi công bố; thời gian chờ cấu hình, mặc định ngay lập tức | Mô phỏng chờ vài ngày thì hại trải nghiệm; để tùy chọn |
+| 13. Xem kết quả | Giấy báo điểm có đậu hoặc trượt, điểm từng mục, mức A, B, C và thông tin tham khảo; người đậu được cấp chứng nhận | Màn hình kết quả dạng giấy báo điểm “Thi thử”: đậu hoặc trượt, % đúng từng mục và mức A, B, C; vắng một phần thì trượt, không hiện điểm mục | Chỉ hiển thị ước tính, ghi rõ không thay thế điểm thật |
+| 14. Sau kết quả | Thí sinh tự ôn lại | Xem lại từng câu với đáp án và giải thích tiếng Việt, câu sai vào hàng ôn tập, lịch sử các lần thi và biểu đồ tiến bộ | Phần này thi thật không có, là giá trị thêm của app |
+
+### Máy trạng thái của một lần thi
+
+Để làm đúng luồng trên, trạng thái của lần thi phải đi theo thứ tự, và mỗi lần chuyển trạng thái cần lưu để mở lại app thì tiếp tục đúng chỗ:
+
+`registered` → `ready` (đã check-in) → `sec1` → `break1` → `sec2` → `break2` → `sec3` → `submitted` → `scored`
+
+- Mỗi trạng thái làm bài có mốc thời gian bắt đầu (`startedAt`). Thời gian còn lại tính từ mốc đó chứ không đếm trong bộ nhớ, để đóng tab hoặc tải lại trang không làm mất hay kéo dài giờ.
+- Chế độ đầy đủ không cho tạm dừng. Nếu người thi thoát giữa chừng, đồng hồ vẫn chạy; khi quay lại hết giờ thì tự nộp phần đó. Quy tắc “vắng phần nào thì tính trượt” áp dụng như thật.
+- Chế độ từng phần cho phép tạm dừng và xem đáp án ngay.
+
+### Cập nhật cho schema ở phần sau
+
+- Thay `status` của attempt bằng danh sách trạng thái ở trên, và thêm `candidateNo`, `room`, `voucherIssuedAt` (dữ liệu giả lập để dựng lại phiếu dự thi), `sectionStartedAt` (map phần → mốc bắt đầu), `absentSections`.
+- Thêm `examMode: 'full' | 'section'` (hiện schema gọi là `mode`; nên đổi tên để không nhầm với chế độ Luyện tập).
+- Blueprint thêm `breaks` (giây nghỉ giữa các phần), `instructionSeconds` (thời gian hướng dẫn trước mỗi phần), `lateEntryClosedAt` (mốc không cho vào muộn, chỉ áp cho phần nghe). Các giá trị này lấy từ cấu hình, vì chưa có nguồn chính thức.
+- Thêm khóa Remote Config: `mock.result_delay_seconds` (mặc định 0), `mock.allow_pause_full` (false), `mock.answer_sheet_mode` (mặc định tắt), `mock.late_entry_blocked` (true).
+- Giữ nguyên các thay đổi rules, backup, xóa tài khoản đã nêu; chỉ thêm các khóa mới vào danh sách khóa cho phép.
+
+### Việc cần chốt trước khi làm
+
+- Mặc định là thi ngay hay có “kỳ thi thử” theo lịch (ví dụ mỗi tháng một kỳ)? Đề xuất: thi ngay, kỳ theo lịch làm sau.
+- Có làm “phiếu tô” riêng hay chỉ chọn trực tiếp trên câu hỏi? Đề xuất: làm sau, vì chi phí giao diện cao mà giá trị thấp trên điện thoại.
+- Có cho in phiếu dự thi dạng PDF không? Đề xuất: có, vì tạo cảm giác thật, và ghi rõ “Thi thử” trên phiếu.
+- Thời lượng hướng dẫn và giờ nghỉ giữa các phần: cần đối chiếu Official Practice Workbook hoặc thông báo của trung tâm thi tại Việt Nam.
+- Có mở thi thử cho khách không đăng nhập? Đề xuất: được làm nhưng chỉ lưu trong máy, giống ghi chú F9.
+
+Nguồn tham khảo cho luồng này: hướng dẫn thi của jlpt.jp và các trang hướng dẫn thí sinh của các đơn vị tổ chức tại nước ngoài (các mục về giấy tờ có ảnh, bút chì, tắt điện thoại, không vào muộn phần nghe, vắng phần nào thì tính trượt, công bố kết quả trực tuyến khoảng hai tháng sau). Hướng dẫn ở từng nước có thể khác; luồng ở Việt Nam cần đối chiếu với thông báo của trung tâm đầu mối tại địa phương.
+
 ## Đề xuất thiết kế schema
 
 Nên tách dữ liệu thành bốn lớp: đặc tả đề (blueprint), kho câu hỏi (unit), đề thi (paper) và lần làm bài (attempt). Cách này cho phép đổi số câu hoặc thời gian khi JLPT đổi mà không sửa code, và dùng lại một câu hỏi trong nhiều đề. Cách đặt tên và kiểm tra theo quy ước hiện có của repo: mã `codeSchema`, `schemaVersion`, Zod ở biên, đường dẫn Firestore chỉ khai báo trong `lib/firebase/paths.ts`.

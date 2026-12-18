@@ -92,7 +92,7 @@ Onboarding 6 bước (bỏ bước kiểm tra xếp trình độ, nối "đã bi
 | Mục | Ghi chú |
 |---|---|
 | Ôn tập có thêm bước "Hiện đáp án" và màn tổng kết (nhớ ngay lần đầu, điểm, về trang chủ) | Thêm so với thiết kế |
-| Luyện tập mới có 2 chế độ (Nghe→chọn chữ, Nhìn chữ→cách đọc); thiếu "Ghép chữ với âm" và danh sách "Gần đây" | Làm sau |
+| Luyện tập mới có 2 chế độ (Nghe→chọn chữ, Nhìn chữ→cách đọc); thiếu "Ghép chữ với âm" và danh sách "Gần đây" | Làm sau. Chế độ Luyện tập trộn đã chốt nghiệp vụ (2026-12-18), xem mục 4 |
 | Hành trình: hàng "Nghe" hiện "Chưa có dữ liệu" | Chờ dữ liệu nghe |
 | Màn "Bạn đã làm được gì" (JourneyCanDo) | Chưa làm |
 | Bảo vệ chuỗi tính theo tuần (`streak.freeze_per_week`), không phải "tối đa 2 lần/tháng" như thiết kế; chưa đếm số lần đã dùng | Cần chốt lại quy tắc |
@@ -172,7 +172,7 @@ Theo dõi: tỷ lệ hoàn thành onboarding, tỷ lệ xong bài đầu tiên, 
 - Câu hỏi của bài ôn chỉ được dùng chữ đã học ở bài trước hoặc bài hiện tại (kiểm khi build).
 - e2e không đọc `content/` mà đọc `tests/fixtures/content/` (bản đóng băng của 3 bài đầu), nên thêm bài không làm vỡ test. Xem `tests/fixtures/README.md`.
 - Mỗi chữ có mã `hira.*` hoặc `kata.*`; Hành trình chỉ đếm `hira.*`, nên Katakana chưa có thống kê riêng.
-- Bài từ vựng khai báo `itemKind: "word"`; mã từ là `vocab.<romaji>`. Từ được ôn trong hàng ôn tập nhưng không đưa vào Luyện tập (chỉ dành cho chữ) và không tính vào Hành trình. Câu hỏi từ có ba kiểu: nghĩa của từ (`optionShows: "hint"`), từ theo nghĩa (`"ch"`) và cách đọc (`"romaji"`, có thể thêm đáp án nhiễu `decoy` như `sakaa` cho サッカー). Mỗi bước học có thể có `note` (mẹo, quy tắc).
+- Bài từ vựng khai báo `itemKind: "word"`; mã từ là `vocab.<romaji>`. Từ được ôn trong hàng ôn tập và không tính vào Hành trình. Hiện chưa đưa vào Luyện tập (chỉ dành cho chữ); chế độ Luyện tập trộn (chốt 2026-12-18, chưa làm) sẽ đưa từ vựng vào, từ đời thường thì không. Câu hỏi từ có ba kiểu: nghĩa của từ (`optionShows: "hint"`), từ theo nghĩa (`"ch"`) và cách đọc (`"romaji"`, có thể thêm đáp án nhiễu `decoy` như `sakaa` cho サッカー). Mỗi bước học có thể có `note` (mẹo, quy tắc).
 - `ぢ` và `づ` (cũng như `ヂ`, `ヅ`) chưa được dạy thành chữ riêng vì đọc trùng `じ` và `ず` (chỉ nhắc trong gợi ý); Phase 2 xử lý cùng trường âm và âm ngắt.
 - Tổng số chữ Hiragana cho thành tựu "Hiragana Master" lấy từ Remote Config `journey.hiragana_total` (mặc định 102); nếu thêm hay bớt chữ phải đổi cùng lúc.
 
@@ -193,14 +193,14 @@ Yêu cầu của chủ dự án (2026-12-11). Mới chỉ ghi lại, chưa thi�
 - đúng hoặc sai.
 Cần: mở rộng schema (`kind` của câu hỏi, giữ tương thích `schemaVersion`), một component riêng cho mỗi dạng, và tỷ lệ các dạng nên đặt trong Remote Config thay vì hard-code.
 
-**2. Câu hỏi hoặc đáp án có hình ảnh thực tế.** Phù hợp nhất với từ vựng cụ thể (đồ ăn, động vật, đồ vật, nơi chốn, biển hiệu). Cần chốt trước:
+**2. Câu hỏi hoặc đáp án có hình ảnh thực tế.** Phù hợp nhất với từ vựng cụ thể (đồ ăn, động vật, đồ vật, nơi chốn, biển hiệu). **Bổ sung (2026-12-18):** chủ dự án muốn phần học từ vựng có hình minh họa để dễ nhớ, nên ảnh không chỉ dùng trong câu hỏi mà còn hiện ngay trên thẻ học từ (bước `learn`), cạnh chữ, romaji, nghĩa và ví dụ. Hiện thẻ từ chưa có trường ảnh nào. Ưu tiên từ cụ thể nhìn thấy được (đồ ăn, động vật, đồ vật, nơi chốn, màu sắc); từ trừu tượng (động từ, tính từ, hỏi đáp) có thể không cần ảnh, nên trường `image` là tùy chọn. Cần chốt trước:
 - nguồn ảnh và **giấy phép** (ảnh tự chụp, ảnh có giấy phép cho phép dùng thương mại và ghi nguồn, hoặc kho ảnh trả phí). Không lấy ảnh từ web tùy ý;
 - dung lượng và tải ảnh: site là tĩnh nên ảnh nằm trong bản build hoặc trên Storage/CDN, cần nén (WebP/AVIF), kích thước cố định để không nhảy bố cục, và tải trước ảnh của câu kế tiếp;
 - truy cập: mọi ảnh cần văn bản thay thế (`alt`), và ảnh không được là cách duy nhất để trả lời;
 - offline: ảnh có được cache không (liên quan đến service worker ở Giai đoạn 7);
 - schema: thêm trường `image` (đường dẫn, `alt`, nguồn, giấy phép) cho từ, rồi dùng được ở cả đề bài lẫn đáp án.
 
-**3. Chế độ học trộn lộn xộn (xáo trộn).** Trộn từ nhiều bài và nhiều chủ đề thay vì học theo thứ tự. Cần chốt:
+**3. Chế độ học trộn lộn xộn (xáo trộn).** Trộn từ nhiều bài và nhiều chủ đề thay vì học theo thứ tự. **Đã chốt nghiệp vụ (2026-12-18), xem "Đặc tả nghiệp vụ: Luyện tập trộn" bên dưới.** Các câu hỏi ban đầu:
 - lấy từ những mục đã học (không đưa từ chưa gặp vào), ưu tiên mục đến hạn ôn theo SRS;
 - có tính điểm và hàng ôn tập như phiên Luyện tập hiện tại hay chỉ là chế độ thử sức;
 - phạm vi trộn: cả Hiragana, Katakana và từ vựng, hay cho người học chọn;
@@ -208,6 +208,77 @@ Cần: mở rộng schema (`kind` của câu hỏi, giữ tương thích `schema
 - số câu mỗi phiên, thứ tự ngẫu nhiên có hạt giống để test được, và các ngưỡng này đặt trong Remote Config.
 
 Gợi ý thứ tự: (3) trộn từ đã học trước, vì ít đụng schema và tận dụng được Luyện tập hiện có; rồi (1) vài dạng dễ nhất (nghe, đúng sai, điền chỗ trống); (2) làm sau cùng vì phụ thuộc vào việc có ảnh hợp lệ. Cần thiết kế trên canvas (`design/canvas`) cho các dạng câu hỏi mới trước khi code.
+
+#### Đặc tả nghiệp vụ: Luyện tập trộn (mục 3)
+
+**Tình trạng (2026-12-18): đã chốt nghiệp vụ theo hiện trạng code, chưa thiết kế canvas, chưa code.** Các quyết định dưới đây do Claude đề xuất sau khi đọc `features/practice/*` và `lib/practice/questions.ts`; chủ dự án duyệt khi xem PR đầu tiên.
+
+**Mục tiêu.** Một chế độ thứ ba trong tab Luyện tập: mỗi phiên trộn các mục người học đã học từ nhiều bài, thay vì chỉ hỏi chữ kana theo hai chế độ hiện có. Giúp nhớ lâu hơn và bớt nhàm, nhưng vẫn nằm trong vòng lặp học hằng ngày.
+
+**Quyết định chính.**
+
+| Câu hỏi | Quyết định | Lý do |
+|---|---|---|
+| Có tính điểm và đưa vào hàng ôn tập không? | **Có**, giống hệt Luyện tập hiện tại. Không làm chế độ "thử sức" riêng | Hai kiểu luyện tập cùng loại mà quy tắc khác nhau sẽ gây rối. Người học trả lời sai thì cần được ôn lại dù đang ở chế độ nào |
+| Phạm vi trộn | **Người học chọn**: Hiragana, Katakana, Từ vựng. Mặc định chọn tất cả loại đã học (loại chưa học thì ẩn). Phải chọn ít nhất một loại | Có người chỉ muốn ôn chữ, có người muốn ôn từ. Chọn là một bước nhẹ trên màn chọn chế độ |
+| Từ đời thường (biển hiệu, thực đơn, tên ga) | **Không đưa vào** | Giữ nguyên quyết định cũ: nhóm này nằm riêng, chưa rà soát, và tình huống không cộng điểm |
+| Trả lời đúng có nâng hộp SRS không? | **Không**, như Luyện tập hiện tại. Chỉ Ôn tập mới nâng hộp | Tránh việc luyện nhanh làm lịch ôn bị đẩy xa mà người học chưa được kiểm tra đúng nhịp |
+
+**Quy tắc chọn mục.**
+- Chỉ lấy mục đã có trong `items` của người học (đã học), thuộc loại đã chọn. Không bao giờ đưa mục chưa gặp.
+- Mỗi phiên lấy theo thứ tự ưu tiên: (1) mục đang đến hạn ôn theo SRS, (2) mục vừa sai gần đây (hộp thấp, có `lapses`), (3) còn lại ngẫu nhiên. Tỷ lệ (1)+(2) tối đa `practice.mix.priority_share` (mặc định 0.5) để phiên không toàn mục khó.
+- Mỗi mục được hỏi một lần trước khi lặp lại; không có hai câu liền nhau cùng một mục; ưu tiên xen kẽ loại (không quá `practice.mix.max_same_kind_run` câu liền nhau cùng loại, mặc định 3).
+- Đáp án nhiễu chỉ lấy từ mục đã học **cùng loại** với câu hỏi (kana với kana, từ với từ).
+- Thứ tự ngẫu nhiên nhận hàm `random` truyền vào để test được (như `buildQuestions` hiện có).
+
+**Dạng câu hỏi trong phiên.**
+- Câu kana: dùng lại hai chế độ hiện có (Nghe → chọn chữ, Nhìn chữ → cách đọc), xen kẽ.
+- Câu từ vựng: dùng ba kiểu đã có trong nội dung bài từ vựng: nghĩa của từ, từ theo nghĩa, cách đọc (kể cả `decoy` nếu có). Giọng đọc dùng của trình duyệt như ở bài học.
+- Tỷ lệ các dạng đặt trong `practice.mix.mode_weights`, không hard-code. Dạng câu mới (đúng/sai, điền chỗ trống, ghép cặp) làm ở bước sau, theo mục 1.
+
+**Điểm, chuỗi ngày, phiên.**
+- Đúng: cộng `points.per_practice_correct` (hiện 3) cho cả kana và từ vựng; sai không trừ điểm. Không thêm khóa điểm mới.
+- Sai: `applyGrade(item, 'again')` đưa mục về hộp 1 và hiện ở Ôn tập trong ngày, tính một lần `lapse`. Giống Luyện tập hiện tại.
+- Chuỗi ngày và số phút học ghi như Luyện tập: ngày được tính từ câu trả lời đầu tiên, một phiên tính tối thiểu một phút.
+- Lưu `sessions` với `kind: 'practice'` và thêm trường `variant: 'mix'` cùng `scope` (các loại đã chọn). Trường mới phải tùy chọn để tương thích dữ liệu và sao lưu cũ (`schemaVersion`).
+- Hành trình: từ vựng vẫn **không** tính vào "chữ đã thuộc" (không đổi). Điểm và số phút của phiên trộn thì tính bình thường.
+- Chưa chặn cày điểm, theo quyết định 2026-12-17; phải xem lại cùng Luyện tập trước khi bật bảng xếp hạng (F7).
+
+**Điều kiện mở và trạng thái đặc biệt.**
+- Cần tối thiểu `practice.mix.min_items` mục đã học thuộc phạm vi đã chọn (mặc định 8, lớn hơn `practice.min_learned_chars` = 5 của chế độ kana để đáp án nhiễu có đủ loại). Chưa đủ thì dùng màn "chưa đủ chữ" hiện có, kèm câu chỉ ra còn thiếu bao nhiêu và gợi ý học tiếp bài nào.
+- Số câu mỗi phiên dùng chung `practice.question_counts` và `practice.default_question_count`; thời gian ước tính dùng `practice.seconds_per_question`. Khi phiên trộn có câu từ vựng (đọc lâu hơn), thêm hệ số `practice.mix.word_seconds_factor` (mặc định 1.5) vào ước tính.
+- Khách dùng được như Luyện tập; dữ liệu nằm trong máy và được gộp khi đăng nhập như các phần khác.
+- Thoát giữa chừng: giữ nguyên hành vi hiện tại (điểm và ngày học của các câu đã trả lời vẫn được ghi).
+
+**Màn hình cần thiết kế (canvas, trước khi code).**
+1. Màn chọn chế độ: thêm thẻ "Trộn" (đề xuất gắn nhãn "Mới"), khối chọn phạm vi (ba ô bật/tắt), giữ chọn số câu.
+2. Câu hỏi: dùng chung khung `PracticeSession`; câu từ vựng hiển thị theo `optionShows` (`hint`, `ch`, `romaji`). Cần một biến thể bố cục cho đáp án là nghĩa tiếng Việt (dài hơn một chữ kana).
+3. Kết quả: như hiện tại, thêm danh sách mục sai chia theo loại, nút "Ôn ngay" mở Ôn tập.
+4. Trạng thái: chưa đủ mục, chỉ chọn một loại, lỗi tải dữ liệu.
+
+**Nghiệm thu.**
+- Phiên trộn chỉ chứa mục người học đã học, thuộc đúng phạm vi đã chọn; đáp án nhiễu cùng loại; không mục nào lặp liền kề.
+- Với cùng `random` thì ra cùng bộ câu hỏi (unit test `buildMixQuestions`).
+- Mục đến hạn và mục vừa sai xuất hiện trước, không vượt `practice.mix.priority_share`.
+- Trả lời sai: mục hiện ở Ôn tập trong ngày; trả lời đúng: hộp SRS không đổi, điểm tăng đúng `points.per_practice_correct`.
+- Khóa Remote Config mới (`practice.mix.*`) có mặc định trong `lib/config/defaults.ts`, không có hằng số trong component.
+- e2e: chọn phạm vi, làm hết phiên, thấy điểm và danh sách sai; trộn khi chưa đủ mục hiện màn "chưa đủ".
+
+**Rủi ro và việc để sau.**
+- Nội dung từ vựng chưa được người rành tiếng Nhật rà soát; đưa vào luyện tập làm lỗi lộ ra nhiều hơn. Cần rà soát sớm các từ đã nêu ở mục 4.
+- Từ vựng chưa có audio thu sẵn nên câu nghe từ dùng giọng trình duyệt, chất lượng khác nhau giữa thiết bị.
+- Chưa làm: dạng câu mới, hình ảnh, ghép cặp, "Ghép chữ với âm", danh sách "Gần đây".
+
+### Ghi chú tính năng (chưa làm): học theo chủ đề đời sống hằng ngày
+
+Yêu cầu của chủ dự án (2026-12-18). Mới chỉ ghi lại, chưa thiết kế hay code.
+
+- Người học chọn một chủ đề quen thuộc (ăn uống, mua sắm, di chuyển…) để học và luyện, không phải đi theo thứ tự lộ trình.
+- Mỗi chủ đề gộp hai phần: **từ vựng theo chủ đề** và **tình huống hội thoại** (gọi món, hỏi đường, thanh toán…).
+- **Mở ngay từ đầu**, không cần học xong kana; phần này nên hiện romaji mặc định.
+- Hiện đã có: 23 nhóm từ vựng theo chủ đề trong Phase 3 (chỉ vào được qua lộ trình) và hub "Nhật Bản đời thường" (biển hiệu, thực đơn, tên ga, chuyên đọc). Chưa có nội dung hội thoại nào.
+- Gợi ý để cân nhắc khi làm: tận dụng từ vựng Phase 3 qua một tệp ánh xạ chủ đề, không soạn lại; thêm nhóm "Chủ đề" vào hub đời thường; mã từ dùng chung `vocab.<romaji>` để không nhân đôi mục ôn; có thể thêm bộ lọc chủ đề cho Luyện tập trộn.
+- Cần chốt trước: danh sách chủ đề, cách tính điểm cho tình huống, và ai soạn và rà soát hội thoại (khối lượng lớn, bắt buộc có người rành tiếng Nhật).
 
 ### Ghi chú tính năng (chưa làm): phần giảng bài như giáo trình
 

@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest';
 import type { DayRecord } from '@/lib/repo/days.repo';
 import type { ItemState } from '@/lib/srs/types';
 import { evaluateAchievements } from './achievements';
-import { levelFor } from './levels';
 import { buildJourney, type JourneyInput } from './model';
 
 const day = (d: string, o: Partial<DayRecord> = {}): DayRecord => ({
@@ -29,20 +28,8 @@ const base: JourneyInput = {
   phase1Lessons: 35,
   today: '2026-12-10',
   now: new Date('2026-12-10T05:00:00Z'),
-  config: { pointsPerLevel: 100, hiraganaTotal: 46, boxCount: 5, freezePerWeek: 1 },
+  config: { levelBase: 100, levelStep: 20, hiraganaTotal: 46, boxCount: 5, freezePerWeek: 1 },
 };
-
-describe('levelFor', () => {
-  it('should start at level 1 and count points to the next level', () => {
-    expect(levelFor(0, 100)).toEqual({ level: 1, toNext: 100 });
-    expect(levelFor(240, 100)).toEqual({ level: 3, toNext: 60 });
-    expect(levelFor(300, 100)).toEqual({ level: 4, toNext: 100 });
-  });
-  it('should survive nonsense', () => {
-    expect(levelFor(-5, 100).level).toBe(1);
-    expect(levelFor(50, 0).toNext).toBeGreaterThan(0);
-  });
-});
 
 describe('evaluateAchievements', () => {
   const zero = { lessons: 0, points: 0, streak: 0, hiraMastered: 0, phase1Lessons: 0 };

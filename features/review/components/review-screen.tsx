@@ -15,6 +15,8 @@ import { formatWait } from '@/lib/time/format';
 import { useSessionStore } from '@/stores/session.store';
 import { useReviewData, type ReviewData } from '../use-review-data';
 import { ReviewQueue, ReviewStatCards } from './review-overview';
+import { LevelUpDialog } from '@/components/ui/level-up-dialog';
+import { useLevelUp } from '@/lib/journey/use-level-up';
 import { ReviewSession, type ReviewSummary } from './review-session';
 import { ReviewDone, ReviewEmpty } from './review-states';
 
@@ -40,14 +42,30 @@ function ReviewLoader({ uid, timeZone }: { uid: string; timeZone: string }) {
   return <ReviewContent uid={uid} timeZone={timeZone} data={state.data} />;
 }
 
-function ReviewContent({
+function ReviewContent(props: { uid: string; timeZone: string; data: ReviewData }) {
+  const { levelUp, award, dismiss } = useLevelUp(props.uid);
+  return (
+    <>
+      <ReviewBody {...props} onAward={award} />
+      <LevelUpDialog
+        level={levelUp?.level ?? null}
+        points={levelUp?.points ?? 0}
+        onClose={dismiss}
+      />
+    </>
+  );
+}
+
+function ReviewBody({
   uid,
   timeZone,
   data,
+  onAward,
 }: {
   uid: string;
   timeZone: string;
   data: ReviewData;
+  onAward: (points: number) => void;
 }) {
   const hardLapses = useConfig(CONFIG.reviewHardLapses);
   const intervals = useConfig(CONFIG.reviewLeitnerIntervalsDays);
@@ -119,7 +137,10 @@ function ReviewContent({
               timeZone={timeZone}
               items={sessionItems}
               chars={data.chars}
-              onFinish={(next, summary) => setFinished({ items: next, at: new Date(), summary })}
+              onFinish={(next, summary) => {
+                onAward(summary.points);
+                setFinished({ items: next, at: new Date(), summary });
+              }}
             />
           </div>
         </div>

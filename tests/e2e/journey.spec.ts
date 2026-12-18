@@ -97,7 +97,7 @@ test('levels, streaks and achievements follow the recorded days', async ({ page 
 
   await page.goto('/journey/');
   await expect(page.getByText('Cấp 3 · 240 điểm')).toBeVisible();
-  await expect(page.getByText('60 điểm nữa lên cấp 4')).toBeVisible();
+  await expect(page.getByText('120 điểm nữa lên cấp 4')).toBeVisible();
   await expect(page.getByText('7 ngày đã học')).toBeVisible();
   await expect(page.getByText('Chuỗi 7 ngày · kỷ lục 7').first()).toBeVisible();
   await expect(page.getByText('2 giờ 10 phút')).toBeVisible();

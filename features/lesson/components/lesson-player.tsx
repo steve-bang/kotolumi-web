@@ -1,4 +1,6 @@
 'use client';
+import { LevelUpDialog } from '@/components/ui/level-up-dialog';
+import { useLevelUp } from '@/lib/journey/use-level-up';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import type { Lesson, RoadmapLesson } from '@/lib/content/schema';
@@ -50,6 +52,7 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next, afterComp
   const [exitOpen, setExitOpen] = useState(false);
   const [completion, setCompletion] = useState<{ minutes: number; today: string }>();
   const [startedAt] = useState(() => Date.now());
+  const { levelUp, award, dismiss } = useLevelUp(uid);
 
   /**
    * Reducer stays pure; persistence lives here, in the event handler, so it runs exactly once per
@@ -66,7 +69,9 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next, afterComp
       const { correct, total } = lessonResult(lesson, next);
       const today = toLocalDate(now, timeZone);
       syncInBackground(completeLesson(uid, lesson.code, { correct, total }));
-      syncInBackground(recordLessonDay(uid, today, minutes, getConfig(CONFIG.pointsPerLesson)));
+      const lessonPoints = getConfig(CONFIG.pointsPerLesson);
+      syncInBackground(recordLessonDay(uid, today, minutes, lessonPoints));
+      award(lessonPoints);
       // Learned characters enter the review queue (an existing schedule is never reset).
       queueLearnedItems(uid, learnedCodes(lesson), now, getConfig(CONFIG.reviewFirstIntervalHours));
       setCompletion({ minutes, today });
@@ -87,6 +92,11 @@ export function LessonPlayer({ lesson, uid, timeZone, startStep, next, afterComp
           next={next}
         />
         {afterComplete}
+        <LevelUpDialog
+          level={levelUp?.level ?? null}
+          points={levelUp?.points ?? 0}
+          onClose={dismiss}
+        />
       </>
     );
   }

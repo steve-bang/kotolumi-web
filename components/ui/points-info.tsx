@@ -3,12 +3,13 @@ import { useState } from 'react';
 import { CONFIG } from '@/lib/config/keys';
 import { useConfig } from '@/lib/config/use-config';
 import { vi } from '@/lib/copy/vi';
-import { levelFor } from '@/lib/journey/levels';
+import { levelFor, titleIndexFor } from '@/lib/journey/levels';
 import { cn } from '@/lib/utils/cn';
 import { Button } from './button';
 import { Dialog } from './dialog';
 import { Icon } from './icon';
 import { ProgressBar } from './progress-bar';
+import { TitleBadge } from './title-badge';
 
 const copy = vi.pointsInfo;
 
@@ -57,9 +58,10 @@ export function PointsInfoDialog({
   const perLesson = useConfig(CONFIG.pointsPerLesson);
   const perReview = useConfig(CONFIG.pointsPerReviewItem);
   const perPractice = useConfig(CONFIG.pointsPerPracticeAnswer);
-  const perLevel = useConfig(CONFIG.pointsPerLevel);
-  const status = points === undefined ? null : levelFor(points, perLevel);
-  const inLevel = status ? perLevel - status.toNext : 0;
+  const base = useConfig(CONFIG.pointsLevelBase);
+  const step = useConfig(CONFIG.pointsLevelStep);
+  const starts = useConfig(CONFIG.levelTitleStarts);
+  const status = points === undefined ? null : levelFor(points, { base, step });
   const ways = [
     { label: copy.perLesson, n: perLesson },
     { label: copy.perReview, n: perReview },
@@ -84,16 +86,19 @@ export function PointsInfoDialog({
       {status && points !== undefined && (
         <div className="border-border bg-subtle flex flex-col gap-2 rounded-xl border p-4">
           <div className="flex items-baseline justify-between gap-3">
-            <span className="text-h3">{copy.level(status.level)}</span>
+            <span className="flex flex-wrap items-center gap-2">
+              <span className="text-h3">{copy.level(status.level)}</span>
+              <TitleBadge index={titleIndexFor(status.level, starts)} />
+            </span>
             <span className="text-brand-foreground text-label">{copy.total(points)}</span>
           </div>
           <ProgressBar
-            value={(inLevel / perLevel) * 100}
+            value={(status.into / status.span) * 100}
             label={copy.progressAria(status.level + 1)}
             minVisible
           />
           <div className="text-muted-foreground text-caption flex flex-wrap justify-between gap-x-3">
-            <span>{copy.inLevel(inLevel, perLevel)}</span>
+            <span>{copy.inLevel(status.into, status.span)}</span>
             <span>{copy.toNext(status.toNext, status.level + 1)}</span>
           </div>
         </div>
@@ -114,7 +119,22 @@ export function PointsInfoDialog({
             </li>
           ))}
         </ul>
-        <p className="text-muted-foreground text-caption m-0 mt-3">{copy.note(perLevel)}</p>
+      </section>
+
+      <section aria-label={copy.ranksTitle}>
+        <h3 className="text-label m-0 mb-2">{copy.ranksTitle}</h3>
+        <ul className="m-0 flex list-none justify-between gap-1 p-0" aria-label={vi.ranks.listAria}>
+          {starts.map((from, i) => (
+            <li key={from} className="flex min-w-0 flex-1 flex-col items-center gap-1 text-center">
+              <TitleBadge index={i} variant="icon" iconSize={20} className="size-10" />
+              <span className="text-caption font-medium">{vi.ranks.names[i]}</span>
+              <span className="text-muted-foreground text-caption">
+                {vi.ranks.range(from, starts[i + 1] === undefined ? null : starts[i + 1]! - 1)}
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="text-muted-foreground text-caption m-0 mt-3">{copy.note(step)}</p>
       </section>
 
       <Button size="lg" onClick={onClose}>

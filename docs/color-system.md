@@ -194,6 +194,10 @@ Giá trị đúng đặc tả được giữ, kể cả khi chưa đạt AA. Khi
 | `--sign-*` | Biển hiệu đời thường mô phỏng biển thật Nhật Bản, không đổi theo theme |
 | `--achievement-bg`, `-text`, `-border` | Nhãn và khung thành tích, streak |
 
+### Danh hiệu (F2b)
+
+Năm danh hiệu dùng lại token có sẵn, không thêm token mới: Tân binh `badge-default-*`, Lữ khách `badge-brand-*`, Kiếm khách `info` / `info-bg`, Cao thủ `banner-bg` / `banner-text`, Samurai `achievement-bg` / `-text` / `-border` (chỉ dành cho bậc cao nhất). Tên danh hiệu luôn được viết ra cùng icon nên màu không phải tín hiệu duy nhất. Kiếm khách ở Dark thừa hưởng mức 4.07 của info (xem bảng trên).
+
 ### Thêm trong 1.2.0
 
 Đặc tả gốc không có giá trị Dark cho các mục sau; đã chọn từ bảng màu:

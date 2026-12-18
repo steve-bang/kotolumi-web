@@ -350,7 +350,7 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 
 **Đã làm (2026-12-16):** `components/ui/points-info.tsx` (`PointsInfoButton`, `PointsInfoDialog`), chữ trong `vi.pointsInfo`, các số lấy từ `points.*`. Nhãn bấm được ở Hành trình (hai nhãn, có khối cấp hiện tại và thanh tiến độ), màn xong bài (+điểm bài học), kết quả Luyện tập, tổng kết ôn tập và Recap (ba màn sau chỉ giải thích cách tính, không hiện cấp). Cấp vẫn là số. e2e: `tests/e2e/points-info.spec.ts`.
 
-### F2b Cấp càng cao càng khó, thêm yếu tố game (chờ duyệt, chưa làm)
+### F2b Cấp càng cao càng khó, thêm yếu tố game (đã làm, chờ duyệt PR)
 
 **Mục tiêu (2026-12-17):** càng lên cấp cao thì điểm cần để lên cấp kế tiếp càng nhiều, để việc chinh phục có cảm giác khó và đáng giá. Hiện mỗi cấp luôn cần 100 điểm (`points.per_level`).
 
@@ -386,6 +386,11 @@ Yêu cầu của chủ dự án. Mới ghi lại kế hoạch, **chưa code**. P
 **Quyết định (2026-12-17):** không chặn cày điểm trong PR này. Học lại một bài vẫn được +30 và luyện tập không giới hạn mỗi ngày. Việc này phải xem lại trước khi bật bảng xếp hạng (F7).
 
 **Quy trình:** kế hoạch đã duyệt; mình dựng bản thiết kế (hộp chúc mừng lên cấp, hộp thoại mới, thanh tiến độ) để bạn duyệt, rồi mới viết code.
+
+**Đã làm:** `lib/journey/levels.ts` (`levelFor(points, {base, step})`, `pointsForLevel`, `levelUpBetween`, `titleIndexFor`, `isMilestone`, thuần, có test), khóa Remote Config `points.level_base` (100), `points.level_step` (20), `level.title_starts` ([1, 5, 10, 15, 20]; thay `points.per_level`). `components/ui/title-badge.tsx` (5 danh hiệu, icon `rank-*`, chỉ dùng token màu có sẵn: badge default, badge brand, info, banner, achievement; không thêm token mới). `components/ui/level-up-dialog.tsx` (bản thường và bản "Danh hiệu mới" ở cấp 5/10/15/20) cùng hook `lib/journey/use-level-up.ts` (đọc tổng điểm trước khi bắt đầu, báo khi xong bài học, Luyện tập, ôn tập; nhảy nhiều cấp chỉ hiện cấp cao nhất). Hộp thoại "Điểm và cấp" và màn Hành trình hiện danh hiệu, thanh tiến độ theo độ dài của cấp, dòng gợi ý danh hiệu kế tiếp. e2e: `tests/e2e/level-up.spec.ts`, cập nhật `journey` và `points-info`.
+
+**Tác dụng phụ đã biết:** người dùng hiện có có thể tụt cấp (ví dụ 380 điểm: cấp 4 thành cấp 3), vì cấp là suy ra từ tổng điểm. Điểm không mất. Chưa chặn cày điểm; xem lại trước F7.
+
 
 ### F3 Âm thanh khi trả lời đúng
 

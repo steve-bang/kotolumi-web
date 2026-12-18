@@ -8,7 +8,12 @@ export const CONFIG = {
   pointsPerLesson: 'points.per_lesson',
   pointsPerReviewItem: 'points.per_review_item',
   pointsPerPracticeAnswer: 'points.per_practice_correct',
-  pointsPerLevel: 'points.per_level',
+  /** Points that level 1 costs to finish. */
+  pointsLevelBase: 'points.level_base',
+  /** Extra points each next level costs over the previous one. */
+  pointsLevelStep: 'points.level_step',
+  /** First level of each title, ascending. */
+  levelTitleStarts: 'level.title_starts',
   journeyHiraganaTotal: 'journey.hiragana_total',
   habitDefaultWeekdays: 'habit.default_weekdays',
   habitDefaultReminderMinute: 'habit.default_reminder_minute',

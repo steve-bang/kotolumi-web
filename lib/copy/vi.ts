@@ -13,6 +13,22 @@ export const vi = {
     skip: 'Bỏ qua',
     done: 'Đã xong',
   },
+  ranks: {
+    names: ['Tân binh', 'Lữ khách', 'Kiếm khách', 'Cao thủ', 'Samurai'],
+    range: (from: number, to: number | null) =>
+      to === null ? `Cấp ${from}+` : `Cấp ${from}–${to}`,
+    listAria: 'Các danh hiệu',
+  },
+  levelUp: {
+    title: (level: number) => `Lên cấp ${level}!`,
+    newRank: 'Danh hiệu mới',
+    rankLine: (name: string) => `Bạn trở thành ${name}`,
+    nextRank: (name: string, level: number) => `Danh hiệu tiếp theo: ${name} ở cấp ${level}`,
+    top: 'Đây là danh hiệu cao nhất.',
+    progressAria: (next: number) => `Tiến độ lên cấp ${next}`,
+    toNext: (points: number, next: number) => `${points} điểm nữa lên cấp ${next}`,
+    keepGoing: 'Tiếp tục',
+  },
   pointsInfo: {
     title: 'Điểm và cấp',
     intro: 'Điểm cho thấy bạn đã học đều đến đâu. Học càng đều, cấp càng cao.',
@@ -27,8 +43,9 @@ export const vi = {
     perReview: 'Mỗi mục nhớ được khi ôn tập',
     perPractice: 'Mỗi câu trả lời đúng ở Luyện tập',
     plus: (n: number) => `+${n} điểm`,
+    ranksTitle: 'Danh hiệu',
     note: (step: number) =>
-      `Cứ mỗi ${step} điểm bạn lên một cấp. Phần Nhật Bản đời thường chưa tính điểm.`,
+      `Cấp càng cao, cần thêm ${step} điểm so với cấp trước. Phần Nhật Bản đời thường chưa tính điểm.`,
     close: 'Đóng',
     understood: 'Đã hiểu',
   },
@@ -505,6 +522,8 @@ export const vi = {
     subtitle: (days: number) => `Cấp độ hiện tại: JLPT N5 · ${days} ngày đã học`,
     levelChip: (level: number, points: number) => `Cấp ${level} · ${points} điểm`,
     toNext: (points: number, next: number) => `${points} điểm nữa lên cấp ${next}`,
+    rankHint: (name: string, level: number, points: number) =>
+      `Cấp ${level} là danh hiệu ${name}, còn ${points} điểm nữa.`,
     overviewAria: 'Tổng quan học tập',
     overview: {
       lessons: 'Bài đã hoàn thành',
